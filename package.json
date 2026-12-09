@@ -14,13 +14,15 @@
     "db:build": "npm run -s ingest -- build",
     "psd:inspect": "node --max-old-space-size=8192 scripts/psd-inspect.mjs",
     "ingest": "node --max-old-space-size=8192 scripts/ingest.mjs",
-    "psd:crop": "node --max-old-space-size=8192 scripts/psd-crop.mjs"
+    "psd:crop": "node --max-old-space-size=8192 scripts/psd-crop.mjs",
+    "deploy": "vite build && wrangler deploy"
   },
   "dependencies": {
     "maplibre-gl": "^6.21.0"
   },
   "devDependencies": {
     "ag-psd": "^34.2.5",
-    "vite": "^8.4.2"
+    "vite": "^8.4.2",
+    "wrangler": "^4.172.1"
   }
 }

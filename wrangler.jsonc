@@ -1,0 +1,11 @@
+// Cloudflare Workers static-assets site: serves the Vite build in dist/.
+// No Worker code: the place data is baked into dist/api/places.geojson at build.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "native-maps",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

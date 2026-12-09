@@ -1,4 +1,9 @@
 import * as maplibregl from 'maplibre-gl';
+// MapLibre finds its worker relative to its own module URL at runtime, which the
+// bundler can't see, so production builds shipped without it. Import it as an
+// asset so Vite emits it, and point MapLibre at that URL explicitly.
+import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
+maplibregl.setWorkerUrl(workerUrl);
 import 'maplibre-gl/dist/maplibre-gl.css';
 import './style.css';
 import { loadBasemapStyle } from './basemap.js';
@@ -12,8 +17,9 @@ const [style, places] = await Promise.all([
 const map = new maplibregl.Map({
   container: 'map',
   style,
-  center: [-73.82, 40.8],
-  zoom: 9.3,
+  // start on Manahahta·n (Manhattan), with the whole island in view
+  center: [-73.968, 40.778],
+  zoom: 11.6,
   attributionControl: { compact: true },
 });
 map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'bottom-right');
