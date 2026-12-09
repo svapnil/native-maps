@@ -1,0 +1,690 @@
+{
+ "source": "mockup-v1",
+ "image": {
+  "file": "mockup.png",
+  "width": 2576,
+  "height": 1450
+ },
+ "note": "Pixel positions transcribed by hand from the mockup. Control points tie known places to their pixel position; import-labels.mjs fits a Web-Mercator transform from them.",
+ "controlPoints": [
+  {
+   "label": "Rippowam / Stamford",
+   "px": 1789,
+   "py": 75,
+   "lat": 41.0534,
+   "lon": -73.5387
+  },
+  {
+   "label": "Ompoge / Perth Amboy",
+   "px": 542,
+   "py": 1310,
+   "lat": 40.5068,
+   "lon": -74.2654
+  },
+  {
+   "label": "Seacaucus / Secaucus",
+   "px": 903,
+   "py": 675,
+   "lat": 40.7895,
+   "lon": -74.0565
+  },
+  {
+   "label": "Ma·ma·rahne·k / Mamaroneck",
+   "px": 1466,
+   "py": 341,
+   "lat": 40.9487,
+   "lon": -73.7326
+  },
+  {
+   "label": "Setauket",
+   "px": 2517,
+   "py": 301,
+   "lat": 40.942,
+   "lon": -73.106
+  }
+ ],
+ "labels": [
+  {
+   "name": "Rippowam",
+   "kind": "city",
+   "px": 1789,
+   "py": 75
+  },
+  {
+   "name": "Quarropas",
+   "kind": "city",
+   "px": 1393,
+   "py": 125
+  },
+  {
+   "name": "Petuckquapoch",
+   "kind": "city",
+   "px": 1690,
+   "py": 123
+  },
+  {
+   "name": "Nappeckamack",
+   "kind": "city",
+   "px": 1176,
+   "py": 351
+  },
+  {
+   "name": "Axkwa·kahnənk",
+   "kind": "city",
+   "px": 718,
+   "py": 516
+  },
+  {
+   "name": "Manahahta·n",
+   "kind": "city",
+   "px": 1059,
+   "py": 699
+  },
+  {
+   "name": "Metouac",
+   "kind": "city",
+   "px": 2482,
+   "py": 673
+  },
+  {
+   "name": "Alipkonk",
+   "kind": "town",
+   "px": 1243,
+   "py": 23
+  },
+  {
+   "name": "Ro·wathən",
+   "kind": "town",
+   "px": 1970,
+   "py": 50
+  },
+  {
+   "name": "Ya·pe·wi·",
+   "kind": "town",
+   "px": 592,
+   "py": 134
+  },
+  {
+   "name": "Wihkwaske·kw",
+   "kind": "town",
+   "px": 1219,
+   "py": 162
+  },
+  {
+   "name": "Monekewaygo",
+   "kind": "town",
+   "px": 1733,
+   "py": 178
+  },
+  {
+   "name": "Mehoxokwəs",
+   "kind": "town",
+   "px": 824,
+   "py": 200
+  },
+  {
+   "name": "Punka·barre",
+   "kind": "town",
+   "px": 1209,
+   "py": 208
+  },
+  {
+   "name": "Pequannock",
+   "kind": "town",
+   "px": 491,
+   "py": 268
+  },
+  {
+   "name": "Apawamis",
+   "kind": "town",
+   "px": 1488,
+   "py": 303
+  },
+  {
+   "name": "Peremessing",
+   "kind": "town",
+   "px": 875,
+   "py": 314
+  },
+  {
+   "name": "Ma·ma·rahne·k",
+   "kind": "town",
+   "px": 1466,
+   "py": 341
+  },
+  {
+   "name": "Caumsett",
+   "kind": "town",
+   "px": 1924,
+   "py": 360
+  },
+  {
+   "name": "Anendesack",
+   "kind": "town",
+   "px": 2022,
+   "py": 355
+  },
+  {
+   "name": "Katawamake",
+   "kind": "town",
+   "px": 2138,
+   "py": 366
+  },
+  {
+   "name": "Setauket",
+   "kind": "town",
+   "px": 2517,
+   "py": 301
+  },
+  {
+   "name": "Wopowog",
+   "kind": "town",
+   "px": 2473,
+   "py": 363
+  },
+  {
+   "name": "Aske·tkənk",
+   "kind": "town",
+   "px": 942,
+   "py": 408
+  },
+  {
+   "name": "Rassapeague",
+   "kind": "town",
+   "px": 2381,
+   "py": 418
+  },
+  {
+   "name": "Asumsowis",
+   "kind": "town",
+   "px": 1352,
+   "py": 448
+  },
+  {
+   "name": "Ahkinkeshaki",
+   "kind": "town",
+   "px": 919,
+   "py": 455
+  },
+  {
+   "name": "Buckrum",
+   "kind": "town",
+   "px": 1695,
+   "py": 478
+  },
+  {
+   "name": "Sherawoug",
+   "kind": "town",
+   "px": 2458,
+   "py": 481
+  },
+  {
+   "name": "Mosquetah",
+   "kind": "town",
+   "px": 1630,
+   "py": 507
+  },
+  {
+   "name": "Wauwepex",
+   "kind": "town",
+   "px": 1910,
+   "py": 507
+  },
+  {
+   "name": "Nahsakwa·k",
+   "kind": "town",
+   "px": 2371,
+   "py": 522
+  },
+  {
+   "name": "Mannatto",
+   "kind": "town",
+   "px": 1942,
+   "py": 645
+  },
+  {
+   "name": "Lusum",
+   "kind": "town",
+   "px": 1793,
+   "py": 671
+  },
+  {
+   "name": "Seacaucus",
+   "kind": "town",
+   "px": 903,
+   "py": 675
+  },
+  {
+   "name": "Əspahtənk",
+   "kind": "town",
+   "px": 957,
+   "py": 699
+  },
+  {
+   "name": "Weehawken",
+   "kind": "town",
+   "px": 956,
+   "py": 729
+  },
+  {
+   "name": "Cantiaque",
+   "kind": "town",
+   "px": 1764,
+   "py": 734
+  },
+  {
+   "name": "Hupóakan Haki",
+   "kind": "town",
+   "px": 934,
+   "py": 773
+  },
+  {
+   "name": "Wallage",
+   "kind": "town",
+   "px": 1711,
+   "py": 768
+  },
+  {
+   "name": "Kiscasutta",
+   "kind": "town",
+   "px": 1774,
+   "py": 761
+  },
+  {
+   "name": "Squampit",
+   "kind": "town",
+   "px": 2097,
+   "py": 754
+  },
+  {
+   "name": "Kwənatəkat",
+   "kind": "town",
+   "px": 2497,
+   "py": 775
+  },
+  {
+   "name": "Penataquit",
+   "kind": "town",
+   "px": 2309,
+   "py": 831
+  },
+  {
+   "name": "Gamunk-pé·k",
+   "kind": "town",
+   "px": 896,
+   "py": 851
+  },
+  {
+   "name": "Weequahick",
+   "kind": "town",
+   "px": 636,
+   "py": 856
+  },
+  {
+   "name": "Nipscop",
+   "kind": "town",
+   "px": 2177,
+   "py": 857
+  },
+  {
+   "name": "Səkəta·k",
+   "kind": "town",
+   "px": 2205,
+   "py": 897
+  },
+  {
+   "name": "Maskachoung",
+   "kind": "town",
+   "px": 1689,
+   "py": 899
+  },
+  {
+   "name": "Sampawams",
+   "kind": "town",
+   "px": 2161,
+   "py": 911
+  },
+  {
+   "name": "Wanasquattan",
+   "kind": "town",
+   "px": 1964,
+   "py": 923
+  },
+  {
+   "name": "Copiague",
+   "kind": "town",
+   "px": 2088,
+   "py": 943
+  },
+  {
+   "name": "Unkawa",
+   "kind": "town",
+   "px": 1960,
+   "py": 968
+  },
+  {
+   "name": "Re·kəwáhkəy",
+   "kind": "town",
+   "px": 1550,
+   "py": 991
+  },
+  {
+   "name": "Rahwack",
+   "kind": "town",
+   "px": 534,
+   "py": 1077
+  },
+  {
+   "name": "Ompoge",
+   "kind": "town",
+   "px": 542,
+   "py": 1310
+  },
+  {
+   "name": "Ahandewamock",
+   "kind": "town",
+   "px": 224,
+   "py": 1361
+  },
+  {
+   "name": "Kwənásko·nk",
+   "kind": "town",
+   "px": 690,
+   "py": 1427
+  },
+  {
+   "name": "AMACKASSIN",
+   "kind": "neighborhood",
+   "px": 1199,
+   "py": 300
+  },
+  {
+   "name": "MOSHOLU",
+   "kind": "neighborhood",
+   "px": 1167,
+   "py": 448
+  },
+  {
+   "name": "CONANGUNGH",
+   "kind": "neighborhood",
+   "px": 1226,
+   "py": 468
+  },
+  {
+   "name": "PAPARINEMIN",
+   "kind": "neighborhood",
+   "px": 1153,
+   "py": 478
+  },
+  {
+   "name": "SHORAKAPKOK",
+   "kind": "neighborhood",
+   "px": 1110,
+   "py": 534
+  },
+  {
+   "name": "ASKÁSKI·KW",
+   "kind": "neighborhood",
+   "px": 1154,
+   "py": 558
+  },
+  {
+   "name": "ACQUEEGECOM",
+   "kind": "neighborhood",
+   "px": 1209,
+   "py": 594
+  },
+  {
+   "name": "SNAKAPINS",
+   "kind": "neighborhood",
+   "px": 1235,
+   "py": 622
+  },
+  {
+   "name": "MASKO·TE·W",
+   "kind": "neighborhood",
+   "px": 1090,
+   "py": 635
+  },
+  {
+   "name": "QUINNAHUNG",
+   "kind": "neighborhood",
+   "px": 1206,
+   "py": 638
+  },
+  {
+   "name": "TENKENAS",
+   "kind": "neighborhood",
+   "px": 1132,
+   "py": 668
+  },
+  {
+   "name": "MINNEHANONCK",
+   "kind": "neighborhood",
+   "px": 1086,
+   "py": 738
+  },
+  {
+   "name": "WANDOWENOCK",
+   "kind": "neighborhood",
+   "px": 1173,
+   "py": 772
+  },
+  {
+   "name": "MATINECOCK",
+   "kind": "neighborhood",
+   "px": 1371,
+   "py": 782
+  },
+  {
+   "name": "SAPOKANIKAN",
+   "kind": "neighborhood",
+   "px": 988,
+   "py": 788
+  },
+  {
+   "name": "MAHČPE·K",
+   "kind": "neighborhood",
+   "px": 1096,
+   "py": 800
+  },
+  {
+   "name": "KINTECOYING",
+   "kind": "neighborhood",
+   "px": 1014,
+   "py": 810
+  },
+  {
+   "name": "RECHTANK",
+   "kind": "neighborhood",
+   "px": 1024,
+   "py": 846
+  },
+  {
+   "name": "KAPSEE",
+   "kind": "neighborhood",
+   "px": 979,
+   "py": 866
+  },
+  {
+   "name": "RINNEGACKONK",
+   "kind": "neighborhood",
+   "px": 1076,
+   "py": 869
+  },
+  {
+   "name": "YAMEKO",
+   "kind": "neighborhood",
+   "px": 1355,
+   "py": 872
+  },
+  {
+   "name": "ƏHPAHTƏNK",
+   "kind": "neighborhood",
+   "px": 1006,
+   "py": 885
+  },
+  {
+   "name": "WERPOES",
+   "kind": "neighborhood",
+   "px": 1021,
+   "py": 913
+  },
+  {
+   "name": "WIHKWAWANK",
+   "kind": "neighborhood",
+   "px": 953,
+   "py": 1040
+  },
+  {
+   "name": "KESKAECH QUEREM",
+   "kind": "neighborhood",
+   "px": 1112,
+   "py": 1055
+  },
+  {
+   "name": "KESTATEUW",
+   "kind": "neighborhood",
+   "px": 1177,
+   "py": 1042
+  },
+  {
+   "name": "NYACK",
+   "kind": "neighborhood",
+   "px": 955,
+   "py": 1087
+  },
+  {
+   "name": "MAKEOP",
+   "kind": "neighborhood",
+   "px": 1023,
+   "py": 1088
+  },
+  {
+   "name": "WINIPPAUGE",
+   "kind": "neighborhood",
+   "px": 1178,
+   "py": 1079
+  },
+  {
+   "name": "MOCUNG",
+   "kind": "neighborhood",
+   "px": 1001,
+   "py": 1109
+  },
+  {
+   "name": "TECHKONIS",
+   "kind": "neighborhood",
+   "px": 1063,
+   "py": 1114
+  },
+  {
+   "name": "EQUANDITO",
+   "kind": "neighborhood",
+   "px": 1188,
+   "py": 1125
+  },
+  {
+   "name": "MƏSI·PÉ·KONK",
+   "kind": "neighborhood",
+   "px": 1023,
+   "py": 1133
+  },
+  {
+   "name": "NEPONSIT",
+   "kind": "neighborhood",
+   "px": 1310,
+   "py": 1138
+  },
+  {
+   "name": "AQUEHONGA",
+   "kind": "neighborhood",
+   "px": 762,
+   "py": 1132
+  },
+  {
+   "name": "MANNAHANING",
+   "kind": "neighborhood",
+   "px": 1055,
+   "py": 1154
+  },
+  {
+   "name": "MERIOKE",
+   "kind": "region",
+   "px": 1702,
+   "py": 802
+  },
+  {
+   "name": "WƏNI·KAMƏK",
+   "kind": "region",
+   "px": 2382,
+   "py": 617
+  },
+  {
+   "name": "Mahikanihtak",
+   "kind": "water",
+   "px": 1185,
+   "py": 250
+  },
+  {
+   "name": "Mahikanihtak",
+   "kind": "water",
+   "px": 1072,
+   "py": 580
+  },
+  {
+   "name": "Aquehung",
+   "kind": "water",
+   "px": 1258,
+   "py": 520
+  },
+  {
+   "name": "Pawkatuck",
+   "kind": "water",
+   "px": 1028,
+   "py": 858
+  },
+  {
+   "name": "Hokoboco",
+   "kind": "water",
+   "px": 1245,
+   "py": 985
+  },
+  {
+   "name": "Mexsi·paw",
+   "kind": "water",
+   "px": 1418,
+   "py": 1040
+  },
+  {
+   "name": "Rockconcomuck",
+   "kind": "water",
+   "px": 2465,
+   "py": 589
+  },
+  {
+   "name": "Kwənatak",
+   "kind": "water",
+   "px": 2500,
+   "py": 822
+  },
+  {
+   "name": "Sacut",
+   "kind": "water",
+   "px": 1500,
+   "py": 733
+  },
+  {
+   "name": "Bisightick",
+   "kind": "water",
+   "px": 1243,
+   "py": 88
+  },
+  {
+   "name": "Wahčənk",
+   "kind": "park",
+   "px": 347,
+   "py": 916
+  }
+ ]
+}

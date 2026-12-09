@@ -1,0 +1,181 @@
+{
+  "psd": "sources/indigenous-place-names-2026-12-08/Tikešrōmi (3) (1) (1).psd",
+  "added": "2026-12-09T05:00:09Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 57,
+      "examples": [
+        "Halvan Ϩⲁⲗⲃⲁⲛ @1240,1507",
+        "Petpeh Ⲡⲉⲧⲡⲉϩ @1124,2247",
+        "Psinoures Ⲯⲓⲛⲟⲩⲣⲉⲥ @558,2241",
+        "Howōr Ϩⲟⲩⲱⲣ @604,2500",
+        "Ehnēs Ϩⲛⲏⲥ @676,2776"
+      ]
+    },
+    {
+      "kind": "water",
+      "font": "NotoSansCoptic-Regular",
+      "color": [
+        16,
+        77,
+        170
+      ],
+      "minSize": 10,
+      "maxSize": 12,
+      "count": 12,
+      "examples": [
+        "Ⲫⲓⲁⲣⲟ @1007,1013"
+      ]
+    },
+    {
+      "kind": "neighborhood",
+      "font": "Roboto-Medium",
+      "color": [
+        64,
+        64,
+        64
+      ],
+      "minSize": 9,
+      "maxSize": 11,
+      "count": 3,
+      "examples": [
+        "HALAMBREOUAT ϨⲀⲖⲀⲘⲂⲢⲈⲞⲨⲀⲦ @1141,1089",
+        "ŠATS ϢⲀⲦⲤ @1151,1135",
+        "PHILAKĒ ⲪⲨⲖⲀⲔⲎ @1093,1132"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "NotoSansCoptic-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 25,
+      "maxSize": 27,
+      "count": 1,
+      "examples": [
+        "Ϯⲕⲉϣⲣⲱⲙⲓ @1093,1189"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 25,
+      "maxSize": 27,
+      "count": 1,
+      "examples": [
+        "Tikešrōmi @1094,1160"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 14,
+      "maxSize": 16,
+      "count": 1,
+      "examples": [
+        "Phiam Ⲫⲓⲁⲙ @530,2409"
+      ]
+    },
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 1,
+      "examples": [
+        "Lehōne Ⲗⲉϩⲱⲛⲉ @716,2575"
+      ]
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "name": "Pharvait Ⲫⲁⲣⲃⲁⲓⲧ",
+      "note": "Horbeit (Pharbaethos), Sharqia",
+      "lat": 30.7347,
+      "lon": 31.6208
+    },
+    {
+      "name": "Talanau Ⲧⲁⲗⲁⲛⲁⲩ",
+      "note": "Tala, Monufia",
+      "lat": 30.6801,
+      "lon": 30.9438
+    },
+    {
+      "name": "Panouf Rēs Ⲡⲁⲛⲟⲩϥ Ⲣⲏⲥ",
+      "note": "Menouf, Monufia",
+      "lat": 30.4658,
+      "lon": 30.9308
+    },
+    {
+      "name": "Tōkhi Ⲧⲱϧⲓ",
+      "note": "Toukh, Qalyubia",
+      "lat": 30.3539,
+      "lon": 31.2007
+    },
+    {
+      "name": "Phelvēs Ⲫⲉⲗⲃⲏⲥ",
+      "note": "Bilbeis, Sharqia",
+      "lat": 30.4167,
+      "lon": 31.5667
+    },
+    {
+      "name": "Halvan Ϩⲁⲗⲃⲁⲛ",
+      "note": "Helwan",
+      "lat": 29.8453,
+      "lon": 31.3333
+    },
+    {
+      "name": "Petpeh Ⲡⲉⲧⲡⲉϩ",
+      "note": "Atfih (Aphroditopolis)",
+      "lat": 29.4167,
+      "lon": 31.25
+    },
+    {
+      "name": "Psinoures Ⲯⲓⲛⲟⲩⲣⲉⲥ",
+      "note": "Sinnuris, Faiyum",
+      "lat": 29.4072,
+      "lon": 30.8667
+    },
+    {
+      "name": "Phiam Ⲫⲓⲁⲙ",
+      "note": "Medinet el-Faiyum",
+      "lat": 29.3084,
+      "lon": 30.8441
+    },
+    {
+      "name": "Ehnēs Ϩⲛⲏⲥ",
+      "note": "Ihnasya el-Medina (Herakleopolis)",
+      "lat": 29.0875,
+      "lon": 30.9444
+    }
+  ]
+}

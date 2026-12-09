@@ -1,0 +1,3583 @@
+{
+ "source": "sherqiy-turkistan-k-sir-panjab-bo",
+ "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/sherqiy-turkistan-k-sir-panjab-bo.json and re-run",
+ "added": "2026-12-09T05:00:03Z",
+ "image": {
+  "file": "sources/indigenous-place-names-2026-12-08/Sherqiy Türkistan - Kəšīr - Panjāb - Bö (7) (5) (0) (2).psd",
+  "sha256": "94a086302886976be4d054cb78a5246260a4d77f9dca72242830808a09e46589",
+  "width": 3000,
+  "height": 2300
+ },
+ "controlPoints": [
+  {
+   "label": "Ulughchat ئۇلۇغچات town dot → Wuqia (Ulughchat) county seat, Xinjiang",
+   "note": "Ulughchat ئۇلۇغچات town dot → Wuqia (Ulughchat) county seat, Xinjiang",
+   "px": 312.5,
+   "py": 1153.5,
+   "lat": 39.7167,
+   "lon": 75.25
+  },
+  {
+   "label": "Tashqürghan تاشقۈرغان town dot → Tashkurgan town, Xinjiang",
+   "note": "Tashqürghan تاشقۈرغان town dot → Tashkurgan town, Xinjiang",
+   "px": 311.5,
+   "py": 1379.5,
+   "lat": 37.7725,
+   "lon": 75.2272
+  },
+  {
+   "label": "Uchturpan ئۇچتۇرپان town dot → Wushi (Uchturpan) county seat",
+   "note": "Uchturpan ئۇچتۇرپان town dot → Wushi (Uchturpan) county seat",
+   "px": 676.5,
+   "py": 975.5,
+   "lat": 41.21,
+   "lon": 79.23
+  },
+  {
+   "label": "Niye نىيە town dot → Minfeng (Niya) county seat",
+   "note": "Niye نىيە town dot → Minfeng (Niya) county seat",
+   "px": 991.5,
+   "py": 1462.5,
+   "lat": 37.07,
+   "lon": 82.69
+  },
+  {
+   "label": "Kuchar كۇچار town dot → Kuqa city",
+   "note": "Kuchar كۇچار town dot → Kuqa city",
+   "px": 1014.5,
+   "py": 913.5,
+   "lat": 41.72,
+   "lon": 82.96
+  },
+  {
+   "label": "Cherchen چەرچەن town dot → Qiemo (Cherchen) county seat",
+   "note": "Cherchen چەرچەن town dot → Qiemo (Cherchen) county seat",
+   "px": 1249.5,
+   "py": 1339.5,
+   "lat": 38.13,
+   "lon": 85.53
+  },
+  {
+   "label": "Chaqiliq چاقىلىق town dot → Ruoqiang (Charkliq) county seat",
+   "note": "Chaqiliq چاقىلىق town dot → Ruoqiang (Charkliq) county seat",
+   "px": 1489.5,
+   "py": 1235.5,
+   "lat": 39.02,
+   "lon": 88.17
+  },
+  {
+   "label": "Toli تولى town dot → Toli county seat",
+   "note": "Toli تولى town dot → Toli county seat",
+   "px": 1073.5,
+   "py": 379.5,
+   "lat": 45.94,
+   "lon": 83.6
+  },
+  {
+   "label": "Burchin بۇرچىن town dot → Burqin county seat",
+   "note": "Burchin بۇرچىن town dot → Burqin county seat",
+   "px": 1371.5,
+   "py": 146.5,
+   "lat": 47.7,
+   "lon": 86.86
+  },
+  {
+   "label": "Barköl باركۆل town dot → Barkol county seat",
+   "note": "Barköl باركۆل town dot → Barkol county seat",
+   "px": 1932.5,
+   "py": 680.5,
+   "lat": 43.6,
+   "lon": 93.02
+  },
+  {
+   "label": "Dūnhuáng town dot → Dunhuang city, Gansu",
+   "note": "Dūnhuáng town dot → Dunhuang city, Gansu",
+   "px": 2080.5,
+   "py": 1103.5,
+   "lat": 40.14,
+   "lon": 94.66
+  },
+  {
+   "label": "Sōpōr (Google dot) → Sopore, Kashmir",
+   "note": "Sōpōr (Google dot) → Sopore, Kashmir",
+   "px": 242,
+   "py": 1773.5,
+   "lat": 34.3,
+   "lon": 74.47
+  },
+  {
+   "label": "Kargyil (Google dot) → Kargil, Ladakh",
+   "note": "Kargyil (Google dot) → Kargil, Ladakh",
+   "px": 394,
+   "py": 1745,
+   "lat": 34.556,
+   "lon": 76.135
+  },
+  {
+   "label": "Leh (Google dot) → Leh, Ladakh",
+   "note": "Leh (Google dot) → Leh, Ladakh",
+   "px": 525,
+   "py": 1788,
+   "lat": 34.164,
+   "lon": 77.585
+  },
+  {
+   "label": "Bathinda (Google dot) → Bathinda, Punjab",
+   "note": "Bathinda (Google dot) → Bathinda, Punjab",
+   "px": 286,
+   "py": 2214,
+   "lat": 30.211,
+   "lon": 74.945
+  },
+  {
+   "label": "Patiala (Google dot) → Patiala, Punjab",
+   "note": "Patiala (Google dot) → Patiala, Punjab",
+   "px": 417,
+   "py": 2200,
+   "lat": 30.34,
+   "lon": 76.39
+  }
+ ],
+ "labels": [
+  {
+   "name": "Qeshqer قەشقەر",
+   "kind": "city",
+   "px": 380,
+   "py": 1207.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qeshqer قەشقەر"
+  },
+  {
+   "name": "Artush ئاتۇش",
+   "kind": "town",
+   "px": 396.5,
+   "py": 1135,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Artush ئاتۇش"
+  },
+  {
+   "name": "Turpan تۇرپان",
+   "kind": "town",
+   "px": 1581.5,
+   "py": 745.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Turpan تۇرپان"
+  },
+  {
+   "name": "Bortal بۆرتال",
+   "kind": "town",
+   "px": 934,
+   "py": 499,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Bortal بۆرتال"
+  },
+  {
+   "name": "Küytun كۈيتۇن",
+   "kind": "town",
+   "px": 1192,
+   "py": 560,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Küytun كۈيتۇن"
+  },
+  {
+   "name": "Chëpeyze چېپەيزە",
+   "kind": "town",
+   "px": 1155,
+   "py": 499.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Chëpeyze چېپەيزە"
+  },
+  {
+   "name": "Gurtu گۇرتۇ",
+   "kind": "town",
+   "px": 1101,
+   "py": 546,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Gurtu گۇرتۇ"
+  },
+  {
+   "name": "Manas ماناس",
+   "kind": "town",
+   "px": 1313,
+   "py": 576,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Manas ماناس"
+  },
+  {
+   "name": "Saven ساۋەن",
+   "kind": "town",
+   "px": 1259,
+   "py": 572,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Saven ساۋەن"
+  },
+  {
+   "name": "Qutubi قۇتۇبى",
+   "kind": "town",
+   "px": 1374,
+   "py": 591,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qutubi قۇتۇبى"
+  },
+  {
+   "name": "Kümüsh كۈمۈش",
+   "kind": "town",
+   "px": 1497.5,
+   "py": 868,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Kümüsh كۈمۈش"
+  },
+  {
+   "name": "Qarasheher قاراشەھەر",
+   "kind": "town",
+   "px": 1343,
+   "py": 853,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qarasheher قاراشەھەر"
+  },
+  {
+   "name": "Lopnur لوپنۇر",
+   "kind": "town",
+   "px": 1316.5,
+   "py": 944.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Lopnur لوپنۇر"
+  },
+  {
+   "name": "Yarkent ياركەنت",
+   "kind": "town",
+   "px": 495.5,
+   "py": 1289,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Yarkent ياركەنت"
+  },
+  {
+   "name": "Guma گۇما",
+   "kind": "town",
+   "px": 590,
+   "py": 1381,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Guma گۇما"
+  },
+  {
+   "name": "Duwa دۇۋا",
+   "kind": "town",
+   "px": 645,
+   "py": 1455,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Duwa دۇۋا"
+  },
+  {
+   "name": "Sheydulla شەيدۇللا",
+   "kind": "town",
+   "px": 563,
+   "py": 1521,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Sheydulla شەيدۇللا"
+  },
+  {
+   "name": "Muji مۇجى",
+   "kind": "town",
+   "px": 616,
+   "py": 1404,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Muji مۇجى"
+  },
+  {
+   "name": "Tewekkül تەۋەككۈل",
+   "kind": "town",
+   "px": 777,
+   "py": 1381,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Tewekkül تەۋەككۈل"
+  },
+  {
+   "name": "Chira چىرا",
+   "kind": "town",
+   "px": 821,
+   "py": 1453.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Chira چىرا"
+  },
+  {
+   "name": "Mughalla مۇغاللا",
+   "kind": "town",
+   "px": 902,
+   "py": 1469,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Mughalla مۇغاللا"
+  },
+  {
+   "name": "Niye نىيە",
+   "kind": "town",
+   "px": 991.5,
+   "py": 1446,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Niye نىيە"
+  },
+  {
+   "name": "Cherchen چەرچەن",
+   "kind": "town",
+   "px": 1249,
+   "py": 1323.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Cherchen چەرچەن"
+  },
+  {
+   "name": "Tatirang تاتىراڭ",
+   "kind": "town",
+   "px": 1263.5,
+   "py": 1284,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Tatirang تاتىراڭ"
+  },
+  {
+   "name": "Oyyaylaq ئوييايلاق",
+   "kind": "town",
+   "px": 1129,
+   "py": 1458,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Oyyaylaq ئوييايلاق"
+  },
+  {
+   "name": "Achchan ئاچچان",
+   "kind": "town",
+   "px": 1243.5,
+   "py": 1422.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Achchan ئاچچان"
+  },
+  {
+   "name": "Qashtëshi قاشتېشى",
+   "kind": "town",
+   "px": 739.5,
+   "py": 1566.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qashtëshi قاشتېشى"
+  },
+  {
+   "name": "Lop لوپ",
+   "kind": "town",
+   "px": 761,
+   "py": 1480.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Lop لوپ"
+  },
+  {
+   "name": "Poskam پوسكام",
+   "kind": "town",
+   "px": 471.5,
+   "py": 1332,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Poskam پوسكام"
+  },
+  {
+   "name": "Qaghiliq قاغىلىق",
+   "kind": "town",
+   "px": 511.5,
+   "py": 1386.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qaghiliq قاغىلىق"
+  },
+  {
+   "name": "Kökyar كۆكيار",
+   "kind": "town",
+   "px": 490.5,
+   "py": 1443,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Kökyar كۆكيار"
+  },
+  {
+   "name": "Shixshu شىخشۇ",
+   "kind": "town",
+   "px": 448,
+   "py": 1458,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Shixshu شىخشۇ"
+  },
+  {
+   "name": "Yopurgha يوپۇرغا",
+   "kind": "town",
+   "px": 448.5,
+   "py": 1227.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Yopurgha يوپۇرغا"
+  },
+  {
+   "name": "Barin بارىن",
+   "kind": "town",
+   "px": 446,
+   "py": 1163,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Barin بارىن"
+  },
+  {
+   "name": "Tashqürghan تاشقۈرغان",
+   "kind": "town",
+   "px": 311,
+   "py": 1361,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Tashqürghan تاشقۈرغان"
+  },
+  {
+   "name": "Zzevzzar ذەۋذار",
+   "kind": "town",
+   "px": 328,
+   "py": 1415,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Zzevzzar ذەۋذار"
+  },
+  {
+   "name": "Kɔpwōr",
+   "kind": "town",
+   "px": 223,
+   "py": 1728,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Kɔpwōr"
+  },
+  {
+   "name": "کۄپوور",
+   "kind": "town",
+   "px": 223,
+   "py": 1739.5,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "کۄپوور"
+  },
+  {
+   "name": "Kašṭɨwār",
+   "kind": "town",
+   "px": 386.5,
+   "py": 1874.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Kašṭɨwār"
+  },
+  {
+   "name": "Ḍōḍa",
+   "kind": "town",
+   "px": 339.5,
+   "py": 1909,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Ḍōḍa"
+  },
+  {
+   "name": "کَشٹٕوار",
+   "kind": "town",
+   "px": 379,
+   "py": 1887.5,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "کَشٹٕوار"
+  },
+  {
+   "name": "ڈوڈہ",
+   "kind": "town",
+   "px": 341,
+   "py": 1920,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ڈوڈہ"
+  },
+  {
+   "name": "گلیٗت",
+   "kind": "town",
+   "px": 228.5,
+   "py": 1585.5,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "گلیٗت"
+  },
+  {
+   "name": "Gilíit",
+   "kind": "town",
+   "px": 228,
+   "py": 1572,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Gilíit"
+  },
+  {
+   "name": "Islāmābād",
+   "kind": "town",
+   "px": 335,
+   "py": 1829,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Islāmābād"
+  },
+  {
+   "name": "اِسلام آباد",
+   "kind": "town",
+   "px": 329.5,
+   "py": 1842,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "اِسلام آباد"
+  },
+  {
+   "name": "Skərdū",
+   "kind": "town",
+   "px": 341,
+   "py": 1667,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Skərdū"
+  },
+  {
+   "name": "སྐར་མདོ",
+   "kind": "town",
+   "px": 341,
+   "py": 1682.5,
+   "style": {
+    "font": "NotoSansTibetan",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "སྐར་མདོ"
+  },
+  {
+   "name": "Shigar",
+   "kind": "town",
+   "px": 373,
+   "py": 1635,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Shigar"
+  },
+  {
+   "name": "ཤི༌གར།",
+   "kind": "town",
+   "px": 372,
+   "py": 1650.5,
+   "style": {
+    "font": "NotoSansTibetan",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ཤི༌གར།"
+  },
+  {
+   "name": "Kargyil",
+   "kind": "town",
+   "px": 372.5,
+   "py": 1736,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Kargyil"
+  },
+  {
+   "name": "Leh",
+   "kind": "town",
+   "px": 537.5,
+   "py": 1783,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Leh"
+  },
+  {
+   "name": "སླེལ",
+   "kind": "town",
+   "px": 537,
+   "py": 1797.5,
+   "style": {
+    "font": "NotoSansTibetan",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "སླེལ"
+  },
+  {
+   "name": "དཀར་འཁྱིལ།",
+   "kind": "town",
+   "px": 366,
+   "py": 1752.5,
+   "style": {
+    "font": "NotoSansTibetan",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "དཀར་འཁྱིལ།"
+  },
+  {
+   "name": "Sōpōr",
+   "kind": "town",
+   "px": 261,
+   "py": 1767,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Sōpōr"
+  },
+  {
+   "name": "سوپور",
+   "kind": "town",
+   "px": 259.5,
+   "py": 1779.5,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "سوپور"
+  },
+  {
+   "name": "Gujrat",
+   "kind": "town",
+   "px": 189,
+   "py": 1948,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Gujrat"
+  },
+  {
+   "name": "Jammu",
+   "kind": "town",
+   "px": 302,
+   "py": 1945,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Jammu"
+  },
+  {
+   "name": "گُجرات",
+   "kind": "town",
+   "px": 188.5,
+   "py": 1959,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "گُجرات"
+  },
+  {
+   "name": "ਗੁਜਰਾਤ",
+   "kind": "town",
+   "px": 188,
+   "py": 1974.5,
+   "style": {
+    "font": "NotoSansGurmukhi-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਗੁਜਰਾਤ"
+  },
+  {
+   "name": "Sargodha",
+   "kind": "town",
+   "px": 111.5,
+   "py": 2002,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Sargodha"
+  },
+  {
+   "name": "سرگودھا",
+   "kind": "town",
+   "px": 106,
+   "py": 2014.5,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "سرگودھا"
+  },
+  {
+   "name": "ਸਰਗੋਧਾ",
+   "kind": "town",
+   "px": 102.5,
+   "py": 2025.5,
+   "style": {
+    "font": "NotoSansGurmukhi-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਸਰਗੋਧਾ"
+  },
+  {
+   "name": "Jhang",
+   "kind": "town",
+   "px": 70,
+   "py": 2090,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Jhang"
+  },
+  {
+   "name": "جھنگ",
+   "kind": "town",
+   "px": 69.5,
+   "py": 2101.5,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "جھنگ"
+  },
+  {
+   "name": "ਝੰਗ",
+   "kind": "town",
+   "px": 63,
+   "py": 2114,
+   "style": {
+    "font": "NotoSansGurmukhi-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਝੰਗ"
+  },
+  {
+   "name": "Burewala",
+   "kind": "town",
+   "px": 110.5,
+   "py": 2207,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Burewala"
+  },
+  {
+   "name": "بُورےوالا",
+   "kind": "town",
+   "px": 107,
+   "py": 2219.5,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "بُورےوالا"
+  },
+  {
+   "name": "ਬੁਰੇਵਾਲਾ",
+   "kind": "town",
+   "px": 104,
+   "py": 2233,
+   "style": {
+    "font": "NotoSansGurmukhi-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਬੁਰੇਵਾਲਾ"
+  },
+  {
+   "name": "Sheikhupura",
+   "kind": "town",
+   "px": 161.5,
+   "py": 2041,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Sheikhupura"
+  },
+  {
+   "name": "شیخوپورہ",
+   "kind": "town",
+   "px": 136.5,
+   "py": 2054,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "شیخوپورہ"
+  },
+  {
+   "name": "ਸ਼ੇਖ਼ੂਪੁਰਾ",
+   "kind": "town",
+   "px": 177.5,
+   "py": 2053.5,
+   "style": {
+    "font": "NotoSansGurmukhi-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਸ਼ੇਖ਼ੂਪੁਰਾ"
+  },
+  {
+   "name": "Jalandhar",
+   "kind": "town",
+   "px": 374.5,
+   "py": 2084,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Jalandhar"
+  },
+  {
+   "name": "جلندھر",
+   "kind": "town",
+   "px": 364,
+   "py": 2096,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "جلندھر"
+  },
+  {
+   "name": "ਜਲੰਧਰ",
+   "kind": "town",
+   "px": 364,
+   "py": 2107.5,
+   "style": {
+    "font": "NotoSansGurmukhi-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਜਲੰਧਰ"
+  },
+  {
+   "name": "Chandigarh",
+   "kind": "town",
+   "px": 488.5,
+   "py": 2148,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Chandigarh"
+  },
+  {
+   "name": "چنڈی گڑھ",
+   "kind": "town",
+   "px": 482.5,
+   "py": 2159,
+   "style": {
+    "font": "DejaVuSans",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "چنڈی گڑھ"
+  },
+  {
+   "name": "ਚੰਡੀਗੜ੍ਹ",
+   "kind": "town",
+   "px": 474.5,
+   "py": 2174.5,
+   "style": {
+    "font": "NotoSansGurmukhi-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਚੰਡੀਗੜ੍ਹ"
+  },
+  {
+   "name": "Patiala",
+   "kind": "town",
+   "px": 440,
+   "py": 2187,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Patiala"
+  },
+  {
+   "name": "پٹیالا",
+   "kind": "town",
+   "px": 432.5,
+   "py": 2200.5,
+   "style": {
+    "font": "DejaVuSans",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "پٹیالا"
+  },
+  {
+   "name": "ਪਟਿਆਲਾ",
+   "kind": "town",
+   "px": 442.5,
+   "py": 2212.5,
+   "style": {
+    "font": "NotoSansGurmukhi-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਪਟਿਆਲਾ"
+  },
+  {
+   "name": "Bathinda",
+   "kind": "town",
+   "px": 314.5,
+   "py": 2201,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Bathinda"
+  },
+  {
+   "name": "بٹھنڈا",
+   "kind": "town",
+   "px": 305.5,
+   "py": 2214.5,
+   "style": {
+    "font": "DejaVuSans",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "بٹھنڈا"
+  },
+  {
+   "name": "ਬਠਿੰਡਾ",
+   "kind": "town",
+   "px": 305.5,
+   "py": 2226.5,
+   "style": {
+    "font": "NotoSansGurmukhi-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਬਠਿੰਡਾ"
+  },
+  {
+   "name": "Sahiwal",
+   "kind": "town",
+   "px": 143.5,
+   "py": 2153,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Sahiwal"
+  },
+  {
+   "name": "ساہيوال",
+   "kind": "town",
+   "px": 141.5,
+   "py": 2167,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ساہيوال"
+  },
+  {
+   "name": "ਸਾਹੀਵਾਲ",
+   "kind": "town",
+   "px": 143,
+   "py": 2178.5,
+   "style": {
+    "font": "NotoSansGurmukhi-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਸਾਹੀਵਾਲ"
+  },
+  {
+   "name": "Sialkot",
+   "kind": "town",
+   "px": 248,
+   "py": 1934,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Sialkot"
+  },
+  {
+   "name": "سيالكوٹ",
+   "kind": "town",
+   "px": 248,
+   "py": 1948,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "سيالكوٹ"
+  },
+  {
+   "name": "ਸਿਆਲਕੋਟ",
+   "kind": "town",
+   "px": 247.5,
+   "py": 1960.5,
+   "style": {
+    "font": "NotoSansGurmukhi-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਸਿਆਲਕੋਟ"
+  },
+  {
+   "name": "Pulwōm",
+   "kind": "town",
+   "px": 255.5,
+   "py": 1815,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Pulwōm"
+  },
+  {
+   "name": "پُلووم",
+   "kind": "town",
+   "px": 266,
+   "py": 1827.5,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "پُلووم"
+  },
+  {
+   "name": "Qughushlugh قۇغۇشلۇغ",
+   "kind": "town",
+   "px": 395,
+   "py": 1374,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qughushlugh قۇغۇشلۇغ"
+  },
+  {
+   "name": "Mekit مەكىت",
+   "kind": "town",
+   "px": 531,
+   "py": 1231,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Mekit مەكىت"
+  },
+  {
+   "name": "Sëriqbuya سېرىقبۇيا",
+   "kind": "town",
+   "px": 547,
+   "py": 1185.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Sëriqbuya سېرىقبۇيا"
+  },
+  {
+   "name": "Achal ئاچال",
+   "kind": "town",
+   "px": 604,
+   "py": 1106.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Achal ئاچال"
+  },
+  {
+   "name": "Bayqurut بايقۇرۇت",
+   "kind": "town",
+   "px": 336.5,
+   "py": 1102,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Bayqurut بايقۇرۇت copy"
+  },
+  {
+   "name": "Maralbëshi مارالبېشى",
+   "kind": "town",
+   "px": 613,
+   "py": 1166.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Maralbëshi مارالبېشى"
+  },
+  {
+   "name": "Tumshuq تۇمشۇق",
+   "kind": "town",
+   "px": 658,
+   "py": 1118,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Tumshuq تۇمشۇق"
+  },
+  {
+   "name": "Kelpin كەلپىن",
+   "kind": "town",
+   "px": 658,
+   "py": 1042.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Kelpin كەلپىن"
+  },
+  {
+   "name": "Awat ئاۋات",
+   "kind": "town",
+   "px": 781,
+   "py": 1027,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Awat ئاۋات"
+  },
+  {
+   "name": "Aral ئارال‎",
+   "kind": "town",
+   "px": 863,
+   "py": 1038,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Aral ئارال‎"
+  },
+  {
+   "name": "Bay باي",
+   "kind": "town",
+   "px": 917.5,
+   "py": 888.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Bay باي"
+  },
+  {
+   "name": "Aqsay Çöl ئاقساي چۆل",
+   "kind": "region",
+   "px": 680,
+   "py": 1680.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     60,
+     144,
+     83
+    ]
+   },
+   "layer": "Aqsay Çöl ئاقساي چۆل"
+  },
+  {
+   "name": "Toqsu توقسۇ",
+   "kind": "town",
+   "px": 961.5,
+   "py": 934,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Toqsu توقسۇ"
+  },
+  {
+   "name": "Bügür بۈگۈر",
+   "kind": "town",
+   "px": 1133.5,
+   "py": 889,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Bügür بۈگۈر"
+  },
+  {
+   "name": "Künes كۈنەس",
+   "kind": "town",
+   "px": 1043.5,
+   "py": 685,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Künes كۈنەس"
+  },
+  {
+   "name": "Nilqa نىلقا",
+   "kind": "town",
+   "px": 972.5,
+   "py": 637,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Nilqa نىلقا"
+  },
+  {
+   "name": "Mongghulküre موڭغۇلكۈرە",
+   "kind": "town",
+   "px": 848,
+   "py": 720,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Mongghulküre موڭغۇلكۈرە"
+  },
+  {
+   "name": "Könggösinghol كۆڭگۆسىنغول",
+   "kind": "town",
+   "px": 1158.5,
+   "py": 706,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Könggösinghol كۆڭگۆسىنغول"
+  },
+  {
+   "name": "Balghuntay بالغۇنتاي",
+   "kind": "town",
+   "px": 1321.5,
+   "py": 770.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Balghuntay بالغۇنتاي"
+  },
+  {
+   "name": "Alghuy ئالغۇي",
+   "kind": "town",
+   "px": 1464,
+   "py": 797.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Alghuy ئالغۇي"
+  },
+  {
+   "name": "Köjey كۆجەي",
+   "kind": "town",
+   "px": 1492.5,
+   "py": 733.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Köjey كۆجەي"
+  },
+  {
+   "name": "Pichan پىچان",
+   "kind": "town",
+   "px": 1680,
+   "py": 753.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Pichan پىچان"
+  },
+  {
+   "name": "Yettequduq يەتتەقۇدۇق",
+   "kind": "town",
+   "px": 1790.5,
+   "py": 678,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Yettequduq يەتتەقۇدۇق"
+  },
+  {
+   "name": "Arayultuz ئارايۇلتۇز",
+   "kind": "town",
+   "px": 2123,
+   "py": 889,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Arayultuz ئارايۇلتۇز"
+  },
+  {
+   "name": "Ara Türük ئارا تۈرۈك",
+   "kind": "town",
+   "px": 2084,
+   "py": 743,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Ara Türük ئارا تۈرۈك"
+  },
+  {
+   "name": "Nom نوم",
+   "kind": "town",
+   "px": 2108.5,
+   "py": 649,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Nom نوم"
+  },
+  {
+   "name": "Tuzköl تۇزكۆل",
+   "kind": "town",
+   "px": 2047.5,
+   "py": 700,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Tuzköl تۇزكۆل"
+  },
+  {
+   "name": "Barköl باركۆل",
+   "kind": "town",
+   "px": 1932.5,
+   "py": 664,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Barköl باركۆل"
+  },
+  {
+   "name": "Sentangxu سەنتاڭخۇ",
+   "kind": "town",
+   "px": 1960,
+   "py": 585,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Sentangxu سەنتاڭخۇ"
+  },
+  {
+   "name": "Kuysu كۇيسۇ",
+   "kind": "town",
+   "px": 1967,
+   "py": 706,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Kuysu كۇيسۇ"
+  },
+  {
+   "name": "Yuānquán 渊泉镇",
+   "kind": "town",
+   "px": 2182.5,
+   "py": 1040.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Yuānquán 渊泉镇"
+  },
+  {
+   "name": "Dūnhuáng 玉門關",
+   "kind": "town",
+   "px": 2080,
+   "py": 1121.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Dūnhuáng 玉門關"
+  },
+  {
+   "name": "Mori موري",
+   "kind": "town",
+   "px": 1682,
+   "py": 635.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Mori موري"
+  },
+  {
+   "name": "Guchung گۇچۇڭ",
+   "kind": "town",
+   "px": 1619,
+   "py": 613.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Guchung گۇچۇڭ"
+  },
+  {
+   "name": "Jimsar جىمسار",
+   "kind": "town",
+   "px": 1583,
+   "py": 652,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Jimsar جىمسار"
+  },
+  {
+   "name": "Sentey سەنتەي",
+   "kind": "town",
+   "px": 1556,
+   "py": 607.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Sentey سەنتەي"
+  },
+  {
+   "name": "Burultoqay بۇرۇلتوقاي",
+   "kind": "town",
+   "px": 1427.5,
+   "py": 208.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Burultoqay بۇرۇلتوقاي"
+  },
+  {
+   "name": "Burchin بۇرچىن",
+   "kind": "town",
+   "px": 1371,
+   "py": 128.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Burchin بۇرچىن"
+  },
+  {
+   "name": "Dörbiljin دۆربىلجىن",
+   "kind": "town",
+   "px": 1075.5,
+   "py": 286,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Dörbiljin دۆربىلجىن"
+  },
+  {
+   "name": "Qarabura قارابۇرا",
+   "kind": "town",
+   "px": 1018,
+   "py": 328,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qarabura قارابۇرا"
+  },
+  {
+   "name": "Toli تولى",
+   "kind": "town",
+   "px": 1073,
+   "py": 361,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Toli تولى"
+  },
+  {
+   "name": "Qatw قاتۋ",
+   "kind": "town",
+   "px": 1136,
+   "py": 393,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qatw قاتۋ"
+  },
+  {
+   "name": "Shixu شىخۇ",
+   "kind": "town",
+   "px": 1151.5,
+   "py": 575,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Shixu شىخۇ"
+  },
+  {
+   "name": "Maytagh مايتاغ",
+   "kind": "town",
+   "px": 1191,
+   "py": 610,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Maytagh مايتاغ"
+  },
+  {
+   "name": "Ut ئۇت",
+   "kind": "town",
+   "px": 1096.5,
+   "py": 417,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Ut ئۇت"
+  },
+  {
+   "name": "Tömürtam تۆمۈرتام",
+   "kind": "town",
+   "px": 1151,
+   "py": 335,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Tömürtam تۆمۈرتام"
+  },
+  {
+   "name": "Üch Qarasu ئۈچ قاراسۇ",
+   "kind": "town",
+   "px": 1152,
+   "py": 281,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Üch Qarasu ئۈچ قاراسۇ"
+  },
+  {
+   "name": "Chongqun چوڭقۇر",
+   "kind": "town",
+   "px": 1396,
+   "py": 74.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Chongqun چوڭقۇر"
+  },
+  {
+   "name": "Qostiq قوستىق",
+   "kind": "town",
+   "px": 1414.5,
+   "py": 154.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qostiq قوستىق"
+  },
+  {
+   "name": "Topterek توپتېرەك",
+   "kind": "town",
+   "px": 1281,
+   "py": 200.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Topterek توپتېرەك"
+  },
+  {
+   "name": "Qarjaw قارجاۋ",
+   "kind": "town",
+   "px": 1329.5,
+   "py": 234,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qarjaw قارجاۋ"
+  },
+  {
+   "name": "Qobuqsar قوبۇقسار",
+   "kind": "town",
+   "px": 1268,
+   "py": 289,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qobuqsar قوبۇقسار"
+  },
+  {
+   "name": "Orqu ئورقۇ",
+   "kind": "town",
+   "px": 1263.5,
+   "py": 379,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Orqu ئورقۇ"
+  },
+  {
+   "name": "Sarbulaq ساربۇلاق",
+   "kind": "town",
+   "px": 1265.5,
+   "py": 83,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Sarbulaq ساربۇلاق"
+  },
+  {
+   "name": "Aqchi ئاقچى",
+   "kind": "town",
+   "px": 1328.5,
+   "py": 79.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Aqchi ئاقچى"
+  },
+  {
+   "name": "Qaramghay قارامغاي",
+   "kind": "town",
+   "px": 1455.5,
+   "py": 268.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qaramghay قارامغاي"
+  },
+  {
+   "name": "Qu'ërtish قۇئېرتىش",
+   "kind": "town",
+   "px": 1615,
+   "py": 225.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qu'ërtish قۇئېرتىش"
+  },
+  {
+   "name": "Chakurti چاكۇرتى",
+   "kind": "town",
+   "px": 1614,
+   "py": 312.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Chakurti چاكۇرتى"
+  },
+  {
+   "name": "Dure دۇرە",
+   "kind": "town",
+   "px": 1523,
+   "py": 287,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Dure دۇرە"
+  },
+  {
+   "name": "Chinggil چىڭگىل",
+   "kind": "town",
+   "px": 1690,
+   "py": 265.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Chinggil چىڭگىل"
+  },
+  {
+   "name": "Aqdala ئاقدالا",
+   "kind": "town",
+   "px": 1660,
+   "py": 353,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Aqdala ئاقدالا"
+  },
+  {
+   "name": "Qizil Tash قىزىل تاش",
+   "kind": "town",
+   "px": 1493.5,
+   "py": 164,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qizil Tash قىزىل تاش"
+  },
+  {
+   "name": "Tashqin تاشقىن",
+   "kind": "town",
+   "px": 1726,
+   "py": 367,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Tashqin تاشقىن"
+  },
+  {
+   "name": "Benjegu بەنجەگۇ",
+   "kind": "town",
+   "px": 1634,
+   "py": 692,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Benjegu بەنجەگۇ"
+  },
+  {
+   "name": "Daan Tsan Van Balgas Даан Цан Ван Балгас",
+   "kind": "town",
+   "px": 2097,
+   "py": 1195,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Daan Tsan Van Balgas Даан Цан Ва"
+  },
+  {
+   "name": "Qash Qowuq / Yùménguān قاش قوۋۇق / 玉門關",
+   "kind": "town",
+   "px": 2008,
+   "py": 1064,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qash Qowuq / Yùménguān قاش قوۋۇق"
+  },
+  {
+   "name": "Maznshin Balgas Мазншин Балгас",
+   "kind": "town",
+   "px": 2295.5,
+   "py": 887,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Maznshin Balgas Мазншин Балгас"
+  },
+  {
+   "name": "Teliikhev Тэлийхэв",
+   "kind": "town",
+   "px": 2661.5,
+   "py": 867,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Teliikhev Тэлийхэв"
+  },
+  {
+   "name": "Yùmén 玉门市",
+   "kind": "town",
+   "px": 2295.5,
+   "py": 1069.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Yùmén 玉门市"
+  },
+  {
+   "name": "Yamansu يامانسۇ",
+   "kind": "town",
+   "px": 2009,
+   "py": 879,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Yamansu يامانسۇ"
+  },
+  {
+   "name": "Taranchi تارانچى",
+   "kind": "town",
+   "px": 1899,
+   "py": 723.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Taranchi تارانچى"
+  },
+  {
+   "name": "Qaradöwe قارادۆۋە",
+   "kind": "town",
+   "px": 1919,
+   "py": 787,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qaradöwe قارادۆۋە"
+  },
+  {
+   "name": "Lükchün لۈكچۈن",
+   "kind": "town",
+   "px": 1635,
+   "py": 806.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Lükchün لۈكچۈن"
+  },
+  {
+   "name": "Bayinbulaq بايىنبۇلاق",
+   "kind": "town",
+   "px": 1123,
+   "py": 774,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Bayinbulaq بايىنبۇلاق"
+  },
+  {
+   "name": "Toqquztara توققۇزتارا",
+   "kind": "town",
+   "px": 948,
+   "py": 713,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Toqquztara توققۇزتارا"
+  },
+  {
+   "name": "Shayar شايار",
+   "kind": "town",
+   "px": 998,
+   "py": 991,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Shayar شايار"
+  },
+  {
+   "name": "Kuchar كۇچار",
+   "kind": "town",
+   "px": 1014.5,
+   "py": 896.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Kuchar كۇچار"
+  },
+  {
+   "name": "Uchturpan ئۇچتۇرپان",
+   "kind": "town",
+   "px": 676,
+   "py": 958.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Uchturpan ئۇچتۇرپان"
+  },
+  {
+   "name": "Aqchi ئاقچى",
+   "kind": "town",
+   "px": 603.5,
+   "py": 991.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Aqchi ئاقچى"
+  },
+  {
+   "name": "Ulughchat ئۇلۇغچات",
+   "kind": "town",
+   "px": 312,
+   "py": 1173.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Ulughchat ئۇلۇغچات"
+  },
+  {
+   "name": "Yëngisar يېڭىسار",
+   "kind": "town",
+   "px": 396.5,
+   "py": 1264.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Yëngisar يېڭىسار"
+  },
+  {
+   "name": "Chaqiliq چاقىلىق",
+   "kind": "town",
+   "px": 1489,
+   "py": 1219.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Chaqiliq چاقىلىق"
+  },
+  {
+   "name": "Yëtimbulaq يېتىمبۇلاق",
+   "kind": "town",
+   "px": 1671,
+   "py": 1294.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Yëtimbulaq يېتىمبۇلاق"
+  },
+  {
+   "name": "Hwa thu'u ku'u ཧྭ་ཐུའུ་ཀུའུ",
+   "kind": "town",
+   "px": 1734.5,
+   "py": 1343.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Hwa thu'u ku'u ཧྭ་ཐུའུ་ཀུའུ"
+  },
+  {
+   "name": "Len hu'u ལེན་ཧུའུ",
+   "kind": "town",
+   "px": 1959,
+   "py": 1253.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Len hu'u ལེན་ཧུའུ"
+  },
+  {
+   "name": "Tshwa 'dam ཚྭ་འདམ",
+   "kind": "town",
+   "px": 2141.5,
+   "py": 1355.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Tshwa 'dam ཚྭ་འདམ"
+  },
+  {
+   "name": "Zhi tho'i ri ཞི་ཐོའི་རི",
+   "kind": "town",
+   "px": 2161,
+   "py": 1415.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Zhi tho'i ri ཞི་ཐོའི་རི"
+  },
+  {
+   "name": "Kol mo ཀོལ་མོ",
+   "kind": "town",
+   "px": 2101,
+   "py": 1521.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Kol mo ཀོལ་མོ"
+  },
+  {
+   "name": "Chu dmar ཆུ་དམར་ཞང",
+   "kind": "town",
+   "px": 2106.5,
+   "py": 1695.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Chu dmar ཆུ་དམར་ཞང"
+  },
+  {
+   "name": "G.yu ske གཡུ་སྐེ་ཞང",
+   "kind": "town",
+   "px": 2142.5,
+   "py": 1765.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "G.yu ske གཡུ་སྐེ་ཞང"
+  },
+  {
+   "name": "Chimentagh چىمەنتاغ",
+   "kind": "town",
+   "px": 1686,
+   "py": 1421,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Chimentagh چىمەنتاغ"
+  },
+  {
+   "name": "Lopköl لوپكۆل",
+   "kind": "town",
+   "px": 1735.5,
+   "py": 1049.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Lopköl لوپكۆل"
+  },
+  {
+   "name": "Washsheri ۋاششەرى",
+   "kind": "town",
+   "px": 1417,
+   "py": 1259,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Washsheri ۋاششەرى"
+  },
+  {
+   "name": "Toqsun توقسۇن",
+   "kind": "town",
+   "px": 1533,
+   "py": 798,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Toqsun توقسۇن"
+  },
+  {
+   "name": "Aqsu ئاقسۇ",
+   "kind": "city",
+   "px": 769,
+   "py": 962.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Aqsu ئاقسۇ"
+  },
+  {
+   "name": "Sirīnagar",
+   "kind": "city",
+   "px": 301.5,
+   "py": 1790.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Sirīnagar"
+  },
+  {
+   "name": "Spu hreng སྤུ་ཧྲེང",
+   "kind": "city",
+   "px": 884.5,
+   "py": 2192.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Spu hreng  སྤུ་ཧྲེང"
+  },
+  {
+   "name": "سِریٖنَگَر",
+   "kind": "city",
+   "px": 293.5,
+   "py": 1803.5,
+   "style": {
+    "font": "NotoSansArabic-Regular",
+    "size": 13,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "سِریٖنَگَر"
+  },
+  {
+   "name": "Baghrash köli باغراش كۆلى",
+   "kind": "water",
+   "px": 1388,
+   "py": 885,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 13,
+    "color": [
+     32,
+     96,
+     192
+    ]
+   },
+   "layer": "Baghrash köli باغراش كۆلى"
+  },
+  {
+   "name": "Sayram köli سايرام كۆلى",
+   "kind": "water",
+   "px": 850,
+   "py": 555,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 13,
+    "color": [
+     32,
+     96,
+     192
+    ]
+   },
+   "layer": "Sayram köli سايرام كۆلى"
+  },
+  {
+   "name": "Xoten خوتەن",
+   "kind": "city",
+   "px": 740,
+   "py": 1436.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Xoten  خوتەن"
+  },
+  {
+   "name": "ਰਾਵਲਪਿੰਡੀ",
+   "kind": "city",
+   "px": 153,
+   "py": 1867.5,
+   "style": {
+    "font": "NotoSansGurmukhi-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਰਾਵਲਪਿੰਡੀ"
+  },
+  {
+   "name": "Rawalpindi",
+   "kind": "city",
+   "px": 159.5,
+   "py": 1835,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Rawalpindi"
+  },
+  {
+   "name": "راولپنڈی",
+   "kind": "city",
+   "px": 147.5,
+   "py": 1850.5,
+   "style": {
+    "font": "NotoSansArabic-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "راولپنڈی"
+  },
+  {
+   "name": "ਗੁਜਰਾਂਵਾਲਾ",
+   "kind": "city",
+   "px": 255.5,
+   "py": 2027,
+   "style": {
+    "font": "NotoSansGurmukhi-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਗੁਜਰਾਂਵਾਲਾ"
+  },
+  {
+   "name": "Gujranwala",
+   "kind": "city",
+   "px": 262.5,
+   "py": 1992,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Gujranwala"
+  },
+  {
+   "name": "گوجرانوالہ",
+   "kind": "city",
+   "px": 255.5,
+   "py": 2008,
+   "style": {
+    "font": "NotoSansArabic-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "گوجرانوالہ"
+  },
+  {
+   "name": "ਲਹੌਰ",
+   "kind": "city",
+   "px": 254,
+   "py": 2090.5,
+   "style": {
+    "font": "NotoSansGurmukhi-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਲਹੌਰ"
+  },
+  {
+   "name": "Lahore",
+   "kind": "city",
+   "px": 263.5,
+   "py": 2056.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Lahore"
+  },
+  {
+   "name": "لہور",
+   "kind": "city",
+   "px": 251.5,
+   "py": 2075.5,
+   "style": {
+    "font": "NotoSansArabic-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "لہور"
+  },
+  {
+   "name": "ਫ਼ੈਸਲਾਬਾਦ",
+   "kind": "city",
+   "px": 155,
+   "py": 2102.5,
+   "style": {
+    "font": "NotoSansGurmukhi-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਫ਼ੈਸਲਾਬਾਦ"
+  },
+  {
+   "name": "Faisalabad",
+   "kind": "city",
+   "px": 164.5,
+   "py": 2067.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Faisalabad"
+  },
+  {
+   "name": "فیصل آباد",
+   "kind": "city",
+   "px": 157.5,
+   "py": 2085,
+   "style": {
+    "font": "NotoSansArabic-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "فیصل آباد"
+  },
+  {
+   "name": "ਲੁਧਿਆਣਾ",
+   "kind": "city",
+   "px": 401,
+   "py": 2158.5,
+   "style": {
+    "font": "NotoSansGurmukhi-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "ਲੁਧਿਆਣਾ"
+  },
+  {
+   "name": "Ludhiana",
+   "kind": "city",
+   "px": 406,
+   "py": 2122.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Ludhiana"
+  },
+  {
+   "name": "لدھیاݨا",
+   "kind": "city",
+   "px": 395,
+   "py": 2138.5,
+   "style": {
+    "font": "NotoSansArabic-Medium",
+    "size": 16,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "لدھیاݨا"
+  },
+  {
+   "name": "Korla كورلا",
+   "kind": "city",
+   "px": 1305,
+   "py": 888.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Korla كورلا"
+  },
+  {
+   "name": "Ürümchi ئۈرۈمچى",
+   "kind": "city",
+   "px": 1439,
+   "py": 633.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Ürümchi ئۈرۈمچى"
+  },
+  {
+   "name": "Qaramay قاراماي",
+   "kind": "city",
+   "px": 1191,
+   "py": 412,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qaramay قاراماي"
+  },
+  {
+   "name": "Altay ئالتاي",
+   "kind": "city",
+   "px": 1487,
+   "py": 111,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Altay ئالتاي"
+  },
+  {
+   "name": "Ghulja غۇلجا",
+   "kind": "city",
+   "px": 866,
+   "py": 623.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Ghulja غۇلجا"
+  },
+  {
+   "name": "Chöchek چۆچەك",
+   "kind": "city",
+   "px": 1017.5,
+   "py": 255.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Chöchek چۆچەك"
+  },
+  {
+   "name": "Qumul قۇمۇل",
+   "kind": "city",
+   "px": 1976,
+   "py": 761,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Qumul قۇمۇل"
+  }
+ ]
+}

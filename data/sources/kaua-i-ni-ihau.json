@@ -1,0 +1,143 @@
+{
+  "psd": "sources/indigenous-place-names-2026-12-08/Kaua_i-Ni_ihau (7) (1).psd",
+  "added": "2026-12-09T05:00:10Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 15,
+      "maxSize": 17
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 11,
+      "maxSize": 13
+    },
+    {
+      "kind": "town",
+      "font": "DejaVuSans",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 15,
+      "maxSize": 17
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Italic",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 19,
+      "maxSize": 21
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 16,
+      "maxSize": 18
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 15,
+      "maxSize": 17
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "name": "Hāʻena",
+      "note": "Hāʻena, Kauaʻi (OSM hamlet node)",
+      "lat": 22.224685,
+      "lon": -159.5579039
+    },
+    {
+      "name": "Kīlauea",
+      "note": "Kīlauea, Kauaʻi (OSM)",
+      "lat": 22.2087822,
+      "lon": -159.407764
+    },
+    {
+      "name": "Anahola",
+      "note": "Anahola, Kauaʻi (OSM)",
+      "lat": 22.1452778,
+      "lon": -159.3155556
+    },
+    {
+      "name": "Kapaʻa",
+      "note": "Kapaʻa, Kauaʻi (OSM)",
+      "lat": 22.0747334,
+      "lon": -159.3191601
+    },
+    {
+      "name": "Līhuʻe",
+      "note": "Līhuʻe, Kauaʻi (OSM)",
+      "lat": 21.9715697,
+      "lon": -159.3525428
+    },
+    {
+      "name": "Kōloa",
+      "note": "Kōloa, Kauaʻi (OSM)",
+      "lat": 21.9042514,
+      "lon": -159.4657414
+    },
+    {
+      "name": "Hanapēpē",
+      "note": "Hanapēpē, Kauaʻi (OSM)",
+      "lat": 21.9113611,
+      "lon": -159.5869973
+    },
+    {
+      "name": "Kekaha",
+      "note": "Kekaha, Kauaʻi (OSM)",
+      "lat": 21.970833,
+      "lon": -159.715
+    },
+    {
+      "name": "Puʻuwai",
+      "note": "Puʻuwai village, Niʻihau (OSM)",
+      "lat": 21.9015805,
+      "lon": -160.2029991
+    },
+    {
+      "name": "Lehua",
+      "note": "Lehua island (Wikipedia)",
+      "lat": 22.02,
+      "lon": -160.0975
+    },
+    {
+      "px": 300,
+      "py": 3172,
+      "note": "Kawaihoa Point, south tip of Niʻihau (OSM cape)",
+      "lat": 21.7790557,
+      "lon": -160.2033175
+    }
+  ]
+}

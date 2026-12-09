@@ -1,0 +1,276 @@
+{
+  "psd": "sources/indigenous-place-names-2026-12-08/Sherqiy Türkistan - Kəšīr - Panjāb - Bö (7) (5) (0) (2).psd",
+  "added": "2026-12-09T05:00:03Z",
+  "kinds": [
+    {
+      "kind": "city",
+      "font": "NotoSansArabic-Regular",
+      "color": [
+        32,
+        33,
+        36
+      ],
+      "minSize": 12.6,
+      "maxSize": 13.4
+    },
+    {
+      "kind": "ignore",
+      "font": "DejaVuSans",
+      "color": [
+        32,
+        33,
+        36
+      ],
+      "minSize": 12.6,
+      "maxSize": 13.4
+    },
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        32,
+        33,
+        36
+      ],
+      "minSize": 11,
+      "maxSize": 13
+    },
+    {
+      "kind": "town",
+      "font": "NotoSansArabic-Regular",
+      "color": [
+        32,
+        33,
+        36
+      ],
+      "minSize": 11,
+      "maxSize": 13
+    },
+    {
+      "kind": "town",
+      "font": "NotoSansGurmukhi-Regular",
+      "color": [
+        32,
+        33,
+        36
+      ],
+      "minSize": 11,
+      "maxSize": 13
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        32,
+        33,
+        36
+      ],
+      "minSize": 12,
+      "maxSize": 14
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        32,
+        33,
+        36
+      ],
+      "minSize": 15,
+      "maxSize": 17
+    },
+    {
+      "kind": "town",
+      "font": "NotoSansTibetan",
+      "color": [
+        32,
+        33,
+        36
+      ],
+      "minSize": 11,
+      "maxSize": 13
+    },
+    {
+      "kind": "city",
+      "font": "NotoSansGurmukhi-Medium",
+      "color": [
+        32,
+        33,
+        36
+      ],
+      "minSize": 15,
+      "maxSize": 17
+    },
+    {
+      "kind": "city",
+      "font": "NotoSansArabic-Medium",
+      "color": [
+        32,
+        33,
+        36
+      ],
+      "minSize": 15,
+      "maxSize": 17
+    },
+    {
+      "kind": "town",
+      "font": "DejaVuSans",
+      "color": [
+        32,
+        33,
+        36
+      ],
+      "minSize": 11,
+      "maxSize": 13
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        32,
+        96,
+        192
+      ],
+      "minSize": 12,
+      "maxSize": 14
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Regular",
+      "color": [
+        60,
+        144,
+        83
+      ],
+      "minSize": 14,
+      "maxSize": 16
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 12,
+      "maxSize": 14
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "note": "Ulughchat ئۇلۇغچات town dot → Wuqia (Ulughchat) county seat, Xinjiang",
+      "px": 312.5,
+      "py": 1153.5,
+      "lat": 39.7167,
+      "lon": 75.25
+    },
+    {
+      "note": "Tashqürghan تاشقۈرغان town dot → Tashkurgan town, Xinjiang",
+      "px": 311.5,
+      "py": 1379.5,
+      "lat": 37.7725,
+      "lon": 75.2272
+    },
+    {
+      "note": "Uchturpan ئۇچتۇرپان town dot → Wushi (Uchturpan) county seat",
+      "px": 676.5,
+      "py": 975.5,
+      "lat": 41.21,
+      "lon": 79.23
+    },
+    {
+      "note": "Niye نىيە town dot → Minfeng (Niya) county seat",
+      "px": 991.5,
+      "py": 1462.5,
+      "lat": 37.07,
+      "lon": 82.69
+    },
+    {
+      "note": "Kuchar كۇچار town dot → Kuqa city",
+      "px": 1014.5,
+      "py": 913.5,
+      "lat": 41.72,
+      "lon": 82.96
+    },
+    {
+      "note": "Cherchen چەرچەن town dot → Qiemo (Cherchen) county seat",
+      "px": 1249.5,
+      "py": 1339.5,
+      "lat": 38.13,
+      "lon": 85.53
+    },
+    {
+      "note": "Chaqiliq چاقىلىق town dot → Ruoqiang (Charkliq) county seat",
+      "px": 1489.5,
+      "py": 1235.5,
+      "lat": 39.02,
+      "lon": 88.17
+    },
+    {
+      "note": "Toli تولى town dot → Toli county seat",
+      "px": 1073.5,
+      "py": 379.5,
+      "lat": 45.94,
+      "lon": 83.6
+    },
+    {
+      "note": "Burchin بۇرچىن town dot → Burqin county seat",
+      "px": 1371.5,
+      "py": 146.5,
+      "lat": 47.7,
+      "lon": 86.86
+    },
+    {
+      "note": "Barköl باركۆل town dot → Barkol county seat",
+      "px": 1932.5,
+      "py": 680.5,
+      "lat": 43.6,
+      "lon": 93.02
+    },
+    {
+      "note": "Dūnhuáng town dot → Dunhuang city, Gansu",
+      "px": 2080.5,
+      "py": 1103.5,
+      "lat": 40.14,
+      "lon": 94.66
+    },
+    {
+      "note": "Sōpōr (Google dot) → Sopore, Kashmir",
+      "px": 242,
+      "py": 1773.5,
+      "lat": 34.3,
+      "lon": 74.47
+    },
+    {
+      "note": "Kargyil (Google dot) → Kargil, Ladakh",
+      "px": 394,
+      "py": 1745,
+      "lat": 34.556,
+      "lon": 76.135
+    },
+    {
+      "note": "Leh (Google dot) → Leh, Ladakh",
+      "px": 525,
+      "py": 1788,
+      "lat": 34.164,
+      "lon": 77.585
+    },
+    {
+      "note": "Bathinda (Google dot) → Bathinda, Punjab",
+      "px": 286,
+      "py": 2214,
+      "lat": 30.211,
+      "lon": 74.945
+    },
+    {
+      "note": "Patiala (Google dot) → Patiala, Punjab",
+      "px": 417,
+      "py": 2200,
+      "lat": 30.34,
+      "lon": 76.39
+    }
+  ]
+}

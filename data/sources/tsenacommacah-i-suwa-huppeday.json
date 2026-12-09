@@ -1,0 +1,266 @@
+{
+  "psd": "sources/indigenous-place-names-2026-12-08/Tsenacommacah-í·suwą huppeday (16) (4) (5).psd",
+  "added": "2026-12-09T05:00:06Z",
+  "kinds": [
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 158,
+      "examples": [
+        "Kisapǫ́:namani: @9275,9184",
+        "Kisapǫ́:na @9289,10818",
+        "mani: @9347,10825",
+        "Lumbee @8283,11988",
+        "Heighwaree @5952,8159"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 87,
+      "examples": [
+        "Shakor @8510,6865",
+        "Lower Sauratown @6632,5419",
+        "Upper Sauratown @5624,6023",
+        "Donnaha Site (1000-1500ad) @4597,6290",
+        "Winocke @8903,6713"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 54,
+      "examples": [
+        "Neyuherú·kęʔkì·nęʔ @9499,6947",
+        "Torpœo @11313,7471",
+        "Neyuherú·kęʔkì:nęʔ @10716,8526",
+        "Weetock @14294,11698"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 15,
+      "maxSize": 17,
+      "count": 14,
+      "examples": [
+        "Abescaru @11683,10038",
+        "Ucreut @11927,10032",
+        "Ununteh @12238,10272",
+        "Cotehasky @12153,10426",
+        "Otasque @12083,10567"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 3,
+      "examples": [
+        "Ajusher @9160,7066",
+        "Pakwacan @13445,1610",
+        "Kaʔtéhraʔθ @9842,7925"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 1,
+      "examples": [
+        "Jomeokee/ Chichilawichi-atlay @4381,5883"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "neighborhood",
+      "font": "Roboto-Bold",
+      "color": [
+        121,
+        121,
+        132
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 1,
+      "examples": [
+        "FRIENDSHIP @9080,8224"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 1,
+      "examples": [
+        "Arachuchi @3193,10857"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 1,
+      "examples": [
+        "Sų́ti·re· @3016,9952"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 27,
+      "maxSize": 29,
+      "count": 1,
+      "examples": [
+        "Ucouhnerunt @13560,8532"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "px": 13305,
+      "py": 400,
+      "lat": 37.8454,
+      "lon": -77.4524,
+      "note": "I-95 × VA-30, Doswell, VA (road crossing; coords from OSM geometry)"
+    },
+    {
+      "px": 14238,
+      "py": 783,
+      "lat": 37.7451,
+      "lon": -77.1332,
+      "note": "US-360 × VA-30, Central Garage, VA (road crossing; coords from OSM geometry)"
+    },
+    {
+      "px": 13835,
+      "py": 1610,
+      "lat": 37.521,
+      "lon": -77.2708,
+      "note": "I-295 × I-64, Sandston, VA (road crossing; coords from OSM geometry)"
+    },
+    {
+      "px": 11380,
+      "py": 4555,
+      "lat": 36.7134,
+      "lon": -78.1134,
+      "note": "I-85 × US-58, South Hill, VA (road crossing; coords from OSM geometry)"
+    },
+    {
+      "px": 10205,
+      "py": 9327,
+      "lat": 35.3899,
+      "lon": -78.5181,
+      "note": "I-95 × I-40, Benson, NC (road crossing; coords from OSM geometry)"
+    },
+    {
+      "px": 8760,
+      "py": 11965,
+      "lat": 34.6465,
+      "lon": -79.0135,
+      "note": "I-95 × NC-211, Lumberton, NC (road crossing; coords from OSM geometry)"
+    },
+    {
+      "px": 3216,
+      "py": 10264,
+      "lat": 35.1254,
+      "lon": -80.9175,
+      "note": "I-77 × I-485, south Charlotte, NC (road crossing; coords from OSM geometry)"
+    },
+    {
+      "px": 295,
+      "py": 9623,
+      "lat": 35.3077,
+      "lon": -81.9225,
+      "note": "US-74 × US-221, Forest City/Rutherfordton, NC (road crossing; coords from OSM geometry)"
+    },
+    {
+      "px": 3378,
+      "py": 7824,
+      "lat": 35.8098,
+      "lon": -80.861,
+      "note": "I-77 × I-40, Statesville, NC (road crossing; coords from OSM geometry)"
+    },
+    {
+      "px": 12061,
+      "py": 7209,
+      "lat": 35.9818,
+      "lon": -77.8768,
+      "note": "I-95 × US-64, Rocky Mount, NC (road crossing; coords from OSM geometry)"
+    },
+    {
+      "px": 14424,
+      "py": 11811,
+      "lat": 34.6887,
+      "lon": -77.0699,
+      "note": "NC-24 × NC-58, Cape Carteret, NC (road crossing; coords from OSM geometry)"
+    }
+  ],
+  "exclude": [
+    "Kisapǫ́:na",
+    "mani:"
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "psd": "sources/indigenous-place-names-2026-12-08/Gōṇḍwāna (1).psd",
+  "added": "2026-12-09T05:00:04Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Medium",
+      "color": [
+        32,
+        33,
+        36
+      ],
+      "minSize": 14,
+      "maxSize": 16,
+      "count": 2,
+      "examples": [
+        "Sindivāḍa @688,916",
+        "Allahabad @1220,237"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        32,
+        33,
+        36
+      ],
+      "minSize": 17,
+      "maxSize": 19,
+      "count": 1,
+      "examples": [
+        "Nāgapura @723,1093"
+      ]
+    },
+    {
+      "kind": "town",
+      "font": "NotoSansDevanagari-Medium",
+      "color": [
+        32,
+        33,
+        36
+      ],
+      "minSize": 14,
+      "maxSize": 16,
+      "count": 1,
+      "examples": [
+        "अल्लाहाबाद @1219,253"
+      ]
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "px": 583,
+      "py": 248,
+      "note": "Jhansi: Google Maps basemap town dot",
+      "lat": 25.4484,
+      "lon": 78.5685
+    },
+    {
+      "px": 1385,
+      "py": 273.4,
+      "note": "Varanasi: Google Maps basemap town dot",
+      "lat": 25.3176,
+      "lon": 82.9739
+    },
+    {
+      "px": 1081,
+      "py": 430.8,
+      "note": "Rewa: Google Maps basemap town dot",
+      "lat": 24.5373,
+      "lon": 81.3042
+    },
+    {
+      "px": 372.5,
+      "py": 685.4,
+      "note": "Bhopal: Google Maps basemap town dot",
+      "lat": 23.2599,
+      "lon": 77.4126
+    },
+    {
+      "px": 1344,
+      "py": 863,
+      "note": "Korba: Google Maps basemap town dot",
+      "lat": 22.3595,
+      "lon": 82.7501
+    },
+    {
+      "px": 1424,
+      "py": 710.9,
+      "note": "Ambikapur: Google Maps basemap town dot",
+      "lat": 23.1181,
+      "lon": 83.1955
+    },
+    {
+      "px": 298.5,
+      "py": 1187.8,
+      "note": "Akola: Google Maps basemap town dot",
+      "lat": 20.7002,
+      "lon": 77.0082
+    },
+    {
+      "px": 1140,
+      "py": 1080,
+      "note": "Raipur: Google Maps basemap town dot",
+      "lat": 21.2514,
+      "lon": 81.6296
+    },
+    {
+      "px": 575.6,
+      "py": 1385.9,
+      "note": "Adilabad: Google Maps basemap town dot",
+      "lat": 19.6641,
+      "lon": 78.532
+    },
+    {
+      "px": 216.5,
+      "py": 1630.9,
+      "note": "Latur: Google Maps basemap town dot",
+      "lat": 18.4088,
+      "lon": 76.5604
+    },
+    {
+      "px": 684.6,
+      "py": 1624.6,
+      "note": "Karimnagar: Google Maps basemap town dot",
+      "lat": 18.4386,
+      "lon": 79.1288
+    },
+    {
+      "px": 768.8,
+      "py": 1714.9,
+      "note": "Warangal: Google Maps basemap town dot",
+      "lat": 17.9689,
+      "lon": 79.5941
+    },
+    {
+      "px": 1462,
+      "py": 1688.9,
+      "note": "Vizianagaram: Google Maps basemap town dot",
+      "lat": 18.1067,
+      "lon": 83.3956
+    }
+  ]
+}

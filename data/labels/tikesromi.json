@@ -1,0 +1,1313 @@
+{
+ "source": "tikesromi",
+ "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/tikesromi.json and re-run",
+ "added": "2026-12-09T05:00:09Z",
+ "image": {
+  "file": "sources/indigenous-place-names-2026-12-08/Tikešrōmi (3) (1) (1).psd",
+  "sha256": "c81a5b3ad80e7ba5db22fc9e6842c2af276ff414d7e82f51aba143755940d91a",
+  "width": 2465,
+  "height": 2850
+ },
+ "controlPoints": [
+  {
+   "label": "Pharvait Ⲫⲁⲣⲃⲁⲓⲧ / Horbeit (Pharbaethos), Sharqia",
+   "px": 1653.5,
+   "py": 11,
+   "lat": 30.7347,
+   "lon": 31.6208
+  },
+  {
+   "label": "Talanau Ⲧⲁⲗⲁⲛⲁⲩ / Tala, Monufia",
+   "px": 671,
+   "py": 104,
+   "lat": 30.6801,
+   "lon": 30.9438
+  },
+  {
+   "label": "Panouf Rēs Ⲡⲁⲛⲟⲩϥ Ⲣⲏⲥ / Menouf, Monufia",
+   "px": 664,
+   "py": 471.5,
+   "lat": 30.4658,
+   "lon": 30.9308
+  },
+  {
+   "label": "Tōkhi Ⲧⲱϧⲓ / Toukh, Qalyubia",
+   "px": 1047.5,
+   "py": 653,
+   "lat": 30.3539,
+   "lon": 31.2007
+  },
+  {
+   "label": "Phelvēs Ⲫⲉⲗⲃⲏⲥ / Bilbeis, Sharqia",
+   "px": 1571,
+   "py": 546,
+   "lat": 30.4167,
+   "lon": 31.5667
+  },
+  {
+   "label": "Halvan Ϩⲁⲗⲃⲁⲛ / Helwan",
+   "px": 1240,
+   "py": 1506.5,
+   "lat": 29.8453,
+   "lon": 31.3333
+  },
+  {
+   "label": "Petpeh Ⲡⲉⲧⲡⲉϩ / Atfih (Aphroditopolis)",
+   "px": 1124,
+   "py": 2246.5,
+   "lat": 29.4167,
+   "lon": 31.25
+  },
+  {
+   "label": "Psinoures Ⲯⲓⲛⲟⲩⲣⲉⲥ / Sinnuris, Faiyum",
+   "px": 558,
+   "py": 2241,
+   "lat": 29.4072,
+   "lon": 30.8667
+  },
+  {
+   "label": "Phiam Ⲫⲓⲁⲙ / Medinet el-Faiyum",
+   "px": 530,
+   "py": 2408.5,
+   "lat": 29.3084,
+   "lon": 30.8441
+  },
+  {
+   "label": "Ehnēs Ϩⲛⲏⲥ / Ihnasya el-Medina (Herakleopolis)",
+   "px": 676,
+   "py": 2775.5,
+   "lat": 29.0875,
+   "lon": 30.9444
+  }
+ ],
+ "labels": [
+  {
+   "name": "Ϯⲕⲉϣⲣⲱⲙⲓ",
+   "kind": "city",
+   "px": 1092.5,
+   "py": 1189,
+   "style": {
+    "font": "NotoSansCoptic-Regular",
+    "size": 26,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ϯⲕⲉϣⲣⲱⲙⲓ"
+  },
+  {
+   "name": "Tikešrōmi",
+   "kind": "city",
+   "px": 1093.5,
+   "py": 1159.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 26,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tikešrōmi"
+  },
+  {
+   "name": "Phiam Ⲫⲓⲁⲙ",
+   "kind": "city",
+   "px": 530,
+   "py": 2408.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Phiam Ⲫⲓⲁⲙ"
+  },
+  {
+   "name": "Ⲫⲓⲁⲣⲟ",
+   "kind": "water",
+   "px": 1006.5,
+   "py": 1013,
+   "angle": 28.5,
+   "style": {
+    "font": "NotoSansCoptic-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Ⲫⲓⲁⲣⲟ"
+  },
+  {
+   "name": "Ⲫⲓⲁⲣⲟ",
+   "kind": "water",
+   "px": 1109,
+   "py": 1318,
+   "angle": 30.1,
+   "style": {
+    "font": "NotoSansCoptic-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Ⲫⲓⲁⲣⲟ copy 7"
+  },
+  {
+   "name": "Ⲫⲓⲁⲣⲟ",
+   "kind": "water",
+   "px": 1184.5,
+   "py": 1576,
+   "angle": 79.7,
+   "style": {
+    "font": "NotoSansCoptic-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Ⲫⲓⲁⲣⲟ copy 8"
+  },
+  {
+   "name": "Ⲫⲓⲁⲣⲟ",
+   "kind": "water",
+   "px": 1172,
+   "py": 1837.5,
+   "angle": -46.7,
+   "style": {
+    "font": "NotoSansCoptic-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Ⲫⲓⲁⲣⲟ copy 9"
+  },
+  {
+   "name": "Ⲫⲓⲁⲣⲟ",
+   "kind": "water",
+   "px": 1137,
+   "py": 2049.5,
+   "angle": -58.9,
+   "style": {
+    "font": "NotoSansCoptic-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Ⲫⲓⲁⲣⲟ copy 10"
+  },
+  {
+   "name": "Ⲫⲓⲁⲣⲟ",
+   "kind": "water",
+   "px": 1078,
+   "py": 2319.5,
+   "angle": -65.5,
+   "style": {
+    "font": "NotoSansCoptic-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Ⲫⲓⲁⲣⲟ copy 11"
+  },
+  {
+   "name": "Halvan Ϩⲁⲗⲃⲁⲛ",
+   "kind": "town",
+   "px": 1240,
+   "py": 1506.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Halvan Ϩⲁⲗⲃⲁⲛ"
+  },
+  {
+   "name": "Petpeh Ⲡⲉⲧⲡⲉϩ",
+   "kind": "town",
+   "px": 1124,
+   "py": 2246.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Petpeh Ⲡⲉⲧⲡⲉϩ"
+  },
+  {
+   "name": "Psinoures Ⲯⲓⲛⲟⲩⲣⲉⲥ",
+   "kind": "town",
+   "px": 558,
+   "py": 2241,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Psinoures Ⲯⲓⲛⲟⲩⲣⲉⲥ"
+  },
+  {
+   "name": "Howōr Ϩⲟⲩⲱⲣ",
+   "kind": "town",
+   "px": 604,
+   "py": 2500,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Howōr Ϩⲟⲩⲱⲣ"
+  },
+  {
+   "name": "Lehōne Ⲗⲉϩⲱⲛⲉ",
+   "kind": "town",
+   "px": 715.5,
+   "py": 2574.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   "layer": "Lehōne Ⲗⲉϩⲱⲛⲉ"
+  },
+  {
+   "name": "Ehnēs Ϩⲛⲏⲥ",
+   "kind": "town",
+   "px": 676,
+   "py": 2775.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ehnēs Ϩⲛⲏⲥ"
+  },
+  {
+   "name": "Tamawis Ⲧⲁⲙⲁⲟⲩⲓⲥ",
+   "kind": "town",
+   "px": 696.5,
+   "py": 2126,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tamawis Ⲧⲁⲙⲁⲟⲩⲓⲥ"
+  },
+  {
+   "name": "Sunhōr Ⲥⲩⲛϩⲱⲣ",
+   "kind": "town",
+   "px": 422,
+   "py": 2246,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sunhōr Ⲥⲩⲛϩⲱⲣ"
+  },
+  {
+   "name": "Pišaei Ⲡⲓϣⲁⲉⲓ",
+   "kind": "town",
+   "px": 290,
+   "py": 2322,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pišaei Ⲡⲓϣⲁⲉⲓ"
+  },
+  {
+   "name": "Ōn Petphrē Ⲱⲛ Ⲡⲉⲧⲫⲣⲏ",
+   "kind": "town",
+   "px": 1233.5,
+   "py": 1031,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ōn Petphrē Ⲱⲛ Ⲡⲉⲧⲫⲣⲏ"
+  },
+  {
+   "name": "Sapro Hvō Ⲥⲁⲡⲣⲟ Ϩⲃⲱ",
+   "kind": "town",
+   "px": 1137,
+   "py": 1042,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sapro Hvō Ⲥⲁⲡⲣⲟ Ϩⲃⲱ"
+  },
+  {
+   "name": "Timoni n-Sorat Ϯⲙⲟⲛⲓ Ⲛ̀ⲥⲟⲣⲁⲧ",
+   "kind": "town",
+   "px": 1169,
+   "py": 1005,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Timoni n-Sorat Ϯⲙⲟⲛⲓ Ⲛ̀ⲥⲟⲣⲁⲧ"
+  },
+  {
+   "name": "Kaliōpi Ⲕⲁⲗⲓⲱⲡⲓ",
+   "kind": "town",
+   "px": 1052,
+   "py": 945,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kaliōpi Ⲕⲁⲗⲓⲱⲡⲓ"
+  },
+  {
+   "name": "Voušēm Ⲃⲟⲩϣⲏⲙ",
+   "kind": "town",
+   "px": 955,
+   "py": 1052,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Voušēm Ⲃⲟⲩϣⲏⲙ"
+  },
+  {
+   "name": "ti-Persioi Ϯⲡⲉⲣⲥⲓⲟⲓ",
+   "kind": "town",
+   "px": 1057.5,
+   "py": 1227,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ti-Persioi Ϯⲡⲉⲣⲥⲓⲟⲓ"
+  },
+  {
+   "name": "Panaho Ⲡⲁⲛⲁϩⲟ",
+   "kind": "town",
+   "px": 1022.5,
+   "py": 461.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Panaho Ⲡⲁⲛⲁϩⲟ"
+  },
+  {
+   "name": "Panouf Rēs Ⲡⲁⲛⲟⲩϥ Ⲣⲏⲥ",
+   "kind": "town",
+   "px": 664,
+   "py": 471.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Panouf Rēs Ⲡⲁⲛⲟⲩϥ Ⲣⲏⲥ"
+  },
+  {
+   "name": "Titē Ⲧⲓⲧⲏ",
+   "kind": "town",
+   "px": 638.5,
+   "py": 409.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Titē Ⲧⲓⲧⲏ"
+  },
+  {
+   "name": "Tsinčōrč Ⲧⲥⲓⲛϭⲱⲣϭ",
+   "kind": "town",
+   "px": 678,
+   "py": 385,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tsinčōrč Ⲧⲥⲓⲛϭⲱⲣϭ"
+  },
+  {
+   "name": "Elmi Ⲉⲗⲙⲓ",
+   "kind": "town",
+   "px": 721.5,
+   "py": 348,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Elmi Ⲉⲗⲙⲓ"
+  },
+  {
+   "name": "Mostai Ⲙⲟⲥⲧⲁⲓ",
+   "kind": "town",
+   "px": 975,
+   "py": 212,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mostai Ⲙⲟⲥⲧⲁⲓ"
+  },
+  {
+   "name": "Haurein Ϩⲁⲩⲣⲉⲓⲛ",
+   "kind": "town",
+   "px": 952,
+   "py": 146,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Haurein Ϩⲁⲩⲣⲉⲓⲛ"
+  },
+  {
+   "name": "Timalij Ϯⲙⲁⲗⲓϫ",
+   "kind": "town",
+   "px": 809.5,
+   "py": 242,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Timalij Ϯⲙⲁⲗⲓϫ"
+  },
+  {
+   "name": "Pathanon Ⲡⲁⲑⲁⲛⲟⲛ",
+   "kind": "town",
+   "px": 736.5,
+   "py": 218,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pathanon Ⲡⲁⲑⲁⲛⲟⲛ"
+  },
+  {
+   "name": "Tōkhi Ⲧⲱϧⲓ",
+   "kind": "town",
+   "px": 1047.5,
+   "py": 653,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tōkhi Ⲧⲱϧⲓ"
+  },
+  {
+   "name": "Nawi Ⲛⲁⲩⲓ",
+   "kind": "town",
+   "px": 1139,
+   "py": 857,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Nawi Ⲛⲁⲩⲓ"
+  },
+  {
+   "name": "Kahi Ⲕⲁϩⲓ",
+   "kind": "town",
+   "px": 1059.5,
+   "py": 771.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kahi Ⲕⲁϩⲓ"
+  },
+  {
+   "name": "Šethnoufi Ϣⲉⲑⲛⲟⲩϥⲓ",
+   "kind": "town",
+   "px": 862.5,
+   "py": 853,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Šethnoufi Ϣⲉⲑⲛⲟⲩϥⲓ"
+  },
+  {
+   "name": "Čmoumi Ϭⲙⲟⲩⲙⲓ",
+   "kind": "town",
+   "px": 718.5,
+   "py": 749.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Čmoumi Ϭⲙⲟⲩⲙⲓ"
+  },
+  {
+   "name": "Ptihot Ⲡⲧⲓϩⲟⲧ",
+   "kind": "town",
+   "px": 644,
+   "py": 702.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ptihot Ⲡⲧⲓϩⲟⲧ"
+  },
+  {
+   "name": "p-Šati Ⲡϣⲁϯ",
+   "kind": "town",
+   "px": 544,
+   "py": 551,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "p-Šati Ⲡϣⲁϯ"
+  },
+  {
+   "name": "Timelej Ϯⲙⲉⲗⲉϫ",
+   "kind": "town",
+   "px": 581.5,
+   "py": 547,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Timelej Ϯⲙⲉⲗⲉϫ"
+  },
+  {
+   "name": "Savtrēs Ⲥⲁⲃⲧⲣⲏⲥ",
+   "kind": "town",
+   "px": 827,
+   "py": 729,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Savtrēs Ⲥⲁⲃⲧⲣⲏⲥ"
+  },
+  {
+   "name": "Phelvēs Ⲫⲉⲗⲃⲏⲥ",
+   "kind": "town",
+   "px": 1571,
+   "py": 546,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Phelvēs Ⲫⲉⲗⲃⲏⲥ"
+  },
+  {
+   "name": "ti-Aravia Ϯⲁⲣⲁⲃⲓⲁ",
+   "kind": "town",
+   "px": 1642.5,
+   "py": 315,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ti-Aravia Ϯⲁⲣⲁⲃⲓⲁ"
+  },
+  {
+   "name": "Šēm en-Timi Ϣⲏⲙ Ⲛϯⲙⲓ",
+   "kind": "town",
+   "px": 1717.5,
+   "py": 342,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Šēm en-Timi Ϣⲏⲙ Ⲛϯⲙⲓ"
+  },
+  {
+   "name": "Šventi Ϣⲃⲉⲛϯ",
+   "kind": "town",
+   "px": 1607,
+   "py": 275,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Šventi Ϣⲃⲉⲛϯ"
+  },
+  {
+   "name": "Jekjik Ϫⲉⲕϫⲓⲕ",
+   "kind": "town",
+   "px": 1488,
+   "py": 275,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Jekjik Ϫⲉⲕϫⲓⲕ"
+  },
+  {
+   "name": "Zeveve Ⲍⲉⲃⲉⲑⲉ",
+   "kind": "town",
+   "px": 1101.5,
+   "py": 47.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Zeveve Ⲍⲉⲃⲉⲑⲉ"
+  },
+  {
+   "name": "Tiphre Ϯⲫⲣⲉ",
+   "kind": "town",
+   "px": 792,
+   "py": 28,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tiphre Ϯⲫⲣⲉ"
+  },
+  {
+   "name": "Talanau Ⲧⲁⲗⲁⲛⲁⲩ",
+   "kind": "town",
+   "px": 671,
+   "py": 104,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Talanau Ⲧⲁⲗⲁⲛⲁⲩ"
+  },
+  {
+   "name": "Phahtit Ⲫⲁϩⲧⲓⲧ",
+   "kind": "town",
+   "px": 1687,
+   "py": 430.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Phahtit Ⲫⲁϩⲧⲓⲧ"
+  },
+  {
+   "name": "Pesērp Ⲡⲉⲥⲏⲣⲡ",
+   "kind": "town",
+   "px": 1553.5,
+   "py": 578,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pesērp Ⲡⲉⲥⲏⲣⲡ"
+  },
+  {
+   "name": "Pharvait Ⲫⲁⲣⲃⲁⲓⲧ",
+   "kind": "town",
+   "px": 1653.5,
+   "py": 11,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pharvait Ⲫⲁⲣⲃⲁⲓⲧ copy"
+  },
+  {
+   "name": "Panoup Ⲡⲁⲛⲟⲩⲡ",
+   "kind": "town",
+   "px": 1533.5,
+   "py": 366,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Panoup Ⲡⲁⲛⲟⲩⲡ"
+  },
+  {
+   "name": "Phrēš Ⲫⲣⲏϣ",
+   "kind": "town",
+   "px": 1294.5,
+   "py": 564,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Phrēš Ⲫⲣⲏϣ"
+  },
+  {
+   "name": "Siriakos Ⲥⲓⲣⲓⲁⲕⲟⲥ",
+   "kind": "town",
+   "px": 1221,
+   "py": 912,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Siriakos Ⲥⲓⲣⲓⲁⲕⲟⲥ"
+  },
+  {
+   "name": "Jevro Papoli Ϫⲉⲃⲣⲟ Ⲡⲁⲗⲟⲗⲓ",
+   "kind": "town",
+   "px": 1066,
+   "py": 606,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Jevro Papoli Ϫⲉⲃⲣⲟ Ⲡⲁⲗⲟⲗⲓ"
+  },
+  {
+   "name": "ti-Kevi Ϯⲕⲉⲃⲓ",
+   "kind": "town",
+   "px": 916.5,
+   "py": 601,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ti-Kevi Ϯⲕⲉⲃⲓ"
+  },
+  {
+   "name": "HALAMBREOUAT ϨⲀⲖⲀⲘⲂⲢⲈⲞⲨⲀⲦ",
+   "kind": "neighborhood",
+   "px": 1141,
+   "py": 1088.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 10,
+    "color": [
+     64,
+     64,
+     64
+    ]
+   },
+   "layer": "HALAMBREOUAT ϨⲀⲖⲀⲘⲂⲢⲈⲞⲨⲀⲦ"
+  },
+  {
+   "name": "ŠATS ϢⲀⲦⲤ",
+   "kind": "neighborhood",
+   "px": 1150.5,
+   "py": 1135,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 10,
+    "color": [
+     64,
+     64,
+     64
+    ]
+   },
+   "layer": "ŠATS ϢⲀⲦⲤ"
+  },
+  {
+   "name": "PHILAKĒ ⲪⲨⲖⲀⲔⲎ",
+   "kind": "neighborhood",
+   "px": 1093,
+   "py": 1132,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 10,
+    "color": [
+     64,
+     64,
+     64
+    ]
+   },
+   "layer": "PHILAKĒ ⲪⲨⲖⲀⲔⲎ"
+  },
+  {
+   "name": "Trōa Ⲧⲣⲱⲁ",
+   "kind": "town",
+   "px": 1172.5,
+   "py": 1326,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Trōa Ⲧⲣⲱⲁ"
+  },
+  {
+   "name": "Pousiri Ⲡⲟⲩⲥⲓⲣⲓ",
+   "kind": "town",
+   "px": 1063.5,
+   "py": 1421,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pousiri Ⲡⲟⲩⲥⲓⲣⲓ"
+  },
+  {
+   "name": "Mokhnon Ⲙⲟⲭⲛⲟⲛ",
+   "kind": "town",
+   "px": 1114.5,
+   "py": 1392,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mokhnon Ⲙⲟⲭⲛⲟⲛ"
+  },
+  {
+   "name": "Tersō Ⲧⲉⲣⲥⲱ",
+   "kind": "town",
+   "px": 1050.5,
+   "py": 1304,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tersō Ⲧⲉⲣⲥⲱ"
+  },
+  {
+   "name": "Čevro Ement Ϫⲉⲃⲣⲟ Ⲉⲙⲉⲛⲧ",
+   "kind": "town",
+   "px": 1025.5,
+   "py": 1358.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Čevro Ement Ϫⲉⲃⲣⲟ Ⲉⲙⲉⲛⲧ"
+  },
+  {
+   "name": "Tammōw Ⲧⲁⲙⲙⲱⲟⲩ",
+   "kind": "town",
+   "px": 1145,
+   "py": 1354,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tammōw Ⲧⲁⲙⲙⲱⲟⲩ"
+  },
+  {
+   "name": "Ⲡⲟⲛⲙⲟⲛⲣⲟⲥ",
+   "kind": "town",
+   "px": 1071,
+   "py": 1339,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ⲡⲟⲛⲙⲟⲛⲣⲟⲥ"
+  },
+  {
+   "name": "Ponmonros",
+   "kind": "town",
+   "px": 1072,
+   "py": 1326,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ponmonros"
+  },
+  {
+   "name": "Šahren Ϣⲁϩⲣⲉⲛ",
+   "kind": "town",
+   "px": 1192.5,
+   "py": 1408,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Šahren Ϣⲁϩⲣⲉⲛ"
+  },
+  {
+   "name": "Ⲫⲓⲁⲣⲟ",
+   "kind": "water",
+   "px": 817.5,
+   "py": 889.5,
+   "angle": -31.9,
+   "style": {
+    "font": "NotoSansCoptic-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Ⲫⲓⲁⲣⲟ copy"
+  },
+  {
+   "name": "Ⲫⲓⲁⲣⲟ",
+   "kind": "water",
+   "px": 707.5,
+   "py": 843,
+   "angle": 81.7,
+   "style": {
+    "font": "NotoSansCoptic-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Ⲫⲓⲁⲣⲟ copy 2"
+  },
+  {
+   "name": "Ⲫⲓⲁⲣⲟ",
+   "kind": "water",
+   "px": 606,
+   "py": 679.5,
+   "angle": 7.3,
+   "style": {
+    "font": "NotoSansCoptic-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Ⲫⲓⲁⲣⲟ copy 3"
+  },
+  {
+   "name": "Ⲫⲓⲁⲣⲟ",
+   "kind": "water",
+   "px": 521.5,
+   "py": 512,
+   "angle": 89.5,
+   "style": {
+    "font": "NotoSansCoptic-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Ⲫⲓⲁⲣⲟ copy 4"
+  },
+  {
+   "name": "Ⲫⲓⲁⲣⲟ",
+   "kind": "water",
+   "px": 496,
+   "py": 288.5,
+   "angle": -40.4,
+   "style": {
+    "font": "NotoSansCoptic-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Ⲫⲓⲁⲣⲟ copy 5"
+  },
+  {
+   "name": "Ⲫⲓⲁⲣⲟ",
+   "kind": "water",
+   "px": 445,
+   "py": 72,
+   "angle": 36.5,
+   "style": {
+    "font": "NotoSansCoptic-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Ⲫⲓⲁⲣⲟ copy 6"
+  }
+ ]
+}

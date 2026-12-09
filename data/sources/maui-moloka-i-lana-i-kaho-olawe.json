@@ -1,0 +1,174 @@
+{
+  "psd": "sources/indigenous-place-names-2026-12-08/Maui-Moloka_i-Lāna_i-Kaho_olawe (4) (3).psd",
+  "added": "2026-12-09T05:00:12Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 15,
+      "maxSize": 17,
+      "count": 220,
+      "examples": [
+        "Kahului @4995,2650",
+        "Kaipukaihina @5063,3370",
+        "Hoʻolehua @1517,913",
+        "Maunaloa @674,1124",
+        "Kualapuʻu @1702,1008"
+      ]
+    },
+    {
+      "kind": "town",
+      "font": "DejaVuSans",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 15,
+      "maxSize": 17,
+      "count": 8,
+      "examples": [
+        "ʻUalapuʻe @2894,1581",
+        "ʻAlaeloa @3829,2057",
+        "ʻŌpana @6097,2315",
+        "ʻUlaʻino @7404,3219",
+        "ʻAlaenui @7348,3933"
+      ]
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Italic",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 4,
+      "examples": [
+        "Lānaʻi @2337,2983",
+        "Kahoʻolawe @4197,4779",
+        "Maui @5619,3186",
+        "Molokaʻi @1751,1094"
+      ]
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 4,
+      "examples": [
+        "Puʻukukui @4385,2619",
+        "Puʻunianiau @6382,3358",
+        "Hanakauhi @6764,3579",
+        "Haleakalā @6202,3748"
+      ]
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 3,
+      "examples": [
+        "Waimoaʻula @3406,982"
+      ]
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "name": "Maunaloa",
+      "note": "Maunaloa town, W Molokaʻi",
+      "lat": 21.1338,
+      "lon": -157.2123
+    },
+    {
+      "name": "Kalaupapa",
+      "note": "Kalaupapa settlement, N Molokaʻi",
+      "lat": 21.1902,
+      "lon": -156.9828
+    },
+    {
+      "name": "Kaunakakai",
+      "note": "Kaunakakai, S Molokaʻi",
+      "lat": 21.0889,
+      "lon": -157.0125
+    },
+    {
+      "name": "Hālawa",
+      "note": "Hālawa Bay, E Molokaʻi",
+      "lat": 21.159,
+      "lon": -156.739
+    },
+    {
+      "px": 2390,
+      "py": 3060,
+      "note": "Lānaʻi City street grid",
+      "lat": 20.8275,
+      "lon": -156.9219
+    },
+    {
+      "px": 2210,
+      "py": 3290,
+      "note": "Lānaʻi Airport runway centre",
+      "lat": 20.7856,
+      "lon": -156.9514
+    },
+    {
+      "px": 3667,
+      "py": 4922,
+      "note": "Kealaikahiki Point, W tip of Kahoʻolawe",
+      "lat": 20.5242,
+      "lon": -156.7004
+    },
+    {
+      "name": "Lāhainā",
+      "note": "Lahaina town",
+      "lat": 20.8739,
+      "lon": -156.6775
+    },
+    {
+      "name": "Kahului",
+      "note": "Kahului",
+      "lat": 20.8817,
+      "lon": -156.4675
+    },
+    {
+      "name": "Kīhei",
+      "note": "Kīhei",
+      "lat": 20.7592,
+      "lon": -156.4572
+    },
+    {
+      "name": "Makawao",
+      "note": "Makawao town",
+      "lat": 20.8536,
+      "lon": -156.3169
+    },
+    {
+      "name": "Hāna",
+      "note": "Hāna town at Hāna Bay",
+      "lat": 20.7575,
+      "lon": -155.99
+    }
+  ]
+}

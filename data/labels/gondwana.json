@@ -1,0 +1,183 @@
+{
+ "source": "gondwana",
+ "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/gondwana.json and re-run",
+ "added": "2026-12-09T05:00:04Z",
+ "image": {
+  "file": "sources/indigenous-place-names-2026-12-08/Gōṇḍwāna (1).psd",
+  "sha256": "620bd2e0aa661b34ed94055818917275556490e4b283d57ddf1909abaf2a2a27",
+  "width": 2000,
+  "height": 2000
+ },
+ "controlPoints": [
+  {
+   "label": "Jhansi: Google Maps basemap town dot",
+   "px": 583,
+   "py": 248,
+   "note": "Jhansi: Google Maps basemap town dot",
+   "lat": 25.4484,
+   "lon": 78.5685
+  },
+  {
+   "label": "Varanasi: Google Maps basemap town dot",
+   "px": 1385,
+   "py": 273.4,
+   "note": "Varanasi: Google Maps basemap town dot",
+   "lat": 25.3176,
+   "lon": 82.9739
+  },
+  {
+   "label": "Rewa: Google Maps basemap town dot",
+   "px": 1081,
+   "py": 430.8,
+   "note": "Rewa: Google Maps basemap town dot",
+   "lat": 24.5373,
+   "lon": 81.3042
+  },
+  {
+   "label": "Bhopal: Google Maps basemap town dot",
+   "px": 372.5,
+   "py": 685.4,
+   "note": "Bhopal: Google Maps basemap town dot",
+   "lat": 23.2599,
+   "lon": 77.4126
+  },
+  {
+   "label": "Korba: Google Maps basemap town dot",
+   "px": 1344,
+   "py": 863,
+   "note": "Korba: Google Maps basemap town dot",
+   "lat": 22.3595,
+   "lon": 82.7501
+  },
+  {
+   "label": "Ambikapur: Google Maps basemap town dot",
+   "px": 1424,
+   "py": 710.9,
+   "note": "Ambikapur: Google Maps basemap town dot",
+   "lat": 23.1181,
+   "lon": 83.1955
+  },
+  {
+   "label": "Akola: Google Maps basemap town dot",
+   "px": 298.5,
+   "py": 1187.8,
+   "note": "Akola: Google Maps basemap town dot",
+   "lat": 20.7002,
+   "lon": 77.0082
+  },
+  {
+   "label": "Raipur: Google Maps basemap town dot",
+   "px": 1140,
+   "py": 1080,
+   "note": "Raipur: Google Maps basemap town dot",
+   "lat": 21.2514,
+   "lon": 81.6296
+  },
+  {
+   "label": "Adilabad: Google Maps basemap town dot",
+   "px": 575.6,
+   "py": 1385.9,
+   "note": "Adilabad: Google Maps basemap town dot",
+   "lat": 19.6641,
+   "lon": 78.532
+  },
+  {
+   "label": "Latur: Google Maps basemap town dot",
+   "px": 216.5,
+   "py": 1630.9,
+   "note": "Latur: Google Maps basemap town dot",
+   "lat": 18.4088,
+   "lon": 76.5604
+  },
+  {
+   "label": "Karimnagar: Google Maps basemap town dot",
+   "px": 684.6,
+   "py": 1624.6,
+   "note": "Karimnagar: Google Maps basemap town dot",
+   "lat": 18.4386,
+   "lon": 79.1288
+  },
+  {
+   "label": "Warangal: Google Maps basemap town dot",
+   "px": 768.8,
+   "py": 1714.9,
+   "note": "Warangal: Google Maps basemap town dot",
+   "lat": 17.9689,
+   "lon": 79.5941
+  },
+  {
+   "label": "Vizianagaram: Google Maps basemap town dot",
+   "px": 1462,
+   "py": 1688.9,
+   "note": "Vizianagaram: Google Maps basemap town dot",
+   "lat": 18.1067,
+   "lon": 83.3956
+  }
+ ],
+ "labels": [
+  {
+   "name": "Nāgapura",
+   "kind": "city",
+   "px": 723,
+   "py": 1092.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 18,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Nāgapura"
+  },
+  {
+   "name": "Sindivāḍa",
+   "kind": "town",
+   "px": 688,
+   "py": 915.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 15,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Sindivāḍa"
+  },
+  {
+   "name": "Allahabad",
+   "kind": "town",
+   "px": 1219.5,
+   "py": 236.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 15,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "Allahabad"
+  },
+  {
+   "name": "अल्लाहाबाद",
+   "kind": "town",
+   "px": 1218.5,
+   "py": 252.5,
+   "style": {
+    "font": "NotoSansDevanagari-Medium",
+    "size": 15,
+    "color": [
+     32,
+     33,
+     36
+    ]
+   },
+   "layer": "अल्लाहाबाद"
+  }
+ ]
+}

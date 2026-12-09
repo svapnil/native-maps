@@ -1,0 +1,3913 @@
+{
+ "source": "maui-moloka-i-lana-i-kaho-olawe",
+ "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/maui-moloka-i-lana-i-kaho-olawe.json and re-run",
+ "added": "2026-12-09T05:00:12Z",
+ "image": {
+  "file": "sources/indigenous-place-names-2026-12-08/Maui-Moloka_i-Lāna_i-Kaho_olawe (4) (3).psd",
+  "sha256": "bddd7686e46a2e108d894e4e6f450eafd378bd198927f61909eee31ee2e3d14c",
+  "width": 8000,
+  "height": 6000
+ },
+ "controlPoints": [
+  {
+   "label": "Maunaloa / Maunaloa town, W Molokaʻi",
+   "px": 674,
+   "py": 1123.5,
+   "lat": 21.1338,
+   "lon": -157.2123
+  },
+  {
+   "label": "Kalaupapa / Kalaupapa settlement, N Molokaʻi",
+   "px": 2022,
+   "py": 777,
+   "lat": 21.1902,
+   "lon": -156.9828
+  },
+  {
+   "label": "Kaunakakai / Kaunakakai, S Molokaʻi",
+   "px": 1806.5,
+   "py": 1388.5,
+   "lat": 21.0889,
+   "lon": -157.0125
+  },
+  {
+   "label": "Hālawa / Hālawa Bay, E Molokaʻi",
+   "px": 3451,
+   "py": 984.5,
+   "lat": 21.159,
+   "lon": -156.739
+  },
+  {
+   "label": "Lānaʻi City street grid",
+   "px": 2390,
+   "py": 3060,
+   "note": "Lānaʻi City street grid",
+   "lat": 20.8275,
+   "lon": -156.9219
+  },
+  {
+   "label": "Lānaʻi Airport runway centre",
+   "px": 2210,
+   "py": 3290,
+   "note": "Lānaʻi Airport runway centre",
+   "lat": 20.7856,
+   "lon": -156.9514
+  },
+  {
+   "label": "Kealaikahiki Point, W tip of Kahoʻolawe",
+   "px": 3667,
+   "py": 4922,
+   "note": "Kealaikahiki Point, W tip of Kahoʻolawe",
+   "lat": 20.5242,
+   "lon": -156.7004
+  },
+  {
+   "label": "Lāhainā / Lahaina town",
+   "px": 3778.5,
+   "py": 2697.5,
+   "lat": 20.8739,
+   "lon": -156.6775
+  },
+  {
+   "label": "Kahului / Kahului",
+   "px": 4995,
+   "py": 2649.5,
+   "lat": 20.8817,
+   "lon": -156.4675
+  },
+  {
+   "label": "Kīhei / Kīhei",
+   "px": 5101,
+   "py": 3576.5,
+   "lat": 20.7592,
+   "lon": -156.4572
+  },
+  {
+   "label": "Makawao / Makawao town",
+   "px": 5937,
+   "py": 2868.5,
+   "lat": 20.8536,
+   "lon": -156.3169
+  },
+  {
+   "label": "Hāna / Hāna town at Hāna Bay",
+   "px": 7813,
+   "py": 3476.5,
+   "lat": 20.7575,
+   "lon": -155.99
+  }
+ ],
+ "labels": [
+  {
+   "name": "Lānaʻi",
+   "kind": "region",
+   "px": 2337,
+   "py": 2983,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Lānaʻi"
+  },
+  {
+   "name": "Kahoʻolawe",
+   "kind": "region",
+   "px": 4196.5,
+   "py": 4779,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kahoʻolawe"
+  },
+  {
+   "name": "Maui",
+   "kind": "region",
+   "px": 5619,
+   "py": 3186,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Maui"
+  },
+  {
+   "name": "Molokaʻi",
+   "kind": "region",
+   "px": 1751,
+   "py": 1094,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Molokaʻi"
+  },
+  {
+   "name": "Kahului",
+   "kind": "town",
+   "px": 4995,
+   "py": 2649.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kahului"
+  },
+  {
+   "name": "Kaipukaihina",
+   "kind": "town",
+   "px": 5063,
+   "py": 3370,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaipukaihina"
+  },
+  {
+   "name": "Hoʻolehua",
+   "kind": "town",
+   "px": 1517,
+   "py": 912.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hoʻolehua"
+  },
+  {
+   "name": "Maunaloa",
+   "kind": "town",
+   "px": 674,
+   "py": 1123.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Maunaloa"
+  },
+  {
+   "name": "Kualapuʻu",
+   "kind": "town",
+   "px": 1702,
+   "py": 1008,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kualapuʻu"
+  },
+  {
+   "name": "Moʻomomi",
+   "kind": "town",
+   "px": 1034.5,
+   "py": 729.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Moʻomomi"
+  },
+  {
+   "name": "Pāpōhaku",
+   "kind": "town",
+   "px": 429,
+   "py": 899,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pāpōhaku"
+  },
+  {
+   "name": "Kealapūpūakiha",
+   "kind": "town",
+   "px": 489,
+   "py": 584,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kealapūpūakiha"
+  },
+  {
+   "name": "Kawākiu",
+   "kind": "town",
+   "px": 463.5,
+   "py": 666.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kawākiu"
+  },
+  {
+   "name": "Poʻolau",
+   "kind": "town",
+   "px": 309.5,
+   "py": 972.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Poʻolau"
+  },
+  {
+   "name": "Kamākaʻipō",
+   "kind": "town",
+   "px": 178,
+   "py": 1232,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kamākaʻipō"
+  },
+  {
+   "name": "Kahalepōhaku",
+   "kind": "town",
+   "px": 183,
+   "py": 1360,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kahalepōhaku"
+  },
+  {
+   "name": "Hālena",
+   "kind": "town",
+   "px": 560.5,
+   "py": 1401.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hālena"
+  },
+  {
+   "name": "Hale o Lono",
+   "kind": "town",
+   "px": 438,
+   "py": 1400.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hale o Lono"
+  },
+  {
+   "name": "Kalaupapa",
+   "kind": "town",
+   "px": 2022,
+   "py": 777,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kalaupapa"
+  },
+  {
+   "name": "‘Īloli",
+   "kind": "town",
+   "px": 2044.5,
+   "py": 879.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "‘Īloli"
+  },
+  {
+   "name": "‘Īloli",
+   "kind": "town",
+   "px": 1230.5,
+   "py": 1335.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "‘Īloli copy"
+  },
+  {
+   "name": "Kīpū",
+   "kind": "town",
+   "px": 1750,
+   "py": 850,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kīpū"
+  },
+  {
+   "name": "Pālā‘au",
+   "kind": "town",
+   "px": 1877,
+   "py": 884,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pālā‘au"
+  },
+  {
+   "name": "Kahanui",
+   "kind": "town",
+   "px": 2250,
+   "py": 1029.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kahanui"
+  },
+  {
+   "name": "Waikolu",
+   "kind": "town",
+   "px": 2403,
+   "py": 1031.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Waikolu"
+  },
+  {
+   "name": "Wailau",
+   "kind": "town",
+   "px": 2869.5,
+   "py": 1119.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wailau"
+  },
+  {
+   "name": "Wawaeolepe",
+   "kind": "town",
+   "px": 2613.5,
+   "py": 1023,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wawaeolepe"
+  },
+  {
+   "name": "Kīloa",
+   "kind": "town",
+   "px": 2619,
+   "py": 1043.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kīloa"
+  },
+  {
+   "name": "Kaiamiki",
+   "kind": "town",
+   "px": 2628,
+   "py": 1064.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaiamiki"
+  },
+  {
+   "name": "Pelekunu",
+   "kind": "town",
+   "px": 2570,
+   "py": 935.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pelekunu"
+  },
+  {
+   "name": "Kalawao",
+   "kind": "town",
+   "px": 2216,
+   "py": 843.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kalawao"
+  },
+  {
+   "name": "Hālawa",
+   "kind": "town",
+   "px": 3451,
+   "py": 984.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hālawa"
+  },
+  {
+   "name": "Kuʻunahonu",
+   "kind": "town",
+   "px": 3592,
+   "py": 998.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kuʻunahonu"
+  },
+  {
+   "name": "Makanalui",
+   "kind": "town",
+   "px": 2102,
+   "py": 684.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Makanalui"
+  },
+  {
+   "name": "Pālāʻau",
+   "kind": "town",
+   "px": 1237,
+   "py": 855.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pālāʻau"
+  },
+  {
+   "name": "Kaunakakai",
+   "kind": "town",
+   "px": 1806.5,
+   "py": 1388.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaunakakai"
+  },
+  {
+   "name": "Kapaʻakea",
+   "kind": "town",
+   "px": 1893,
+   "py": 1431,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kapaʻakea"
+  },
+  {
+   "name": "Kamiloloa",
+   "kind": "town",
+   "px": 1964,
+   "py": 1470.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kamiloloa"
+  },
+  {
+   "name": "Makakupa‘ia",
+   "kind": "town",
+   "px": 2049,
+   "py": 1504.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Makakupa‘ia"
+  },
+  {
+   "name": "Kawela",
+   "kind": "town",
+   "px": 2179,
+   "py": 1537.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kawela"
+  },
+  {
+   "name": "Mākolelau",
+   "kind": "town",
+   "px": 2350,
+   "py": 1576.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mākolelau"
+  },
+  {
+   "name": "Kapuaoko‘olau",
+   "kind": "town",
+   "px": 2459,
+   "py": 1542.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kapuaoko‘olau"
+  },
+  {
+   "name": "Keonekū‘ino",
+   "kind": "town",
+   "px": 2492,
+   "py": 1601,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Keonekū‘ino"
+  },
+  {
+   "name": "Kamalō",
+   "kind": "town",
+   "px": 2573,
+   "py": 1634.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kamalō"
+  },
+  {
+   "name": "Kapulei",
+   "kind": "town",
+   "px": 2656.5,
+   "py": 1636,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kapulei"
+  },
+  {
+   "name": "Pua‘ahala",
+   "kind": "town",
+   "px": 2713,
+   "py": 1606,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pua‘ahala"
+  },
+  {
+   "name": "Ka‘amola",
+   "kind": "town",
+   "px": 2785,
+   "py": 1593,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ka‘amola"
+  },
+  {
+   "name": "Keawanui",
+   "kind": "town",
+   "px": 2768,
+   "py": 1488.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Keawanui"
+  },
+  {
+   "name": "Kahananui",
+   "kind": "town",
+   "px": 2833,
+   "py": 1447.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kahananui"
+  },
+  {
+   "name": "Manawai",
+   "kind": "town",
+   "px": 2843,
+   "py": 1513.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Manawai"
+  },
+  {
+   "name": "Kalua‘aha",
+   "kind": "town",
+   "px": 2956,
+   "py": 1545,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kalua‘aha"
+  },
+  {
+   "name": "Mapulehu",
+   "kind": "town",
+   "px": 3037.5,
+   "py": 1539,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mapulehu"
+  },
+  {
+   "name": "Puna‘ula",
+   "kind": "town",
+   "px": 3041,
+   "py": 1381,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Puna‘ula"
+  },
+  {
+   "name": "Pūko‘o",
+   "kind": "town",
+   "px": 3091,
+   "py": 1508,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pūko‘o"
+  },
+  {
+   "name": "Kūpeke",
+   "kind": "town",
+   "px": 3136,
+   "py": 1483,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kūpeke"
+  },
+  {
+   "name": "‘Aha‘ino",
+   "kind": "town",
+   "px": 3165,
+   "py": 1454,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "‘Aha‘ino"
+  },
+  {
+   "name": "Ka‘ili‘ula",
+   "kind": "town",
+   "px": 3168,
+   "py": 1413,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ka‘ili‘ula"
+  },
+  {
+   "name": "Kamanoni",
+   "kind": "town",
+   "px": 3195.5,
+   "py": 1386.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kamanoni"
+  },
+  {
+   "name": "Kainalu",
+   "kind": "town",
+   "px": 3166.5,
+   "py": 1310.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kainalu"
+  },
+  {
+   "name": "Pūniu‘ōhua",
+   "kind": "town",
+   "px": 3259,
+   "py": 1330,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pūniu‘ōhua"
+  },
+  {
+   "name": "Pū‘elelū",
+   "kind": "town",
+   "px": 3274,
+   "py": 1379,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pū‘elelū"
+  },
+  {
+   "name": "Waialua",
+   "kind": "town",
+   "px": 3248.5,
+   "py": 1265.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Waialua"
+  },
+  {
+   "name": "Moanui",
+   "kind": "town",
+   "px": 3274,
+   "py": 1218.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Moanui"
+  },
+  {
+   "name": "Kumimi",
+   "kind": "town",
+   "px": 3387.5,
+   "py": 1278.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kumimi"
+  },
+  {
+   "name": "Honouliwai",
+   "kind": "town",
+   "px": 3327,
+   "py": 1195.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Honouliwai"
+  },
+  {
+   "name": "Honoulimalo‘o",
+   "kind": "town",
+   "px": 3438,
+   "py": 1200,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Honoulimalo‘o"
+  },
+  {
+   "name": "Lūpehu",
+   "kind": "town",
+   "px": 3408.5,
+   "py": 1151,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Lūpehu"
+  },
+  {
+   "name": "Pōhakupili",
+   "kind": "town",
+   "px": 3437.5,
+   "py": 1132,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pōhakupili"
+  },
+  {
+   "name": "Moakea",
+   "kind": "town",
+   "px": 3478,
+   "py": 1105.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Moakea"
+  },
+  {
+   "name": "Keōpuka‘u‘uku",
+   "kind": "town",
+   "px": 3499.5,
+   "py": 1070.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Keōpuka‘u‘uku"
+  },
+  {
+   "name": "Keōpukaloa",
+   "kind": "town",
+   "px": 3423,
+   "py": 1045,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Keōpukaloa"
+  },
+  {
+   "name": "Honomuni",
+   "kind": "town",
+   "px": 3128.5,
+   "py": 1343.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Honomuni"
+  },
+  {
+   "name": "‘Ōhi‘a",
+   "kind": "town",
+   "px": 2777.5,
+   "py": 1406.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "‘Ōhi‘a"
+  },
+  {
+   "name": "ʻUalapuʻe",
+   "kind": "town",
+   "px": 2894,
+   "py": 1581,
+   "style": {
+    "font": "DejaVuSans",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "ʻUalapuʻe"
+  },
+  {
+   "name": "Waimoaʻula",
+   "kind": "water",
+   "px": 3406,
+   "py": 982,
+   "angle": -27.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Waimoaʻula"
+  },
+  {
+   "name": "Waimoaʻula",
+   "kind": "water",
+   "px": 3249,
+   "py": 1023,
+   "angle": -27.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Waimoaʻula copy"
+  },
+  {
+   "name": "Waimoaʻula",
+   "kind": "water",
+   "px": 3087,
+   "py": 1130,
+   "angle": -22.6,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Waimoaʻula copy 2"
+  },
+  {
+   "name": "Kalamaʻula",
+   "kind": "town",
+   "px": 1688,
+   "py": 1346.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kalamaʻula"
+  },
+  {
+   "name": "Nāʻiwa",
+   "kind": "town",
+   "px": 1543,
+   "py": 1131.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Nāʻiwa"
+  },
+  {
+   "name": "Kahanui",
+   "kind": "town",
+   "px": 1470,
+   "py": 1278.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kahanui"
+  },
+  {
+   "name": "Pālā‘au",
+   "kind": "town",
+   "px": 1351,
+   "py": 1297,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pālā‘au"
+  },
+  {
+   "name": "Ho‘olehua",
+   "kind": "town",
+   "px": 1281.5,
+   "py": 1310,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ho‘olehua"
+  },
+  {
+   "name": "Waikapū",
+   "kind": "town",
+   "px": 4809.5,
+   "py": 2859,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Waikapū"
+  },
+  {
+   "name": "Paukūkalo",
+   "kind": "town",
+   "px": 4899,
+   "py": 2531.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Paukūkalo"
+  },
+  {
+   "name": "Waiehu",
+   "kind": "town",
+   "px": 4836,
+   "py": 2452.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Waiehu"
+  },
+  {
+   "name": "Waiheʻe",
+   "kind": "town",
+   "px": 4747.5,
+   "py": 2342.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Waiheʻe"
+  },
+  {
+   "name": "Kahakuloa",
+   "kind": "town",
+   "px": 4551,
+   "py": 1985.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kahakuloa"
+  },
+  {
+   "name": "Honokōhau",
+   "kind": "town",
+   "px": 4196.5,
+   "py": 1829.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Honokōhau"
+  },
+  {
+   "name": "Honolua",
+   "kind": "town",
+   "px": 4029,
+   "py": 1868.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Honolua"
+  },
+  {
+   "name": "Honokahua",
+   "kind": "town",
+   "px": 3960,
+   "py": 1949.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Honokahua"
+  },
+  {
+   "name": "ʻAlaeloa",
+   "kind": "town",
+   "px": 3828.5,
+   "py": 2056.5,
+   "style": {
+    "font": "DejaVuSans",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "ʻAlaeloa"
+  },
+  {
+   "name": "Mailepai",
+   "kind": "town",
+   "px": 3813.5,
+   "py": 2090,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mailepai"
+  },
+  {
+   "name": "Nāpili",
+   "kind": "town",
+   "px": 3919.5,
+   "py": 2029,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Nāpili"
+  },
+  {
+   "name": "Māhinahina",
+   "kind": "town",
+   "px": 3768,
+   "py": 2226.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Māhinahina"
+  },
+  {
+   "name": "Moʻomoku",
+   "kind": "town",
+   "px": 4004,
+   "py": 2338.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Moʻomoku"
+  },
+  {
+   "name": "Honokōwai",
+   "kind": "town",
+   "px": 4053.5,
+   "py": 2380.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Honokōwai"
+  },
+  {
+   "name": "Kahana",
+   "kind": "town",
+   "px": 3908,
+   "py": 2232.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kahana"
+  },
+  {
+   "name": "Kahua",
+   "kind": "town",
+   "px": 3964,
+   "py": 2407.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kahua"
+  },
+  {
+   "name": "Kapunakea",
+   "kind": "town",
+   "px": 4011,
+   "py": 2464,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kapunakea"
+  },
+  {
+   "name": "Aki",
+   "kind": "town",
+   "px": 3943,
+   "py": 2526,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Aki"
+  },
+  {
+   "name": "Puʻuki",
+   "kind": "town",
+   "px": 3914,
+   "py": 2557.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Puʻuki"
+  },
+  {
+   "name": "Hāhākea",
+   "kind": "town",
+   "px": 4180,
+   "py": 2547.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hāhākea"
+  },
+  {
+   "name": "Kuhua",
+   "kind": "town",
+   "px": 3947,
+   "py": 2440.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kuhua"
+  },
+  {
+   "name": "Kuhua",
+   "kind": "town",
+   "px": 4014,
+   "py": 2569.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kuhua copy"
+  },
+  {
+   "name": "Honokōwai",
+   "kind": "town",
+   "px": 3736.5,
+   "py": 2297.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Honokōwai copy"
+  },
+  {
+   "name": "Kāʻanapali",
+   "kind": "town",
+   "px": 3727,
+   "py": 2364,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kāʻanapali"
+  },
+  {
+   "name": "Hanakaʻōʻō",
+   "kind": "town",
+   "px": 3736,
+   "py": 2521.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hanakaʻōʻō"
+  },
+  {
+   "name": "Lāhainā",
+   "kind": "town",
+   "px": 3778.5,
+   "py": 2697.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Lāhainā"
+  },
+  {
+   "name": "Launiupoko",
+   "kind": "town",
+   "px": 3975,
+   "py": 2932,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Launiupoko"
+  },
+  {
+   "name": "Moaliʻi",
+   "kind": "town",
+   "px": 3765.5,
+   "py": 2657,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Moaliʻi"
+  },
+  {
+   "name": "Paunau",
+   "kind": "town",
+   "px": 3811,
+   "py": 2758.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Paunau"
+  },
+  {
+   "name": "Pāhoa",
+   "kind": "town",
+   "px": 3862,
+   "py": 2834.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pāhoa"
+  },
+  {
+   "name": "Polanui",
+   "kind": "town",
+   "px": 3895,
+   "py": 2875.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Polanui"
+  },
+  {
+   "name": "Kaʻā",
+   "kind": "town",
+   "px": 1822,
+   "py": 2674.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaʻā"
+  },
+  {
+   "name": "Paomai",
+   "kind": "town",
+   "px": 2161.5,
+   "py": 2653.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Paomai"
+  },
+  {
+   "name": "Mahana",
+   "kind": "town",
+   "px": 2417,
+   "py": 2656.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mahana"
+  },
+  {
+   "name": "Maunalei",
+   "kind": "town",
+   "px": 2579,
+   "py": 2769.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Maunalei"
+  },
+  {
+   "name": "Kaunolū",
+   "kind": "town",
+   "px": 2447.5,
+   "py": 3193.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaunolū"
+  },
+  {
+   "name": "Kalulu",
+   "kind": "town",
+   "px": 2492.5,
+   "py": 3080.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kalulu"
+  },
+  {
+   "name": "Kamoku",
+   "kind": "town",
+   "px": 2186.5,
+   "py": 3124.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kamoku"
+  },
+  {
+   "name": "Keāliakapu",
+   "kind": "town",
+   "px": 2461.5,
+   "py": 3244,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Keāliakapu"
+  },
+  {
+   "name": "Pālāwai",
+   "kind": "town",
+   "px": 2518,
+   "py": 3567.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pālāwai"
+  },
+  {
+   "name": "Keāliaaupuni",
+   "kind": "town",
+   "px": 2347,
+   "py": 3429,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Keāliaaupuni"
+  },
+  {
+   "name": "Kamao",
+   "kind": "town",
+   "px": 2633,
+   "py": 3526.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kamao"
+  },
+  {
+   "name": "Kaohai",
+   "kind": "town",
+   "px": 2732,
+   "py": 3244.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaohai"
+  },
+  {
+   "name": "Paʻawili",
+   "kind": "town",
+   "px": 2870.5,
+   "py": 3051.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Paʻawili"
+  },
+  {
+   "name": "Ukumehame",
+   "kind": "town",
+   "px": 4350,
+   "py": 3234.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ukumehame"
+  },
+  {
+   "name": "Olowalu",
+   "kind": "town",
+   "px": 4114.5,
+   "py": 3128.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Olowalu"
+  },
+  {
+   "name": "Māʻalaea",
+   "kind": "town",
+   "px": 4757.5,
+   "py": 3253.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Māʻalaea"
+  },
+  {
+   "name": "Kīhei",
+   "kind": "town",
+   "px": 5101,
+   "py": 3576.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kīhei"
+  },
+  {
+   "name": "Kula",
+   "kind": "town",
+   "px": 5856,
+   "py": 3265.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kula"
+  },
+  {
+   "name": "Pukalani",
+   "kind": "town",
+   "px": 5735,
+   "py": 2966.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pukalani"
+  },
+  {
+   "name": "Makawao",
+   "kind": "town",
+   "px": 5937,
+   "py": 2868.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Makawao"
+  },
+  {
+   "name": "Makaʻehu",
+   "kind": "town",
+   "px": 5585.5,
+   "py": 2819.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Makaʻehu"
+  },
+  {
+   "name": "Pāʻia",
+   "kind": "town",
+   "px": 5572.5,
+   "py": 2547.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pāʻia"
+  },
+  {
+   "name": "Hāmākuapoko",
+   "kind": "town",
+   "px": 5627,
+   "py": 2393,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hāmākuapoko"
+  },
+  {
+   "name": "Haʻikū",
+   "kind": "town",
+   "px": 5794.5,
+   "py": 2359.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Haʻikū"
+  },
+  {
+   "name": "Haʻikū Uka",
+   "kind": "town",
+   "px": 6443,
+   "py": 3197.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Haʻikū Uka"
+  },
+  {
+   "name": "Paʻuwela",
+   "kind": "town",
+   "px": 5868,
+   "py": 2390.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Paʻuwela"
+  },
+  {
+   "name": "Hāmākualoa",
+   "kind": "town",
+   "px": 5946.5,
+   "py": 2497.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hāmākualoa"
+  },
+  {
+   "name": "Kaupakulua",
+   "kind": "town",
+   "px": 5993,
+   "py": 2378,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaupakulua"
+  },
+  {
+   "name": "Ulumalu",
+   "kind": "town",
+   "px": 6072.5,
+   "py": 2438.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ulumalu"
+  },
+  {
+   "name": "ʻŌpana",
+   "kind": "town",
+   "px": 6097,
+   "py": 2315,
+   "style": {
+    "font": "DejaVuSans",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "ʻŌpana"
+  },
+  {
+   "name": "Keaaula",
+   "kind": "town",
+   "px": 6131,
+   "py": 2346.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Keaaula"
+  },
+  {
+   "name": "Peʻahi",
+   "kind": "town",
+   "px": 6165,
+   "py": 2450.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Peʻahi"
+  },
+  {
+   "name": "Kealiʻiiki",
+   "kind": "town",
+   "px": 6190,
+   "py": 2366.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kealiʻiiki"
+  },
+  {
+   "name": "Halehaku",
+   "kind": "town",
+   "px": 6256,
+   "py": 2490.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Halehaku"
+  },
+  {
+   "name": "Honopou",
+   "kind": "town",
+   "px": 6334,
+   "py": 2510,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Honopou"
+  },
+  {
+   "name": "Mokupapa",
+   "kind": "town",
+   "px": 6421,
+   "py": 2473,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mokupapa"
+  },
+  {
+   "name": "Waipiʻoiki",
+   "kind": "town",
+   "px": 6388.5,
+   "py": 2557,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Waipiʻoiki"
+  },
+  {
+   "name": "Waipiʻonui",
+   "kind": "town",
+   "px": 6432.5,
+   "py": 2502,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Waipiʻonui"
+  },
+  {
+   "name": "Hanehoi",
+   "kind": "town",
+   "px": 6446,
+   "py": 2586.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hanehoi"
+  },
+  {
+   "name": "Hanawana",
+   "kind": "town",
+   "px": 6474,
+   "py": 2619.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hanawana"
+  },
+  {
+   "name": "Puʻuomāile",
+   "kind": "town",
+   "px": 6545,
+   "py": 2583.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Puʻuomāile"
+  },
+  {
+   "name": "Honomanū",
+   "kind": "town",
+   "px": 6767.5,
+   "py": 2834.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Honomanū"
+  },
+  {
+   "name": "Keʻanae",
+   "kind": "town",
+   "px": 6884,
+   "py": 2845.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Keʻanae"
+  },
+  {
+   "name": "Wailuanui",
+   "kind": "town",
+   "px": 6928.5,
+   "py": 2944.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wailuanui"
+  },
+  {
+   "name": "Wailuaiki",
+   "kind": "town",
+   "px": 6953.5,
+   "py": 3070.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wailuaiki"
+  },
+  {
+   "name": "Paʻakea",
+   "kind": "town",
+   "px": 7061,
+   "py": 3017.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Paʻakea"
+  },
+  {
+   "name": "Koʻolau",
+   "kind": "town",
+   "px": 7248.5,
+   "py": 3134.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Koʻolau"
+  },
+  {
+   "name": "ʻUlaʻino",
+   "kind": "town",
+   "px": 7404,
+   "py": 3218.5,
+   "style": {
+    "font": "DejaVuSans",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "ʻUlaʻino"
+  },
+  {
+   "name": "Honomāʻele",
+   "kind": "town",
+   "px": 7515,
+   "py": 3274.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Honomāʻele"
+  },
+  {
+   "name": "Kawela",
+   "kind": "town",
+   "px": 7621,
+   "py": 3311.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kawela"
+  },
+  {
+   "name": "Honokalani",
+   "kind": "town",
+   "px": 7717.5,
+   "py": 3276.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Honokalani"
+  },
+  {
+   "name": "Wākiu",
+   "kind": "town",
+   "px": 7728.5,
+   "py": 3339.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wākiu"
+  },
+  {
+   "name": "Waiʻānapanapa",
+   "kind": "town",
+   "px": 7763.5,
+   "py": 3315,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Waiʻānapanapa"
+  },
+  {
+   "name": "Hāna",
+   "kind": "town",
+   "px": 7813,
+   "py": 3476.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hāna"
+  },
+  {
+   "name": "Haneoʻo",
+   "kind": "town",
+   "px": 7799,
+   "py": 3633.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Haneoʻo"
+  },
+  {
+   "name": "Hāmoa",
+   "kind": "town",
+   "px": 7784,
+   "py": 3695.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hāmoa"
+  },
+  {
+   "name": "Kawaipaka",
+   "kind": "town",
+   "px": 7350,
+   "py": 3703,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kawaipaka"
+  },
+  {
+   "name": "Mokae",
+   "kind": "town",
+   "px": 7782,
+   "py": 3744.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mokae"
+  },
+  {
+   "name": "Kākiʻo",
+   "kind": "town",
+   "px": 7771,
+   "py": 3778.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kākiʻo"
+  },
+  {
+   "name": "Waiohonu",
+   "kind": "town",
+   "px": 7723.5,
+   "py": 3866.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Waiohonu"
+  },
+  {
+   "name": "Mūʻolea",
+   "kind": "town",
+   "px": 7666.5,
+   "py": 3909.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mūʻolea"
+  },
+  {
+   "name": "Wailua",
+   "kind": "town",
+   "px": 7570.5,
+   "py": 3933.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wailua"
+  },
+  {
+   "name": "Puaʻaluʻu",
+   "kind": "town",
+   "px": 7498.5,
+   "py": 4028.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Puaʻaluʻu"
+  },
+  {
+   "name": "ʻAlaenui",
+   "kind": "town",
+   "px": 7347.5,
+   "py": 3932.5,
+   "style": {
+    "font": "DejaVuSans",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "ʻAlaenui"
+  },
+  {
+   "name": "ʻAlaeiki",
+   "kind": "town",
+   "px": 7472.5,
+   "py": 4069.5,
+   "style": {
+    "font": "DejaVuSans",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "ʻAlaeiki"
+  },
+  {
+   "name": "Kīkoʻo",
+   "kind": "town",
+   "px": 7417,
+   "py": 4115.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kīkoʻo"
+  },
+  {
+   "name": "Kukuiʻula",
+   "kind": "town",
+   "px": 7339.5,
+   "py": 4139.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kukuiʻula"
+  },
+  {
+   "name": "Kaʻāpahu",
+   "kind": "town",
+   "px": 7260,
+   "py": 4147,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaʻāpahu"
+  },
+  {
+   "name": "Kaupō",
+   "kind": "town",
+   "px": 7031,
+   "py": 4223,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaupō"
+  },
+  {
+   "name": "Nuʻu",
+   "kind": "town",
+   "px": 6677.5,
+   "py": 4273.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Nuʻu"
+  },
+  {
+   "name": "Nakula",
+   "kind": "town",
+   "px": 6561,
+   "py": 4276.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Nakula"
+  },
+  {
+   "name": "Kahikinui",
+   "kind": "town",
+   "px": 6099,
+   "py": 4356.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kahikinui"
+  },
+  {
+   "name": "Auwahi",
+   "kind": "town",
+   "px": 5831,
+   "py": 4360.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Auwahi"
+  },
+  {
+   "name": "Kanaio",
+   "kind": "town",
+   "px": 5701,
+   "py": 4363.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kanaio"
+  },
+  {
+   "name": "Kaloʻi",
+   "kind": "town",
+   "px": 5499.5,
+   "py": 4302.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaloʻi"
+  },
+  {
+   "name": "Kalihi",
+   "kind": "town",
+   "px": 5326,
+   "py": 4453.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kalihi"
+  },
+  {
+   "name": "Papaka Kai",
+   "kind": "town",
+   "px": 5405,
+   "py": 4443,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Papaka Kai"
+  },
+  {
+   "name": "Kualapa",
+   "kind": "town",
+   "px": 5267,
+   "py": 4436,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kualapa"
+  },
+  {
+   "name": "Kanahena",
+   "kind": "town",
+   "px": 5208,
+   "py": 4395.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kanahena"
+  },
+  {
+   "name": "Mohopilo",
+   "kind": "town",
+   "px": 5164,
+   "py": 4230,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mohopilo"
+  },
+  {
+   "name": "Papaʻanui",
+   "kind": "town",
+   "px": 5412,
+   "py": 4118,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Papaʻanui"
+  },
+  {
+   "name": "Keauhou",
+   "kind": "town",
+   "px": 5422.5,
+   "py": 4053.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Keauhou"
+  },
+  {
+   "name": "Palauea",
+   "kind": "town",
+   "px": 5163,
+   "py": 4005.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Palauea"
+  },
+  {
+   "name": "Mākena",
+   "kind": "town",
+   "px": 5173,
+   "py": 4108.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mākena"
+  },
+  {
+   "name": "Wailea",
+   "kind": "town",
+   "px": 5163.5,
+   "py": 3937.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wailea"
+  },
+  {
+   "name": "Paeahu",
+   "kind": "town",
+   "px": 5357,
+   "py": 3923.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Paeahu"
+  },
+  {
+   "name": "Kamaʻole",
+   "kind": "town",
+   "px": 5142,
+   "py": 3689.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kamaʻole"
+  },
+  {
+   "name": "Kēōkea",
+   "kind": "town",
+   "px": 5661,
+   "py": 3792.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kēōkea"
+  },
+  {
+   "name": "Waiohuli",
+   "kind": "town",
+   "px": 5673.5,
+   "py": 3668.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Waiohuli"
+  },
+  {
+   "name": "Kōheo",
+   "kind": "town",
+   "px": 5773,
+   "py": 3633.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kōheo"
+  },
+  {
+   "name": "Kaʻonoʻulu",
+   "kind": "town",
+   "px": 5817,
+   "py": 3568.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaʻonoʻulu"
+  },
+  {
+   "name": "ʻAlae",
+   "kind": "town",
+   "px": 5824,
+   "py": 3536.5,
+   "style": {
+    "font": "DejaVuSans",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "ʻAlae"
+  },
+  {
+   "name": "Waiakoa",
+   "kind": "town",
+   "px": 5827.5,
+   "py": 3478.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Waiakoa"
+  },
+  {
+   "name": "Papa‘anui",
+   "kind": "town",
+   "px": 6388,
+   "py": 3734.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Papa‘anui"
+  },
+  {
+   "name": "Kalahaku",
+   "kind": "town",
+   "px": 6372,
+   "py": 3607.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kalahaku"
+  },
+  {
+   "name": "Kamehame",
+   "kind": "town",
+   "px": 5838,
+   "py": 3394.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kamehame"
+  },
+  {
+   "name": "ʻŌmaʻopio",
+   "kind": "town",
+   "px": 5773,
+   "py": 3220,
+   "style": {
+    "font": "DejaVuSans",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "ʻŌmaʻopio"
+  },
+  {
+   "name": "Aʻapueo",
+   "kind": "town",
+   "px": 5876.5,
+   "py": 3155,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Aʻapueo"
+  },
+  {
+   "name": "Kalianui",
+   "kind": "town",
+   "px": 5810.5,
+   "py": 3123.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kalianui"
+  },
+  {
+   "name": "Pūlehu",
+   "kind": "town",
+   "px": 5834,
+   "py": 3316.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pūlehu"
+  },
+  {
+   "name": "Papaka",
+   "kind": "town",
+   "px": 5449,
+   "py": 4267,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Papaka"
+  },
+  {
+   "name": "Puʻuhaoa",
+   "kind": "town",
+   "px": 7539.5,
+   "py": 3982.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Puʻuhaoa"
+  },
+  {
+   "name": "Nāhiku",
+   "kind": "town",
+   "px": 7215,
+   "py": 3051.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Nāhiku"
+  },
+  {
+   "name": "Pāpaʻaʻea",
+   "kind": "town",
+   "px": 6512,
+   "py": 2655,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pāpaʻaʻea"
+  },
+  {
+   "name": "Makaīwa",
+   "kind": "town",
+   "px": 6579.5,
+   "py": 2703.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Makaīwa"
+  },
+  {
+   "name": "Kuiaha",
+   "kind": "town",
+   "px": 5923,
+   "py": 2322.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kuiaha"
+  },
+  {
+   "name": "Haliʻimaile",
+   "kind": "town",
+   "px": 5772,
+   "py": 2737.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Haliʻimaile"
+  },
+  {
+   "name": "Puʻukukui",
+   "kind": "park",
+   "px": 4384.5,
+   "py": 2619,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.6,
+    "color": [
+     15,
+     77,
+     15
+    ]
+   },
+   "layer": "Puʻukukui"
+  },
+  {
+   "name": "Puʻunianiau",
+   "kind": "park",
+   "px": 6382,
+   "py": 3358,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.6,
+    "color": [
+     15,
+     77,
+     15
+    ]
+   },
+   "layer": "Puʻunianiau"
+  },
+  {
+   "name": "Hanakauhi",
+   "kind": "park",
+   "px": 6763.5,
+   "py": 3579,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.6,
+    "color": [
+     15,
+     77,
+     15
+    ]
+   },
+   "layer": "Hanakauhi"
+  },
+  {
+   "name": "Haleakalā",
+   "kind": "park",
+   "px": 6202,
+   "py": 3748,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.6,
+    "color": [
+     15,
+     77,
+     15
+    ]
+   },
+   "layer": "Haleakalā"
+  },
+  {
+   "name": "Pūʻou",
+   "kind": "town",
+   "px": 3967,
+   "py": 2589.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pūʻou"
+  },
+  {
+   "name": "Panaʻewa",
+   "kind": "town",
+   "px": 4129,
+   "py": 2639.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Panaʻewa"
+  },
+  {
+   "name": "Mākila",
+   "kind": "town",
+   "px": 4086,
+   "py": 2728.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mākila"
+  },
+  {
+   "name": "Koʻoka",
+   "kind": "town",
+   "px": 4033,
+   "py": 2724.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Koʻoka"
+  },
+  {
+   "name": "Kauaʻula",
+   "kind": "town",
+   "px": 4206,
+   "py": 2735.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kauaʻula"
+  },
+  {
+   "name": "Pūehuehuiki",
+   "kind": "town",
+   "px": 4019,
+   "py": 2744.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pūehuehuiki"
+  },
+  {
+   "name": "Halakaʻa",
+   "kind": "town",
+   "px": 4075,
+   "py": 2766.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Halakaʻa"
+  },
+  {
+   "name": "Pūehuehunui",
+   "kind": "town",
+   "px": 3875.5,
+   "py": 2810.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pūehuehunui"
+  },
+  {
+   "name": "Polaiki",
+   "kind": "town",
+   "px": 4036,
+   "py": 2825.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Polaiki"
+  },
+  {
+   "name": "Waineʻe",
+   "kind": "town",
+   "px": 3971.5,
+   "py": 2775.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Waineʻe"
+  },
+  {
+   "name": "Kuholilea",
+   "kind": "town",
+   "px": 4073,
+   "py": 2511.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kuholilea"
+  },
+  {
+   "name": "Honokeana",
+   "kind": "town",
+   "px": 3846,
+   "py": 2016.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Honokeana"
+  },
+  {
+   "name": "Kapalua",
+   "kind": "town",
+   "px": 3879,
+   "py": 1964,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kapalua"
+  },
+  {
+   "name": "Puʻunēnē",
+   "kind": "town",
+   "px": 5102,
+   "py": 2775.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Puʻunēnē"
+  }
+ ]
+}

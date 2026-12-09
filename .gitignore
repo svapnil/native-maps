@@ -1,0 +1,6 @@
+node_modules
+dist
+# raw source material (large binaries) – keep out of git; see sources/README.md
+sources/*/
+.cache
+.DS_Store

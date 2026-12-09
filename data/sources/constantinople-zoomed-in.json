@@ -1,0 +1,150 @@
+{
+  "psd": "sources/indigenous-place-names-2026-12-08/Constantinople Zoomed In (2) (1).psd",
+  "added": "2026-12-09T05:00:13Z",
+  "kinds": [
+    {
+      "kind": "neighborhood",
+      "font": "Roboto-Medium",
+      "color": [
+        64,
+        64,
+        64
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 12,
+      "examples": [
+        "FANARI ΦΑΝΆΡΙ @560,372",
+        "BLAKHERNAI ΒΛΑΧΈΡΝΑΙ @523,317",
+        "KOSMIDIO ΚΟΣΜΊΔΙΟ @544,101",
+        "EPTA PYRGOI ΕΠΤΆ ΠΎΡΓΟΙ @420,680",
+        "KONTOSKALIO ΚΟΝΤΟΣΚΆΛΙΟ @654,584"
+      ]
+    },
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 14,
+      "maxSize": 16,
+      "count": 5,
+      "examples": [
+        "Mega Reuma Μέγα Ρεύμα @1111,87",
+        "Skoutario Σκουτάριο @1040,357",
+        "Angyrokhorio Αγκυροχώριο @1179,229",
+        "Chalcedon Χαλκηδών @1340,764",
+        "Elaiona Akra Ελαιώνα Άκρα @249,689"
+      ]
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        41,
+        139,
+        185
+      ],
+      "minSize": 12,
+      "maxSize": 14,
+      "count": 4,
+      "examples": [
+        "Βόσπορος @959,323",
+        "Κόλπος @621,384",
+        "Κεράτιος @578,347"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 25,
+      "maxSize": 27,
+      "count": 1,
+      "examples": [
+        "Constantinople Κωνσταντινούπολη @724,542"
+      ]
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        64,
+        0
+      ],
+      "minSize": 6,
+      "maxSize": 8,
+      "count": 1,
+      "examples": [
+        "Surp Hagop Armenian Cemetery Սուրբ Հակոբ հայկական գերեզմանատուն @787,274"
+      ]
+    }
+  ],
+  "joinToNearest": [
+    {
+      "text": "Κόλπος",
+      "maxDistance": 80,
+      "format": "{name} {text}"
+    }
+  ],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "px": 518.5,
+      "py": 274.5,
+      "lat": 41.04337,
+      "lon": 28.94184,
+      "note": "Haliç Bridge: midpoint of the Golden Horn crossing (OSM coastline ∩ bridge way)"
+    },
+    {
+      "px": 694,
+      "py": 471.5,
+      "lat": 41.0182,
+      "lon": 28.97198,
+      "note": "Galata Bridge, south (Eminönü) end at the shore (OSM)"
+    },
+    {
+      "px": 782.5,
+      "py": 484,
+      "lat": 41.01736,
+      "lon": 28.98669,
+      "note": "Seraglio Point (Sarayburnu), NE corner of the tip (OSM coastline)"
+    },
+    {
+      "px": 1060.5,
+      "py": 263.5,
+      "lat": 41.04555,
+      "lon": 29.03425,
+      "note": "15 July Martyrs (Bosphorus) Bridge: midpoint of the strait crossing (OSM)"
+    },
+    {
+      "px": 629.5,
+      "py": 625.3,
+      "lat": 40.99832,
+      "lon": 28.96107,
+      "note": "Yenikapı reclamation: east tip of the outer mole (OSM coastline)"
+    },
+    {
+      "px": 223,
+      "py": 781.5,
+      "lat": 40.97809,
+      "lon": 28.89064,
+      "note": "Zeytinburnu shore: tip of the western long pier of the small harbour (OSM coastline)"
+    },
+    {
+      "px": 1184,
+      "py": 39,
+      "lat": 41.07428,
+      "lon": 29.05584,
+      "note": "Asian Bosphorus shore: corner where the coast turns east, north of Çengelköy (OSM coastline)"
+    }
+  ]
+}

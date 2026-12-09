@@ -1,0 +1,192 @@
+{
+  "psd": "sources/indigenous-place-names-2026-12-08/Tsenacommacah-Wobanaki (13) (5) (5).psd",
+  "added": "2026-12-08T23:30:00Z",
+  "kinds": [
+    {
+      "kind": "water",
+      "color": [
+        77,
+        129,
+        198
+      ]
+    },
+    {
+      "kind": "neighborhood",
+      "font": "Roboto-Bold",
+      "color": [
+        121,
+        121,
+        132
+      ]
+    },
+    {
+      "kind": "region",
+      "color": [
+        137,
+        140,
+        126
+      ]
+    },
+    {
+      "kind": "park",
+      "color": [
+        24,
+        128,
+        59
+      ]
+    },
+    {
+      "kind": "park",
+      "color": [
+        15,
+        77,
+        15
+      ]
+    },
+    {
+      "kind": "city",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "region",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 27
+    },
+    {
+      "kind": "town",
+      "color": [
+        77,
+        77,
+        84
+      ]
+    }
+  ],
+  "joinToNearest": [
+    {
+      "text": "Village",
+      "maxDistance": 200,
+      "format": "{name} {text}"
+    }
+  ],
+  "extraLabels": [
+    {
+      "name": "Lusum",
+      "kind": "town",
+      "px": 13753,
+      "py": 4721.5,
+      "notes": "rasterized in PSD (layer 'Lusum')"
+    }
+  ],
+  "controlPoints": [
+    {
+      "name": "Pascoag",
+      "note": "Pascoag, RI",
+      "lat": 41.9554,
+      "lon": -71.702
+    },
+    {
+      "name": "Willimantic",
+      "note": "Willimantic, CT",
+      "lat": 41.7107,
+      "lon": -72.2081
+    },
+    {
+      "name": "Misquamicut",
+      "note": "Misquamicut, RI",
+      "lat": 41.3254,
+      "lon": -71.8073
+    },
+    {
+      "name": "Amagansett",
+      "note": "Amagansett, NY",
+      "lat": 40.9737,
+      "lon": -72.1437
+    },
+    {
+      "name": "Speonk",
+      "note": "Speonk, NY",
+      "lat": 40.8237,
+      "lon": -72.7015
+    },
+    {
+      "name": "Poughquag",
+      "note": "Poughquag, NY",
+      "lat": 41.6273,
+      "lon": -73.6729
+    },
+    {
+      "name": "Amawalk",
+      "note": "Amawalk, NY",
+      "lat": 41.2876,
+      "lon": -73.7612
+    },
+    {
+      "name": "Rippowam",
+      "note": "Stamford, CT",
+      "lat": 41.0534,
+      "lon": -73.5387
+    },
+    {
+      "name": "Weehawken",
+      "note": "Weehawken, NJ",
+      "lat": 40.7696,
+      "lon": -74.0204
+    },
+    {
+      "name": "Copiague",
+      "note": "Copiague, NY",
+      "lat": 40.6815,
+      "lon": -73.3998
+    },
+    {
+      "name": "Catasauqua",
+      "note": "Catasauqua, PA",
+      "lat": 40.6548,
+      "lon": -75.4743
+    },
+    {
+      "name": "Wyomissing",
+      "note": "Wyomissing, PA",
+      "lat": 40.3295,
+      "lon": -75.9652
+    },
+    {
+      "name": "Peshtank",
+      "note": "Paxtang, PA",
+      "lat": 40.259,
+      "lon": -76.8319
+    },
+    {
+      "name": "Mantoloking",
+      "note": "Mantoloking, NJ",
+      "lat": 40.0426,
+      "lon": -74.0507
+    },
+    {
+      "name": "Toughkenamon",
+      "note": "Toughkenamon, PA",
+      "lat": 39.8312,
+      "lon": -75.7577
+    },
+    {
+      "name": "Romancoke",
+      "note": "Romancoke, MD",
+      "lat": 38.879,
+      "lon": -76.327
+    },
+    {
+      "name": "Occoquan",
+      "note": "Occoquan, VA",
+      "lat": 38.6837,
+      "lon": -77.2603
+    }
+  ]
+}

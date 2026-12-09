@@ -1,0 +1,258 @@
+{
+  "psd": "sources/indigenous-place-names-2026-12-08/CelticLand (24) (3).psd",
+  "added": "2026-12-09T05:00:05Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 14.5,
+      "maxSize": 15.5,
+      "count": 129,
+      "examples": [
+        "Cill Mhantáin @1604,2468",
+        "Caergybi @1799,2397",
+        "Pwllheli @1824,2488",
+        "Bae Colwyn @1920,2399",
+        "Croesoswallt @2012,2498"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 17.5,
+      "maxSize": 18.5,
+      "count": 30,
+      "examples": [
+        "Bré @1597,2417",
+        "Trá Lí @1106,2627",
+        "Sligeach @1272,2168",
+        "Port Láirge @1459,2631",
+        "Cill Chainnigh @1439,2542"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 19.5,
+      "maxSize": 20.5,
+      "count": 21,
+      "examples": [
+        "Corcaigh @1272,2709",
+        "Abertawe @1890,2764",
+        "Dùn Dè @2026,1641",
+        "Obar Dheathain @2143,1470",
+        "Caerdydd @1993,2799"
+      ]
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Italic",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 15,
+      "examples": [
+        "Éire @1383,2444",
+        "Albiion @2177,2208",
+        "Mannin @1809,2190",
+        "Ixtin @2254,2989",
+        "ar Gerveur @1994,3686"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 22,
+      "maxSize": 24,
+      "count": 10,
+      "examples": [
+        "Baile Átha Cliath @1575,2375",
+        "Dùn Èideann @1994,1762",
+        "Londinion @2412,2790",
+        "Manceinion @2123,2350",
+        "Lerpwl @2023,2401"
+      ]
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Medium",
+      "color": [
+        58,
+        60,
+        77
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 3,
+      "examples": [
+        "ARCAIBH @1968,962",
+        "NA HEILEANAN SIAR @1406,1275",
+        "SEALTAINN @2205,577"
+      ]
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 1,
+      "examples": [
+        "Loch nEathach @1561,2108"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 16.5,
+      "maxSize": 17.4,
+      "count": 1,
+      "examples": [
+        "Ynys Môn @1837,2421"
+      ]
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "px": 2270.5,
+      "py": 699.0,
+      "note": "Liùrabaigh — Lerwick, Shetland (settlement dot)",
+      "lat": 60.1546,
+      "lon": -1.1494
+    },
+    {
+      "px": 2022.5,
+      "py": 1012.0,
+      "note": "Bàgh na h-Eaglaise — Kirkwall, Orkney (settlement dot)",
+      "lat": 58.981,
+      "lon": -2.9594
+    },
+    {
+      "px": 1555.5,
+      "py": 1214.0,
+      "note": "Steòrnabhagh — Stornoway, Lewis (settlement dot)",
+      "lat": 58.209,
+      "lon": -6.387
+    },
+    {
+      "px": 2007.5,
+      "py": 1154.0,
+      "note": "Inbhir Ùige — Wick, Caithness (settlement dot)",
+      "lat": 58.439,
+      "lon": -3.093
+    },
+    {
+      "px": 2143.0,
+      "py": 1486.0,
+      "note": "Obar Dheathain — Aberdeen (settlement dot)",
+      "lat": 57.1497,
+      "lon": -2.0943
+    },
+    {
+      "px": 1634.5,
+      "py": 1523.0,
+      "note": "Malaig — Mallaig (settlement dot)",
+      "lat": 57.004,
+      "lon": -5.829
+    },
+    {
+      "px": 1585.5,
+      "py": 1860.0,
+      "note": "Port Ìlein — Port Ellen, Islay (settlement dot)",
+      "lat": 55.629,
+      "lon": -6.19
+    },
+    {
+      "px": 1060.5,
+      "py": 2364.0,
+      "note": "An Clochán — Clifden, Co. Galway (settlement dot)",
+      "lat": 53.489,
+      "lon": -10.019
+    },
+    {
+      "px": 1034.5,
+      "py": 2712.0,
+      "note": "Cathair Saidhbhín — Cahersiveen, Co. Kerry (settlement dot)",
+      "lat": 51.948,
+      "lon": -10.222
+    },
+    {
+      "px": 1798.5,
+      "py": 2408.0,
+      "note": "Caergybi — Holyhead, Anglesey (settlement dot)",
+      "lat": 53.309,
+      "lon": -4.633
+    },
+    {
+      "px": 2551.0,
+      "py": 2722.0,
+      "note": "Kamulodunon — Colchester (settlement dot)",
+      "lat": 51.889,
+      "lon": 0.901
+    },
+    {
+      "px": 1738.5,
+      "py": 3078.0,
+      "note": "Truru — Truro, Cornwall (settlement dot)",
+      "lat": 50.263,
+      "lon": -5.051
+    },
+    {
+      "px": 1817.0,
+      "py": 3471.0,
+      "note": "Brest — Brest, Finistère (settlement dot)",
+      "lat": 48.39,
+      "lon": -4.486
+    },
+    {
+      "px": 2378.0,
+      "py": 3306.0,
+      "note": "Katumagos — Caen, Normandy (settlement dot)",
+      "lat": 49.182,
+      "lon": -0.37
+    },
+    {
+      "px": 2688.0,
+      "py": 3570.0,
+      "note": "Kenabonā — Orléans (settlement dot)",
+      "lat": 47.902,
+      "lon": 1.909
+    }
+  ]
+}

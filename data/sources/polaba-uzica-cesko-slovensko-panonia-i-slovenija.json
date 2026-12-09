@@ -1,0 +1,267 @@
+{
+  "psd": "sources/indigenous-place-names-2026-12-08/Pölåbă Łužica Česko Slovensko (+Panónia) i Slovenija (10) (2) (1).psd",
+  "added": "2026-12-09T05:00:02Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 11,
+      "maxSize": 13
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 12,
+      "maxSize": 14
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 17,
+      "maxSize": 19
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        17,
+        102,
+        115
+      ],
+      "minSize": 13,
+      "maxSize": 15
+    },
+    {
+      "kind": "town",
+      "font": "DejaVuSans",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 10,
+      "maxSize": 12
+    }
+  ],
+  "joinToNearest": [
+    {
+      "text": "nad Jívicí",
+      "maxDistance": 40,
+      "format": "{name} {text}"
+    },
+    {
+      "text": "nad Tisou",
+      "maxDistance": 40,
+      "format": "{name} {text}"
+    },
+    {
+      "text": "pod Šiatrom",
+      "maxDistance": 40,
+      "format": "{name} {text}"
+    },
+    {
+      "text": "ob Dravi",
+      "maxDistance": 40,
+      "format": "{name} {text}"
+    },
+    {
+      "text": "ob Glini",
+      "maxDistance": 40,
+      "format": "{name} {text}"
+    },
+    {
+      "text": "Viedenské",
+      "maxDistance": 40,
+      "format": "{text} {name}"
+    },
+    {
+      "text": "Kostel",
+      "maxDistance": 40,
+      "format": "{name} {text}"
+    },
+    {
+      "text": "Itfalău sau",
+      "maxDistance": 40,
+      "format": "{text} {name}"
+    },
+    {
+      "text": "jazero",
+      "maxDistance": 80,
+      "format": "{name} {text}"
+    }
+  ],
+  "extraLabels": [
+    {
+      "name": "Barlin",
+      "kind": "city",
+      "px": 869,
+      "py": 616,
+      "note": "basemap 'Berlin' with the 'e' overpainted by an 'a' text layer"
+    },
+    {
+      "name": "Hradec Králové",
+      "kind": "city",
+      "px": 1306,
+      "py": 1288,
+      "note": "'Hradec' is basemap pixels, 'Králové' a text layer"
+    },
+    {
+      "name": "Labe",
+      "kind": "water",
+      "px": 1190,
+      "py": 1339,
+      "note": "'La' text layer completes basemap 'be' near Kolín"
+    }
+  ],
+  "controlPoints": [
+    {
+      "name": "Zverin",
+      "note": "Schwerin (town dot)",
+      "px": 477.8,
+      "py": 276.5,
+      "lat": 53.6355,
+      "lon": 11.4012
+    },
+    {
+      "name": "Wkryujście",
+      "note": "Ueckermünde (town dot)",
+      "px": 957.5,
+      "py": 245.5,
+      "lat": 53.7333,
+      "lon": 14.0447
+    },
+    {
+      "name": "Warszawa",
+      "note": "Warsaw (city dot)",
+      "px": 2227,
+      "py": 701,
+      "lat": 52.2297,
+      "lon": 21.0122
+    },
+    {
+      "name": "Lipsk",
+      "note": "Leipzig (city dot)",
+      "px": 655.5,
+      "py": 963.3,
+      "lat": 51.3397,
+      "lon": 12.3731
+    },
+    {
+      "name": "Drježdźany",
+      "note": "Dresden (city dot)",
+      "px": 903.5,
+      "py": 1047,
+      "lat": 51.0504,
+      "lon": 13.7373
+    },
+    {
+      "name": "Praha",
+      "note": "Prague (city dot)",
+      "px": 1030.8,
+      "py": 1326.8,
+      "lat": 50.0755,
+      "lon": 14.4378
+    },
+    {
+      "name": "Nürnberg",
+      "note": "Nuremberg (city dot)",
+      "px": 420,
+      "py": 1500.8,
+      "lat": 49.4521,
+      "lon": 11.0767
+    },
+    {
+      "name": "München",
+      "note": "Munich (city dot)",
+      "px": 511.5,
+      "py": 1866.3,
+      "lat": 48.1374,
+      "lon": 11.5755
+    },
+    {
+      "name": "Viedeň",
+      "note": "Vienna (city dot)",
+      "px": 1382.8,
+      "py": 1847.3,
+      "lat": 48.2082,
+      "lon": 16.3738
+    },
+    {
+      "name": "Snina",
+      "note": "Snina (town dot)",
+      "px": 2436.8,
+      "py": 1631.5,
+      "lat": 48.9881,
+      "lon": 22.1567
+    },
+    {
+      "name": "Debrețin",
+      "note": "Debrecen (city dot)",
+      "px": 2340,
+      "py": 2030.8,
+      "lat": 47.5316,
+      "lon": 21.6273
+    },
+    {
+      "name": "Budapešť",
+      "note": "Budapest (city dot)",
+      "px": 1869,
+      "py": 2039,
+      "lat": 47.4979,
+      "lon": 19.0402
+    },
+    {
+      "name": "Pečuh",
+      "note": "Pécs (city dot)",
+      "px": 1722.3,
+      "py": 2417.8,
+      "lat": 46.0727,
+      "lon": 18.2323
+    },
+    {
+      "name": "Celovec",
+      "note": "Klagenfurt (town dot)",
+      "px": 1008.8,
+      "py": 2272,
+      "lat": 46.6247,
+      "lon": 14.3053
+    },
+    {
+      "name": "Trst",
+      "note": "Trieste (city dot)",
+      "px": 908.8,
+      "py": 2527.5,
+      "lat": 45.6495,
+      "lon": 13.7768
+    },
+    {
+      "name": "Beograd",
+      "note": "Belgrade (city dot)",
+      "px": 2127,
+      "py": 2745.8,
+      "lat": 44.8125,
+      "lon": 20.4612
+    }
+  ],
+  "exclude": [
+    "a",
+    "o",
+    "Králové",
+    "La"
+  ]
+}

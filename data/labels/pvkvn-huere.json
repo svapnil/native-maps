@@ -1,0 +1,330 @@
+{
+ "source": "pvkvn-huere",
+ "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/pvkvn-huere.json and re-run",
+ "added": "2026-12-09T05:00:08Z",
+ "image": {
+  "file": "sources/indigenous-place-names-2026-12-08/Pvkvn Huere (2) (1).psd",
+  "sha256": "733a4ed6762888931496b4d861f92a8d90be36ed63de4f4c4061e09cdd0c49e8",
+  "width": 2660,
+  "height": 1510
+ },
+ "controlPoints": [
+  {
+   "label": "I-285 / I-75 interchange (Cumberland, NW); crossing of OSM centerlines",
+   "px": 1223,
+   "py": 381,
+   "lat": 33.89028,
+   "lon": -84.46086,
+   "note": "I-285 / I-75 interchange (Cumberland, NW); crossing of OSM centerlines"
+  },
+  {
+   "label": "I-285 / I-85 interchange (Spaghetti Junction, NE); crossing of OSM centerlines",
+   "px": 1815,
+   "py": 376,
+   "lat": 33.89182,
+   "lon": -84.25918,
+   "note": "I-285 / I-85 interchange (Spaghetti Junction, NE); crossing of OSM centerlines"
+  },
+  {
+   "label": "I-285 / I-20 interchange (west); crossing of OSM centerlines",
+   "px": 1132,
+   "py": 821,
+   "lat": 33.7649,
+   "lon": -84.49338,
+   "note": "I-285 / I-20 interchange (west); crossing of OSM centerlines"
+  },
+  {
+   "label": "I-285 / I-20 interchange (east); crossing of OSM centerlines",
+   "px": 1871,
+   "py": 996,
+   "lat": 33.71468,
+   "lon": -84.24103,
+   "note": "I-285 / I-20 interchange (east); crossing of OSM centerlines"
+  },
+  {
+   "label": "I-285 / I-75 interchange (south); crossing of OSM centerlines",
+   "px": 1407,
+   "py": 1282,
+   "lat": 33.633,
+   "lon": -84.40097,
+   "note": "I-285 / I-75 interchange (south); crossing of OSM centerlines"
+  },
+  {
+   "label": "I-285 / I-85 interchange (by the airport, SW); crossing of OSM centerlines",
+   "px": 1155,
+   "py": 1329,
+   "lat": 33.61897,
+   "lon": -84.4836,
+   "note": "I-285 / I-85 interchange (by the airport, SW); crossing of OSM centerlines"
+  },
+  {
+   "label": "I-20 / I-75/85 Downtown Connector; crossing of OSM centerlines",
+   "px": 1433,
+   "py": 892,
+   "lat": 33.74504,
+   "lon": -84.39006,
+   "note": "I-20 / I-75/85 Downtown Connector; crossing of OSM centerlines"
+  },
+  {
+   "label": "I-20 / GA 6 Thornton Rd (Lithia Springs); crossing of OSM centerlines",
+   "px": 802,
+   "py": 777,
+   "lat": 33.77691,
+   "lon": -84.60562,
+   "note": "I-20 / GA 6 Thornton Rd (Lithia Springs); crossing of OSM centerlines"
+  },
+  {
+   "label": "I-285 / GA 400; crossing of OSM centerlines",
+   "px": 1532,
+   "py": 307,
+   "lat": 33.91177,
+   "lon": -84.35686,
+   "note": "I-285 / GA 400; crossing of OSM centerlines"
+  },
+  {
+   "label": "I-75 / GA 120 (Marietta); crossing of OSM centerlines",
+   "px": 1096,
+   "py": 204,
+   "lat": 33.94108,
+   "lon": -84.50454,
+   "note": "I-75 / GA 120 (Marietta); crossing of OSM centerlines"
+  },
+  {
+   "label": "I-85 / GA 120 (Duluth); crossing of OSM centerlines",
+   "px": 2310,
+   "py": 79,
+   "lat": 33.97681,
+   "lon": -84.0895,
+   "note": "I-85 / GA 120 (Duluth); crossing of OSM centerlines"
+  },
+  {
+   "label": "I-20 / GA 124 Turner Hill Rd; crossing of OSM centerlines",
+   "px": 2314,
+   "py": 1042,
+   "lat": 33.70028,
+   "lon": -84.08862,
+   "note": "I-20 / GA 124 Turner Hill Rd; crossing of OSM centerlines"
+  },
+  {
+   "label": "GA 5 / GA 92 (Douglasville); crossing of OSM centerlines",
+   "px": 418,
+   "py": 845,
+   "lat": 33.7571,
+   "lon": -84.73612,
+   "note": "GA 5 / GA 92 (Douglasville); crossing of OSM centerlines"
+  },
+  {
+   "label": "GA 155 / GA 138 (Stockbridge); crossing of OSM centerlines",
+   "px": 2135,
+   "py": 1449,
+   "lat": 33.58526,
+   "lon": -84.14953,
+   "note": "GA 155 / GA 138 (Stockbridge); crossing of OSM centerlines"
+  }
+ ],
+ "labels": [
+  {
+   "name": "Cvto-hōcce-hacce",
+   "kind": "water",
+   "px": 940,
+   "py": 855,
+   "angle": -40.4,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Cvto-hōcce-hacce"
+  },
+  {
+   "name": "Cvto-hōcce-hacce",
+   "kind": "water",
+   "px": 1409.5,
+   "py": 175.5,
+   "angle": -46.7,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Cvto-hōcce-hacce"
+  },
+  {
+   "name": "Uē-lane",
+   "kind": "water",
+   "px": 1509.5,
+   "py": 1115,
+   "angle": 23.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Uē-lane"
+  },
+  {
+   "name": "Uē-lane",
+   "kind": "water",
+   "px": 1653,
+   "py": 1113,
+   "angle": 11.4,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Uē-lane copy"
+  },
+  {
+   "name": "Uē-lane",
+   "kind": "water",
+   "px": 1867.5,
+   "py": 1146,
+   "angle": 60.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Uē-lane copy 2"
+  },
+  {
+   "name": "Uē-lane",
+   "kind": "water",
+   "px": 2023.5,
+   "py": 1217,
+   "angle": 10.4,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Uē-lane copy 3"
+  },
+  {
+   "name": "Uē-lane",
+   "kind": "water",
+   "px": 2195,
+   "py": 1303,
+   "angle": 23.4,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Uē-lane copy 4"
+  },
+  {
+   "name": "Uē-lane",
+   "kind": "water",
+   "px": 2294.5,
+   "py": 1399,
+   "angle": 35.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Uē-lane copy 5"
+  },
+  {
+   "name": "Pvkvn-Huere",
+   "kind": "region",
+   "px": 1257,
+   "py": 587,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pvkvn-Huere"
+  },
+  {
+   "name": "Cvto-hōcce-hacce",
+   "kind": "water",
+   "px": 1241.5,
+   "py": 508,
+   "angle": -77,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Cvto-hōcce-hacce"
+  },
+  {
+   "name": "Cvto-hōcce-hacce",
+   "kind": "water",
+   "px": 596,
+   "py": 1212,
+   "angle": -15.7,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Cvto-hōcce-hacce"
+  },
+  {
+   "name": "Cvto-hōcce-hacce",
+   "kind": "water",
+   "px": 216.5,
+   "py": 1471.5,
+   "angle": -60.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Cvto-hōcce-hacce"
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+  "psd": "sources/indigenous-place-names-2026-12-08/O_ahu (7) (6) (2) (3) (3) (copy).psd",
+  "added": "2026-12-09T05:00:11Z",
+  "kinds": [
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 107,
+      "examples": [
+        "Hanauma @4288,3468",
+        "Loko Kuapā @4250,3340",
+        "Waikāne @3306,2044",
+        "Moli‘i @3392,1960",
+        "Huilua @3251,1642"
+      ]
+    },
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 15,
+      "maxSize": 17,
+      "count": 106,
+      "examples": [
+        "Kailua @3990,2684",
+        "Oneawa @3957,2593",
+        "Kāneʻohe @3666,2625",
+        "Heʻeia @3626,2488",
+        "Waiāhole @3327,2143"
+      ]
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 11,
+      "examples": [
+        "Lēʻahi @3631,3510",
+        "Pūowaina @3393,3190",
+        "Kohelepelepe @4358,3339",
+        "Kōnāhuanui @3790,2911",
+        "Olomana @3952,2800"
+      ]
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Italic",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 15,
+      "maxSize": 17,
+      "count": 10,
+      "examples": [
+        "Mokuʻumeʻume @2729,2871",
+        "Kamokuʻākulikuli @3200,3230",
+        "Paikō @4104,3389",
+        "Mānana @4493,3092",
+        "Kāohikaipu @4501,3145"
+      ]
+    },
+    {
+      "kind": "town",
+      "font": "DejaVuSans",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 15,
+      "maxSize": 17,
+      "count": 7,
+      "examples": [
+        "ʻĀhuimanu @3491,2412",
+        "ʻĀweoweo @1689,1505",
+        "ʻAiea @2899,2776",
+        "ʻŌhikilolo @1169,1923",
+        "ʻEwa @2440,3193"
+      ]
+    },
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 15,
+      "maxSize": 17,
+      "count": 3,
+      "examples": [
+        "Kaupō @4402,3140",
+        "Kahana @3229,1669",
+        "Mālaekahana @2866,978"
+      ]
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Italic",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 1,
+      "examples": [
+        "Oʻahu @2662,2276"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 1,
+      "examples": [
+        "Honolulu @3324,3204"
+      ]
+    },
+    {
+      "kind": "park",
+      "font": "DejaVuSans",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 1,
+      "examples": [
+        "ʻIhiʻihelauākea @4261,3498"
+      ]
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 15,
+      "maxSize": 17,
+      "count": 1,
+      "examples": [
+        "Kawainui @3909,2670"
+      ]
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "px": 866,
+      "py": 1554,
+      "note": "Kaʻena Point tip (OSM cape)",
+      "lat": 21.57442,
+      "lon": -158.28058
+    },
+    {
+      "px": 2592,
+      "py": 689,
+      "note": "Kahuku Point tip (OSM cape)",
+      "lat": 21.71201,
+      "lon": -157.98414
+    },
+    {
+      "px": 4544,
+      "py": 3225,
+      "note": "Makapuʻu Point eastern tip (OSM cape)",
+      "lat": 21.31101,
+      "lon": -157.64895
+    },
+    {
+      "px": 4116,
+      "py": 2288,
+      "note": "Mōkapu Point tip (OSM cape)",
+      "lat": 21.45928,
+      "lon": -157.72275
+    },
+    {
+      "name": "Haleʻiwa",
+      "note": "Haleʻiwa (OSM place node)",
+      "lat": 21.5818,
+      "lon": -158.10504
+    },
+    {
+      "name": "Kahuku",
+      "note": "Kahuku (OSM place node)",
+      "lat": 21.67912,
+      "lon": -157.94838
+    },
+    {
+      "name": "Hau‘ula",
+      "note": "Hauʻula (OSM place node)",
+      "lat": 21.60971,
+      "lon": -157.91225
+    },
+    {
+      "name": "Kailua",
+      "note": "Kailua (OSM place node)",
+      "lat": 21.39362,
+      "lon": -157.74376
+    },
+    {
+      "name": "Waiʻanae",
+      "note": "Waiʻanae (OSM place node)",
+      "lat": 21.44668,
+      "lon": -158.18527
+    },
+    {
+      "name": "Nānākuli",
+      "note": "Nānākuli (OSM place node)",
+      "lat": 21.38915,
+      "lon": -158.15231
+    },
+    {
+      "name": "Waipahu",
+      "note": "Waipahu (OSM place node)",
+      "lat": 21.38667,
+      "lon": -158.00917
+    },
+    {
+      "name": "Kapolei",
+      "note": "Kapolei (OSM place node)",
+      "lat": 21.33401,
+      "lon": -158.07785
+    }
+  ]
+}

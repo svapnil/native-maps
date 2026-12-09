@@ -1,0 +1,647 @@
+{
+  "psd": "sources/indigenous-place-names-2026-12-08/Romi(Ρώμη)-Kurdistan-Caucasus-Ukraina-Tatarstan- Anadolu ve Balkanlar Türkçesi (10) (10) (1).psd",
+  "added": "2026-12-09T05:00:01Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 1416,
+      "examples": [
+        "Thoania Θωανία @6262,4658",
+        "Edirne / Одрин Αδριανούπολη @3946,4428",
+        "Harmanlı @3828,4361",
+        "Cisr-i-Mustafapaşa @3829,4417",
+        "Çırpan @3703,4311"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 12,
+      "maxSize": 14,
+      "count": 166,
+      "examples": [
+        "Garin Կարին @6625,4851",
+        "Yerznga Երզնկա @6302,4890",
+        "Trapezounta Τραπεζούντα @6344,4590",
+        "Ordu Κοτύωρα @6010,4593",
+        "Samsun Σαμψούντα @5729,4524"
+      ]
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        16,
+        77,
+        170
+      ],
+      "minSize": 10,
+      "maxSize": 12,
+      "count": 86,
+      "examples": [
+        "Azaq @5722,3361",
+        "Дніпро @5286,3032",
+        "Προποντίδα @4261,4671",
+        "Εύξεινος Πόντος / Qara deñiz Амшын Еиқәа / შავი ზღვა @5329,4023",
+        "Gola Wanê دەریاچەی وان Vana lich Վանա լիճ @6921,5172"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 17,
+      "maxSize": 19,
+      "count": 55,
+      "examples": [
+        "Акъяр @5218,3700",
+        "Бжъэдыгъукъалэ @6211,3590",
+        "Сарысу @7215,2659",
+        "Вороніж @6247,1770",
+        "Хонка-Маура @5961,512"
+      ]
+    },
+    {
+      "kind": "town",
+      "font": "NotoSansCoptic-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 26,
+      "examples": [
+        "Ⲡⲁⲛⲁϩⲟ @4791,6967",
+        "Ⲕⲱⲥ Ⲃⲉⲣⲃⲓⲣ @5077,7909",
+        "Ⲉⲥⲛⲏ @5038,8034",
+        "Ⲧⲃⲱ @5098,8096",
+        "Ⲙ̄ⲃⲱ @5112,8198"
+      ]
+    },
+    {
+      "kind": "town",
+      "font": "DejaVuSans",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 16,
+      "examples": [
+        "ɢaχ Къах @7657,4490",
+        "ʕjarbuk’ ГӏярбукI @7754,4346",
+        "کياشأر @8206,5439",
+        "سياکل @8192,5532",
+        "سیادهن @8160,5748"
+      ]
+    },
+    {
+      "kind": "town",
+      "font": "NotoSansArabic-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 11,
+      "examples": [
+        "لنگٚرۊ @8243,5523",
+        "رۊبار @8109,5580",
+        "چالس @8452,5632",
+        "نوشهر @8506,5633",
+        "تنکابن @8355,5595"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "NotoSansCoptic-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 17,
+      "maxSize": 19,
+      "count": 10,
+      "examples": [
+        "Ⲣⲁⲕⲟϯ @4560,6810",
+        "Rakoti @4560,6790",
+        "Ṭrables @1513,6427",
+        "Tunes @967,5559",
+        "S-Fa-Ekez @1071,6022"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "NotoSansHebrew-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 17,
+      "maxSize": 19,
+      "count": 9,
+      "examples": [
+        "אדעס @4707,3180",
+        "קריוואראג @5190,2793",
+        "זאַפאריזשזשיאַ @5509,2814",
+        "פאלטאווע @5401,2331",
+        "כאַרקיוו @5721,2216"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 6,
+      "examples": [
+        "Mezire Մեզիրե @6253,5140",
+        "Malatia Մալաթիա @6091,5216",
+        "Bandırma Πάνορμος @4206,4746",
+        "Maraş Γερμανίκεια @5835,5397",
+        "'Urhāy ܐܘܪܗܝ @6177,5490"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "NotoSansArmenian-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 12,
+      "maxSize": 14,
+      "count": 5,
+      "examples": [
+        "قزوین @8216,5699",
+        "آمل @8642,5655",
+        "Qazvin @8216,5684",
+        "Zangān @7944,5593",
+        "Amol @8642,5640"
+      ]
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 12,
+      "maxSize": 14,
+      "count": 5,
+      "examples": [
+        "Ararat Արարատ @7222,4905",
+        "Iуащхьэмахо იალბუზი @6788,4017",
+        "Baca ბაცა @7397,4265",
+        "Ṭūr ‘Aḇdīn ܛܘܼܪ ܥܲܒ݂ܕܝܼܢ @6661,5475",
+        "Mığon @7890,4949"
+      ]
+    },
+    {
+      "kind": "water",
+      "font": "NotoSansCoptic-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 10,
+      "maxSize": 12,
+      "count": 4,
+      "examples": [
+        "Ⲫⲓⲁⲣⲟ @4796,7205"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "NotoSansHebrew-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 12,
+      "maxSize": 14,
+      "count": 4,
+      "examples": [
+        "טשערניגאָב @4808,1794",
+        "אומאן @4614,2574",
+        "שווארצע טומאה @4597,2281",
+        "קראפיווניצקי @4986,2641"
+      ]
+    },
+    {
+      "kind": "town",
+      "font": "NotoSansSyriac-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 4,
+      "examples": [
+        "ܢܨܒܝܢ @6599,5553",
+        "ܕܪܝܟ @6786,5497",
+        "ܫܝܪܢܐܟ @6841,5418",
+        "ܟܘܝܐ @7235,5747"
+      ]
+    },
+    {
+      "kind": "water",
+      "font": "NotoSansSyriac-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 3,
+      "examples": [
+        "ܦܪܬ @6083,5788",
+        "ܕܩܠܬ @6923,5623"
+      ]
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Italic",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 3,
+      "examples": [
+        "Imvros @3814,4811",
+        "Chios @3855,5223",
+        "Kalolimnos @4273,4699"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "NotoSansArabic-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 17,
+      "maxSize": 19,
+      "count": 3,
+      "examples": [
+        "توریز @7540,5287",
+        "تهرون @8458,5820",
+        "ڕەققە @6215,5741"
+      ]
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 2,
+      "examples": [
+        "Deqlāṯ @6860,5587",
+        "Pǝrāṯ @6066,5693"
+      ]
+    },
+    {
+      "kind": "water",
+      "font": "DejaVuSans",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 2,
+      "examples": [
+        "Τάττα @5184,5141",
+        "Κάραλλις @4849,5366"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "NotoSansArabic-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 12,
+      "maxSize": 14,
+      "count": 2,
+      "examples": [
+        "زنگان @7944,5607",
+        "رفح @5362,6808"
+      ]
+    },
+    {
+      "kind": "town",
+      "font": "NotoSansArmenian-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 2,
+      "examples": [
+        "Ստեփանավան @7192,4599",
+        "Ալավերդի @7242,4575"
+      ]
+    },
+    {
+      "kind": "water",
+      "font": "DejaVuSans",
+      "color": [
+        16,
+        77,
+        170
+      ],
+      "minSize": 10,
+      "maxSize": 12,
+      "count": 2,
+      "examples": [
+        "Sevana lich Սևանա լիճ @7380,4775",
+        "البحر الأحمر / Ⲫⲓⲟⲙ Ⲛ̀ϩⲁϩ @5533,7835"
+      ]
+    },
+    {
+      "kind": "ignore",
+      "font": "NotoSansGeorgian-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 10,
+      "maxSize": 12,
+      "count": 1,
+      "examples": [
+        "ი @7495,4482"
+      ]
+    },
+    {
+      "kind": "water",
+      "font": "NotoSansArabic-Regular",
+      "color": [
+        16,
+        77,
+        170
+      ],
+      "minSize": 10,
+      "maxSize": 12,
+      "count": 1,
+      "examples": [
+        "دەریاچەی ورمێ @7391,5410"
+      ]
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 1,
+      "examples": [
+        "Ṭuro d'Shingar ܛܘܪܐ ܕܫܝܓܪ @6673,5688"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "DejaVuSans",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 12,
+      "maxSize": 14,
+      "count": 1,
+      "examples": [
+        "Ɛennaba ⵄⴻⵏⵏⴰⴱⴰ @524,5549"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 14,
+      "maxSize": 16,
+      "count": 1,
+      "examples": [
+        "Reqqe @6214,5722"
+      ]
+    }
+  ],
+  "exclude": [
+    "a",
+    "р",
+    "ˇ",
+    "ი",
+    "Mığon"
+  ],
+  "joinToNearest": [
+    {
+      "text": "Deñizi",
+      "maxDistance": 60,
+      "format": "{name} {text}"
+    }
+  ],
+  "extraLabels": [
+    {
+      "name": "Mığon",
+      "kind": "region",
+      "px": 7890,
+      "py": 4948,
+      "notes": "Mughan plain; green (mountain) style, reclassified as region"
+    }
+  ],
+  "controlPoints": [
+    {
+      "name": "Ghat ⵖⴰⵜ",
+      "note": "Ghat, Libya",
+      "lat": 24.9647,
+      "lon": 10.1728
+    },
+    {
+      "name": "Ɛadēmes ⵄⴰⴷⴻⵎⴻⵙ",
+      "note": "Ghadames, Libya",
+      "lat": 30.1333,
+      "lon": 9.5
+    },
+    {
+      "name": "Tugurt ⵜⵓⴳⵓⵔⵜ",
+      "note": "Touggourt, Algeria",
+      "lat": 33.1,
+      "lon": 6.0667
+    },
+    {
+      "name": "Ɣardimaw ⵖⴰⵔⴷⵉⵎⴰⵡ",
+      "note": "Ghardimaou, Tunisia",
+      "lat": 36.45,
+      "lon": 8.4333
+    },
+    {
+      "name": "Zwara ⵣⵡⴰⵔⴰ",
+      "note": "Zuwara, Libya",
+      "lat": 32.9311,
+      "lon": 12.0819
+    },
+    {
+      "name": "Novi Pazar",
+      "note": "Novi Pazar, Serbia",
+      "lat": 43.1367,
+      "lon": 20.5122
+    },
+    {
+      "name": "Datça Στάδια",
+      "note": "Datça, Turkey",
+      "lat": 36.7364,
+      "lon": 27.6844
+    },
+    {
+      "name": "Kemer Ίδυρος",
+      "note": "Kemer, Antalya, Turkey",
+      "lat": 36.5979,
+      "lon": 30.5603
+    },
+    {
+      "name": "Tvō",
+      "note": "Edfu, Egypt",
+      "lat": 24.9781,
+      "lon": 32.8733
+    },
+    {
+      "name": "Tartus طرطوس",
+      "note": "Tartus, Syria",
+      "lat": 34.889,
+      "lon": 35.8866
+    },
+    {
+      "name": "Bane بانە",
+      "note": "Baneh, Iran",
+      "lat": 35.9975,
+      "lon": 45.8853
+    },
+    {
+      "name": "Amol",
+      "note": "Amol, Iran",
+      "lat": 36.4696,
+      "lon": 52.3507
+    },
+    {
+      "name": "Gars Կարս",
+      "note": "Kars, Turkey",
+      "lat": 40.6013,
+      "lon": 43.0975
+    },
+    {
+      "name": "Batumi ბათუმი",
+      "note": "Batumi, Georgia",
+      "lat": 41.6168,
+      "lon": 41.6367
+    },
+    {
+      "name": "Qızlar Къызлар",
+      "note": "Kizlyar, Dagestan",
+      "lat": 43.8484,
+      "lon": 46.7128
+    },
+    {
+      "name": "Ästerxan Әстерхан",
+      "note": "Astrakhan, Russia",
+      "lat": 46.3497,
+      "lon": 48.0408
+    },
+    {
+      "name": "Elst Элст",
+      "note": "Elista, Kalmykia",
+      "lat": 46.3078,
+      "lon": 44.2558
+    },
+    {
+      "name": "Yalta Ялта",
+      "note": "Yalta, Crimea",
+      "lat": 44.4952,
+      "lon": 34.1663
+    },
+    {
+      "name": "Uman' Умань",
+      "note": "Uman, Ukraine",
+      "lat": 48.7484,
+      "lon": 30.2218
+    },
+    {
+      "name": "Seŭsk",
+      "note": "Sevsk, Russia",
+      "lat": 52.1497,
+      "lon": 34.493
+    },
+    {
+      "name": "Tihveri",
+      "note": "Tver, Russia",
+      "lat": 56.8587,
+      "lon": 35.9176
+    },
+    {
+      "name": "Joškar-Ola Йошкар-Ола",
+      "note": "Yoshkar-Ola, Mari El",
+      "lat": 56.6318,
+      "lon": 47.8999
+    }
+  ]
+}

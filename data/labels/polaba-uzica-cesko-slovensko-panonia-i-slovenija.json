@@ -1,0 +1,3100 @@
+{
+ "source": "polaba-uzica-cesko-slovensko-panonia-i-slovenija",
+ "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/polaba-uzica-cesko-slovensko-panonia-i-slovenija.json and re-run",
+ "added": "2026-12-09T05:00:02Z",
+ "image": {
+  "file": "sources/indigenous-place-names-2026-12-08/Pölåbă Łužica Česko Slovensko (+Panónia) i Slovenija (10) (2) (1).psd",
+  "sha256": "fce67d4d5c4004b449f19aceaec843ab3c0dbf22d652472a2f8019141a441478",
+  "width": 2700,
+  "height": 2838
+ },
+ "controlPoints": [
+  {
+   "label": "Zverin",
+   "name": "Zverin",
+   "note": "Schwerin (town dot)",
+   "px": 477.8,
+   "py": 276.5,
+   "lat": 53.6355,
+   "lon": 11.4012
+  },
+  {
+   "label": "Wkryujście",
+   "name": "Wkryujście",
+   "note": "Ueckermünde (town dot)",
+   "px": 957.5,
+   "py": 245.5,
+   "lat": 53.7333,
+   "lon": 14.0447
+  },
+  {
+   "label": "Warszawa",
+   "name": "Warszawa",
+   "note": "Warsaw (city dot)",
+   "px": 2227,
+   "py": 701,
+   "lat": 52.2297,
+   "lon": 21.0122
+  },
+  {
+   "label": "Lipsk",
+   "name": "Lipsk",
+   "note": "Leipzig (city dot)",
+   "px": 655.5,
+   "py": 963.3,
+   "lat": 51.3397,
+   "lon": 12.3731
+  },
+  {
+   "label": "Drježdźany",
+   "name": "Drježdźany",
+   "note": "Dresden (city dot)",
+   "px": 903.5,
+   "py": 1047,
+   "lat": 51.0504,
+   "lon": 13.7373
+  },
+  {
+   "label": "Praha",
+   "name": "Praha",
+   "note": "Prague (city dot)",
+   "px": 1030.8,
+   "py": 1326.8,
+   "lat": 50.0755,
+   "lon": 14.4378
+  },
+  {
+   "label": "Nürnberg",
+   "name": "Nürnberg",
+   "note": "Nuremberg (city dot)",
+   "px": 420,
+   "py": 1500.8,
+   "lat": 49.4521,
+   "lon": 11.0767
+  },
+  {
+   "label": "München",
+   "name": "München",
+   "note": "Munich (city dot)",
+   "px": 511.5,
+   "py": 1866.3,
+   "lat": 48.1374,
+   "lon": 11.5755
+  },
+  {
+   "label": "Viedeň",
+   "name": "Viedeň",
+   "note": "Vienna (city dot)",
+   "px": 1382.8,
+   "py": 1847.3,
+   "lat": 48.2082,
+   "lon": 16.3738
+  },
+  {
+   "label": "Snina",
+   "name": "Snina",
+   "note": "Snina (town dot)",
+   "px": 2436.8,
+   "py": 1631.5,
+   "lat": 48.9881,
+   "lon": 22.1567
+  },
+  {
+   "label": "Debrețin",
+   "name": "Debrețin",
+   "note": "Debrecen (city dot)",
+   "px": 2340,
+   "py": 2030.8,
+   "lat": 47.5316,
+   "lon": 21.6273
+  },
+  {
+   "label": "Budapešť",
+   "name": "Budapešť",
+   "note": "Budapest (city dot)",
+   "px": 1869,
+   "py": 2039,
+   "lat": 47.4979,
+   "lon": 19.0402
+  },
+  {
+   "label": "Pečuh",
+   "name": "Pečuh",
+   "note": "Pécs (city dot)",
+   "px": 1722.3,
+   "py": 2417.8,
+   "lat": 46.0727,
+   "lon": 18.2323
+  },
+  {
+   "label": "Celovec",
+   "name": "Celovec",
+   "note": "Klagenfurt (town dot)",
+   "px": 1008.8,
+   "py": 2272,
+   "lat": 46.6247,
+   "lon": 14.3053
+  },
+  {
+   "label": "Trst",
+   "name": "Trst",
+   "note": "Trieste (city dot)",
+   "px": 908.8,
+   "py": 2527.5,
+   "lat": 45.6495,
+   "lon": 13.7768
+  },
+  {
+   "label": "Beograd",
+   "name": "Beograd",
+   "note": "Belgrade (city dot)",
+   "px": 2127,
+   "py": 2745.8,
+   "lat": 44.8125,
+   "lon": 20.4612
+  }
+ ],
+ "labels": [
+  {
+   "name": "Låbü",
+   "kind": "water",
+   "px": 477.5,
+   "py": 448,
+   "angle": -6.2,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 14,
+    "color": [
+     17,
+     102,
+     115
+    ]
+   },
+   "layer": "Låbü"
+  },
+  {
+   "name": "Låbü",
+   "kind": "water",
+   "px": 579.5,
+   "py": 649,
+   "angle": -59,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 14,
+    "color": [
+     17,
+     102,
+     115
+    ]
+   },
+   "layer": "Låbü copy"
+  },
+  {
+   "name": "Łobjo",
+   "kind": "water",
+   "px": 751.5,
+   "py": 868.5,
+   "angle": 35.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 14,
+    "color": [
+     17,
+     102,
+     115
+    ]
+   },
+   "layer": "Łobjo"
+  },
+  {
+   "name": "Blatenské jazero",
+   "kind": "water",
+   "px": 1627.5,
+   "py": 2216.5,
+   "angle": -28.7,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 14,
+    "color": [
+     17,
+     102,
+     115
+    ]
+   },
+   "layer": "Blatenské",
+   "notes": "joined descriptor \"jazero\""
+  },
+  {
+   "name": "Dunaj",
+   "kind": "water",
+   "px": 1782,
+   "py": 1968,
+   "angle": -1.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 14,
+    "color": [
+     17,
+     102,
+     115
+    ]
+   },
+   "layer": "Dunaj"
+  },
+  {
+   "name": "Labe",
+   "kind": "water",
+   "px": 1254,
+   "py": 1188,
+   "angle": 27.7,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 14,
+    "color": [
+     17,
+     102,
+     115
+    ]
+   },
+   "layer": "Labe"
+  },
+  {
+   "name": "Дунав",
+   "kind": "water",
+   "px": 2334,
+   "py": 2768.5,
+   "angle": 56.3,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 14,
+    "color": [
+     17,
+     102,
+     115
+    ]
+   },
+   "layer": "Дунав"
+  },
+  {
+   "name": "Tisa",
+   "kind": "water",
+   "px": 2247,
+   "py": 1912.5,
+   "angle": -75.6,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 14,
+    "color": [
+     17,
+     102,
+     115
+    ]
+   },
+   "layer": "Tisa"
+  },
+  {
+   "name": "Тиса",
+   "kind": "water",
+   "px": 2079,
+   "py": 2313,
+   "angle": 72.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 14,
+    "color": [
+     17,
+     102,
+     115
+    ]
+   },
+   "layer": "Тиса"
+  },
+  {
+   "name": "Praha",
+   "kind": "city",
+   "px": 1061,
+   "py": 1326.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Praha"
+  },
+  {
+   "name": "Warszawa",
+   "kind": "city",
+   "px": 2274,
+   "py": 701,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Warszawa"
+  },
+  {
+   "name": "Viedeň",
+   "kind": "city",
+   "px": 1417.5,
+   "py": 1846.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Viedeň"
+  },
+  {
+   "name": "Košice",
+   "kind": "city",
+   "px": 2307,
+   "py": 1698.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Košice"
+  },
+  {
+   "name": "Кошіцї",
+   "kind": "city",
+   "px": 2308.5,
+   "py": 1715.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Кошіцї"
+  },
+  {
+   "name": "Gradec",
+   "kind": "city",
+   "px": 1248.5,
+   "py": 2154.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Gradec"
+  },
+  {
+   "name": "Budapešť",
+   "kind": "city",
+   "px": 1914.5,
+   "py": 2039.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Budapešť"
+  },
+  {
+   "name": "Lipsk",
+   "kind": "city",
+   "px": 684.5,
+   "py": 964,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Lipsk"
+  },
+  {
+   "name": "Nürnberg",
+   "kind": "city",
+   "px": 463,
+   "py": 1503,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Nürnberg"
+  },
+  {
+   "name": "München",
+   "kind": "city",
+   "px": 554,
+   "py": 1866.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "München"
+  },
+  {
+   "name": "Drježdźany",
+   "kind": "city",
+   "px": 954,
+   "py": 1049,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Drježdźany"
+  },
+  {
+   "name": "Zverin",
+   "kind": "town",
+   "px": 457,
+   "py": 277,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Zverin"
+  },
+  {
+   "name": "Sjǫtüvăci",
+   "kind": "town",
+   "px": 429,
+   "py": 50,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sjǫtüvăci"
+  },
+  {
+   "name": "Våmüră",
+   "kind": "town",
+   "px": 453.5,
+   "py": 20.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Våmüră"
+  },
+  {
+   "name": "Storügord",
+   "kind": "town",
+   "px": 416,
+   "py": 75,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Storügord"
+  },
+  {
+   "name": "Sgoni",
+   "kind": "town",
+   "px": 731,
+   "py": 30,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sgoni"
+  },
+  {
+   "name": "Ľaibaićă",
+   "kind": "town",
+   "px": 375,
+   "py": 206,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ľaibaićă"
+  },
+  {
+   "name": "Nüvĕ Strelcă",
+   "kind": "town",
+   "px": 820.5,
+   "py": 361,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Nüvĕ Strelcă"
+  },
+  {
+   "name": "Słubice",
+   "kind": "town",
+   "px": 1027.5,
+   "py": 665,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Słubice"
+  },
+  {
+   "name": "Tąplin",
+   "kind": "town",
+   "px": 879.5,
+   "py": 436,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tąplin"
+  },
+  {
+   "name": "Prenclov",
+   "kind": "town",
+   "px": 953,
+   "py": 375,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Prenclov"
+  },
+  {
+   "name": "Sjot",
+   "kind": "town",
+   "px": 988,
+   "py": 452,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sjot"
+  },
+  {
+   "name": "Dåimin",
+   "kind": "town",
+   "px": 800.5,
+   "py": 193.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Dåimin"
+  },
+  {
+   "name": "Vålüďüsto",
+   "kind": "town",
+   "px": 939,
+   "py": 148.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Vålüďüsto"
+  },
+  {
+   "name": "Graimă",
+   "kind": "town",
+   "px": 799,
+   "py": 131,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Graimă"
+  },
+  {
+   "name": "Zelĕn",
+   "kind": "town",
+   "px": 914.5,
+   "py": 47,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Zelĕn"
+  },
+  {
+   "name": "Cieszęcin",
+   "kind": "town",
+   "px": 1010.5,
+   "py": 179,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cieszęcin"
+  },
+  {
+   "name": "Wkryujście",
+   "kind": "town",
+   "px": 991,
+   "py": 247,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Wkryujście"
+  },
+  {
+   "name": "Nüvĕ Brånĕbör",
+   "kind": "town",
+   "px": 864,
+   "py": 298.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Nüvĕ Brånĕbör"
+  },
+  {
+   "name": "Ťoterüv",
+   "kind": "town",
+   "px": 715,
+   "py": 233,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ťoterüv"
+  },
+  {
+   "name": "Grobüv",
+   "kind": "town",
+   "px": 532,
+   "py": 386,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Grobüv"
+  },
+  {
+   "name": "Glain",
+   "kind": "town",
+   "px": 317.5,
+   "py": 395,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Glain"
+  },
+  {
+   "name": "Gäustarüv",
+   "kind": "town",
+   "px": 587,
+   "py": 226,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Gäustarüv"
+  },
+  {
+   "name": "Våisüḿor",
+   "kind": "town",
+   "px": 520.5,
+   "py": 198.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Våisüḿor"
+  },
+  {
+   "name": "Bücüv",
+   "kind": "town",
+   "px": 834.5,
+   "py": 544,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Bücüv"
+  },
+  {
+   "name": "Nüvĕ Råipin",
+   "kind": "town",
+   "px": 768.5,
+   "py": 494.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Nüvĕ Råipin"
+  },
+  {
+   "name": "Brånĕbör",
+   "kind": "town",
+   "px": 713,
+   "py": 646.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Brånĕbör"
+  },
+  {
+   "name": "Råtnüv",
+   "kind": "town",
+   "px": 671.5,
+   "py": 589.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Råtnüv"
+  },
+  {
+   "name": "Ľauxüv",
+   "kind": "town",
+   "px": 455,
+   "py": 481,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ľauxüv"
+  },
+  {
+   "name": "B́olă Ďöră",
+   "kind": "town",
+   "px": 571.5,
+   "py": 471,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "B́olă Ďöră"
+  },
+  {
+   "name": "Voisüťă",
+   "kind": "town",
+   "px": 700,
+   "py": 420.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Voisüťă"
+  },
+  {
+   "name": "Vilsin",
+   "kind": "town",
+   "px": 344.5,
+   "py": 481,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Vilsin"
+  },
+  {
+   "name": "Våstrüv",
+   "kind": "town",
+   "px": 637,
+   "py": 54.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Våstrüv"
+  },
+  {
+   "name": "Prĕrüv",
+   "kind": "town",
+   "px": 670,
+   "py": 25,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Prĕrüv"
+  },
+  {
+   "name": "Stŕolüv",
+   "kind": "town",
+   "px": 808,
+   "py": 68,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Stŕolüv"
+  },
+  {
+   "name": "Běła Hora",
+   "kind": "town",
+   "px": 735,
+   "py": 808,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Běła Hora"
+  },
+  {
+   "name": "Ryzawa",
+   "kind": "town",
+   "px": 843.5,
+   "py": 973,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ryzawa"
+  },
+  {
+   "name": "Pěrno",
+   "kind": "town",
+   "px": 961,
+   "py": 1074,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pěrno"
+  },
+  {
+   "name": "Radobyle",
+   "kind": "town",
+   "px": 917.5,
+   "py": 1032,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Radobyle"
+  },
+  {
+   "name": "Kamjenc",
+   "kind": "town",
+   "px": 996,
+   "py": 983,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kamjenc"
+  },
+  {
+   "name": "Wojerecy",
+   "kind": "town",
+   "px": 1026.5,
+   "py": 935,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Wojerecy"
+  },
+  {
+   "name": "B́ordü",
+   "kind": "town",
+   "px": 738.5,
+   "py": 50,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "B́ordü"
+  },
+  {
+   "name": "Zły Komorow",
+   "kind": "town",
+   "px": 992,
+   "py": 912,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Zły Komorow"
+  },
+  {
+   "name": "Baršć",
+   "kind": "town",
+   "px": 1087,
+   "py": 845,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Baršć"
+  },
+  {
+   "name": "Mišno",
+   "kind": "town",
+   "px": 881,
+   "py": 1015,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mišno"
+  },
+  {
+   "name": "Žitawa",
+   "kind": "town",
+   "px": 1075,
+   "py": 1090,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Žitawa"
+  },
+  {
+   "name": "Doblin",
+   "kind": "town",
+   "px": 810.5,
+   "py": 1026,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Doblin"
+  },
+  {
+   "name": "Šwikawa",
+   "kind": "town",
+   "px": 706.5,
+   "py": 1142,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Šwikawa"
+  },
+  {
+   "name": "Žič",
+   "kind": "town",
+   "px": 624,
+   "py": 1048,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Žič"
+  },
+  {
+   "name": "Namgard",
+   "kind": "town",
+   "px": 524.5,
+   "py": 1019,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Namgard"
+  },
+  {
+   "name": "Starohród",
+   "kind": "town",
+   "px": 697.5,
+   "py": 1064,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Starohród"
+  },
+  {
+   "name": "Grima",
+   "kind": "town",
+   "px": 696,
+   "py": 994,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Grima"
+  },
+  {
+   "name": "Pławno",
+   "kind": "town",
+   "px": 636,
+   "py": 1207,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pławno"
+  },
+  {
+   "name": "Dwórc",
+   "kind": "town",
+   "px": 593,
+   "py": 1259,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Dwórc"
+  },
+  {
+   "name": "Babin",
+   "kind": "town",
+   "px": 407,
+   "py": 1377,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Babin"
+  },
+  {
+   "name": "Plzeň",
+   "kind": "city",
+   "px": 859,
+   "py": 1421.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Plzeň"
+  },
+  {
+   "name": "Kamjenica",
+   "kind": "city",
+   "px": 790,
+   "py": 1113.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kamjenica"
+  },
+  {
+   "name": "Linec",
+   "kind": "city",
+   "px": 1024,
+   "py": 1819.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Linec"
+  },
+  {
+   "name": "Beograd",
+   "kind": "city",
+   "px": 2156,
+   "py": 2739.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Beograd"
+  },
+  {
+   "name": "Пряшів",
+   "kind": "city",
+   "px": 2295.5,
+   "py": 1636.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Пряшів"
+  },
+  {
+   "name": "Prešov",
+   "kind": "city",
+   "px": 2293.5,
+   "py": 1622.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Prešov"
+  },
+  {
+   "name": "Miškovec",
+   "kind": "city",
+   "px": 2221,
+   "py": 1875.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Miškovec"
+  },
+  {
+   "name": "Trst",
+   "kind": "city",
+   "px": 924.5,
+   "py": 2528.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Trst"
+  },
+  {
+   "name": "Pečuh",
+   "kind": "city",
+   "px": 1744,
+   "py": 2417.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pečuh"
+  },
+  {
+   "name": "Püdstopomĕ",
+   "kind": "city",
+   "px": 823,
+   "py": 655.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Püdstopomĕ"
+  },
+  {
+   "name": "Chóśebuz",
+   "kind": "city",
+   "px": 1012,
+   "py": 831.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Chóśebuz"
+  },
+  {
+   "name": "Råztük",
+   "kind": "city",
+   "px": 631,
+   "py": 135,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Råztük"
+  },
+  {
+   "name": "Lubnjow",
+   "kind": "town",
+   "px": 968,
+   "py": 810,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Lubnjow"
+  },
+  {
+   "name": "Lubin",
+   "kind": "town",
+   "px": 950.5,
+   "py": 787,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Lubin"
+  },
+  {
+   "name": "Pśibrjog",
+   "kind": "town",
+   "px": 1041.5,
+   "py": 728,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pśibrjog"
+  },
+  {
+   "name": "Otin",
+   "kind": "town",
+   "px": 319.5,
+   "py": 123,
+   "style": {
+    "font": "DejaVuSans",
+    "size": 11,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Otin"
+  },
+  {
+   "name": "Budyšin",
+   "kind": "town",
+   "px": 1055,
+   "py": 1010,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Budyšin"
+  },
+  {
+   "name": "Zhorjelc",
+   "kind": "town",
+   "px": 1101.5,
+   "py": 1019,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Zhorjelc"
+  },
+  {
+   "name": "Komárno",
+   "kind": "town",
+   "px": 1731.5,
+   "py": 1968,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Komárno"
+  },
+  {
+   "name": "Ráb",
+   "kind": "town",
+   "px": 1631.5,
+   "py": 1988,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ráb"
+  },
+  {
+   "name": "Starý Hrad",
+   "kind": "town",
+   "px": 1579.5,
+   "py": 1940,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Starý Hrad"
+  },
+  {
+   "name": "Banská Stará",
+   "kind": "town",
+   "px": 1792,
+   "py": 2021,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Banská Stará"
+  },
+  {
+   "name": "Bezprím",
+   "kind": "town",
+   "px": 1689,
+   "py": 2146,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Bezprím"
+  },
+  {
+   "name": "Topoľca",
+   "kind": "town",
+   "px": 1601.5,
+   "py": 2204.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Topoľca"
+  },
+  {
+   "name": "Velika Kaniža",
+   "kind": "town",
+   "px": 1536.5,
+   "py": 2317,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Velika Kaniža"
+  },
+  {
+   "name": "Lentiba",
+   "kind": "town",
+   "px": 1435.5,
+   "py": 2273,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Lentiba"
+  },
+  {
+   "name": "Ljubina",
+   "kind": "town",
+   "px": 1173,
+   "py": 2073,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ljubina"
+  },
+  {
+   "name": "Volšperk",
+   "kind": "town",
+   "px": 1132.5,
+   "py": 2215,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Volšperk"
+  },
+  {
+   "name": "Špital ob Dravi",
+   "kind": "town",
+   "px": 840.5,
+   "py": 2221,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Špital",
+   "notes": "joined descriptor \"ob Dravi\""
+  },
+  {
+   "name": "Celovec",
+   "kind": "town",
+   "px": 1034,
+   "py": 2272,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Celovec"
+  },
+  {
+   "name": "Šentvid ob Glini",
+   "kind": "town",
+   "px": 1039.5,
+   "py": 2228,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Šentvid",
+   "notes": "joined descriptor \"ob Glini\""
+  },
+  {
+   "name": "Beljak",
+   "kind": "town",
+   "px": 945.5,
+   "py": 2278,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Beljak"
+  },
+  {
+   "name": "Jageršek",
+   "kind": "town",
+   "px": 1498.5,
+   "py": 2216,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Jageršek"
+  },
+  {
+   "name": "Tržič",
+   "kind": "town",
+   "px": 883,
+   "py": 2487,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tržič"
+  },
+  {
+   "name": "Gorica",
+   "kind": "town",
+   "px": 861,
+   "py": 2453,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Gorica"
+  },
+  {
+   "name": "Kamenec",
+   "kind": "town",
+   "px": 1459,
+   "py": 2111,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kamenec"
+  },
+  {
+   "name": "Šopron",
+   "kind": "town",
+   "px": 1444.5,
+   "py": 1990,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Šopron"
+  },
+  {
+   "name": "Kysak",
+   "kind": "town",
+   "px": 1393.5,
+   "py": 2070,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kysak"
+  },
+  {
+   "name": "Keremendin",
+   "kind": "town",
+   "px": 1458.5,
+   "py": 2169,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Keremendin"
+  },
+  {
+   "name": "Švechaty",
+   "kind": "town",
+   "px": 1429,
+   "py": 1865,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Švechaty"
+  },
+  {
+   "name": "Viedenské Nové Mesto",
+   "kind": "town",
+   "px": 1396,
+   "py": 1960,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Nové Mesto",
+   "notes": "joined descriptor \"Viedenské\""
+  },
+  {
+   "name": "Segedin",
+   "kind": "town",
+   "px": 2095,
+   "py": 2365,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Segedin"
+  },
+  {
+   "name": "Сегедин",
+   "kind": "town",
+   "px": 2096.5,
+   "py": 2376.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Сегедин"
+  },
+  {
+   "name": "Vašarhelj",
+   "kind": "town",
+   "px": 2134,
+   "py": 2323,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Vašarhelj"
+  },
+  {
+   "name": "Вашархељ",
+   "kind": "town",
+   "px": 2138.5,
+   "py": 2335,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Вашархељ"
+  },
+  {
+   "name": "Crnograd",
+   "kind": "town",
+   "px": 2069.5,
+   "py": 2230,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Crnograd"
+  },
+  {
+   "name": "Црноград",
+   "kind": "town",
+   "px": 2070.5,
+   "py": 2242,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Црноград"
+  },
+  {
+   "name": "Ostrihom",
+   "kind": "town",
+   "px": 1844.5,
+   "py": 1961,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ostrihom"
+  },
+  {
+   "name": "Svätý Ondrej",
+   "kind": "town",
+   "px": 1911.5,
+   "py": 1991,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Svätý Ondrej"
+  },
+  {
+   "name": "Vacov",
+   "kind": "town",
+   "px": 1906.5,
+   "py": 1962,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Vacov"
+  },
+  {
+   "name": "Jedľovo",
+   "kind": "town",
+   "px": 1953.5,
+   "py": 2011.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Jedľovo"
+  },
+  {
+   "name": "Solnok",
+   "kind": "town",
+   "px": 2100.5,
+   "py": 2129,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Solnok"
+  },
+  {
+   "name": "Medzitur",
+   "kind": "town",
+   "px": 2182.5,
+   "py": 2172,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Medzitur"
+  },
+  {
+   "name": "Cuieni",
+   "kind": "town",
+   "px": 2276,
+   "py": 2166,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cuieni"
+  },
+  {
+   "name": "Itfalău sau Uifalău",
+   "kind": "town",
+   "px": 2346.5,
+   "py": 2119.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Uifalău",
+   "notes": "joined descriptor \"Itfalău sau\""
+  },
+  {
+   "name": "Kozí Priesmyk",
+   "kind": "town",
+   "px": 2029.5,
+   "py": 2201,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kozí Priesmyk"
+  },
+  {
+   "name": "Olaš",
+   "kind": "town",
+   "px": 1966,
+   "py": 2323,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Olaš"
+  },
+  {
+   "name": "Mohač",
+   "kind": "town",
+   "px": 1824,
+   "py": 2436,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mohač"
+  },
+  {
+   "name": "Baja",
+   "kind": "town",
+   "px": 1869.5,
+   "py": 2391,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Baja"
+  },
+  {
+   "name": "Komlov",
+   "kind": "town",
+   "px": 1749,
+   "py": 2388,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Komlov"
+  },
+  {
+   "name": "Kapošvar",
+   "kind": "town",
+   "px": 1672,
+   "py": 2344,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kapošvar"
+  },
+  {
+   "name": "Siget",
+   "kind": "town",
+   "px": 1660,
+   "py": 2425,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Siget"
+  },
+  {
+   "name": "Barča",
+   "kind": "town",
+   "px": 1600,
+   "py": 2448,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Barča"
+  },
+  {
+   "name": "Seksar",
+   "kind": "town",
+   "px": 1785,
+   "py": 2346,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Seksar"
+  },
+  {
+   "name": "Kaloča",
+   "kind": "town",
+   "px": 1880,
+   "py": 2298,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kaloča"
+  },
+  {
+   "name": "Tolňa",
+   "kind": "town",
+   "px": 1838.5,
+   "py": 2325,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tolňa"
+  },
+  {
+   "name": "Oroš",
+   "kind": "town",
+   "px": 2180.5,
+   "py": 2287,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Oroš"
+  },
+  {
+   "name": "Macovia",
+   "kind": "town",
+   "px": 2156.5,
+   "py": 2379,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Macovia"
+  },
+  {
+   "name": "Békešská Čaba",
+   "kind": "town",
+   "px": 2286.5,
+   "py": 2258.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Békešská Čaba"
+  },
+  {
+   "name": "Níreďháza",
+   "kind": "town",
+   "px": 2325.5,
+   "py": 1916.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Níreďháza"
+  },
+  {
+   "name": "Blatný Porok",
+   "kind": "town",
+   "px": 2366.5,
+   "py": 1816,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Blatný Porok"
+  },
+  {
+   "name": "Nové Mesto pod Šiatrom",
+   "kind": "town",
+   "px": 2308.5,
+   "py": 1789,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Nové Mesto",
+   "notes": "joined descriptor \"pod Šiatrom\""
+  },
+  {
+   "name": "Jáger",
+   "kind": "town",
+   "px": 2132,
+   "py": 1931,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Jáger"
+  },
+  {
+   "name": "Heveš",
+   "kind": "town",
+   "px": 2114.5,
+   "py": 2013,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Heveš"
+  },
+  {
+   "name": "Dunajské Nové Mesto",
+   "kind": "town",
+   "px": 1887,
+   "py": 2183,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Dunajské  Nové Mesto"
+  },
+  {
+   "name": "Šalgotarján",
+   "kind": "town",
+   "px": 2041,
+   "py": 1878,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Šalgotarján"
+  },
+  {
+   "name": "Kazinec",
+   "kind": "town",
+   "px": 2181,
+   "py": 1835,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kazinec"
+  },
+  {
+   "name": "Nové Mesto nad Tisou",
+   "kind": "town",
+   "px": 2198.5,
+   "py": 1920,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Nové Mesto",
+   "notes": "joined descriptor \"nad Tisou\""
+  },
+  {
+   "name": "Sebeslav",
+   "kind": "town",
+   "px": 2326,
+   "py": 2054,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sebeslav"
+  },
+  {
+   "name": "Debrețin",
+   "kind": "town",
+   "px": 2367,
+   "py": 2032.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Debrețin"
+  },
+  {
+   "name": "Serenč",
+   "kind": "town",
+   "px": 2241,
+   "py": 1860,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Serenč"
+  },
+  {
+   "name": "Humenné",
+   "kind": "town",
+   "px": 2361.5,
+   "py": 1641,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Humenné"
+  },
+  {
+   "name": "Stará Ľubovňa",
+   "kind": "town",
+   "px": 2211,
+   "py": 1540,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Stará Ľubovňa"
+  },
+  {
+   "name": "Гуменне",
+   "kind": "town",
+   "px": 2364.5,
+   "py": 1654,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Гуменне"
+  },
+  {
+   "name": "Bardejov",
+   "kind": "town",
+   "px": 2303,
+   "py": 1543,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Bardejov"
+  },
+  {
+   "name": "Бардеёв",
+   "kind": "town",
+   "px": 2304,
+   "py": 1555,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Бардеёв"
+  },
+  {
+   "name": "Стара Любовня",
+   "kind": "town",
+   "px": 2216,
+   "py": 1552.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Стара Любовня"
+  },
+  {
+   "name": "Snina",
+   "kind": "town",
+   "px": 2455.5,
+   "py": 1626,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Snina"
+  },
+  {
+   "name": "Снина",
+   "kind": "town",
+   "px": 2458.5,
+   "py": 1638,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Снина"
+  },
+  {
+   "name": "Michalovce",
+   "kind": "town",
+   "px": 2427,
+   "py": 1690,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Michalovce"
+  },
+  {
+   "name": "Михалївцї",
+   "kind": "town",
+   "px": 2425.5,
+   "py": 1702.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Михалївцї"
+  },
+  {
+   "name": "Stoličný Belehrad",
+   "kind": "town",
+   "px": 1730.5,
+   "py": 2123,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Stoličný Belehrad"
+  },
+  {
+   "name": "Blatenské Teplice",
+   "kind": "town",
+   "px": 1629,
+   "py": 2183,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Blatenské Teplice"
+  },
+  {
+   "name": "Blatenski Kostel",
+   "kind": "town",
+   "px": 1571.5,
+   "py": 2229,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Blatenski",
+   "notes": "joined descriptor \"Kostel\""
+  },
+  {
+   "name": "Brunov",
+   "kind": "town",
+   "px": 800,
+   "py": 1834,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Brunov"
+  },
+  {
+   "name": "Pasov",
+   "kind": "town",
+   "px": 827.5,
+   "py": 1748,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pasov"
+  },
+  {
+   "name": "Svízel",
+   "kind": "town",
+   "px": 793.5,
+   "py": 1624,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Svízel"
+  },
+  {
+   "name": "Řezno",
+   "kind": "town",
+   "px": 627,
+   "py": 1624,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Řezno"
+  },
+  {
+   "name": "Medlík",
+   "kind": "town",
+   "px": 1220.5,
+   "py": 1841,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Medlík"
+  },
+  {
+   "name": "Kremže",
+   "kind": "town",
+   "px": 1268,
+   "py": 1791,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kremže"
+  },
+  {
+   "name": "Svatý Hypolit",
+   "kind": "town",
+   "px": 1287,
+   "py": 1848,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Svatý Hypolit"
+  },
+  {
+   "name": "Cáhlov",
+   "kind": "town",
+   "px": 1064,
+   "py": 1766,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cáhlov"
+  },
+  {
+   "name": "Štýr",
+   "kind": "town",
+   "px": 1042,
+   "py": 1890,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Štýr"
+  },
+  {
+   "name": "Bejdov nad Jívicí",
+   "kind": "town",
+   "px": 1113,
+   "py": 1909,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Bejdov",
+   "notes": "joined descriptor \"nad Jívicí\""
+  },
+  {
+   "name": "Travna",
+   "kind": "town",
+   "px": 1015.5,
+   "py": 1843,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Travna"
+  },
+  {
+   "name": "Enže",
+   "kind": "town",
+   "px": 1053.5,
+   "py": 1845,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Enže"
+  },
+  {
+   "name": "Grodk",
+   "kind": "town",
+   "px": 1041.5,
+   "py": 896,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Grodk"
+  },
+  {
+   "name": "Barlin",
+   "kind": "city",
+   "px": 869,
+   "py": 616,
+   "note": "basemap 'Berlin' with the 'e' overpainted by an 'a' text layer",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Hradec Králové",
+   "kind": "city",
+   "px": 1306,
+   "py": 1288,
+   "note": "'Hradec' is basemap pixels, 'Králové' a text layer",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Labe",
+   "kind": "water",
+   "px": 1190,
+   "py": 1339,
+   "note": "'La' text layer completes basemap 'be' near Kolín",
+   "layer": null,
+   "manual": true
+  }
+ ]
+}

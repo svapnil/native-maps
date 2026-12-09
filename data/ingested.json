@@ -1,0 +1,170 @@
+{
+  "about": "PSDs ingested into data/labels, keyed by sha256. Maintained by scripts/ingest.mjs.",
+  "files": {
+    "0f6acb02de2b7eaccafbb1db502a9a993d1f6eefec148095ec4a0da74eeeeebd": {
+      "slug": "tsenacommacah-wobanaki",
+      "file": "sources/indigenous-place-names-2026-12-08/Tsenacommacah-Wobanaki (13) (5) (5).psd",
+      "bytes": 251297846,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T04:48:51Z",
+      "lastExtractedAt": "2026-12-09T05:25:18Z",
+      "extractor": 3,
+      "configSha": "6511f90f23012c75f164dccb68f128ac03992c2142daf9eaafdc0d3ba96b897e",
+      "labels": 827
+    },
+    "3bd1cb2d65da0425c2d82280a8d350593f07c843ad00bb9d404222128ea58602": {
+      "slug": "celticland",
+      "file": "sources/indigenous-place-names-2026-12-08/CelticLand (24) (3).psd",
+      "bytes": 21800376,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T05:17:33Z",
+      "lastExtractedAt": "2026-12-09T05:25:15Z",
+      "extractor": 3,
+      "configSha": "7cb0b8808230715893260b4ff6f205605e8561237bcada1e83b4dc8cf3db6e3f",
+      "labels": 210
+    },
+    "8d46df4affec85a5b6ca5fc90306b820a482d58972ce401f3a1865bfe732560b": {
+      "slug": "constantinople-zoomed-in",
+      "file": "sources/indigenous-place-names-2026-12-08/Constantinople Zoomed In (2) (1).psd",
+      "bytes": 5369741,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T05:17:33Z",
+      "lastExtractedAt": "2026-12-09T05:25:15Z",
+      "extractor": 3,
+      "configSha": "b37739e712e54ea08aaef989c06914a3fd360e7e86877f0e22f249759d40c3f2",
+      "labels": 22
+    },
+    "620bd2e0aa661b34ed94055818917275556490e4b283d57ddf1909abaf2a2a27": {
+      "slug": "gondwana",
+      "file": "sources/indigenous-place-names-2026-12-08/Gōṇḍwāna (1).psd",
+      "bytes": 10857948,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T05:17:33Z",
+      "lastExtractedAt": "2026-12-09T05:25:15Z",
+      "extractor": 3,
+      "configSha": "3d0889de0c9d81bb792ab4e6d23db7b5af558f976e6a1bbb7a8953f193d6f4e0",
+      "labels": 4
+    },
+    "3469610000ee4e1b3e0171043a02935d82237c66718237e8de733be0379b109a": {
+      "slug": "kaua-i-ni-ihau",
+      "file": "sources/indigenous-place-names-2026-12-08/Kaua_i-Ni_ihau (7) (1).psd",
+      "bytes": 22048591,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T05:17:33Z",
+      "lastExtractedAt": "2026-12-09T05:25:15Z",
+      "extractor": 3,
+      "configSha": "22e5b0ca44e8e8d6af94624cf3a6a57d507d2fcb24520d7c13bd515223319219",
+      "labels": 112
+    },
+    "bddd7686e46a2e108d894e4e6f450eafd378bd198927f61909eee31ee2e3d14c": {
+      "slug": "maui-moloka-i-lana-i-kaho-olawe",
+      "file": "sources/indigenous-place-names-2026-12-08/Maui-Moloka_i-Lāna_i-Kaho_olawe (4) (3).psd",
+      "bytes": 67457978,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T05:17:33Z",
+      "lastExtractedAt": "2026-12-09T05:25:15Z",
+      "extractor": 3,
+      "configSha": "4f4039616045f32c25c4a107abb0c0f513e7eea7013c154f2fd36992ff54d1fa",
+      "labels": 238
+    },
+    "36adcaf67e682db0d2893a0cf1a305ed26b73b0482fb8eb567eefd3581452cd1": {
+      "slug": "myaamionki",
+      "file": "sources/indigenous-place-names-2026-12-08/Myaamionki (47) (3) (1).psd",
+      "bytes": 465856710,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T05:17:33Z",
+      "lastExtractedAt": "2026-12-09T05:25:16Z",
+      "extractor": 3,
+      "configSha": "60cc1729933ff37d412cb5c2c34c13a78696ab90f6ca8856344487cb0b4f35ba",
+      "labels": 917
+    },
+    "dbe368bf94a9f3cf2813f6ce17f6bbef5d4898e091bf37cc51e66e148724aba5": {
+      "slug": "oahu",
+      "file": "sources/indigenous-place-names-2026-12-08/O_ahu (7) (6) (2) (3) (3) (copy).psd",
+      "bytes": 28022076,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T05:17:33Z",
+      "lastExtractedAt": "2026-12-09T05:25:16Z",
+      "extractor": 3,
+      "configSha": "de40ac1e7e5b41dee69b3937e805c2c6e38490a3be7ca25681316fdb9d73ab7d",
+      "labels": 247
+    },
+    "fce67d4d5c4004b449f19aceaec843ab3c0dbf22d652472a2f8019141a441478": {
+      "slug": "polaba-uzica-cesko-slovensko-panonia-i-slovenija",
+      "file": "sources/indigenous-place-names-2026-12-08/Pölåbă Łužica Česko Slovensko (+Panónia) i Slovenija (10) (2) (1).psd",
+      "bytes": 44447619,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T05:17:34Z",
+      "lastExtractedAt": "2026-12-09T05:25:16Z",
+      "extractor": 3,
+      "configSha": "b84f05d2108d3e35924e945d6406c6f9b84aa76b1ac8fa3757acccb76bcbc270",
+      "labels": 184
+    },
+    "733a4ed6762888931496b4d861f92a8d90be36ed63de4f4c4061e09cdd0c49e8": {
+      "slug": "pvkvn-huere",
+      "file": "sources/indigenous-place-names-2026-12-08/Pvkvn Huere (2) (1).psd",
+      "bytes": 12056106,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T05:17:34Z",
+      "lastExtractedAt": "2026-12-09T05:25:16Z",
+      "extractor": 3,
+      "configSha": "94072ddf74d67d9d31dff441a8a544f2e59f8f6f6ba46b9facb2bcc34601722a",
+      "labels": 12
+    },
+    "e35836c564cecef2077b3ccf5fd3209e94fc410a4f0c90a3863e9fcec6e93e33": {
+      "slug": "romi-anadolu-balkanlar",
+      "file": "sources/indigenous-place-names-2026-12-08/Romi(Ρώμη)-Kurdistan-Caucasus-Ukraina-Tatarstan- Anadolu ve Balkanlar Türkçesi (10) (10) (1).psd",
+      "bytes": 175929089,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T05:17:34Z",
+      "lastExtractedAt": "2026-12-09T05:25:17Z",
+      "extractor": 3,
+      "configSha": "1317b0bd479b149e95e5d2f874571863481155bfead9f1c05bdd6196e1f04073",
+      "labels": 1834
+    },
+    "94a086302886976be4d054cb78a5246260a4d77f9dca72242830808a09e46589": {
+      "slug": "sherqiy-turkistan-k-sir-panjab-bo",
+      "file": "sources/indigenous-place-names-2026-12-08/Sherqiy Türkistan - Kəšīr - Panjāb - Bö (7) (5) (0) (2).psd",
+      "bytes": 28716998,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T05:17:34Z",
+      "lastExtractedAt": "2026-12-09T05:25:17Z",
+      "extractor": 3,
+      "configSha": "d5eeeb6987ba269b0f07327aef9ed7b62c97f3f4dc3231193d92c6a3f508b997",
+      "labels": 215
+    },
+    "c81a5b3ad80e7ba5db22fc9e6842c2af276ff414d7e82f51aba143755940d91a": {
+      "slug": "tikesromi",
+      "file": "sources/indigenous-place-names-2026-12-08/Tikešrōmi (3) (1) (1).psd",
+      "bytes": 16266470,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T05:17:34Z",
+      "lastExtractedAt": "2026-12-09T05:25:17Z",
+      "extractor": 3,
+      "configSha": "d0776fffae8416829683679c4928dec35fbc32cec279ad8cd19182024b8f83a3",
+      "labels": 76
+    },
+    "4815be5e9d4d71c3039141b3c64fd4e59b267abf7dea4eaff1eaee27818ab94d": {
+      "slug": "tsenacommacah-i-suwa-huppeday",
+      "file": "sources/indigenous-place-names-2026-12-08/Tsenacommacah-í·suwą huppeday (16) (4) (5).psd",
+      "bytes": 229128023,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T05:17:34Z",
+      "lastExtractedAt": "2026-12-09T05:25:17Z",
+      "extractor": 3,
+      "configSha": "4a9e5a86aadb0ad0817a93492690dca03d662bc04cc68ae82dc623b92551b2f4",
+      "labels": 316
+    },
+    "589f39fc70fb6d81362fa0d224120ad3450191ad9b1af5d39937e229bf30649f": {
+      "slug": "turtleislandphysical",
+      "file": "sources/indigenous-place-names-2026-12-08/TurtleIslandPhysical (318) (1).psd",
+      "bytes": 171530455,
+      "status": "active",
+      "firstIngestedAt": "2026-12-09T05:17:35Z",
+      "lastExtractedAt": "2026-12-09T05:25:18Z",
+      "extractor": 3,
+      "configSha": "0c11d49d1ae47721be553b3a9dcb79de7911ea5824614600722fa15750694a58",
+      "labels": 635
+    }
+  }
+}

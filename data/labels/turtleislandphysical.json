@@ -1,0 +1,10575 @@
+{
+ "source": "turtleislandphysical",
+ "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/turtleislandphysical.json and re-run",
+ "added": "2026-12-09T05:00:00Z",
+ "skipImport": "Not Web Mercator: conic projection (meridians converge northward, ~12° grid rotation at the edges). A Mercator fit on 9 coastline anchors leaves 340-1880 km residuals; an LCC-style fit (lon0≈-100, parallels≈20/55) gets 6-24 px. Needs a conic georeferencer. See docs/maps/turtleislandphysical.md",
+ "image": {
+  "file": "sources/indigenous-place-names-2026-12-08/TurtleIslandPhysical (318) (1).psd",
+  "sha256": "589f39fc70fb6d81362fa0d224120ad3450191ad9b1af5d39937e229bf30649f",
+  "width": 10000,
+  "height": 6012
+ },
+ "controlPoints": [
+  {
+   "label": "Cape Sable, FL (SW tip of mainland Florida)",
+   "px": 7205,
+   "py": 4280,
+   "lat": 25.12,
+   "lon": -81.09,
+   "note": "Cape Sable, FL (SW tip of mainland Florida)"
+  },
+  {
+   "label": "Cabo San Lucas, Baja California Sur",
+   "px": 4919,
+   "py": 5112,
+   "lat": 22.88,
+   "lon": -109.91,
+   "note": "Cabo San Lucas, Baja California Sur"
+  },
+  {
+   "label": "Cabo Catoche, NE tip of Yucatán",
+   "px": 6875,
+   "py": 4785,
+   "lat": 21.61,
+   "lon": -87.08,
+   "note": "Cabo Catoche, NE tip of Yucatán"
+  },
+  {
+   "label": "Ka Lae (South Point), Hawai'i island",
+   "px": 935,
+   "py": 4915,
+   "lat": 18.91,
+   "lon": -155.68,
+   "note": "Ka Lae (South Point), Hawai'i island"
+  },
+  {
+   "label": "Cape Dezhnev, Chukotka (Bering Strait)",
+   "px": 2045,
+   "py": 590,
+   "lat": 66.08,
+   "lon": -169.65,
+   "note": "Cape Dezhnev, Chukotka (Bering Strait)"
+  },
+  {
+   "label": "Cape Bauld, N tip of Newfoundland (Strait of Belle Isle)",
+   "px": 7474,
+   "py": 1322,
+   "lat": 51.64,
+   "lon": -55.43,
+   "note": "Cape Bauld, N tip of Newfoundland (Strait of Belle Isle)"
+  },
+  {
+   "label": "southern shore of Lake Michigan (Indiana Dunes)",
+   "px": 6190,
+   "py": 3082,
+   "lat": 41.62,
+   "lon": -87.2,
+   "note": "southern shore of Lake Michigan (Indiana Dunes)"
+  },
+  {
+   "label": "Point Barrow, AK",
+   "px": 2770,
+   "py": 328,
+   "lat": 71.39,
+   "lon": -156.48,
+   "note": "Point Barrow, AK"
+  },
+  {
+   "label": "Columbia River mouth",
+   "px": 3800,
+   "py": 3047,
+   "lat": 46.25,
+   "lon": -124.05,
+   "note": "Columbia River mouth"
+  }
+ ],
+ "labels": [
+  {
+   "name": "Zhigaagong/ Zhegagoynak O'nionkserì:ke/ Šikaakonki",
+   "kind": "city",
+   "px": 6103,
+   "py": 3075,
+   "style": {
+    "font": "Inika",
+    "size": 14,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Zhigaagong/ Zhegagoynak O'nionks"
+  },
+  {
+   "name": "Saakiiweeyonki/ Zénba Odan",
+   "kind": "city",
+   "px": 6212.5,
+   "py": 3043.5,
+   "style": {
+    "font": "Inika",
+    "size": 14,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Saakiiweeyonki/ Zénba Odan"
+  },
+  {
+   "name": "Mihši- Ahtawaan- ahkionki",
+   "kind": "city",
+   "px": 6191,
+   "py": 3196,
+   "style": {
+    "font": "Inika",
+    "size": 14,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mihši- Ahtawaan- ahkionki"
+  },
+  {
+   "name": "Gakaabikaang/ Bdeóta Othúŋwe/ Maacó Horús",
+   "kind": "city",
+   "px": 5715,
+   "py": 2846,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Gakaabikaang/ Bdeóta Othúŋwe/ Ma"
+  },
+  {
+   "name": "Niswaakamog",
+   "kind": "city",
+   "px": 6505.5,
+   "py": 2528,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Niswaakamog"
+  },
+  {
+   "name": "Tsi iohahó:kaht/ Gayahá'geh",
+   "kind": "city",
+   "px": 6636,
+   "py": 2949.5,
+   "style": {
+    "font": "Inika",
+    "size": 14,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tsi iohahó:kaht/ Gayahá'geh"
+  },
+  {
+   "name": "Binesii-wiikwedong",
+   "kind": "city",
+   "px": 5783,
+   "py": 2558.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Binesii-wiikwedong"
+  },
+  {
+   "name": "Onigamiinsing",
+   "kind": "city",
+   "px": 5684,
+   "py": 2747,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Onigamiinsing"
+  },
+  {
+   "name": "Baawitigong",
+   "kind": "city",
+   "px": 6303.5,
+   "py": 2602,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Baawitigong"
+  },
+  {
+   "name": "KarǪto Tkarón:to/ Gichi-kiiwenging",
+   "kind": "city",
+   "px": 6595,
+   "py": 2704.5,
+   "style": {
+    "font": "Inika",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KarǪto Tkarón:to/ Gichi-kiiwengi"
+  },
+  {
+   "name": "Uwaaháwiru / Umáha Htáwa",
+   "kind": "city",
+   "px": 5734,
+   "py": 3302,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Uwaaháwiru /  Umáha Htáwa"
+  },
+  {
+   "name": "Minwakiing/ Ménéwek",
+   "kind": "city",
+   "px": 6050.5,
+   "py": 2985,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Minwakiing/ Ménéwek"
+  },
+  {
+   "name": "Chína Ñí Minké",
+   "kind": "city",
+   "px": 5897,
+   "py": 3211,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Chína Ñí Minké"
+  },
+  {
+   "name": "Kanatà:ke/ Kwikwiyak/ Boojwiikwed",
+   "kind": "city",
+   "px": 6028.5,
+   "py": 2852,
+   "style": {
+    "font": "Inika",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kanatà:ke/ Kwikwiyak/ Boojwiikwe"
+  },
+  {
+   "name": "Zaagiinaang",
+   "kind": "city",
+   "px": 6290.5,
+   "py": 2850,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Zaagiinaang"
+  },
+  {
+   "name": "Nkwéthwenak",
+   "kind": "city",
+   "px": 6278,
+   "py": 2953.5,
+   "angle": -18.3,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Nkwéthwenak"
+  },
+  {
+   "name": "Kanà:tso/ Odaawaa",
+   "kind": "city",
+   "px": 6707,
+   "py": 2458,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kanà:tso/ Odaawaa"
+  },
+  {
+   "name": "Hochelaga/ Tiohtià:ke/ Mooniyaang",
+   "kind": "city",
+   "px": 6949,
+   "py": 2406,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Hochelaga/ Tiohtià:ke/ Mooniyaan"
+  },
+  {
+   "name": "Stadacona/ Kupek/Kepék/Kepek/ Tekiatenontarí:kon",
+   "kind": "city",
+   "px": 6870,
+   "py": 2194.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Stadacona/ Kupek/Kepék/Kepek/ Te"
+  },
+  {
+   "name": "G'jipugtug",
+   "kind": "city",
+   "px": 7524,
+   "py": 2122.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "G'jipugtug"
+  },
+  {
+   "name": "Manaháhta:n/Ka'nón:no",
+   "kind": "city",
+   "px": 7176,
+   "py": 2788,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Manaháhta:n/Ka'nón:no"
+  },
+  {
+   "name": "Anishinaabewi- gichigami",
+   "kind": "water",
+   "px": 6070.5,
+   "py": 2579,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Anishinaabewi- gichigami"
+  },
+  {
+   "name": "Animbiigoo- Zaaga'igan",
+   "kind": "water",
+   "px": 5886,
+   "py": 2405,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Animbiigoo- Zaaga'igan"
+  },
+  {
+   "name": "Kangiqsualuk ilua",
+   "kind": "water",
+   "px": 5765.5,
+   "py": 1510.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 60,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kangiqsualuk ilua"
+  },
+  {
+   "name": "Saknirutiak Imanga / Avannaata Imaa",
+   "kind": "water",
+   "px": 6271.5,
+   "py": 116.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 50,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Saknirutiak Imanga / Avannaata I"
+  },
+  {
+   "name": "Wînipekw",
+   "kind": "water",
+   "px": 6166.5,
+   "py": 1895.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 40,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wînipekw"
+  },
+  {
+   "name": "Ungava kangiqluq",
+   "kind": "water",
+   "px": 6499,
+   "py": 1089.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 40,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ungava kangiqluq"
+  },
+  {
+   "name": "Chųų Gąįį Han/",
+   "kind": "water",
+   "px": 3040.5,
+   "py": 994,
+   "angle": 67.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Chųų Gąįį Han/"
+  },
+  {
+   "name": "Kuukpak/",
+   "kind": "water",
+   "px": 3148.5,
+   "py": 1137.5,
+   "angle": 63.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kuukpak/"
+  },
+  {
+   "name": "Yukon Njik/",
+   "kind": "water",
+   "px": 3114.5,
+   "py": 1158.5,
+   "angle": 63.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Yukon Njik/"
+  },
+  {
+   "name": "Yukon Njik/",
+   "kind": "water",
+   "px": 3225.5,
+   "py": 1384,
+   "angle": 25.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Yukon Njik/  copy"
+  },
+  {
+   "name": "Chu Nìikwän",
+   "kind": "water",
+   "px": 3211,
+   "py": 1410.5,
+   "angle": 25.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Chu Nìikwän"
+  },
+  {
+   "name": "/Chu Nìikwän",
+   "kind": "water",
+   "px": 3361.5,
+   "py": 1644,
+   "angle": 64.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "/Chu Nìikwän"
+  },
+  {
+   "name": "/Tágà Shäw",
+   "kind": "water",
+   "px": 3328,
+   "py": 1486,
+   "angle": 33.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "/Tágà Shäw"
+  },
+  {
+   "name": "Délin Chú",
+   "kind": "water",
+   "px": 3420.5,
+   "py": 1659.5,
+   "angle": 59.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Délin Chú"
+  },
+  {
+   "name": "Sahtú/ Sahtì",
+   "kind": "water",
+   "px": 4041,
+   "py": 1154.5,
+   "angle": 1.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Sahtú/ Sahtì"
+  },
+  {
+   "name": "Tu Nedhé/ Tucho/ Tı̨deè/ Tinde'e",
+   "kind": "water",
+   "px": 4345,
+   "py": 1605,
+   "angle": 1.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Tu Nedhé/ Tucho/ Tı̨deè/ Tinde'e"
+  },
+  {
+   "name": "Āðapāskāw",
+   "kind": "water",
+   "px": 4504.5,
+   "py": 1876.5,
+   "angle": 1.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Āðapāskāw"
+  },
+  {
+   "name": "Thew Too-ak",
+   "kind": "water",
+   "px": 4584,
+   "py": 1803,
+   "angle": -20.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Thew Too-ak"
+  },
+  {
+   "name": "'ejëretúecho",
+   "kind": "water",
+   "px": 4643,
+   "py": 2108.5,
+   "angle": 28,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "'ejëretúecho"
+  },
+  {
+   "name": "Qamani'tuaq",
+   "kind": "water",
+   "px": 5139.5,
+   "py": 1201,
+   "angle": -6.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Qamani'tuaq"
+  },
+  {
+   "name": "Igluligaarjuk",
+   "kind": "water",
+   "px": 5299.5,
+   "py": 1200,
+   "angle": 3.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Igluligaarjuk"
+  },
+  {
+   "name": "Akilinik",
+   "kind": "water",
+   "px": 4888.5,
+   "py": 1205,
+   "angle": -29.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Akilinik"
+  },
+  {
+   "name": "Akilinik",
+   "kind": "water",
+   "px": 4746.5,
+   "py": 1313.5,
+   "angle": -57.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Akilinik  copy"
+  },
+  {
+   "name": "Haningayok",
+   "kind": "water",
+   "px": 5015,
+   "py": 828,
+   "angle": 86.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Haningayok"
+  },
+  {
+   "name": "Mihkwâkamîw-sîpiy",
+   "kind": "water",
+   "px": 5465,
+   "py": 2726,
+   "angle": 68.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mihkwâkamîw-sîpiy"
+  },
+  {
+   "name": "Gojiji-ziibi",
+   "kind": "water",
+   "px": 5646.5,
+   "py": 2584,
+   "angle": -13.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Gojiji-ziibi"
+  },
+  {
+   "name": "Babiikwaawangaa- zaaga'igan",
+   "kind": "water",
+   "px": 5549,
+   "py": 2574,
+   "angle": -13.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Babiikwaawangaa- zaaga'igan"
+  },
+  {
+   "name": "Miskwagamiiwi- zaaga'igan",
+   "kind": "water",
+   "px": 5539.5,
+   "py": 2684.5,
+   "angle": -13.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 10,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Miskwagamiiwi- zaaga'igan"
+  },
+  {
+   "name": "Powinigow sîpiy",
+   "kind": "water",
+   "px": 5332.5,
+   "py": 1929.5,
+   "angle": -27.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Powinigow sîpiy"
+  },
+  {
+   "name": "Wînipêk",
+   "kind": "water",
+   "px": 5275.5,
+   "py": 2306.5,
+   "angle": -1.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wînipêk"
+  },
+  {
+   "name": "Kisiskâciwani-sîpiy",
+   "kind": "water",
+   "px": 4990.5,
+   "py": 2257.5,
+   "angle": -33.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kisiskâciwani-sîpiy"
+  },
+  {
+   "name": "Kisiskâciwani-sîpiy/",
+   "kind": "water",
+   "px": 4664.5,
+   "py": 2354.5,
+   "angle": 33.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kisiskâciwani-sîpiy/"
+  },
+  {
+   "name": "Ogícize wakpá",
+   "kind": "water",
+   "px": 4645,
+   "py": 2383,
+   "angle": 33.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ogícize wakpá"
+  },
+  {
+   "name": "Kisiskâciwani-sîpiy",
+   "kind": "water",
+   "px": 4325.5,
+   "py": 2391.5,
+   "angle": -30.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kisiskâciwani-sîpiy  copy 2"
+  },
+  {
+   "name": "Wâwâskêsiw-sîpiy",
+   "kind": "water",
+   "px": 4716.5,
+   "py": 2566.5,
+   "angle": 5.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wâwâskêsiw-sîpiy"
+  },
+  {
+   "name": "Wâwâskêsiw-sîpiy",
+   "kind": "water",
+   "px": 4325.5,
+   "py": 2576.5,
+   "angle": 5.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wâwâskêsiw-sîpiy  copy"
+  },
+  {
+   "name": "Mâhtâwi-sîpiy",
+   "kind": "water",
+   "px": 5222.5,
+   "py": 1862,
+   "angle": 7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mâhtâwi-sîpiy"
+  },
+  {
+   "name": "Mâhtâwi-sîpiy",
+   "kind": "water",
+   "px": 4936.5,
+   "py": 2097,
+   "angle": -21.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mâhtâwi-sîpiy  copy"
+  },
+  {
+   "name": "Tshishe-Manikuakan",
+   "kind": "water",
+   "px": 6886,
+   "py": 1731.5,
+   "angle": 1.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Tshishe-Manikuakan"
+  },
+  {
+   "name": "Peribounka",
+   "kind": "water",
+   "px": 6775.5,
+   "py": 1895.5,
+   "angle": 53.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Peribounka"
+  },
+  {
+   "name": "Kuukpak/",
+   "kind": "water",
+   "px": 2862.5,
+   "py": 737.5,
+   "angle": -7.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kuukpak/"
+  },
+  {
+   "name": "Kuukpik",
+   "kind": "water",
+   "px": 2812.5,
+   "py": 569,
+   "angle": -7.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kuukpik"
+  },
+  {
+   "name": "Kuukpik",
+   "kind": "water",
+   "px": 2592.5,
+   "py": 508.5,
+   "angle": 26.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kuukpik  copy"
+  },
+  {
+   "name": "Kobuk",
+   "kind": "water",
+   "px": 2782.5,
+   "py": 818.5,
+   "angle": -17.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kobuk"
+  },
+  {
+   "name": "Holoatna/",
+   "kind": "water",
+   "px": 2517.5,
+   "py": 860.5,
+   "angle": -15.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Holoatna/"
+  },
+  {
+   "name": "Déh cho",
+   "kind": "water",
+   "px": 3557.5,
+   "py": 968,
+   "angle": -14.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Déh cho"
+  },
+  {
+   "name": "Déh cho",
+   "kind": "water",
+   "px": 3678.5,
+   "py": 1070,
+   "angle": 53,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Déh cho"
+  },
+  {
+   "name": "Déh cho",
+   "kind": "water",
+   "px": 3890.5,
+   "py": 1390,
+   "angle": 71.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Déh cho"
+  },
+  {
+   "name": "Déh cho",
+   "kind": "water",
+   "px": 4058.5,
+   "py": 1612,
+   "angle": 26.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Déh cho"
+  },
+  {
+   "name": "Nácháhdeh",
+   "kind": "water",
+   "px": 3938.5,
+   "py": 1616.5,
+   "angle": -28.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nácháhdeh"
+  },
+  {
+   "name": "Nácháhdeh",
+   "kind": "water",
+   "px": 3815,
+   "py": 1778.5,
+   "angle": -49.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nácháhdeh  copy"
+  },
+  {
+   "name": "Tthenáágó Dehé",
+   "kind": "water",
+   "px": 3793,
+   "py": 1575.5,
+   "angle": 35.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Tthenáágó Dehé"
+  },
+  {
+   "name": "Sahtúdé",
+   "kind": "water",
+   "px": 3874,
+   "py": 1235,
+   "angle": -1.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Sahtúdé"
+  },
+  {
+   "name": "Des Nedhé",
+   "kind": "water",
+   "px": 4425,
+   "py": 1691.5,
+   "angle": 54.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Des Nedhé"
+  },
+  {
+   "name": "Kuigpak",
+   "kind": "water",
+   "px": 2121,
+   "py": 1090.5,
+   "angle": 41,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kuigpak"
+  },
+  {
+   "name": "J'aajvaam",
+   "kind": "water",
+   "px": 1366.5,
+   "py": 185,
+   "angle": 52.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "J'aajvaam"
+  },
+  {
+   "name": "J'aajvaam",
+   "kind": "water",
+   "px": 1413.5,
+   "py": 53,
+   "angle": 4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "J'aajvaam  copy"
+  },
+  {
+   "name": "Kusquqvak",
+   "kind": "water",
+   "px": 2165,
+   "py": 1205,
+   "angle": -32.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kusquqvak"
+  },
+  {
+   "name": "E'rvytgyn",
+   "kind": "water",
+   "px": 1995.5,
+   "py": 661.5,
+   "angle": -32.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "E'rvytgyn"
+  },
+  {
+   "name": "Kusquqvak",
+   "kind": "water",
+   "px": 2418.5,
+   "py": 1177.5,
+   "angle": -47.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kusquqvak  copy"
+  },
+  {
+   "name": "Ch’ôonjik",
+   "kind": "water",
+   "px": 3142.5,
+   "py": 910,
+   "angle": -13.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ch’ôonjik"
+  },
+  {
+   "name": "Ch’ôonjik",
+   "kind": "water",
+   "px": 3283.5,
+   "py": 1007,
+   "angle": -43,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ch’ôonjik  copy"
+  },
+  {
+   "name": "Tth’iitu’ Niign",
+   "kind": "water",
+   "px": 2927,
+   "py": 1176.5,
+   "angle": 39.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Tth’iitu’ Niign"
+  },
+  {
+   "name": "Tth’iitu’ Niign",
+   "kind": "water",
+   "px": 3066.5,
+   "py": 1330,
+   "angle": 58.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Tth’iitu’ Niign"
+  },
+  {
+   "name": "Güirinoko",
+   "kind": "water",
+   "px": 9173.5,
+   "py": 5152.5,
+   "angle": -60,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Güirinoko"
+  },
+  {
+   "name": "Gūirinoko",
+   "kind": "water",
+   "px": 9280.5,
+   "py": 5005.5,
+   "angle": -11.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Gūirinoko"
+  },
+  {
+   "name": "Güirinoko",
+   "kind": "water",
+   "px": 9232.5,
+   "py": 5400,
+   "angle": 58.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Güirinoko"
+  },
+  {
+   "name": "Wayari",
+   "kind": "water",
+   "px": 9183.5,
+   "py": 5575.5,
+   "angle": -56.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wayari"
+  },
+  {
+   "name": "Wayari",
+   "kind": "water",
+   "px": 9066,
+   "py": 5685.5,
+   "angle": -48.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wayari  copy"
+  },
+  {
+   "name": "Wayari",
+   "kind": "water",
+   "px": 8918,
+   "py": 5848.5,
+   "angle": -48.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wayari  copy 2"
+  },
+  {
+   "name": "Mipah",
+   "kind": "water",
+   "px": 9218,
+   "py": 5638.5,
+   "angle": -48.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mipah"
+  },
+  {
+   "name": "Güirinoko",
+   "kind": "water",
+   "px": 9414,
+   "py": 5461.5,
+   "angle": 19,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Güirinoko"
+  },
+  {
+   "name": "Güirinoko",
+   "kind": "water",
+   "px": 9560,
+   "py": 5427.5,
+   "angle": 19,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Güirinoko"
+  },
+  {
+   "name": "Güirinoko",
+   "kind": "water",
+   "px": 9696,
+   "py": 5426.5,
+   "angle": -19.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Güirinoko"
+  },
+  {
+   "name": "Güirinoko",
+   "kind": "water",
+   "px": 9527,
+   "py": 4736.5,
+   "angle": -19.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Güirinoko"
+  },
+  {
+   "name": "Güirinoko",
+   "kind": "water",
+   "px": 9400,
+   "py": 4872,
+   "angle": -55,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Güirinoko"
+  },
+  {
+   "name": "Coquibacoa",
+   "kind": "water",
+   "px": 8645,
+   "py": 5184,
+   "angle": 54.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Coquibacoa"
+  },
+  {
+   "name": "Kuigpak/",
+   "kind": "water",
+   "px": 2345,
+   "py": 986,
+   "angle": -40.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kuigpak/  copy"
+  },
+  {
+   "name": "Kuukpak",
+   "kind": "water",
+   "px": 2481,
+   "py": 949.5,
+   "angle": 38.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kuukpak"
+  },
+  {
+   "name": "Chichewan",
+   "kind": "water",
+   "px": 5741.5,
+   "py": 2316.5,
+   "angle": -39.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Chichewan"
+  },
+  {
+   "name": "Chichewan",
+   "kind": "water",
+   "px": 6131.5,
+   "py": 2073,
+   "angle": -47.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Chichewan  copy"
+  },
+  {
+   "name": "Chichewan",
+   "kind": "water",
+   "px": 5969,
+   "py": 2175,
+   "angle": -3.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Chichewan  copy 2"
+  },
+  {
+   "name": "Misi-ziibi/",
+   "kind": "water",
+   "px": 5819.5,
+   "py": 2928,
+   "angle": 20.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Misi-ziibi/"
+  },
+  {
+   "name": "Boojwiikwed",
+   "kind": "water",
+   "px": 6091,
+   "py": 2791.5,
+   "angle": -77,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 14,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Boojwiikwed"
+  },
+  {
+   "name": "Ñí Bráxge/",
+   "kind": "water",
+   "px": 5405,
+   "py": 3365.5,
+   "angle": 16.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ñí Bráxge/"
+  },
+  {
+   "name": "Ní Btháska",
+   "kind": "water",
+   "px": 5519,
+   "py": 3330,
+   "angle": -54.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ní Btháska"
+  },
+  {
+   "name": "Nibtháska kʰe/",
+   "kind": "water",
+   "px": 5503.5,
+   "py": 3307.5,
+   "angle": -54.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nibtháska  kʰe/"
+  },
+  {
+   "name": "Mníšoše/",
+   "kind": "water",
+   "px": 5577,
+   "py": 3160.5,
+   "angle": 13.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mníšoše/"
+  },
+  {
+   "name": "Ñíšúje",
+   "kind": "water",
+   "px": 5631,
+   "py": 3202.5,
+   "angle": 58.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ñíšúje"
+  },
+  {
+   "name": "Nishude kʰe",
+   "kind": "water",
+   "px": 5568,
+   "py": 3221,
+   "angle": 15.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nishude kʰe"
+  },
+  {
+   "name": "Ni-shu-de/",
+   "kind": "water",
+   "px": 5562.5,
+   "py": 3189,
+   "angle": 13.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ni-shu-de/"
+  },
+  {
+   "name": "Kícpaaruksti'/",
+   "kind": "water",
+   "px": 5740,
+   "py": 3369,
+   "angle": 45.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kícpaaruksti'/"
+  },
+  {
+   "name": "Níišoce/",
+   "kind": "water",
+   "px": 5696.5,
+   "py": 3369,
+   "angle": 45.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Níišoce/"
+  },
+  {
+   "name": "Nishóje/",
+   "kind": "water",
+   "px": 5856.5,
+   "py": 3398.5,
+   "angle": -34.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nishóje/"
+  },
+  {
+   "name": "Wéc'a óožu",
+   "kind": "water",
+   "px": 5911.5,
+   "py": 3478.5,
+   "angle": -10.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wéc'a óožu"
+  },
+  {
+   "name": "Peekamiiki",
+   "kind": "water",
+   "px": 5871.5,
+   "py": 3430,
+   "angle": -17.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Peekamiiki"
+  },
+  {
+   "name": "siipiiwi",
+   "kind": "water",
+   "px": 5954,
+   "py": 3444.5,
+   "angle": 28.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "siipiiwi"
+  },
+  {
+   "name": "Nízhudse Tonga/",
+   "kind": "water",
+   "px": 5612.5,
+   "py": 3583.5,
+   "angle": 22.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nízhudse Tonga/"
+  },
+  {
+   "name": "Ue-cate Hvcce/",
+   "kind": "water",
+   "px": 6019.5,
+   "py": 3735.5,
+   "angle": 16.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ue-cate Hvcce/"
+  },
+  {
+   "name": "Okahpa okhina",
+   "kind": "water",
+   "px": 6024,
+   "py": 3775,
+   "angle": 16.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Okahpa okhina"
+  },
+  {
+   "name": "Ue-cate",
+   "kind": "water",
+   "px": 6021,
+   "py": 3937,
+   "angle": 82.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ue-cate"
+  },
+  {
+   "name": "/Tawishimili",
+   "kind": "water",
+   "px": 5992,
+   "py": 3951,
+   "angle": 68.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "/Tawishimili"
+  },
+  {
+   "name": "/Oka humma",
+   "kind": "water",
+   "px": 5970,
+   "py": 3965.5,
+   "angle": 68.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "/Oka humma"
+  },
+  {
+   "name": "Rvkku",
+   "kind": "water",
+   "px": 6046.5,
+   "py": 4000.5,
+   "angle": 43.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Rvkku"
+  },
+  {
+   "name": "Tololohtlan",
+   "kind": "water",
+   "px": 5400.5,
+   "py": 5162,
+   "angle": 52.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Tololohtlan"
+  },
+  {
+   "name": "Tololohtlan",
+   "kind": "water",
+   "px": 5582,
+   "py": 5231,
+   "angle": -13.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Tololohtlan  copy"
+  },
+  {
+   "name": "Tololohtlan",
+   "kind": "water",
+   "px": 5740.5,
+   "py": 5219,
+   "angle": 17.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Tololohtlan  copy 2"
+  },
+  {
+   "name": "Mexcala",
+   "kind": "water",
+   "px": 5815,
+   "py": 5396,
+   "angle": 17.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mexcala"
+  },
+  {
+   "name": "Mexcala",
+   "kind": "water",
+   "px": 5968.5,
+   "py": 5361,
+   "angle": -57.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mexcala  copy"
+  },
+  {
+   "name": "Nízhuje/",
+   "kind": "water",
+   "px": 5610.5,
+   "py": 3618.5,
+   "angle": 22.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nízhuje/"
+  },
+  {
+   "name": "Ñí Xgá/",
+   "kind": "water",
+   "px": 5701.5,
+   "py": 3666,
+   "angle": 60.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ñí Xgá/"
+  },
+  {
+   "name": "Kícka",
+   "kind": "water",
+   "px": 5656.5,
+   "py": 3659,
+   "angle": 60.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kícka"
+  },
+  {
+   "name": "Nízhuje",
+   "kind": "water",
+   "px": 5265,
+   "py": 3681.5,
+   "angle": -18.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nízhuje  copy"
+  },
+  {
+   "name": "Hoxeeniiniicie/",
+   "kind": "water",
+   "px": 5164.5,
+   "py": 3656.5,
+   "angle": 3.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Hoxeeniiniicie/"
+  },
+  {
+   "name": "Hoxeeniiniicie/",
+   "kind": "water",
+   "px": 5498.5,
+   "py": 3604.5,
+   "angle": -62.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Hoxeeniiniicie/  copy"
+  },
+  {
+   "name": "Nízhudse Tonga/",
+   "kind": "water",
+   "px": 5158.5,
+   "py": 3693,
+   "angle": 3.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nízhudse Tonga/"
+  },
+  {
+   "name": "Boo'oowu'",
+   "kind": "water",
+   "px": 5488.5,
+   "py": 3929,
+   "angle": -8.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Boo'oowu'"
+  },
+  {
+   "name": "Ahumatau Mete'l",
+   "kind": "water",
+   "px": 5711,
+   "py": 4603.5,
+   "angle": 58.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ahumatau Mete'l"
+  },
+  {
+   "name": "Ebi Okwe/",
+   "kind": "water",
+   "px": 5468,
+   "py": 4365.5,
+   "angle": -5.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ebi Okwe/"
+  },
+  {
+   "name": "Vāu-êl",
+   "kind": "water",
+   "px": 5473,
+   "py": 4400,
+   "angle": -5.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Vāu-êl"
+  },
+  {
+   "name": "/Pia Pasiwahunu/",
+   "kind": "water",
+   "px": 5770,
+   "py": 3924,
+   "angle": -8.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "/Pia Pasiwahunu/"
+  },
+  {
+   "name": "Bah'hatteno",
+   "kind": "water",
+   "px": 5780,
+   "py": 3963.5,
+   "angle": -8.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Bah'hatteno"
+  },
+  {
+   "name": "Mníšoše",
+   "kind": "water",
+   "px": 5247,
+   "py": 2853.5,
+   "angle": 62.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mníšoše   copy 3"
+  },
+  {
+   "name": "Mníšoše/",
+   "kind": "water",
+   "px": 5355,
+   "py": 3070.5,
+   "angle": 8.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mníšoše/"
+  },
+  {
+   "name": "É'ometaa'e",
+   "kind": "water",
+   "px": 5335.5,
+   "py": 3100.5,
+   "angle": 8.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "É'ometaa'e"
+  },
+  {
+   "name": "É'ometaa'e/",
+   "kind": "water",
+   "px": 5162.5,
+   "py": 2795,
+   "angle": 8.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "É'ometaa'e/"
+  },
+  {
+   "name": "/Tswaarúxti'/",
+   "kind": "water",
+   "px": 5289.5,
+   "py": 2944.5,
+   "angle": 64.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "/Tswaarúxti'/"
+  },
+  {
+   "name": "Awáati",
+   "kind": "water",
+   "px": 5255,
+   "py": 2928,
+   "angle": 64.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Awáati"
+  },
+  {
+   "name": "Mi'cíi'riaashish/",
+   "kind": "water",
+   "px": 4998.5,
+   "py": 2833,
+   "angle": -64.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mi'cíi'riaashish/"
+  },
+  {
+   "name": "Mníšoše",
+   "kind": "water",
+   "px": 4948,
+   "py": 2792.5,
+   "angle": -12.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mníšoše"
+  },
+  {
+   "name": "Awáatigáasha",
+   "kind": "water",
+   "px": 5068.5,
+   "py": 2931,
+   "angle": -88.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Awáatigáasha"
+  },
+  {
+   "name": "Aashisee/",
+   "kind": "water",
+   "px": 4706.5,
+   "py": 2854.5,
+   "angle": -12.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Aashisee/"
+  },
+  {
+   "name": "Iichíilikaashaashe/",
+   "kind": "water",
+   "px": 4838,
+   "py": 3045,
+   "angle": -40.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Iichíilikaashaashe/"
+  },
+  {
+   "name": "Báasníícááh/",
+   "kind": "water",
+   "px": 4819,
+   "py": 2846.5,
+   "angle": -12.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Báasníícááh/"
+  },
+  {
+   "name": "Mníšoše/",
+   "kind": "water",
+   "px": 4622.5,
+   "py": 2850.5,
+   "angle": -35.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mníšoše/"
+  },
+  {
+   "name": "Heháka",
+   "kind": "water",
+   "px": 4885,
+   "py": 2968,
+   "angle": -6.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Heháka"
+  },
+  {
+   "name": "Beesniicie/",
+   "kind": "water",
+   "px": 4718.5,
+   "py": 3046.5,
+   "angle": 12.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Beesniicie/"
+  },
+  {
+   "name": "Hehága Wakpá/",
+   "kind": "water",
+   "px": 5105,
+   "py": 2759.5,
+   "angle": 8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Hehága Wakpá/"
+  },
+  {
+   "name": "'iwɔ́siihníícááh/",
+   "kind": "water",
+   "px": 4820.5,
+   "py": 3028,
+   "angle": -38.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "'iwɔ́siihníícááh/"
+  },
+  {
+   "name": "Wimahl/",
+   "kind": "water",
+   "px": 3972.5,
+   "py": 3079.5,
+   "angle": 1.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wimahl/"
+  },
+  {
+   "name": "Iyagatł Imał/",
+   "kind": "water",
+   "px": 3876,
+   "py": 3064.5,
+   "angle": 61.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Iyagatł  Imał/"
+  },
+  {
+   "name": "Sto:lo/",
+   "kind": "water",
+   "px": 3932.5,
+   "py": 2757.5,
+   "angle": -12,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Sto:lo/"
+  },
+  {
+   "name": "'elhdaqox/",
+   "kind": "water",
+   "px": 3943.5,
+   "py": 2572,
+   "angle": 68.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "'elhdaqox/"
+  },
+  {
+   "name": "Tooti'",
+   "kind": "water",
+   "px": 3795,
+   "py": 2031.5,
+   "angle": 58,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Tooti'"
+  },
+  {
+   "name": "Tooti'",
+   "kind": "water",
+   "px": 3693.5,
+   "py": 2005.5,
+   "angle": -48.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Tooti'"
+  },
+  {
+   "name": "Saaghii Naachii",
+   "kind": "water",
+   "px": 4049.5,
+   "py": 2112,
+   "angle": -4.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Saaghii Naachii"
+  },
+  {
+   "name": "Lhtako",
+   "kind": "water",
+   "px": 3888,
+   "py": 2352,
+   "angle": -89.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Lhtako"
+  },
+  {
+   "name": "Xsan",
+   "kind": "water",
+   "px": 3618,
+   "py": 2125,
+   "angle": -87.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Xsan"
+  },
+  {
+   "name": "Pik'uunen píik'un",
+   "kind": "water",
+   "px": 4258,
+   "py": 3036.5,
+   "angle": 57,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Pik'uunen píik'un"
+  },
+  {
+   "name": "Wilé·mat",
+   "kind": "water",
+   "px": 3867,
+   "py": 3192,
+   "angle": 95.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wilé·mat"
+  },
+  {
+   "name": "Swah'netk'qhu",
+   "kind": "water",
+   "px": 4174,
+   "py": 2613.5,
+   "angle": 66.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Swah'netk'qhu"
+  },
+  {
+   "name": "Nch'i-Wàna/",
+   "kind": "water",
+   "px": 4082.5,
+   "py": 2861.5,
+   "angle": -10.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nch'i-Wàna/"
+  },
+  {
+   "name": "Nkʷtnetkʷ/",
+   "kind": "water",
+   "px": 4161.5,
+   "py": 2888.5,
+   "angle": -49,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nkʷtnetkʷ/"
+  },
+  {
+   "name": "Nxʷntkʷitkʷ/",
+   "kind": "water",
+   "px": 4178.5,
+   "py": 2790.5,
+   "angle": -38.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nxʷntkʷitkʷ/"
+  },
+  {
+   "name": "Xuyelp",
+   "kind": "water",
+   "px": 4228.5,
+   "py": 2831.5,
+   "angle": 70.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Xuyelp"
+  },
+  {
+   "name": "Yatoo",
+   "kind": "water",
+   "px": 3195.5,
+   "py": 2421.5,
+   "angle": -1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Yatoo"
+  },
+  {
+   "name": "Yabahtì/ Yábahtúé/ Chuu Choo/ Tucho",
+   "kind": "water",
+   "px": 3427.5,
+   "py": 436,
+   "angle": -1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Yabahtì/ Yábahtúé/ Chuu Choo/ Tu"
+  },
+  {
+   "name": "Lam'in Qəχ/ Pila Ğerq",
+   "kind": "water",
+   "px": 271,
+   "py": 102.5,
+   "angle": -1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Lam'in Qəχ/ Pila Ğerq"
+  },
+  {
+   "name": "‘Eteyekuus",
+   "kind": "water",
+   "px": 3558,
+   "py": 3037.5,
+   "angle": -1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "‘Eteyekuus"
+  },
+  {
+   "name": "Ha'wiik",
+   "kind": "water",
+   "px": 4212.5,
+   "py": 4303.5,
+   "angle": -1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ha'wiik"
+  },
+  {
+   "name": "Wakpá/",
+   "kind": "water",
+   "px": 4943,
+   "py": 2926,
+   "angle": -54.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wakpá/"
+  },
+  {
+   "name": "Aahkawirahkatá/",
+   "kind": "water",
+   "px": 4976,
+   "py": 2925.5,
+   "angle": -53.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Aahkawirahkatá/"
+  },
+  {
+   "name": "Mo’éhoeo’hé’e",
+   "kind": "water",
+   "px": 4994.5,
+   "py": 2942,
+   "angle": -53.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mo’éhoeo’hé’e"
+  },
+  {
+   "name": "Phaŋkéska",
+   "kind": "water",
+   "px": 5384.5,
+   "py": 3397,
+   "angle": 16.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Phaŋkéska"
+  },
+  {
+   "name": "Wakpá/",
+   "kind": "water",
+   "px": 5473,
+   "py": 3399.5,
+   "angle": -14.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wakpá/"
+  },
+  {
+   "name": "Kíckatus/",
+   "kind": "water",
+   "px": 5547,
+   "py": 3339,
+   "angle": -56.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kíckatus/"
+  },
+  {
+   "name": "tede tu",
+   "kind": "water",
+   "px": 5568.5,
+   "py": 3354,
+   "angle": -55.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "tede tu"
+  },
+  {
+   "name": "besh",
+   "kind": "water",
+   "px": 5532.5,
+   "py": 3404,
+   "angle": -42.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "besh"
+  },
+  {
+   "name": "K’a besh’ tu’/",
+   "kind": "water",
+   "px": 5178.5,
+   "py": 3336.5,
+   "angle": 16,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "K’a besh’ tu’/"
+  },
+  {
+   "name": "Bei’i’ei-niicie",
+   "kind": "water",
+   "px": 5156.5,
+   "py": 3361,
+   "angle": 16,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Bei’i’ei-niicie"
+  },
+  {
+   "name": "Deł chil tu’/",
+   "kind": "water",
+   "px": 5233,
+   "py": 3396,
+   "angle": -31.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Deł chil tu’/"
+  },
+  {
+   "name": "Niineniiniicie",
+   "kind": "water",
+   "px": 5248,
+   "py": 3422,
+   "angle": -31.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Niineniiniicie"
+  },
+  {
+   "name": "‘A bah",
+   "kind": "water",
+   "px": 5486.5,
+   "py": 3426,
+   "angle": -12.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "‘A bah"
+  },
+  {
+   "name": "-siipiiwi/",
+   "kind": "water",
+   "px": 6038.5,
+   "py": 3332,
+   "angle": 26.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "-siipiiwi/"
+  },
+  {
+   "name": "Beesniicie",
+   "kind": "water",
+   "px": 6017,
+   "py": 3349.5,
+   "angle": 26.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Beesniicie"
+  },
+  {
+   "name": "Báhat Sássin/Xósáu",
+   "kind": "water",
+   "px": 6206.5,
+   "py": 3785.5,
+   "angle": -79.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Báhat Sássin/Xósáu"
+  },
+  {
+   "name": "Ma'xeé'ometāā'e/",
+   "kind": "water",
+   "px": 5934,
+   "py": 3019.5,
+   "angle": 65.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ma'xeé'ometāā'e/"
+  },
+  {
+   "name": "Kickaátit/",
+   "kind": "water",
+   "px": 5911.5,
+   "py": 3044.5,
+   "angle": 65.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kickaátit/"
+  },
+  {
+   "name": "Ñíta /",
+   "kind": "water",
+   "px": 5993,
+   "py": 3108,
+   "angle": 22,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ñíta  /"
+  },
+  {
+   "name": "Hahcicobá",
+   "kind": "water",
+   "px": 6019.5,
+   "py": 3161.5,
+   "angle": -47.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Hahcicobá"
+  },
+  {
+   "name": "Mihsi",
+   "kind": "water",
+   "px": 5994,
+   "py": 3287.5,
+   "angle": 67,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mihsi"
+  },
+  {
+   "name": "Kickaátit/",
+   "kind": "water",
+   "px": 5961.5,
+   "py": 3277.5,
+   "angle": 83.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kickaátit/"
+  },
+  {
+   "name": "Mníšošethąka/",
+   "kind": "water",
+   "px": 5828.5,
+   "py": 2965.5,
+   "angle": 20.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mníšošethąka/"
+  },
+  {
+   "name": "Bohema-mem/",
+   "kind": "water",
+   "px": 3926.5,
+   "py": 3624,
+   "angle": 77.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Bohema-mem/"
+  },
+  {
+   "name": "Daʔaw",
+   "kind": "water",
+   "px": 4039.5,
+   "py": 3683.5,
+   "angle": 77.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Daʔaw"
+  },
+  {
+   "name": "Piapaa/ Niico'ooowu'",
+   "kind": "water",
+   "px": 4567.5,
+   "py": 3486,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Piapaa/ Niico'ooowu'"
+  },
+  {
+   "name": "Nom-tee-mem",
+   "kind": "water",
+   "px": 3895,
+   "py": 3629.5,
+   "angle": 77.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nom-tee-mem"
+  },
+  {
+   "name": "Inoka siipiiwi/",
+   "kind": "water",
+   "px": 6082,
+   "py": 3253.5,
+   "angle": -63,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Inoka siipiiwi/"
+  },
+  {
+   "name": "Ininwewi-ziibi",
+   "kind": "water",
+   "px": 6100.5,
+   "py": 3267.5,
+   "angle": -63,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ininwewi-ziibi"
+  },
+  {
+   "name": "Dootoogang-aki-ziibi/",
+   "kind": "water",
+   "px": 6229.5,
+   "py": 3096,
+   "angle": -26.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Dootoogang-aki-ziibi/"
+  },
+  {
+   "name": "Mahweehkiki siipiiwi",
+   "kind": "water",
+   "px": 6231,
+   "py": 3123,
+   "angle": -26.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mahweehkiki siipiiwi"
+  },
+  {
+   "name": "Balbásha/",
+   "kind": "water",
+   "px": 6237.5,
+   "py": 4046,
+   "angle": 88.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Balbásha/"
+  },
+  {
+   "name": "Sakti Lhafa’ Okhina’/",
+   "kind": "water",
+   "px": 6186.5,
+   "py": 3730.5,
+   "angle": -79.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Sakti Lhafa’ Okhina’/"
+  },
+  {
+   "name": "Tawishit'ɛ",
+   "kind": "water",
+   "px": 6203.5,
+   "py": 4042,
+   "angle": 88.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Tawishit'ɛ"
+  },
+  {
+   "name": "Posoge/Paslápaane/",
+   "kind": "water",
+   "px": 5012,
+   "py": 4062.5,
+   "angle": -84.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Posoge/Paslápaane/"
+  },
+  {
+   "name": "Tó Ba'áadi /",
+   "kind": "water",
+   "px": 5008.5,
+   "py": 3731,
+   "angle": 9.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Tó Ba'áadi /"
+  },
+  {
+   "name": "Ha'xwal/",
+   "kind": "water",
+   "px": 4424,
+   "py": 4272,
+   "angle": -55.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ha'xwal/"
+  },
+  {
+   "name": "'Aha Kwahwat/",
+   "kind": "water",
+   "px": 4455.5,
+   "py": 4133,
+   "angle": -68.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "'Aha Kwahwat/"
+  },
+  {
+   "name": "Pagáa'",
+   "kind": "water",
+   "px": 4559,
+   "py": 3914,
+   "angle": -25.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Pagáa'"
+  },
+  {
+   "name": "Hakataya/",
+   "kind": "water",
+   "px": 4491.5,
+   "py": 3988,
+   "angle": -25.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Hakataya/"
+  },
+  {
+   "name": "Bes tookooxuusee’",
+   "kind": "water",
+   "px": 4862,
+   "py": 3604.5,
+   "angle": -27.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Bes tookooxuusee’"
+  },
+  {
+   "name": "Suuxwal",
+   "kind": "water",
+   "px": 4510.5,
+   "py": 4391,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Suuxwal"
+  },
+  {
+   "name": "Āyōllohco Mēxihco",
+   "kind": "water",
+   "px": 6546,
+   "py": 4533.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 30,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Āyōllohco Mēxihco"
+  },
+  {
+   "name": "Hiak Vatwe",
+   "kind": "water",
+   "px": 4903,
+   "py": 4466.5,
+   "angle": 75.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Hiak Vatwe"
+  },
+  {
+   "name": "Hiak Vatwe",
+   "kind": "water",
+   "px": 4865,
+   "py": 4633.5,
+   "angle": -73.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Hiak Vatwe  copy"
+  },
+  {
+   "name": "Mayaimi/ Okichubi",
+   "kind": "water",
+   "px": 7107.5,
+   "py": 4092,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mayaimi/ Okichubi"
+  },
+  {
+   "name": "Cocibolca",
+   "kind": "water",
+   "px": 7342.5,
+   "py": 5609,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Cocibolca"
+  },
+  {
+   "name": "Wanki",
+   "kind": "water",
+   "px": 7349.5,
+   "py": 5254.5,
+   "angle": -39.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wanki"
+  },
+  {
+   "name": "Wanki",
+   "kind": "water",
+   "px": 7228,
+   "py": 5373.5,
+   "angle": -60.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wanki"
+  },
+  {
+   "name": "Nimaja’",
+   "kind": "water",
+   "px": 6872,
+   "py": 5390,
+   "angle": -47.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nimaja’"
+  },
+  {
+   "name": "Nimaja’",
+   "kind": "water",
+   "px": 6767.5,
+   "py": 5461.5,
+   "angle": -13,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Nimaja’  copy"
+  },
+  {
+   "name": "Awaltara",
+   "kind": "water",
+   "px": 7427.5,
+   "py": 5403,
+   "angle": 13.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Awaltara"
+  },
+  {
+   "name": "Awaltara",
+   "kind": "water",
+   "px": 7322,
+   "py": 5474.5,
+   "angle": -61.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Awaltara  copy"
+  },
+  {
+   "name": "Yuma",
+   "kind": "water",
+   "px": 8372,
+   "py": 5335.5,
+   "angle": 50.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Yuma"
+  },
+  {
+   "name": "Karakalí",
+   "kind": "water",
+   "px": 8329,
+   "py": 5240,
+   "angle": 50.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Karakalí"
+  },
+  {
+   "name": "Yuma",
+   "kind": "water",
+   "px": 8538,
+   "py": 5429,
+   "angle": 81.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Yuma  copy"
+  },
+  {
+   "name": "Yuma",
+   "kind": "water",
+   "px": 8551,
+   "py": 5568,
+   "angle": -75.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Yuma  copy 2"
+  },
+  {
+   "name": "Yuma",
+   "kind": "water",
+   "px": 8621.5,
+   "py": 5808.5,
+   "angle": 69.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Yuma  copy 3"
+  },
+  {
+   "name": "Bredunco/",
+   "kind": "water",
+   "px": 8511.5,
+   "py": 5802.5,
+   "angle": 83.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Bredunco/"
+  },
+  {
+   "name": "Lili",
+   "kind": "water",
+   "px": 8484,
+   "py": 5803,
+   "angle": 83.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Lili"
+  },
+  {
+   "name": "Bredunco/",
+   "kind": "water",
+   "px": 8396.5,
+   "py": 5606.5,
+   "angle": -61.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Bredunco/  copy"
+  },
+  {
+   "name": "Lili",
+   "kind": "water",
+   "px": 8420,
+   "py": 5622.5,
+   "angle": -61.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Lili  copy"
+  },
+  {
+   "name": "Bredunco/",
+   "kind": "water",
+   "px": 8456,
+   "py": 5435,
+   "angle": 72.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Bredunco/  copy 2"
+  },
+  {
+   "name": "Lili",
+   "kind": "water",
+   "px": 8429,
+   "py": 5441.5,
+   "angle": 72.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Lili  copy 2"
+  },
+  {
+   "name": "Mets'ichi chewa",
+   "kind": "water",
+   "px": 5043.5,
+   "py": 3906.5,
+   "angle": -67,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Mets'ichi chewa"
+  },
+  {
+   "name": "Kaniatarowanénhne/",
+   "kind": "water",
+   "px": 6813,
+   "py": 2484.5,
+   "angle": -61.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kaniatarowanénhne/"
+  },
+  {
+   "name": "Gichiga",
+   "kind": "water",
+   "px": 6864,
+   "py": 2350,
+   "angle": -87,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Gichiga"
+  },
+  {
+   "name": "Gichi-ziibi",
+   "kind": "water",
+   "px": 6590,
+   "py": 2449.5,
+   "angle": -15,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Gichi-ziibi"
+  },
+  {
+   "name": "Gichi-nibiinsing- zaaga'igan",
+   "kind": "water",
+   "px": 6503,
+   "py": 2486.5,
+   "angle": -19.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 10,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Gichi-nibiinsing- zaaga'igan"
+  },
+  {
+   "name": "Ouentironk",
+   "kind": "water",
+   "px": 6595,
+   "py": 2645,
+   "angle": -15,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 10,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ouentironk"
+  },
+  {
+   "name": "mi-ziibi",
+   "kind": "water",
+   "px": 6884,
+   "py": 2280.5,
+   "angle": -62.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "mi-ziibi"
+  },
+  {
+   "name": "Kanahnòn:ke/",
+   "kind": "water",
+   "px": 6544,
+   "py": 2878,
+   "angle": -37.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kanahnòn:ke/"
+  },
+  {
+   "name": "Wolastoq",
+   "kind": "water",
+   "px": 7244,
+   "py": 2113,
+   "angle": -13.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wolastoq"
+  },
+  {
+   "name": "Cohongarooton",
+   "kind": "water",
+   "px": 6884.5,
+   "py": 2984.5,
+   "angle": 20.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Cohongarooton"
+  },
+  {
+   "name": "Etiwan",
+   "kind": "water",
+   "px": 6982,
+   "py": 3577.5,
+   "angle": 37.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Etiwan"
+  },
+  {
+   "name": "Kaanseenseepiiwi/",
+   "kind": "water",
+   "px": 6412.5,
+   "py": 3284.5,
+   "angle": -64.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kaanseenseepiiwi/"
+  },
+  {
+   "name": "Westoboo",
+   "kind": "water",
+   "px": 6905.5,
+   "py": 3643,
+   "angle": 40.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Westoboo"
+  },
+  {
+   "name": "I:su:nigu",
+   "kind": "water",
+   "px": 6739,
+   "py": 3535,
+   "angle": 66.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "I:su:nigu"
+  },
+  {
+   "name": "Cvto-hōcce-hacce",
+   "kind": "water",
+   "px": 6685.5,
+   "py": 3842,
+   "angle": 73,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Cvto-hōcce-hacce"
+  },
+  {
+   "name": "Həlbamo okhina",
+   "kind": "water",
+   "px": 6487.5,
+   "py": 3910,
+   "angle": -84,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Həlbamo okhina"
+  },
+  {
+   "name": "Ue-vlakv",
+   "kind": "water",
+   "px": 7002,
+   "py": 3905,
+   "angle": 62.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ue-vlakv"
+  },
+  {
+   "name": "E-gwa-ni-ma-ya/",
+   "kind": "water",
+   "px": 6628,
+   "py": 3418,
+   "angle": -50.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "E-gwa-ni-ma-ya/"
+  },
+  {
+   "name": "K'alaw'ayuchi",
+   "kind": "water",
+   "px": 6630,
+   "py": 3469.5,
+   "angle": -50.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "K'alaw'ayuchi"
+  },
+  {
+   "name": "E-gwa-ni-ma-ya",
+   "kind": "water",
+   "px": 6424.5,
+   "py": 3647,
+   "angle": -1.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "E-gwa-ni-ma-ya"
+  },
+  {
+   "name": "Wasioto/",
+   "kind": "water",
+   "px": 6423.5,
+   "py": 3491.5,
+   "angle": -36.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wasioto/"
+  },
+  {
+   "name": "Wasioto/",
+   "kind": "water",
+   "px": 6617.5,
+   "py": 3359.5,
+   "angle": -49.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Wasioto/"
+  },
+  {
+   "name": "Warioto",
+   "kind": "water",
+   "px": 6633.5,
+   "py": 3381,
+   "angle": -49.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Warioto"
+  },
+  {
+   "name": "Warioto",
+   "kind": "water",
+   "px": 6452.5,
+   "py": 3511,
+   "angle": -35.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Warioto  copy"
+  },
+  {
+   "name": "Waapaahšiki",
+   "kind": "water",
+   "px": 6255.5,
+   "py": 3161,
+   "angle": -60.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Waapaahšiki"
+  },
+  {
+   "name": "Waapaahšiki",
+   "kind": "water",
+   "px": 6263.5,
+   "py": 3477,
+   "angle": -60.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Waapaahšiki"
+  },
+  {
+   "name": "siipiiwi",
+   "kind": "water",
+   "px": 6318.5,
+   "py": 3099.5,
+   "angle": -33.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "siipiiwi"
+  },
+  {
+   "name": "siipiiwi",
+   "kind": "water",
+   "px": 6286,
+   "py": 3369.5,
+   "angle": -84.4,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "siipiiwi"
+  },
+  {
+   "name": "Pellissippi",
+   "kind": "water",
+   "px": 6719,
+   "py": 3353,
+   "angle": -52.9,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Pellissippi"
+  },
+  {
+   "name": "Konentcheneke",
+   "kind": "water",
+   "px": 7002,
+   "py": 3230.5,
+   "angle": 2.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Konentcheneke"
+  },
+  {
+   "name": "Í·suwą Tíru·",
+   "kind": "water",
+   "px": 6840,
+   "py": 3468.5,
+   "angle": 57.3,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Í·suwą Tíru·"
+  },
+  {
+   "name": "Qunatuk",
+   "kind": "water",
+   "px": 7106.5,
+   "py": 2638,
+   "angle": 59.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Qunatuk"
+  },
+  {
+   "name": "Ohi:yo'",
+   "kind": "water",
+   "px": 6664,
+   "py": 2975.5,
+   "angle": -43.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ohi:yo'"
+  },
+  {
+   "name": "Ohi:yo'",
+   "kind": "water",
+   "px": 6714.5,
+   "py": 2913.5,
+   "angle": 29.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ohi:yo'"
+  },
+  {
+   "name": "Peleewaa θiipi/",
+   "kind": "water",
+   "px": 6639,
+   "py": 3116,
+   "angle": -60.6,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 17.5,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Peleewaa θiipi/"
+  },
+  {
+   "name": "Naadowewi- gichigami",
+   "kind": "water",
+   "px": 6400.5,
+   "py": 2679,
+   "angle": 24.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Naadowewi- gichigami"
+  },
+  {
+   "name": "Waaseyaagami- wiikwed/Piekukami",
+   "kind": "water",
+   "px": 6845.5,
+   "py": 2077,
+   "angle": 24.2,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Waaseyaagami- wiikwed/Piekukami"
+  },
+  {
+   "name": "Ininwewi-gichigami",
+   "kind": "water",
+   "px": 6157,
+   "py": 2782.5,
+   "angle": -77.5,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ininwewi-gichigami"
+  },
+  {
+   "name": "Kihcikami/",
+   "kind": "water",
+   "px": 6189,
+   "py": 2980,
+   "angle": -107.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Kihcikami/"
+  },
+  {
+   "name": "Waabishkiigoo-",
+   "kind": "water",
+   "px": 6527,
+   "py": 2920.5,
+   "angle": -37.1,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Waabishkiigoo-"
+  },
+  {
+   "name": "gichigami/",
+   "kind": "water",
+   "px": 6617.5,
+   "py": 2838,
+   "angle": -49.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "gichigami/"
+  },
+  {
+   "name": "Ciinkwihtanwi kihcikami",
+   "kind": "water",
+   "px": 6571,
+   "py": 2910.5,
+   "angle": -39.8,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Ciinkwihtanwi kihcikami"
+  },
+  {
+   "name": "Onitarí:io/ Gichi-zaaga'igan",
+   "kind": "water",
+   "px": 6721,
+   "py": 2661.5,
+   "angle": -30.7,
+   "style": {
+    "font": "InriaSans-Italic",
+    "size": 20,
+    "color": [
+     70,
+     162,
+     250
+    ]
+   },
+   "layer": "Onitarí:io/ Gichi-zaaga'igan"
+  },
+  {
+   "name": "Totaunt",
+   "kind": "city",
+   "px": 7204,
+   "py": 2547.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Totaunt"
+  },
+  {
+   "name": "Anaquashatanik",
+   "kind": "city",
+   "px": 7038.5,
+   "py": 3034,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Anaquashatanik"
+  },
+  {
+   "name": "Pancanaset",
+   "kind": "city",
+   "px": 7227,
+   "py": 2605.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pancanaset"
+  },
+  {
+   "name": "Paupautan- wuthyauk",
+   "kind": "city",
+   "px": 7015,
+   "py": 2607.5,
+   "style": {
+    "font": "Inika",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Paupautan- wuthyauk"
+  },
+  {
+   "name": "Pvkvn-Huere",
+   "kind": "city",
+   "px": 6582,
+   "py": 3651,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pvkvn-Huere"
+  },
+  {
+   "name": "Tsadanu:gi:",
+   "kind": "city",
+   "px": 6501,
+   "py": 3609.5,
+   "angle": -22.7,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tsadanu:gi:"
+  },
+  {
+   "name": "Yanawana",
+   "kind": "city",
+   "px": 5810.5,
+   "py": 4361.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Yanawana"
+  },
+  {
+   "name": "Ajehuac Haya’mta",
+   "kind": "city",
+   "px": 5682.5,
+   "py": 4266,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ajehuac Haya’mta"
+  },
+  {
+   "name": "Šakotayišol Nunuš",
+   "kind": "city",
+   "px": 6081.5,
+   "py": 4274,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Šakotayišol Nunuš"
+  },
+  {
+   "name": "We:koʔ",
+   "kind": "city",
+   "px": 5841.5,
+   "py": 4151.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "We:koʔ"
+  },
+  {
+   "name": "Ika:khac Ne:harih",
+   "kind": "city",
+   "px": 5900,
+   "py": 4036,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ika:khac Ne:harih"
+  },
+  {
+   "name": "Yalui",
+   "kind": "city",
+   "px": 5792.5,
+   "py": 4642,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Yalui"
+  },
+  {
+   "name": "Tekeste",
+   "kind": "city",
+   "px": 7286.5,
+   "py": 4201,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tekeste"
+  },
+  {
+   "name": "Capaloey",
+   "kind": "city",
+   "px": 6926.5,
+   "py": 4104,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Capaloey"
+  },
+  {
+   "name": "Avan",
+   "kind": "city",
+   "px": 7177.5,
+   "py": 4478.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Avan"
+  },
+  {
+   "name": "Weynabo",
+   "kind": "city",
+   "px": 8595.5,
+   "py": 4196,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Weynabo"
+  },
+  {
+   "name": "Xarawá",
+   "kind": "city",
+   "px": 8114,
+   "py": 4482,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Xarawá"
+  },
+  {
+   "name": "Yukayeke Haina",
+   "kind": "city",
+   "px": 8432,
+   "py": 4391,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Yukayeke Haina"
+  },
+  {
+   "name": "Iwana",
+   "kind": "city",
+   "px": 7863,
+   "py": 4726.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Iwana"
+  },
+  {
+   "name": "Wakv Pvlvtkv",
+   "kind": "city",
+   "px": 7053,
+   "py": 3858,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Wakv Pvlvtkv"
+  },
+  {
+   "name": "Yvmvklv",
+   "kind": "city",
+   "px": 7005.5,
+   "py": 3709.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Yvmvklv"
+  },
+  {
+   "name": "Kiawa",
+   "kind": "city",
+   "px": 7040.5,
+   "py": 3615,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kiawa"
+  },
+  {
+   "name": "Jo'",
+   "kind": "city",
+   "px": 6644,
+   "py": 4901,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Jo'"
+  },
+  {
+   "name": "Ni' Su'uk",
+   "kind": "city",
+   "px": 6944,
+   "py": 4810,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ni' Su'uk"
+  },
+  {
+   "name": "Tenōchtitlan/ Ñuu Kò'yó",
+   "kind": "city",
+   "px": 5834,
+   "py": 5311,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tenōchtitlan/ Ñuu Kò'yó"
+  },
+  {
+   "name": "Atemaxac",
+   "kind": "city",
+   "px": 5449.5,
+   "py": 5232.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Atemaxac"
+  },
+  {
+   "name": "Wama'k Meska'm",
+   "kind": "city",
+   "px": 5767,
+   "py": 4732,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Wama'k Meska'm"
+  },
+  {
+   "name": "Uaianarhio",
+   "kind": "city",
+   "px": 5655,
+   "py": 5272,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Uaianarhio"
+  },
+  {
+   "name": "Hag Jmøi",
+   "kind": "city",
+   "px": 6214.5,
+   "py": 5235,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Hag Jmøi"
+  },
+  {
+   "name": "Wajwiin",
+   "kind": "city",
+   "px": 6202.5,
+   "py": 5435,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Wajwiin"
+  },
+  {
+   "name": "Tampik'o'",
+   "kind": "city",
+   "px": 5995.5,
+   "py": 4988,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tampik'o'"
+  },
+  {
+   "name": "Mesquitique / Nkiɛꞌ Mbiu: / Nmiñ’u",
+   "kind": "city",
+   "px": 5792,
+   "py": 5068,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mesquitique /  Nkiɛꞌ Mbiu: / Nmi"
+  },
+  {
+   "name": "Managua",
+   "kind": "city",
+   "px": 7188,
+   "py": 5593.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Managua"
+  },
+  {
+   "name": "Tecugicalpa",
+   "kind": "city",
+   "px": 7086.5,
+   "py": 5426,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tecugicalpa"
+  },
+  {
+   "name": "Parrosquirrís",
+   "kind": "city",
+   "px": 7592,
+   "py": 5708,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Parrosquirrís"
+  },
+  {
+   "name": "Panamá",
+   "kind": "city",
+   "px": 8023,
+   "py": 5616,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Panamá"
+  },
+  {
+   "name": "Kaminäq Juyu'",
+   "kind": "city",
+   "px": 6861.5,
+   "py": 5499,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kaminäq Juyu'"
+  },
+  {
+   "name": "Kustitan",
+   "kind": "city",
+   "px": 6977,
+   "py": 5540,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kustitan"
+  },
+  {
+   "name": "Maaraiwo/ Marakaaya",
+   "kind": "city",
+   "px": 8537,
+   "py": 5129,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Maaraiwo/ Marakaaya"
+  },
+  {
+   "name": "Variquicimeto",
+   "kind": "city",
+   "px": 8894,
+   "py": 5048,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Variquicimeto"
+  },
+  {
+   "name": "Wanomaz",
+   "kind": "city",
+   "px": 9875.5,
+   "py": 4674.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Wanomaz"
+  },
+  {
+   "name": "Thybzaca",
+   "kind": "city",
+   "px": 8616,
+   "py": 5767,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Thybzaca"
+  },
+  {
+   "name": "Ihaani Homma",
+   "kind": "city",
+   "px": 6580,
+   "py": 3853,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ihaani Homma"
+  },
+  {
+   "name": "Tvlwv Haco",
+   "kind": "city",
+   "px": 6564,
+   "py": 3758,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tvlwv Haco"
+  },
+  {
+   "name": "Anhaica",
+   "kind": "city",
+   "px": 6822.5,
+   "py": 3936,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Anhaica"
+  },
+  {
+   "name": "Tarihika",
+   "kind": "city",
+   "px": 6970.5,
+   "py": 3953,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tarihika"
+  },
+  {
+   "name": "Oki Molki",
+   "kind": "city",
+   "px": 6783,
+   "py": 3703,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Oki Molki"
+  },
+  {
+   "name": "Moeli",
+   "kind": "city",
+   "px": 6452.5,
+   "py": 4016,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Moeli"
+  },
+  {
+   "name": "Panzacola",
+   "kind": "city",
+   "px": 6617,
+   "py": 4024,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Panzacola"
+  },
+  {
+   "name": "Ka'skonhtsherá:kon/ Ga'sgohsago",
+   "kind": "city",
+   "px": 6858,
+   "py": 2710,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ka'skonhtsherá:kon/ Ga'sgohsago"
+  },
+  {
+   "name": "HAUDENOSAUNEEGA",
+   "kind": "region",
+   "px": 6853,
+   "py": 2683.5,
+   "angle": -45.9,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 35,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HAUDENOSAUNEEGA"
+  },
+  {
+   "name": "MYAAMIONKI",
+   "kind": "region",
+   "px": 6315,
+   "py": 3184,
+   "angle": -29.3,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 50,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MYAAMIONKI"
+  },
+  {
+   "name": "INOKINKI",
+   "kind": "region",
+   "px": 6167,
+   "py": 3272.5,
+   "angle": 71,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 35,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "INOKINKI"
+  },
+  {
+   "name": "S'ÆK'ABAHA",
+   "kind": "region",
+   "px": 6428.5,
+   "py": 3441,
+   "angle": -29.3,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 50,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "S'ÆK'ABAHA"
+  },
+  {
+   "name": "BODWÉWADMIAKIWEN",
+   "kind": "region",
+   "px": 6195.5,
+   "py": 2912,
+   "angle": -9.7,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 45,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "BODWÉWADMIAKIWEN"
+  },
+  {
+   "name": "OMĀĒQNOMENEW- AHKEY",
+   "kind": "region",
+   "px": 5975,
+   "py": 2778,
+   "angle": -9.7,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 25,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "OMĀĒQNOMENEW- AHKEY"
+  },
+  {
+   "name": "CHAHTA YAKNI",
+   "kind": "region",
+   "px": 6377,
+   "py": 3848.5,
+   "angle": -9.7,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 60,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "CHAHTA YAKNI"
+  },
+  {
+   "name": "TIMUKUA UTI",
+   "kind": "region",
+   "px": 6903.5,
+   "py": 3911,
+   "angle": -9.7,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TIMUKUA UTI"
+  },
+  {
+   "name": "MVSKOKE OKLV",
+   "kind": "region",
+   "px": 6757,
+   "py": 3783,
+   "angle": -9.7,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 60,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MVSKOKE OKLV"
+  },
+  {
+   "name": "AMĄ DÊ",
+   "kind": "region",
+   "px": 6115.5,
+   "py": 4069,
+   "angle": -9.7,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 60,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "AMĄ DÊ"
+  },
+  {
+   "name": "NUMUNUU SOOKOBITU",
+   "kind": "region",
+   "px": 5474,
+   "py": 4019.5,
+   "angle": -4.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 66.7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NUMUNUU SOOKOBITU"
+  },
+  {
+   "name": "DINÉ BIKÉYAH",
+   "kind": "region",
+   "px": 4931.5,
+   "py": 3897.5,
+   "angle": -4.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 66.7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "DINÉ BIKÉYAH"
+  },
+  {
+   "name": "NÏNGWÏRÏVWÍPÏ",
+   "kind": "region",
+   "px": 4514,
+   "py": 3791.5,
+   "angle": -34.9,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 66.7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NÏNGWÏRÏVWÍPÏ"
+  },
+  {
+   "name": "NEWE SEGOBIA",
+   "kind": "region",
+   "px": 4323.5,
+   "py": 3673.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 66.7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NEWE SEGOBIA"
+  },
+  {
+   "name": "O'ODHAM JEWEḌ",
+   "kind": "region",
+   "px": 4691,
+   "py": 4351,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 66.7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "O'ODHAM JEWEḌ"
+  },
+  {
+   "name": "TEPIPPEH",
+   "kind": "region",
+   "px": 4431,
+   "py": 3344.5,
+   "angle": -60.7,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 100,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TEPIPPEH"
+  },
+  {
+   "name": "NEME",
+   "kind": "region",
+   "px": 4518,
+   "py": 3397,
+   "angle": -60.7,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 100,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NEME"
+  },
+  {
+   "name": "GAWI WACHI",
+   "kind": "region",
+   "px": 5074.5,
+   "py": 4668,
+   "angle": -4.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 50,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "GAWI WACHI"
+  },
+  {
+   "name": "HOPI TUTSKWA",
+   "kind": "region",
+   "px": 4744.5,
+   "py": 3895,
+   "angle": -4.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HOPI TUTSKWA"
+  },
+  {
+   "name": "SHIWINNAQIN",
+   "kind": "region",
+   "px": 4869.5,
+   "py": 4075.5,
+   "angle": -4.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "SHIWINNAQIN"
+  },
+  {
+   "name": "NDE- BENAI",
+   "kind": "region",
+   "px": 4939.5,
+   "py": 4185,
+   "angle": -4.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NDE- BENAI"
+  },
+  {
+   "name": "HIAKIM",
+   "kind": "region",
+   "px": 4880.5,
+   "py": 4701,
+   "angle": -4.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 50,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HIAKIM"
+  },
+  {
+   "name": "SOMI SE'K",
+   "kind": "region",
+   "px": 5830,
+   "py": 4603.5,
+   "angle": -4.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "SOMI SE'K"
+  },
+  {
+   "name": "KI-AAH-HII",
+   "kind": "region",
+   "px": 5582,
+   "py": 4391.5,
+   "angle": 43.6,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KI-AAH-HII"
+  },
+  {
+   "name": "Adshusheer",
+   "kind": "city",
+   "px": 6888.5,
+   "py": 3300,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Adshusheer"
+  },
+  {
+   "name": "Súti·re·",
+   "kind": "city",
+   "px": 6884.5,
+   "py": 3439,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Súti·re·"
+  },
+  {
+   "name": "Kúka·re·",
+   "kind": "city",
+   "px": 6927,
+   "py": 3525,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kúka·re·"
+  },
+  {
+   "name": "Ceenkwihtanonki",
+   "kind": "city",
+   "px": 6342.5,
+   "py": 3234,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ceenkwihtanonki"
+  },
+  {
+   "name": "Kiihkayonki/ Dakwaanikwaan",
+   "kind": "city",
+   "px": 6429.5,
+   "py": 3072,
+   "style": {
+    "font": "Inika",
+    "size": 14,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kiihkayonki/ Dakwaanikwaan"
+  },
+  {
+   "name": "Teioswathénion/ Jö:deogë'/ Hoθawikamiki",
+   "kind": "city",
+   "px": 6783.5,
+   "py": 3006.5,
+   "style": {
+    "font": "Inika",
+    "size": 14,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Teioswathénion/ Jö:deogë'/ Hoθaw"
+  },
+  {
+   "name": "K'emk'emeláý",
+   "kind": "city",
+   "px": 3793,
+   "py": 2774.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "K'emk'emeláý"
+  },
+  {
+   "name": "Cuk Son",
+   "kind": "city",
+   "px": 4696,
+   "py": 4266.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cuk Son"
+  },
+  {
+   "name": "Ski:kigk/ Wasinka/ Hoozdoh/ Hachp 'Anya Nyava",
+   "kind": "city",
+   "px": 4627,
+   "py": 4177,
+   "style": {
+    "font": "Inika",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ski:kigk/ Wasinka/ Hoozdoh/ Hach"
+  },
+  {
+   "name": "Pujune",
+   "kind": "city",
+   "px": 3915.5,
+   "py": 3731,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pujune"
+  },
+  {
+   "name": "Lí:no",
+   "kind": "city",
+   "px": 4035.5,
+   "py": 3640,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Lí:no"
+  },
+  {
+   "name": "Woilu",
+   "kind": "city",
+   "px": 4088.5,
+   "py": 4023.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Woilu"
+  },
+  {
+   "name": "Yïwá",
+   "kind": "city",
+   "px": 4443,
+   "py": 3943,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Yïwá"
+  },
+  {
+   "name": "Bee'éldííl Dahsinil/ Arawageeki/Vakêêke/ Alo:ke:k'ya/Gołgéeki'yé",
+   "kind": "city",
+   "px": 5126,
+   "py": 3999,
+   "style": {
+    "font": "Inika",
+    "size": 14,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Bee'éldííl Dahsinil/ Arawageeki/"
+  },
+  {
+   "name": "Yaanga",
+   "kind": "city",
+   "px": 4143,
+   "py": 4154.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Yaanga"
+  },
+  {
+   "name": "Airapí",
+   "kind": "city",
+   "px": 4905.5,
+   "py": 5000,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Airapí"
+  },
+  {
+   "name": "Yenecamú",
+   "kind": "city",
+   "px": 4846.5,
+   "py": 5105,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Yenecamú"
+  },
+  {
+   "name": "Iti Homma/ Amoyixya/ Tarkumili",
+   "kind": "city",
+   "px": 6221,
+   "py": 4138,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Iti Homma/ Amoyixya/ Tarkumili"
+  },
+  {
+   "name": "Tisirr",
+   "kind": "city",
+   "px": 4236,
+   "py": 4255.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tisirr"
+  },
+  {
+   "name": "Xwanymat",
+   "kind": "city",
+   "px": 4352.5,
+   "py": 4261.5,
+   "style": {
+    "font": "Inika",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Xwanymat"
+  },
+  {
+   "name": "Šuučuy",
+   "kind": "city",
+   "px": 3840,
+   "py": 3794,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Šuučuy"
+  },
+  {
+   "name": "Soonkahni/ Niico'ooowu'",
+   "kind": "city",
+   "px": 4549.5,
+   "py": 3540,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Soonkahni/ Niico'ooowu'"
+  },
+  {
+   "name": "Niineniiniicie",
+   "kind": "city",
+   "px": 5003.5,
+   "py": 3550.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Niineniiniicie"
+  },
+  {
+   "name": "sdZéédZul7aleecH",
+   "kind": "city",
+   "px": 3825,
+   "py": 2917,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "sdZéédZul7aleecH"
+  },
+  {
+   "name": "Spwiyalapabsh",
+   "kind": "city",
+   "px": 3978,
+   "py": 2961,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Spwiyalapabsh"
+  },
+  {
+   "name": "Sƛ’xetkʷ /Tikemtuustim",
+   "kind": "city",
+   "px": 4304.5,
+   "py": 2919,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sƛ’xetkʷ /Tikemtuustim"
+  },
+  {
+   "name": "Ambúiʔwa",
+   "kind": "city",
+   "px": 3786,
+   "py": 3238.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ambúiʔwa"
+  },
+  {
+   "name": "Gałáwakšin",
+   "kind": "city",
+   "px": 3820,
+   "py": 3103,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Gałáwakšin"
+  },
+  {
+   "name": "M túliy",
+   "kind": "city",
+   "px": 3794,
+   "py": 2842,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "M túliy"
+  },
+  {
+   "name": "Tamyen",
+   "kind": "city",
+   "px": 3962.5,
+   "py": 3854,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tamyen"
+  },
+  {
+   "name": "Kw n p y k",
+   "kind": "city",
+   "px": 7159,
+   "py": 2718,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kw  n  p  y  k"
+  },
+  {
+   "name": "Coaquannock/Tsi kanataien'kó:wa",
+   "kind": "city",
+   "px": 7186.5,
+   "py": 2892,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Coaquannock/Tsi kanataien'kó:wa"
+  },
+  {
+   "name": "Potapscut",
+   "kind": "city",
+   "px": 7020.5,
+   "py": 2983.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Potapscut"
+  },
+  {
+   "name": "Tiotó:ren/ Dó:šo:wsë:h",
+   "kind": "city",
+   "px": 6648,
+   "py": 2758,
+   "style": {
+    "font": "Inika",
+    "size": 14,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tiotó:ren/ Dó:šo:wsë:h"
+  },
+  {
+   "name": "Powhatan",
+   "kind": "city",
+   "px": 6920,
+   "py": 3147,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Powhatan"
+  },
+  {
+   "name": "Utqiagvik",
+   "kind": "city",
+   "px": 2814,
+   "py": 318.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Utqiagvik"
+  },
+  {
+   "name": "Dgheyay Kaq'",
+   "kind": "city",
+   "px": 2582.5,
+   "py": 1415,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Dgheyay Kaq'"
+  },
+  {
+   "name": "Aushin",
+   "kind": "city",
+   "px": 92,
+   "py": 547,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Aushin"
+  },
+  {
+   "name": "Tr'achenhnił'ode",
+   "kind": "city",
+   "px": 2943,
+   "py": 1092,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tr'achenhnił'ode"
+  },
+  {
+   "name": "Kagyrgyn",
+   "kind": "city",
+   "px": 1565.5,
+   "py": 379,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kagyrgyn"
+  },
+  {
+   "name": "Sitŋazuaq",
+   "kind": "city",
+   "px": 2174.5,
+   "py": 825,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sitŋazuaq"
+  },
+  {
+   "name": "Kiŋigin",
+   "kind": "city",
+   "px": 2124.5,
+   "py": 675,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kiŋigin"
+  },
+  {
+   "name": "Dzánti K'ihéeni",
+   "kind": "city",
+   "px": 3258,
+   "py": 1884,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Dzánti K'ihéeni"
+  },
+  {
+   "name": "Kwanlin",
+   "kind": "city",
+   "px": 3292.5,
+   "py": 1632,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kwanlin"
+  },
+  {
+   "name": "Sòmbak'è",
+   "kind": "city",
+   "px": 4258,
+   "py": 1505,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sòmbak'è"
+  },
+  {
+   "name": "Saskwatôn/ Wíbazoka Wákpa",
+   "kind": "city",
+   "px": 4822.5,
+   "py": 2426,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Saskwatôn/ Wíbazoka Wákpa"
+  },
+  {
+   "name": "Amiskwacî- wâskahikan/ Nasagachoo/ Sawyah-thay-koi/ Titunga/Omukoyis",
+   "kind": "city",
+   "px": 4489.5,
+   "py": 2368,
+   "style": {
+    "font": "Inika",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Amiskwacî- wâskahikan/ Nasagacho"
+  },
+  {
+   "name": "Oskana Kâ-Asastêki/ Huhúžubina",
+   "kind": "city",
+   "px": 5057.5,
+   "py": 2601,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Oskana Kâ-Asastêki/ Huhúžubina"
+  },
+  {
+   "name": "Wînipêk",
+   "kind": "city",
+   "px": 5436.5,
+   "py": 2556.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Wînipêk"
+  },
+  {
+   "name": "Mohkínsstsisi/Kootsisáw/ Otôskwanihk/Wincheesh-pah Klincho-Tinay-Indihay/",
+   "kind": "city",
+   "px": 4513.5,
+   "py": 2591,
+   "style": {
+    "font": "Inika",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mohkínsstsisi/Kootsisáw/ Otôskwa"
+  },
+  {
+   "name": "Iqaluit",
+   "kind": "city",
+   "px": 6276,
+   "py": 774,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Iqaluit"
+  },
+  {
+   "name": "Qamani'tuaq",
+   "kind": "city",
+   "px": 5018.5,
+   "py": 1180,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Qamani'tuaq"
+  },
+  {
+   "name": "Chesepiuc",
+   "kind": "city",
+   "px": 7144.5,
+   "py": 3170.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Chesepiuc"
+  },
+  {
+   "name": "Kwaškwiʔtaki",
+   "kind": "city",
+   "px": 6501,
+   "py": 3337.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kwaškwiʔtaki"
+  },
+  {
+   "name": "Yataponʔhokwiki",
+   "kind": "city",
+   "px": 6455,
+   "py": 3189.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Yataponʔhokwiki"
+  },
+  {
+   "name": "Dagu:nawe:lahi",
+   "kind": "city",
+   "px": 6330.5,
+   "py": 3533.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Dagu:nawe:lahi"
+  },
+  {
+   "name": "Niišóce Htáwa",
+   "kind": "city",
+   "px": 5723,
+   "py": 3449,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Niišóce Htáwa"
+  },
+  {
+   "name": "Ki:ckharikwitati",
+   "kind": "city",
+   "px": 5739.5,
+   "py": 3625,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ki:ckharikwitati"
+  },
+  {
+   "name": "Htaasílee Htáwa/",
+   "kind": "city",
+   "px": 5693.5,
+   "py": 3727,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Htaasílee Htáwa/"
+  },
+  {
+   "name": "Jòáuidè/ Pia Sookahni",
+   "kind": "city",
+   "px": 5653,
+   "py": 3826,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Jòáuidè/ Pia Sookahni"
+  },
+  {
+   "name": "Kanontowá:nen/ Šotó Htáwa / Co'cooneiteen/ Kyo'cɔ́ɔ́nííítaan'ɔ",
+   "kind": "city",
+   "px": 6190,
+   "py": 3398,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kanontowá:nen/ Šotó Htáwa  / Co'"
+  },
+  {
+   "name": "Tvlvhasse/ Chína Míŋri",
+   "kind": "city",
+   "px": 5726,
+   "py": 3764,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tvlvhasse/ Chína Míŋri"
+  },
+  {
+   "name": "Sakti Lhafa'",
+   "kind": "city",
+   "px": 6292,
+   "py": 3692,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sakti Lhafa'"
+  },
+  {
+   "name": "Chisha Foka",
+   "kind": "city",
+   "px": 6223.5,
+   "py": 3934,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Chisha Foka"
+  },
+  {
+   "name": "Balbásha/Ta Nithaaya/Nûn Uc/Tonrɔwahal'ukini",
+   "kind": "city",
+   "px": 6603.5,
+   "py": 4136.5,
+   "style": {
+    "font": "Inika",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Balbásha/Ta Nithaaya/Nûn Uc/Tonr"
+  },
+  {
+   "name": "Tioshahróntie/Wawyatenak/ Kaakamionki/Oppenago Waawiyaataanong/",
+   "kind": "city",
+   "px": 6502,
+   "py": 2861,
+   "angle": -30.5,
+   "style": {
+    "font": "Inika",
+    "size": 10,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tioshahróntie/Wawyatenak/ Kaaka"
+  },
+  {
+   "name": "ANISHINAABEWAKI",
+   "kind": "region",
+   "px": 6041,
+   "py": 2474.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 90,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ANISHINAABEWAKI"
+  },
+  {
+   "name": "DENENDEH",
+   "kind": "region",
+   "px": 4007.5,
+   "py": 1304.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 150,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "DENENDEH"
+  },
+  {
+   "name": "QIKIQTAALUK",
+   "kind": "region",
+   "px": 5759.5,
+   "py": 322.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 125,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "QIKIQTAALUK"
+  },
+  {
+   "name": "KITLINEQ",
+   "kind": "region",
+   "px": 4455.5,
+   "py": 601.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 83.3,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KITLINEQ"
+  },
+  {
+   "name": "IKAAHUK",
+   "kind": "region",
+   "px": 4009.5,
+   "py": 362.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 50,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "IKAAHUK"
+  },
+  {
+   "name": "KUGANAJUUP QIKIQTANGA",
+   "kind": "region",
+   "px": 4935.5,
+   "py": 209.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KUGANAJUUP QIKIQTANGA"
+  },
+  {
+   "name": "QIKIQTAQ",
+   "kind": "region",
+   "px": 4925.5,
+   "py": 717.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "QIKIQTAQ"
+  },
+  {
+   "name": "NUNATSIAVUT",
+   "kind": "region",
+   "px": 6935,
+   "py": 1124,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 100,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NUNATSIAVUT"
+  },
+  {
+   "name": "NUNAVIK",
+   "kind": "region",
+   "px": 6502,
+   "py": 1351.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 125,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NUNAVIK"
+  },
+  {
+   "name": "KIVALLIQ",
+   "kind": "region",
+   "px": 5161,
+   "py": 1324,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 125,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KIVALLIQ"
+  },
+  {
+   "name": "INUVIALUIT",
+   "kind": "region",
+   "px": 3963,
+   "py": 611.5,
+   "angle": -26.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 200,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "INUVIALUIT"
+  },
+  {
+   "name": "XAAYDAGA GWAAY.YAAY",
+   "kind": "region",
+   "px": 3372,
+   "py": 2367.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 25,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "XAAYDAGA  GWAAY.YAAY"
+  },
+  {
+   "name": "THI SKWITHE",
+   "kind": "region",
+   "px": 3709,
+   "py": 2730.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 25,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "THI SKWITHE"
+  },
+  {
+   "name": "TAAN",
+   "kind": "region",
+   "px": 3359.5,
+   "py": 2146,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 25,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TAAN"
+  },
+  {
+   "name": "NUNAVUT",
+   "kind": "region",
+   "px": 5386,
+   "py": 775,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 400,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NUNAVUT"
+  },
+  {
+   "name": "ALAXSXIX/ALAASIKAQ/ ALAS'KAAQ/ANÁASKI",
+   "kind": "region",
+   "px": 2642,
+   "py": 1053,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 50,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ALAXSXIX/ALAASIKAQ/ ALAS'KAAQ/AN"
+  },
+  {
+   "name": "DENA'INA EŁNENA",
+   "kind": "region",
+   "px": 2918.5,
+   "py": 1249.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 50,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "DENA'INA  EŁNENA"
+  },
+  {
+   "name": "'ATNA NENN'",
+   "kind": "region",
+   "px": 2901,
+   "py": 1457.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 50,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "'ATNA NENN'"
+  },
+  {
+   "name": "LINGÍT AANÍ",
+   "kind": "region",
+   "px": 3334.5,
+   "py": 1954,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 50,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "LINGÍT AANÍ"
+  },
+  {
+   "name": "WITSUWIT'EN YIN TAH",
+   "kind": "region",
+   "px": 3667.5,
+   "py": 2293.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "WITSUWIT'EN YIN TAH"
+  },
+  {
+   "name": "ILLAHEE",
+   "kind": "region",
+   "px": 3964,
+   "py": 3140.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ILLAHEE"
+  },
+  {
+   "name": "SÓLH TÉMÉXW",
+   "kind": "region",
+   "px": 3990,
+   "py": 2775.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "SÓLH TÉMÉXW"
+  },
+  {
+   "name": "DAKELH KEYOH",
+   "kind": "region",
+   "px": 3843,
+   "py": 2278.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "DAKELH KEYOH"
+  },
+  {
+   "name": "KAMCAKKA",
+   "kind": "region",
+   "px": 280.5,
+   "py": 371,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 66.7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KAMCAKKA"
+  },
+  {
+   "name": "ḶYG'ORAWETḶ'EN NUTENUT",
+   "kind": "region",
+   "px": 1621,
+   "py": 166.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 66.7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ḶYG'ORAWETḶ'EN NUTENUT"
+  },
+  {
+   "name": "HAWAI'I",
+   "kind": "region",
+   "px": 1045,
+   "py": 4829,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HAWAI'I"
+  },
+  {
+   "name": "MAUI",
+   "kind": "region",
+   "px": 991,
+   "py": 4721.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MAUI"
+  },
+  {
+   "name": "MOLOKA'I",
+   "kind": "region",
+   "px": 958.5,
+   "py": 4664,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MOLOKA'I"
+  },
+  {
+   "name": "O'AHU",
+   "kind": "region",
+   "px": 883.5,
+   "py": 4606,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "O'AHU"
+  },
+  {
+   "name": "KAUA'I",
+   "kind": "region",
+   "px": 781,
+   "py": 4488,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KAUA'I"
+  },
+  {
+   "name": "SIVUQAQ",
+   "kind": "region",
+   "px": 1880.5,
+   "py": 815.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "SIVUQAQ"
+  },
+  {
+   "name": "IMAQŁIQ & IŊALIQ",
+   "kind": "region",
+   "px": 2075,
+   "py": 629,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 13,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "IMAQŁIQ & IŊALIQ"
+  },
+  {
+   "name": "QIK'RTAQ",
+   "kind": "region",
+   "px": 2362,
+   "py": 1697,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "QIK'RTAQ"
+  },
+  {
+   "name": "UNIMAX",
+   "kind": "region",
+   "px": 1735,
+   "py": 1701.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "UNIMAX"
+  },
+  {
+   "name": "ATAN",
+   "kind": "region",
+   "px": 553,
+   "py": 1126.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ATAN"
+  },
+  {
+   "name": "ATXAX",
+   "kind": "region",
+   "px": 1073,
+   "py": 1632.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ATXAX"
+  },
+  {
+   "name": "AMLAX",
+   "kind": "region",
+   "px": 1119,
+   "py": 1669.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "AMLAX"
+  },
+  {
+   "name": "SAGUUGAMAX",
+   "kind": "region",
+   "px": 1172,
+   "py": 1730.5,
+   "angle": -50.4,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "SAGUUGAMAX"
+  },
+  {
+   "name": "NUNIWAR",
+   "kind": "region",
+   "px": 1876.5,
+   "py": 1196.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NUNIWAR"
+  },
+  {
+   "name": "YAGHANEN",
+   "kind": "region",
+   "px": 2616,
+   "py": 1501,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "YAGHANEN"
+  },
+  {
+   "name": "TTHENÁÁGÓ KǪĘ",
+   "kind": "region",
+   "px": 3715,
+   "py": 1445.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TTHENÁÁGÓ KǪĘ"
+  },
+  {
+   "name": "Deenaalee",
+   "kind": "region",
+   "px": 2606,
+   "py": 1216,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Deenaalee"
+  },
+  {
+   "name": "xʷaqʷ",
+   "kind": "region",
+   "px": 3977,
+   "py": 2992,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "xʷaqʷ"
+  },
+  {
+   "name": "Wáik'a",
+   "kind": "region",
+   "px": 3913,
+   "py": 3464.5,
+   "style": {
+    "font": "DejaVuSans-Oblique",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Wáik'a"
+  },
+  {
+   "name": "Ktotonuk",
+   "kind": "region",
+   "px": 7157.5,
+   "py": 2206.5,
+   "style": {
+    "font": "DejaVuSans-Oblique",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ktotonuk"
+  },
+  {
+   "name": "NI'IHAU",
+   "kind": "region",
+   "px": 647,
+   "py": 4484,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NI'IHAU"
+  },
+  {
+   "name": "'ICHUNASH",
+   "kind": "region",
+   "px": 4046.5,
+   "py": 4244,
+   "angle": -40.7,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 16.7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "'ICHUNASH"
+  },
+  {
+   "name": "WI'MA",
+   "kind": "region",
+   "px": 4019.5,
+   "py": 4172.5,
+   "angle": -47.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 16.7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "WI'MA"
+  },
+  {
+   "name": "TUQAN",
+   "kind": "region",
+   "px": 3993.5,
+   "py": 4160,
+   "angle": -47.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 16.7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TUQAN"
+  },
+  {
+   "name": "LIMUW",
+   "kind": "region",
+   "px": 4049,
+   "py": 4176,
+   "angle": -48.4,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 16.7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "LIMUW"
+  },
+  {
+   "name": "KIINKEPAR",
+   "kind": "region",
+   "px": 4128,
+   "py": 4282.5,
+   "angle": -43.9,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 16.7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KIINKEPAR"
+  },
+  {
+   "name": "PEMUU'NGA",
+   "kind": "region",
+   "px": 4127,
+   "py": 4237.5,
+   "angle": -43.7,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 16.7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "PEMUU'NGA"
+  },
+  {
+   "name": "SHUGLIAQ",
+   "kind": "region",
+   "px": 5582.5,
+   "py": 1009,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "SHUGLIAQ"
+  },
+  {
+   "name": "AKPATORDJUARK",
+   "kind": "region",
+   "px": 5713,
+   "py": 1164.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "AKPATORDJUARK"
+  },
+  {
+   "name": "AMMALUQTUQ",
+   "kind": "region",
+   "px": 5754,
+   "py": 557,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "AMMALUQTUQ"
+  },
+  {
+   "name": "PUJJUNAQ",
+   "kind": "region",
+   "px": 5876.5,
+   "py": 1157,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "PUJJUNAQ"
+  },
+  {
+   "name": "SANIKILIUAQ",
+   "kind": "region",
+   "px": 6133.5,
+   "py": 1662,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "SANIKILIUAQ"
+  },
+  {
+   "name": "AKIMISKI",
+   "kind": "region",
+   "px": 6163.5,
+   "py": 1979.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "AKIMISKI"
+  },
+  {
+   "name": "TOVAANGAR",
+   "kind": "region",
+   "px": 4188.5,
+   "py": 4136,
+   "angle": 28,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TOVAANGAR"
+  },
+  {
+   "name": "HAYIKWIIR MAT'AAR",
+   "kind": "region",
+   "px": 4255,
+   "py": 4069,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HAYIKWIIR  MAT'AAR"
+  },
+  {
+   "name": "AVII HANUPACH",
+   "kind": "region",
+   "px": 4319,
+   "py": 4197.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "AVII HANUPACH"
+  },
+  {
+   "name": "ɁÍVILUQALETEM",
+   "kind": "region",
+   "px": 4355.5,
+   "py": 4168,
+   "style": {
+    "font": "DejaVuSans-Oblique",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ɁÍVILUQALETEM"
+  },
+  {
+   "name": "MEYTÉMAK",
+   "kind": "region",
+   "px": 4359,
+   "py": 4188.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MEYTÉMAK"
+  },
+  {
+   "name": "HUUKYÁMPVE",
+   "kind": "region",
+   "px": 4472.5,
+   "py": 4053,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HUUKYÁMPVE"
+  },
+  {
+   "name": "WINT'U POM",
+   "kind": "region",
+   "px": 3881.5,
+   "py": 3520,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "WINT'U POM"
+  },
+  {
+   "name": "WASHESHU ITDEH",
+   "kind": "region",
+   "px": 4084.5,
+   "py": 3685,
+   "angle": 74.4,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "WASHESHU ITDEH"
+  },
+  {
+   "name": "MAĐ HWALBÁY",
+   "kind": "region",
+   "px": 4526.5,
+   "py": 3999.5,
+   "angle": -22.6,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MAĐ HWALBÁY"
+  },
+  {
+   "name": "MATT KUMEYAAY",
+   "kind": "region",
+   "px": 4332,
+   "py": 4236.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MATT KUMEYAAY"
+  },
+  {
+   "name": "RAMAY",
+   "kind": "region",
+   "px": 3882,
+   "py": 3830.5,
+   "angle": 28,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "RAMAY"
+  },
+  {
+   "name": "TAA-LAA- WAA-DVN",
+   "kind": "region",
+   "px": 3774.5,
+   "py": 3444.5,
+   "angle": -7.7,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 10,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TAA-LAA- WAA-DVN"
+  },
+  {
+   "name": "SQ̉ʷAYÁIŁAQTMŠ",
+   "kind": "region",
+   "px": 3832.5,
+   "py": 2976,
+   "angle": 22.3,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "SQ̉ʷAYÁIŁAQTMŠ"
+  },
+  {
+   "name": "NA:TI- NIXW",
+   "kind": "region",
+   "px": 3811.5,
+   "py": 3514.5,
+   "angle": -7.7,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 10,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NA:TI- NIXW"
+  },
+  {
+   "name": "CHALAT'I'LO T'SIKATI",
+   "kind": "region",
+   "px": 3789.5,
+   "py": 2897.5,
+   "angle": -7.7,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 7,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "CHALAT'I'LO T'SIKATI"
+  },
+  {
+   "name": "KARUK VEEZIVZAANEEN",
+   "kind": "region",
+   "px": 3819.5,
+   "py": 3459.5,
+   "angle": -73.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 10,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KARUK VEEZIVZAANEEN"
+  },
+  {
+   "name": "TÜMPISA",
+   "kind": "region",
+   "px": 4291.5,
+   "py": 3948,
+   "angle": 66,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TÜMPISA"
+  },
+  {
+   "name": "TLAXCALLĀN",
+   "kind": "region",
+   "px": 6020.5,
+   "py": 5281,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TLAXCALLĀN"
+  },
+  {
+   "name": "IRÉCHIKWA TS'INTSÚNTSANI",
+   "kind": "region",
+   "px": 5563.5,
+   "py": 5312,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "IRÉCHIKWA TS'INTSÚNTSANI"
+  },
+  {
+   "name": "XĀLIXCO",
+   "kind": "region",
+   "px": 5419,
+   "py": 5279,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "XĀLIXCO"
+  },
+  {
+   "name": "MĒXIHCO",
+   "kind": "region",
+   "px": 5892,
+   "py": 5245,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MĒXIHCO"
+  },
+  {
+   "name": "ĀNĀHUAC",
+   "kind": "region",
+   "px": 5895.5,
+   "py": 5272.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ĀNĀHUAC"
+  },
+  {
+   "name": "LĀNA' I",
+   "kind": "region",
+   "px": 847,
+   "py": 4708,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "LĀNA' I"
+  },
+  {
+   "name": "KALAALLIT NUNAAT",
+   "kind": "region",
+   "px": 6975,
+   "py": 166.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 125,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KALAALLIT NUNAAT"
+  },
+  {
+   "name": "PIGTUG",
+   "kind": "region",
+   "px": 7398.5,
+   "py": 1982.5,
+   "angle": -1.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "PIGTUG"
+  },
+  {
+   "name": "NOTISKUAN/",
+   "kind": "region",
+   "px": 7248,
+   "py": 1716.5,
+   "angle": -1.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NOTISKUAN/"
+  },
+  {
+   "name": "NATIGÔSTEG",
+   "kind": "region",
+   "px": 7243,
+   "py": 1735.5,
+   "angle": -1.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NATIGÔSTEG"
+  },
+  {
+   "name": "MI'GMA'GI",
+   "kind": "region",
+   "px": 7456.5,
+   "py": 1858.5,
+   "angle": -55.1,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 87.5,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MI'GMA'GI"
+  },
+  {
+   "name": "UNAMA'GI",
+   "kind": "region",
+   "px": 7536.5,
+   "py": 1896,
+   "angle": -1.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "UNAMA'GI"
+  },
+  {
+   "name": "GESPE'GEWA'GI",
+   "kind": "region",
+   "px": 7107.5,
+   "py": 1965,
+   "angle": -1.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "GESPE'GEWA'GI"
+  },
+  {
+   "name": "PANAOBSKAIIAK",
+   "kind": "region",
+   "px": 7150.5,
+   "py": 2268,
+   "angle": 33.3,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "PANAOBSKAIIAK"
+  },
+  {
+   "name": "MOHI- KANIKS",
+   "kind": "region",
+   "px": 7131,
+   "py": 2637.5,
+   "angle": -42.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 8,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MOHI- KANIKS"
+  },
+  {
+   "name": "PEQUATIT",
+   "kind": "region",
+   "px": 7154.5,
+   "py": 2657.5,
+   "angle": -42.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 8,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "PEQUATIT"
+  },
+  {
+   "name": "NIPPENIT",
+   "kind": "region",
+   "px": 7108.5,
+   "py": 2580.5,
+   "angle": -32.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NIPPENIT"
+  },
+  {
+   "name": "YAGAOCANA- HAGARY",
+   "kind": "region",
+   "px": 6940.5,
+   "py": 2978,
+   "angle": 33.4,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "YAGAOCANA- HAGARY"
+  },
+  {
+   "name": "WOLASTOKUK",
+   "kind": "region",
+   "px": 7116.5,
+   "py": 2137,
+   "angle": -1.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "WOLASTOKUK"
+  },
+  {
+   "name": "PESKOTOMUHKATIK",
+   "kind": "region",
+   "px": 7206.5,
+   "py": 2187.5,
+   "angle": 23.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "PESKOTOMUHKATIK"
+  },
+  {
+   "name": "SIGNIGTEWA'GI",
+   "kind": "region",
+   "px": 7254.5,
+   "py": 2018,
+   "angle": 23.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "SIGNIGTEWA'GI"
+  },
+  {
+   "name": "EPEGWITG",
+   "kind": "region",
+   "px": 7391.5,
+   "py": 2045,
+   "angle": -4.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "EPEGWITG"
+  },
+  {
+   "name": "BAHAMA",
+   "kind": "region",
+   "px": 7335,
+   "py": 4064.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "BAHAMA"
+  },
+  {
+   "name": "LUKAYANEKE",
+   "kind": "region",
+   "px": 7441.5,
+   "py": 4032,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "LUKAYANEKE"
+  },
+  {
+   "name": "SIBATEO",
+   "kind": "region",
+   "px": 7566.5,
+   "py": 4103,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "SIBATEO"
+  },
+  {
+   "name": "INAWA",
+   "kind": "region",
+   "px": 7962,
+   "py": 4314.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "INAWA"
+  },
+  {
+   "name": "HAYITI/ KISKEYA",
+   "kind": "region",
+   "px": 8248,
+   "py": 4385.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HAYITI/ KISKEYA"
+  },
+  {
+   "name": "KAIRI/LELE",
+   "kind": "region",
+   "px": 9464.5,
+   "py": 4568.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KAIRI/LELE"
+  },
+  {
+   "name": "TOBAGO",
+   "kind": "region",
+   "px": 9514.5,
+   "py": 4474,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TOBAGO"
+  },
+  {
+   "name": "CAMERHOGNE",
+   "kind": "region",
+   "px": 9252,
+   "py": 4461,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "CAMERHOGNE"
+  },
+  {
+   "name": "NAGUATEX",
+   "kind": "region",
+   "px": 6002,
+   "py": 3969,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NAGUATEX"
+  },
+  {
+   "name": "ORA OUBAO",
+   "kind": "region",
+   "px": 8567,
+   "py": 4867,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ORA OUBAO"
+  },
+  {
+   "name": "KURASAO",
+   "kind": "region",
+   "px": 8668.5,
+   "py": 4836,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KURASAO"
+  },
+  {
+   "name": "PARAWACHOA",
+   "kind": "region",
+   "px": 9199.5,
+   "py": 4686,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "PARAWACHOA"
+  },
+  {
+   "name": "BONAY",
+   "kind": "region",
+   "px": 8747.5,
+   "py": 4798,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "BONAY"
+  },
+  {
+   "name": "HAIRUNA",
+   "kind": "region",
+   "px": 9239.5,
+   "py": 4344.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HAIRUNA"
+  },
+  {
+   "name": "IWANALAO",
+   "kind": "region",
+   "px": 9214,
+   "py": 4283,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "IWANALAO"
+  },
+  {
+   "name": "MADININA",
+   "kind": "region",
+   "px": 9307,
+   "py": 4222.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MADININA"
+  },
+  {
+   "name": "KAIRIA",
+   "kind": "region",
+   "px": 9215,
+   "py": 4179.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KAIRIA"
+  },
+  {
+   "name": "AICHI",
+   "kind": "region",
+   "px": 9173,
+   "py": 4141,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "AICHI"
+  },
+  {
+   "name": "WALADLI",
+   "kind": "region",
+   "px": 9084.5,
+   "py": 4070.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "WALADLI"
+  },
+  {
+   "name": "WA'OMONI",
+   "kind": "region",
+   "px": 9064,
+   "py": 4037,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "WA'OMONI"
+  },
+  {
+   "name": "AY AY",
+   "kind": "region",
+   "px": 8808.5,
+   "py": 4196.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "AY AY"
+  },
+  {
+   "name": "LIAMUIGA",
+   "kind": "region",
+   "px": 8892.5,
+   "py": 4117,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "LIAMUIGA"
+  },
+  {
+   "name": "MALLIUHANA",
+   "kind": "region",
+   "px": 8819,
+   "py": 4059,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MALLIUHANA"
+  },
+  {
+   "name": "ICHIROUGANAIM",
+   "kind": "region",
+   "px": 9531.5,
+   "py": 4257,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ICHIROUGANAIM"
+  },
+  {
+   "name": "KARUKERA",
+   "kind": "region",
+   "px": 9154.5,
+   "py": 4106.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KARUKERA"
+  },
+  {
+   "name": "BORINKÉN",
+   "kind": "region",
+   "px": 8619,
+   "py": 4229.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "BORINKÉN"
+  },
+  {
+   "name": "YAMAYEKA",
+   "kind": "region",
+   "px": 7765.5,
+   "py": 4726.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "YAMAYEKA"
+  },
+  {
+   "name": "KANIMISI",
+   "kind": "region",
+   "px": 7454,
+   "py": 4209.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KANIMISI"
+  },
+  {
+   "name": "HABAKOWA",
+   "kind": "region",
+   "px": 7499,
+   "py": 4252.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HABAKOWA"
+  },
+  {
+   "name": "NEMA",
+   "kind": "region",
+   "px": 7488,
+   "py": 4151.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NEMA"
+  },
+  {
+   "name": "WANIMA",
+   "kind": "region",
+   "px": 7649.5,
+   "py": 4134.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "WANIMA"
+  },
+  {
+   "name": "YUMA",
+   "kind": "region",
+   "px": 7746,
+   "py": 4215.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "YUMA"
+  },
+  {
+   "name": "HAOMATE",
+   "kind": "region",
+   "px": 7829.5,
+   "py": 4216.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HAOMATE"
+  },
+  {
+   "name": "MAYAWANA",
+   "kind": "region",
+   "px": 7938,
+   "py": 4182.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MAYAWANA"
+  },
+  {
+   "name": "KUBANASKAN",
+   "kind": "region",
+   "px": 7479,
+   "py": 4468,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KUBANASKAN"
+  },
+  {
+   "name": "GUNA YALA",
+   "kind": "region",
+   "px": 8114.5,
+   "py": 5543,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "GUNA YALA"
+  },
+  {
+   "name": "KAWETAR",
+   "kind": "region",
+   "px": 7514.5,
+   "py": 5742.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KAWETAR"
+  },
+  {
+   "name": "DOYÁ",
+   "kind": "region",
+   "px": 8210.5,
+   "py": 5648.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "DOYÁ"
+  },
+  {
+   "name": "ZENÚFANA",
+   "kind": "region",
+   "px": 8423,
+   "py": 5524.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ZENÚFANA"
+  },
+  {
+   "name": "FINZENÚ",
+   "kind": "region",
+   "px": 8321,
+   "py": 5482,
+   "angle": 83.6,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "FINZENÚ"
+  },
+  {
+   "name": "PANZENÚ",
+   "kind": "region",
+   "px": 8394.5,
+   "py": 5422,
+   "angle": 83.6,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "PANZENÚ"
+  },
+  {
+   "name": "TSENACOMMACAH",
+   "kind": "region",
+   "px": 7028,
+   "py": 3152.5,
+   "angle": 49,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TSENACOMMACAH"
+  },
+  {
+   "name": "OSSOMOCOMUCK",
+   "kind": "region",
+   "px": 7137,
+   "py": 3266.5,
+   "angle": -85.1,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "OSSOMOCOMUCK"
+  },
+  {
+   "name": "HÉ SÁPA/",
+   "kind": "region",
+   "px": 5100.5,
+   "py": 3145,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HÉ SÁPA/"
+  },
+  {
+   "name": "MNI SÓTA MAKHÓČE",
+   "kind": "region",
+   "px": 5629,
+   "py": 2922.5,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MNI SÓTA  MAKHÓČE"
+  },
+  {
+   "name": "MÁYAⁿ BÁXOJE",
+   "kind": "region",
+   "px": 5805,
+   "py": 3131.5,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MÁYAⁿ BÁXOJE"
+  },
+  {
+   "name": "PAARIRU",
+   "kind": "region",
+   "px": 5414,
+   "py": 3304.5,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "PAARIRU"
+  },
+  {
+   "name": "MÁYAⁿ ÑÚT'ACHI",
+   "kind": "region",
+   "px": 5874,
+   "py": 3326.5,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MÁYAⁿ ÑÚT'ACHI"
+  },
+  {
+   "name": "MǪ́ŽǪ WAŽÁŽE",
+   "kind": "region",
+   "px": 5997.5,
+   "py": 3524.5,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MǪ́ŽǪ WAŽÁŽE"
+  },
+  {
+   "name": "MǪ́ŽǪ HKĄ́ĄZE",
+   "kind": "region",
+   "px": 5688,
+   "py": 3528.5,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MǪ́ŽǪ HKĄ́ĄZE"
+  },
+  {
+   "name": "MĄŽĄ́ OKÁXPA",
+   "kind": "region",
+   "px": 6123,
+   "py": 3745.5,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 25,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MĄŽĄ́ OKÁXPA"
+  },
+  {
+   "name": "DZULHTI",
+   "kind": "region",
+   "px": 3998,
+   "py": 2256.5,
+   "angle": 56.1,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 120,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "DZULHTI"
+  },
+  {
+   "name": "'INƆN'ÉÉÍTAAN'Ɔ",
+   "kind": "region",
+   "px": 4893.5,
+   "py": 3301.5,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 60,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "'INƆN'ÉÉÍTAAN'Ɔ"
+  },
+  {
+   "name": "I̠YAAKNI",
+   "kind": "region",
+   "px": 6244,
+   "py": 3611.5,
+   "angle": -83.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 35,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "I̠YAAKNI"
+  },
+  {
+   "name": "CHIKASHSHA",
+   "kind": "region",
+   "px": 6193.5,
+   "py": 3557,
+   "angle": -83.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 35,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "CHIKASHSHA"
+  },
+  {
+   "name": "ŠAWANOKI",
+   "kind": "region",
+   "px": 6517,
+   "py": 3230,
+   "angle": -57.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ŠAWANOKI"
+  },
+  {
+   "name": "MZHIGÉNAK",
+   "kind": "region",
+   "px": 6299.5,
+   "py": 2798.5,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MZHIGÉNAK"
+  },
+  {
+   "name": "WENDAKE",
+   "kind": "region",
+   "px": 6539,
+   "py": 2655.5,
+   "angle": -42.4,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "WENDAKE"
+  },
+  {
+   "name": "THÂKINÂWE",
+   "kind": "region",
+   "px": 6416,
+   "py": 2933,
+   "angle": -13.3,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "THÂKINÂWE"
+  },
+  {
+   "name": "WISHKOSNAK",
+   "kind": "region",
+   "px": 5933,
+   "py": 2896,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "WISHKOSNAK"
+  },
+  {
+   "name": "HO'HONÁÉŠÉ'E",
+   "kind": "region",
+   "px": 4694,
+   "py": 2922,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HO'HONÁÉŠÉ'E"
+  },
+  {
+   "name": "APSÁALOOKE ISSAWUA",
+   "kind": "region",
+   "px": 4844,
+   "py": 2982.5,
+   "angle": -31.9,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 55,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "APSÁALOOKE  ISSAWUA"
+  },
+  {
+   "name": "TSIIHISTANO",
+   "kind": "region",
+   "px": 5319,
+   "py": 3393,
+   "angle": 76.1,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 70,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TSIIHISTANO"
+  },
+  {
+   "name": "HINONO'EÍNO BIITO'OWU'",
+   "kind": "region",
+   "px": 5167.5,
+   "py": 3542.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 50,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HINONO'EÍNO  BIITO'OWU'"
+  },
+  {
+   "name": "NIITSÍTPIIS- STAHKOII",
+   "kind": "region",
+   "px": 4592,
+   "py": 2760,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 60,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NIITSÍTPIIS- STAHKOII"
+  },
+  {
+   "name": "HEYÚŠKIŠKA/",
+   "kind": "region",
+   "px": 4866,
+   "py": 3163,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HEYÚŠKIŠKA/"
+  },
+  {
+   "name": "HEETIHCO’OO’/ ’ÓHUUΘÓÓÚ’ƆƆH",
+   "kind": "region",
+   "px": 4676,
+   "py": 3242,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "HEETIHCO’OO’/ ’ÓHUUΘÓÓÚ’ƆƆH"
+  },
+  {
+   "name": "AWÉ PÚAWISHE/",
+   "kind": "region",
+   "px": 4681.5,
+   "py": 3206,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "AWÉ PÚAWISHE/"
+  },
+  {
+   "name": "ESITOYA",
+   "kind": "region",
+   "px": 5133.5,
+   "py": 4232.5,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ESITOYA"
+  },
+  {
+   "name": "MO'OHTA-VO'HONÁAEVA/ AWAXAAWI SHIIBISHA",
+   "kind": "region",
+   "px": 5070,
+   "py": 3184.5,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MO'OHTA-VO'HONÁAEVA/ AWAXAAWI SH"
+  },
+  {
+   "name": "BASAWAXAAWÚUA/",
+   "kind": "region",
+   "px": 4859.5,
+   "py": 3187.5,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "BASAWAXAAWÚUA/"
+  },
+  {
+   "name": "SÍISÍÍYAAČYƆ'ƆTAH",
+   "kind": "region",
+   "px": 4851,
+   "py": 3209.5,
+   "angle": 1.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "SÍISÍÍYAAČYƆ'ƆTAH"
+  },
+  {
+   "name": "SUGAPUNE'GATI",
+   "kind": "region",
+   "px": 7462.5,
+   "py": 2083.5,
+   "angle": -4.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "SUGAPUNE'GATI"
+  },
+  {
+   "name": "ČIKHÓ·RE·",
+   "kind": "region",
+   "px": 7021.5,
+   "py": 3470,
+   "angle": -4.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ČIKHÓ·RE·"
+  },
+  {
+   "name": "DUHARE",
+   "kind": "region",
+   "px": 7073,
+   "py": 3430,
+   "angle": -4.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "DUHARE"
+  },
+  {
+   "name": "ESGE'GEWA'GI",
+   "kind": "region",
+   "px": 7503,
+   "py": 2014.5,
+   "angle": -4.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ESGE'GEWA'GI"
+  },
+  {
+   "name": "GESPUGWITG",
+   "kind": "region",
+   "px": 7390,
+   "py": 2214,
+   "angle": -4.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "GESPUGWITG"
+  },
+  {
+   "name": "QʼUMARKAJ",
+   "kind": "region",
+   "px": 6713.5,
+   "py": 5488.5,
+   "angle": -4.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 13.3,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "QʼUMARKAJ"
+  },
+  {
+   "name": "K'ICHE' /",
+   "kind": "region",
+   "px": 6756,
+   "py": 5508.5,
+   "angle": -4.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 13.3,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "K'ICHE' /"
+  },
+  {
+   "name": "CUAUHTĒMALLAN",
+   "kind": "region",
+   "px": 6751,
+   "py": 5529.5,
+   "angle": -4.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 13.3,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "CUAUHTĒMALLAN"
+  },
+  {
+   "name": "G'TAQAMGUG",
+   "kind": "region",
+   "px": 7600.5,
+   "py": 1533.5,
+   "angle": -1.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 40,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "G'TAQAMGUG"
+  },
+  {
+   "name": "WÔBANAKI",
+   "kind": "region",
+   "px": 7202,
+   "py": 2305,
+   "angle": -49.1,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 133.3,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "WÔBANAKI"
+  },
+  {
+   "name": "LƏNA:P:E:HƆKINK",
+   "kind": "region",
+   "px": 7010,
+   "py": 2830.5,
+   "angle": 4.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "LƏNA:P:E:HƆKINK"
+  },
+  {
+   "name": "N'DAHAHKINANA",
+   "kind": "region",
+   "px": 7022.5,
+   "py": 2656,
+   "angle": 40.8,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "N'DAHAHKINANA"
+  },
+  {
+   "name": "SKAHENTOWANEN",
+   "kind": "region",
+   "px": 6918.5,
+   "py": 2807,
+   "angle": -53.4,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 10,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "SKAHENTOWANEN"
+  },
+  {
+   "name": "ŠƏWANHÁKINK/METOUAC/PAUMANOK",
+   "kind": "region",
+   "px": 7300,
+   "py": 2754,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ŠƏWANHÁKINK/METOUAC/PAUMANOK"
+  },
+  {
+   "name": "SCHEYICHBI",
+   "kind": "region",
+   "px": 7073.5,
+   "py": 2860.5,
+   "angle": 15.1,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "SCHEYICHBI"
+  },
+  {
+   "name": "KA?NAHÁHNU·?",
+   "kind": "region",
+   "px": 7041.5,
+   "py": 3316.5,
+   "angle": -1.6,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "KA?NAHÁHNU·?"
+  },
+  {
+   "name": "AMĄISÚ:XI",
+   "kind": "region",
+   "px": 6915,
+   "py": 3246.5,
+   "angle": -77.7,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 32,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "AMĄISÚ:XI"
+  },
+  {
+   "name": "AMĄ:I MONITĄ",
+   "kind": "region",
+   "px": 6693,
+   "py": 3217,
+   "angle": -1.6,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "AMĄ:I MONITĄ"
+  },
+  {
+   "name": "MANU: YĮ Í:SUWĄ",
+   "kind": "region",
+   "px": 6839,
+   "py": 3400,
+   "angle": -1.6,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MANU: YĮ Í:SUWĄ"
+  },
+  {
+   "name": "ANIYVWIYASDVYI",
+   "kind": "region",
+   "px": 6572.5,
+   "py": 3544.5,
+   "angle": -26,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ANIYVWIYASDVYI"
+  },
+  {
+   "name": "WAAZIIJA HACI",
+   "kind": "region",
+   "px": 6003.5,
+   "py": 3039.5,
+   "angle": -1.6,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "WAAZIIJA HACI"
+  },
+  {
+   "name": "MÁYAⁿ JÍWERE",
+   "kind": "region",
+   "px": 5650.5,
+   "py": 3258,
+   "angle": -1.6,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "MÁYAⁿ JÍWERE"
+  },
+  {
+   "name": "PIMITEEWI",
+   "kind": "region",
+   "px": 6079,
+   "py": 3196.5,
+   "angle": -89,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "PIMITEEWI"
+  },
+  {
+   "name": "TSI TIONTASHEHTAHKHWÀ:KE/ YUNEKGAH",
+   "kind": "region",
+   "px": 6810.5,
+   "py": 3133,
+   "angle": -72.6,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TSI TIONTASHEHTAHKHWÀ:KE/ YUNEKG"
+  },
+  {
+   "name": "AHKONSHUCK",
+   "kind": "region",
+   "px": 6780.5,
+   "py": 3324.5,
+   "angle": -47.4,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "AHKONSHUCK"
+  },
+  {
+   "name": "NANTAQUAK AHKEE",
+   "kind": "region",
+   "px": 7060.5,
+   "py": 3006,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "NANTAQUAK AHKEE"
+  },
+  {
+   "name": "TLA WILANOUTLA",
+   "kind": "region",
+   "px": 6793,
+   "py": 3279.5,
+   "angle": -6,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TLA WILANOUTLA"
+  },
+  {
+   "name": "TSI TIONTASHEHTAHKHWÀ:KE/ YUNEKGAH",
+   "kind": "region",
+   "px": 6695.5,
+   "py": 3492.5,
+   "angle": -48.3,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TSI TIONTASHEHTAHKHWÀ:KE/ YUNEKG"
+  },
+  {
+   "name": "TSA-KO-NA-GE",
+   "kind": "region",
+   "px": 6697,
+   "py": 3431,
+   "angle": -51.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "TSA-KO-NA-GE"
+  },
+  {
+   "name": "YUK'U",
+   "kind": "region",
+   "px": 6668,
+   "py": 3407,
+   "angle": -51.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "YUK'U"
+  },
+  {
+   "name": "YUP'ADATHOTHA",
+   "kind": "region",
+   "px": 6553.5,
+   "py": 3473,
+   "angle": -51.2,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "YUP'ADATHOTHA"
+  },
+  {
+   "name": "Íŋyaŋ Okábleča Othúŋwahe",
+   "kind": "city",
+   "px": 5574,
+   "py": 3069,
+   "notes": "replaces split/garbled layer 'Íŋyaŋ Okábleca Othúŋwahe' (rotated 'e' used as ə, or separate diacritic/letter layers)",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Hañapakwa/",
+   "kind": "water",
+   "px": 5089,
+   "py": 3802.5,
+   "notes": "replaces split/garbled layer 'ñapakwa/' (rotated 'e' used as ə, or separate diacritic/letter layers)",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Mahikanihtək",
+   "kind": "water",
+   "px": 7042,
+   "py": 2713.5,
+   "notes": "replaces split/garbled layer 'Mahikaniht k' (rotated 'e' used as ə, or separate diacritic/letter layers)",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Si:skəwáhənē",
+   "kind": "water",
+   "px": 6953.5,
+   "py": 2910,
+   "notes": "replaces split/garbled layer 'Si:sk wáh nē' (rotated 'e' used as ə, or separate diacritic/letter layers)",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Mənaonkí:həla",
+   "kind": "water",
+   "px": 6730.5,
+   "py": 3056.5,
+   "notes": "replaces split/garbled layer 'M naonkí:h la' (rotated 'e' used as ə, or separate diacritic/letter layers)",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Uvelen/Uləq",
+   "kind": "city",
+   "px": 2113.5,
+   "py": 585,
+   "notes": "replaces split/garbled layer 'Uvelen/Ul q' (rotated 'e' used as ə, or separate diacritic/letter layers)",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "TANAMUNANGAA",
+   "kind": "region",
+   "px": 949.5,
+   "py": 1454.5,
+   "notes": "Aleutian arc label set as 12 single-letter layers T-A-N-A-M-U-N-A-N-G-A-A; placed at the 'U' (mid-arc)",
+   "layer": null,
+   "manual": true
+  }
+ ]
+}

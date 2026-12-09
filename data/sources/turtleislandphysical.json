@@ -1,0 +1,183 @@
+{
+  "psd": "sources/indigenous-place-names-2026-12-08/TurtleIslandPhysical (318) (1).psd",
+  "added": "2026-12-09T05:00:00Z",
+  "skipImport": "Not Web Mercator: conic projection (meridians converge northward, ~12° grid rotation at the edges). A Mercator fit on 9 coastline anchors leaves 340-1880 km residuals; an LCC-style fit (lon0≈-100, parallels≈20/55) gets 6-24 px. Needs a conic georeferencer. See docs/maps/turtleislandphysical.md",
+  "kinds": [
+    {
+      "kind": "water",
+      "font": "InriaSans-Italic",
+      "color": [
+        70,
+        162,
+        250
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Inika",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Italic",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "region",
+      "font": "DejaVuSans-Oblique",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "exclude": [
+    "ˇ",
+    "ˆ",
+    "T",
+    "N",
+    "A",
+    "M",
+    "U",
+    "G",
+    "H",
+    "a",
+    "h",
+    "n",
+    "e",
+    "Xe",
+    "Paul",
+    "Mahikaniht k",
+    "Si:sk wáh nē",
+    "M naonkí:h la",
+    "Uvelen/Ul q",
+    "ñapakwa/",
+    "Íŋyaŋ Okábleca Othúŋwahe"
+  ],
+  "joinToNearest": [],
+  "extraLabels": [
+    {
+      "name": "Íŋyaŋ Okábleča Othúŋwahe",
+      "kind": "city",
+      "px": 5574,
+      "py": 3069,
+      "notes": "replaces split/garbled layer 'Íŋyaŋ Okábleca Othúŋwahe' (rotated 'e' used as ə, or separate diacritic/letter layers)"
+    },
+    {
+      "name": "Hañapakwa/",
+      "kind": "water",
+      "px": 5089,
+      "py": 3802.5,
+      "notes": "replaces split/garbled layer 'ñapakwa/' (rotated 'e' used as ə, or separate diacritic/letter layers)"
+    },
+    {
+      "name": "Mahikanihtək",
+      "kind": "water",
+      "px": 7042,
+      "py": 2713.5,
+      "notes": "replaces split/garbled layer 'Mahikaniht k' (rotated 'e' used as ə, or separate diacritic/letter layers)"
+    },
+    {
+      "name": "Si:skəwáhənē",
+      "kind": "water",
+      "px": 6953.5,
+      "py": 2910,
+      "notes": "replaces split/garbled layer 'Si:sk wáh nē' (rotated 'e' used as ə, or separate diacritic/letter layers)"
+    },
+    {
+      "name": "Mənaonkí:həla",
+      "kind": "water",
+      "px": 6730.5,
+      "py": 3056.5,
+      "notes": "replaces split/garbled layer 'M naonkí:h la' (rotated 'e' used as ə, or separate diacritic/letter layers)"
+    },
+    {
+      "name": "Uvelen/Uləq",
+      "kind": "city",
+      "px": 2113.5,
+      "py": 585,
+      "notes": "replaces split/garbled layer 'Uvelen/Ul q' (rotated 'e' used as ə, or separate diacritic/letter layers)"
+    },
+    {
+      "name": "TANAMUNANGAA",
+      "kind": "region",
+      "px": 949.5,
+      "py": 1454.5,
+      "notes": "Aleutian arc label set as 12 single-letter layers T-A-N-A-M-U-N-A-N-G-A-A; placed at the 'U' (mid-arc)"
+    }
+  ],
+  "controlPoints": [
+    {
+      "px": 7205,
+      "py": 4280,
+      "lat": 25.12,
+      "lon": -81.09,
+      "note": "Cape Sable, FL (SW tip of mainland Florida)"
+    },
+    {
+      "px": 4919,
+      "py": 5112,
+      "lat": 22.88,
+      "lon": -109.91,
+      "note": "Cabo San Lucas, Baja California Sur"
+    },
+    {
+      "px": 6875,
+      "py": 4785,
+      "lat": 21.61,
+      "lon": -87.08,
+      "note": "Cabo Catoche, NE tip of Yucatán"
+    },
+    {
+      "px": 935,
+      "py": 4915,
+      "lat": 18.91,
+      "lon": -155.68,
+      "note": "Ka Lae (South Point), Hawai'i island"
+    },
+    {
+      "px": 2045,
+      "py": 590,
+      "lat": 66.08,
+      "lon": -169.65,
+      "note": "Cape Dezhnev, Chukotka (Bering Strait)"
+    },
+    {
+      "px": 7474,
+      "py": 1322,
+      "lat": 51.64,
+      "lon": -55.43,
+      "note": "Cape Bauld, N tip of Newfoundland (Strait of Belle Isle)"
+    },
+    {
+      "px": 6190,
+      "py": 3082,
+      "lat": 41.62,
+      "lon": -87.2,
+      "note": "southern shore of Lake Michigan (Indiana Dunes)"
+    },
+    {
+      "px": 2770,
+      "py": 328,
+      "lat": 71.39,
+      "lon": -156.48,
+      "note": "Point Barrow, AK"
+    },
+    {
+      "px": 3800,
+      "py": 3047,
+      "lat": 46.25,
+      "lon": -124.05,
+      "note": "Columbia River mouth"
+    }
+  ]
+}

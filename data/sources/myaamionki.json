@@ -1,0 +1,323 @@
+{
+  "psd": "sources/indigenous-place-names-2026-12-08/Myaamionki (47) (3) (1).psd",
+  "added": "2026-12-09T05:00:07Z",
+  "kinds": [
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 977,
+      "examples": [
+        "Gichigami-ziibi @22772,4436",
+        "Waawiyaataan @24034,3892",
+        "Deshkan @24737,4236",
+        "ziibi @24777,4178",
+        "Naadowewi- gichigami @24988,1163"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 88,
+      "examples": [
+        "Mequaqua @22642,4666",
+        "Gichi-biitoobiigong @23905,7634",
+        "Bkethwenak @24671,3493",
+        "Âtanataheki @6735,11572",
+        "Grand Village of the Kickapoo @6549,11659"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 14,
+      "examples": [
+        "Kaagushkanik @20900,4399",
+        "Khioetoa @22974,4268",
+        "Gichi-neyaashiing @9425,5334",
+        "wakigen @8959,4078",
+        "mskoke @9267,5380"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 27,
+      "maxSize": 29,
+      "count": 10,
+      "examples": [
+        "Tikibiing Booskikamigaag @21062,1503",
+        "Gichi-onigaming @9231,6112",
+        "saakiiweeyonki @13607,6777",
+        "kaawinšaahkionki @10221,15243",
+        "Oshkasha @1003,7370"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 7,
+      "examples": [
+        "Waawiyaataanong @22956,4199",
+        "Ceenkwihtanonki @13879,14102",
+        "ceenkwihtanonki @13879,14102",
+        "Onödowá’ga:’ Village @23056,13350",
+        "šotó htą́wą @2106,18387"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        47,
+        47,
+        51
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 5,
+      "examples": [
+        "Teeyaahkiki @8921,8932",
+        "Ėshkëm @8643,9854",
+        "Mhamët @7339,12497",
+        "Moness @9494,8764",
+        "Giwani @2905,8437"
+      ]
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 3,
+      "examples": [
+        "Naadowewi-ziibi @22178,5088",
+        "Ki·nanšikan sí·pu @22997,13047"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 27,
+      "maxSize": 29,
+      "count": 3,
+      "examples": [
+        "pimiteewi @3877,10562"
+      ]
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 27,
+      "maxSize": 29,
+      "count": 2,
+      "examples": [
+        "Gichi-minishen @22624,4974",
+        "Zhedeg- minis @1800,17457"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "neighborhood",
+      "font": "Roboto-Bold",
+      "color": [
+        121,
+        121,
+        132
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 2,
+      "examples": [
+        "MEETIHKOOŠIONKI @17019,9197",
+        "WAAWIAAHTANONKI @10207,15283"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 2,
+      "examples": [
+        "mihsoolatenwi @8108,7407",
+        "neekawikamionki @11350,6824"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "water",
+      "font": "NotoSansOsage-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 1,
+      "examples": [
+        "𐓁𐓣𐓯𐓪𐓲𐓟 @377,18528"
+      ]
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "name": "Oshkasha",
+      "note": "Davenport, IA (downtown)",
+      "lat": 41.5236,
+      "lon": -90.5776
+    },
+    {
+      "note": "Navy Pier east tip, Chicago",
+      "px": 9678,
+      "py": 5924,
+      "lat": 41.8917,
+      "lon": -87.5995
+    },
+    {
+      "name": "Channahon",
+      "note": "Channahon, IL",
+      "lat": 41.4295,
+      "lon": -88.2287
+    },
+    {
+      "name": "Tikibiing Booskikamigaag",
+      "note": "Flint, MI (downtown)",
+      "lat": 43.0125,
+      "lon": -83.6875
+    },
+    {
+      "name": "Waawiyaataanong",
+      "note": "Detroit, MI (downtown)",
+      "lat": 42.3314,
+      "lon": -83.0458
+    },
+    {
+      "note": "Point Pelee tip, ON",
+      "px": 24507,
+      "py": 5858,
+      "lat": 41.9076,
+      "lon": -82.5098
+    },
+    {
+      "name": "kiiihkayonki",
+      "note": "Fort Wayne, IN (downtown)",
+      "lat": 41.0793,
+      "lon": -85.1394
+    },
+    {
+      "name": "Waapo’kanite",
+      "note": "Wapakoneta, OH",
+      "lat": 40.5678,
+      "lon": -84.1936
+    },
+    {
+      "name": "kokomo minooteeni",
+      "note": "Kokomo, IN",
+      "lat": 40.4864,
+      "lon": -86.1336
+    },
+    {
+      "note": "Ceenkwihtanonki label: Indianapolis, IN (Monument Circle)",
+      "px": 13878,
+      "py": 14102,
+      "lat": 39.7684,
+      "lon": -86.158
+    },
+    {
+      "name": "kaawinšaahkionki",
+      "note": "Terre Haute, IN (downtown)",
+      "lat": 39.4667,
+      "lon": -87.4139
+    },
+    {
+      "name": "Yataponʼhokwiki",
+      "note": "Cincinnati, OH (downtown)",
+      "lat": 39.1031,
+      "lon": -84.512
+    },
+    {
+      "note": "Calaakaatha label (SE one): Chillicothe, OH",
+      "px": 23130,
+      "py": 15748,
+      "lat": 39.3331,
+      "lon": -82.9824
+    },
+    {
+      "name": "šotó htą́wą",
+      "note": "St. Louis, MO (downtown)",
+      "lat": 38.627,
+      "lon": -90.1994
+    }
+  ],
+  "exclude": [
+    "siipiiwi",
+    "siipiwi",
+    "ziibi",
+    "sí·pu",
+    "zibiwé",
+    "Village"
+  ]
+}
