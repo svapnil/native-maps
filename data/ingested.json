@@ -210,6 +210,28 @@
       "extractor": 3,
       "configSha": "fe232f67399e8af05e06ad23dd5973eb82b4c328df4f2a26beae0aadb5504173",
       "labels": 12
+    },
+    "fc93e067d6136271e0426b7427930979764ff62e466abefe6a3ade31236a3d82": {
+      "slug": "hawaii",
+      "file": "sources/Hawai'i (10) (1).psd",
+      "bytes": 37238743,
+      "status": "active",
+      "firstIngestedAt": "2026-12-13T04:16:50Z",
+      "lastExtractedAt": "2026-12-13T04:47:51.360Z",
+      "extractor": 3,
+      "configSha": "da5e15bf24c53778f4b17d40ed1575ba47d4dea53b28323cb0e4457ae2910b94",
+      "labels": 390
+    },
+    "106f99b188c6df0146b9f3486030d99cade81f4ac67400af95a259a47a39f135": {
+      "slug": "kiawa",
+      "file": "sources/Kiawa (10) (2) (3).psd",
+      "bytes": 71488207,
+      "status": "active",
+      "firstIngestedAt": "2026-12-13T04:16:52Z",
+      "lastExtractedAt": "2026-12-13T04:47:51.360Z",
+      "extractor": 3,
+      "configSha": "1e0a15e737740a3b85a64b1bf690cb96e1b966cb887356ef1b120e66b89028f3",
+      "labels": 121
     }
   }
 }

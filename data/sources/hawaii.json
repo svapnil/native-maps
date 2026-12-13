@@ -1,0 +1,185 @@
+{
+  "psd": "sources/Hawai'i (10) (1).psd",
+  "added": "2026-12-13T04:16:50Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 15,
+      "maxSize": 17,
+      "count": 334,
+      "examples": [
+        "Hilo @6279,3653",
+        "Pōhakuloa @3384,3457",
+        "Puʻu ʻŌʻō @4539,3968",
+        "Keaʻau @6556,4274",
+        "Hāʻena @6905,4190"
+      ],
+      "suggestedFrom": "kaua-i-ni-ihau"
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 30,
+      "examples": [
+        "Waihonomū @6040,2788",
+        "Waikolekole @5992,2774",
+        "Waihakalau @5996,2582",
+        "Waiumauma @5848,2585",
+        "Wainānue @5765,2475"
+      ],
+      "suggestedFrom": "kaua-i-ni-ihau"
+    },
+    {
+      "kind": "town",
+      "font": "DejaVuSans",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 15,
+      "maxSize": 17,
+      "count": 20,
+      "examples": [
+        "ʻŌlaʻa @6433,4493",
+        "ʻAlae @6252,3469",
+        "ʻŌʻōkala @5164,1851",
+        "ʻĀʻāmanu @4671,1725",
+        "ʻUmikoa @4542,2070"
+      ],
+      "suggestedFrom": "kaua-i-ni-ihau"
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 6,
+      "examples": [
+        "Mauna Kea @4114,3019",
+        "Puʻu ʻŌʻō @6253,5687",
+        "Kīlauea @5208,5553",
+        "Kīlaueaiki @5349,5568",
+        "Mauna Loa @3405,5184"
+      ],
+      "suggestedFrom": "kaua-i-ni-ihau"
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Italic",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 1,
+      "examples": [
+        "Hawaiʻi @3939,4376"
+      ],
+      "suggestedFrom": "kaua-i-ni-ihau"
+    },
+    {
+      "kind": "water",
+      "font": "DejaVuSans",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 1,
+      "examples": [
+        "ʻAkaka @5881,2850"
+      ],
+      "suggestedFrom": "romi-anadolu-balkanlar"
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "px": 1962.5,
+      "py": 462.5,
+      "lat": 20.2411,
+      "lon": -155.8336,
+      "note": "Hāwī"
+    },
+    {
+      "px": 2892.5,
+      "py": 1810.5,
+      "lat": 20.0231,
+      "lon": -155.6717,
+      "note": "Waimea"
+    },
+    {
+      "px": 4054,
+      "py": 1447.5,
+      "lat": 20.0793,
+      "lon": -155.4669,
+      "note": "Honokaʻa"
+    },
+    {
+      "px": 6279,
+      "py": 3652.5,
+      "lat": 19.7297,
+      "lon": -155.09,
+      "note": "Hilo"
+    },
+    {
+      "px": 986,
+      "py": 4158.5,
+      "lat": 19.6402,
+      "lon": -155.9991,
+      "note": "Kailua-Kona"
+    },
+    {
+      "px": 7068,
+      "py": 5048.5,
+      "lat": 19.4975,
+      "lon": -154.9508,
+      "note": "Pāhoa"
+    },
+    {
+      "px": 4009,
+      "py": 6870.5,
+      "lat": 19.2029,
+      "lon": -155.4783,
+      "note": "Pāhala"
+    },
+    {
+      "px": 3387,
+      "py": 7729.5,
+      "lat": 19.0623,
+      "lon": -155.5856,
+      "note": "Nāʻālehu"
+    },
+    {
+      "px": 1899,
+      "py": 2111.5,
+      "lat": 19.97,
+      "lon": -155.8478,
+      "note": "Puakō"
+    }
+  ]
+}

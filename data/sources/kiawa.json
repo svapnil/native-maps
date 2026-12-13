@@ -1,0 +1,179 @@
+{
+  "psd": "sources/Kiawa (10) (2) (3).psd",
+  "added": "2026-12-13T04:16:52Z",
+  "kinds": [
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 67,
+      "examples": [
+        "Kiawa @5895,5454",
+        "Etiwan @6009,5367",
+        "Í·suwą tirú· @4059,2004",
+        "Cusabo @3212,6309",
+        "Westoboo @3058,8022"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 39,
+      "examples": [
+        "Cotebas @6027,4726",
+        "Wantoot @5724,3688",
+        "Aymi @3987,2160",
+        "Elloree @4139,2923",
+        "Úsi @7980,3375"
+      ],
+      "suggestedFrom": "myaamionki"
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 27,
+      "maxSize": 29,
+      "count": 8,
+      "examples": [
+        "Dataw @4105,6718",
+        "Daufuskie @3277,7830",
+        "Takatakuru @1586,12146",
+        "Ospo @1674,11407",
+        "Sapala @2166,10038"
+      ],
+      "suggestedFrom": "myaamionki"
+    },
+    {
+      "kind": "neighborhood",
+      "font": "Roboto-Bold",
+      "color": [
+        121,
+        121,
+        132
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 3,
+      "examples": [
+        "ETIWAN @6067,5224",
+        "HOBCAW @6117,5378",
+        "ICKABEE @5835,5383"
+      ],
+      "suggestedFrom": "myaamionki"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 2,
+      "examples": [
+        "Kiawa @6007,5548",
+        "Yvmvklv @2623,7946"
+      ],
+      "suggestedFrom": "myaamionki"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 1,
+      "examples": [
+        "Wakv Pvlvtkv @980,13903"
+      ],
+      "suggestedFrom": "myaamionki"
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        24,
+        128,
+        59
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 1,
+      "examples": [
+        "Wambaw @7064,4270"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "px": 979.5,
+      "py": 13903,
+      "lat": 30.3322,
+      "lon": -81.6557,
+      "note": "Wakv Pvlvtkv / Jacksonville"
+    },
+    {
+      "px": 6007,
+      "py": 5547.5,
+      "lat": 32.7765,
+      "lon": -79.9311,
+      "note": "Kiawa / Charleston"
+    },
+    {
+      "px": 2623,
+      "py": 7945.5,
+      "lat": 32.0809,
+      "lon": -81.0912,
+      "note": "Yvmvklv / Savannah"
+    },
+    {
+      "px": 4138.5,
+      "py": 2923,
+      "lat": 33.53028,
+      "lon": -80.57111,
+      "note": "Elloree"
+    },
+    {
+      "px": 3293.5,
+      "py": 6029.5,
+      "lat": 32.63722,
+      "lon": -80.86333,
+      "note": "Pocotaligo"
+    },
+    {
+      "px": 8715,
+      "py": 2391,
+      "lat": 33.6835,
+      "lon": -79.0075,
+      "note": "Sawkastee / Socastee"
+    }
+  ]
+}
