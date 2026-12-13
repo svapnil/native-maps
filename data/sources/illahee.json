@@ -225,5 +225,8 @@
       "lat": 45.50111,
       "lon": -122.66444
     }
+  ],
+  "exclude": [
+    "Chinook Village"
   ]
 }

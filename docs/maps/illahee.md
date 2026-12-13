@@ -5,8 +5,8 @@ along the Columbia and Willamette rivers.
 
 - Source: Illahee (6).psd
 - Canvas: 4000 × 4000 pixels
-- Labels: 52
-- City: 2
+- Labels: 51
+- City: 1
 - Town: 20
 - Water: 26
 - Neighborhood: 4
@@ -28,3 +28,8 @@ Repeated river labels are intentionally retained.
 The control points are concentrated near Portland.
 Independent geographic validation of peripheral
 areas remains pending.
+
+The label "Chinook Village" is intentionally excluded
+because it is a historical descriptor rather than an
+attested Indigenous toponym. It remains in the original
+PSD pending identification of the settlement's name.

@@ -52,22 +52,6 @@
  ],
  "labels": [
   {
-   "name": "Chinook Village",
-   "kind": "city",
-   "px": 1987.5,
-   "py": 1929,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 30,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Chinook Village"
-  },
-  {
    "name": "Chagéip’i",
    "kind": "city",
    "px": 1602,

@@ -239,10 +239,10 @@
       "bytes": 18706979,
       "status": "active",
       "firstIngestedAt": "2026-12-13T05:11:11Z",
-      "lastExtractedAt": "2026-12-13T05:14:25.990Z",
+      "lastExtractedAt": "2026-12-13T05:18:53.973Z",
       "extractor": 3,
-      "configSha": "0201dec605dd18e458c0b2d031b950d1ba5dfc1be0999f63653b911832c5b3a0",
-      "labels": 52
+      "configSha": "fc7beed9daf9c3c076b428031a72c30bc54331a34be4ceae71bff1908f9dadf0",
+      "labels": 51
     }
   }
 }
