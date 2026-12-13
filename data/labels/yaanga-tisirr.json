@@ -1,0 +1,8884 @@
+{
+ "source": "yaanga-tisirr",
+ "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/yaanga-tisirr.json and re-run",
+ "added": "2026-12-13T00:44:36Z",
+ "image": {
+  "file": "sources/Yaanga-Tisirr (40) (1).psd",
+  "sha256": "fce3da7167b0c80bf0cbbe02d0275af35505055614be8f2cf5d21eb24e5478cc",
+  "width": 14000,
+  "height": 16179
+ },
+ "controlPoints": [
+  {
+   "label": "Woilu / Bakersfield",
+   "px": 5291.5,
+   "py": 2980.5,
+   "lat": 35.37329,
+   "lon": -119.01871
+  },
+  {
+   "label": "Syuxtun / Santa Barbara",
+   "px": 3332.5,
+   "py": 6406.5,
+   "lat": 34.411177,
+   "lon": -119.691737
+  },
+  {
+   "label": "Sišolop / Ventura",
+   "px": 4489.5,
+   "py": 6869,
+   "lat": 34.27834,
+   "lon": -119.29317
+  },
+  {
+   "label": "Yaanga / Los Angeles",
+   "px": 7538,
+   "py": 7665.5,
+   "lat": 34.0522,
+   "lon": -118.2437
+  },
+  {
+   "label": "Kuukaamonga / Rancho Cucamonga",
+   "px": 9448,
+   "py": 7471.5,
+   "lat": 34.1064,
+   "lon": -117.59311
+  },
+  {
+   "label": "Séx’i / Palm Springs",
+   "px": 12490,
+   "py": 8437,
+   "lat": 33.8303,
+   "lon": -116.54529
+  },
+  {
+   "label": "Teméekunga / Temecula",
+   "px": 10743.5,
+   "py": 9628,
+   "lat": 33.49364,
+   "lon": -117.14836
+  },
+  {
+   "label": "Tisirr / San Diego",
+   "px": 10700,
+   "py": 12348,
+   "lat": 32.711128,
+   "lon": -117.162574
+  },
+  {
+   "label": "Waakwa'tay / Rosarito",
+   "px": 11000,
+   "py": 13520,
+   "lat": 32.36368,
+   "lon": -117.05446
+  },
+  {
+   "label": "Uwa’ ’Maay / Ensenada",
+   "px": 12323.5,
+   "py": 15282.5,
+   "lat": 31.856244,
+   "lon": -116.605707
+  }
+ ],
+ "labels": [
+  {
+   "name": "Yaanga",
+   "kind": "city",
+   "px": 7538,
+   "py": 7665.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Yaanga"
+  },
+  {
+   "name": "Tisirr",
+   "kind": "city",
+   "px": 10700,
+   "py": 12348,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tisirr"
+  },
+  {
+   "name": "Yaw Tekwan",
+   "kind": "city",
+   "px": 11077,
+   "py": 12981,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Yaw Tekwan"
+  },
+  {
+   "name": "Juyuanga",
+   "kind": "city",
+   "px": 7695.5,
+   "py": 8656.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Juyuanga"
+  },
+  {
+   "name": "Woilu",
+   "kind": "city",
+   "px": 5291.5,
+   "py": 2980.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Woilu"
+  },
+  {
+   "name": "Pasbenga",
+   "kind": "city",
+   "px": 8645,
+   "py": 8728,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pasbenga"
+  },
+  {
+   "name": "Lukupangna",
+   "kind": "city",
+   "px": 8352,
+   "py": 9086,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Lukupangna"
+  },
+  {
+   "name": "Wa'aachnga",
+   "kind": "city",
+   "px": 10330.5,
+   "py": 7465,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Wa'aachnga"
+  },
+  {
+   "name": "Hurúmpa",
+   "kind": "city",
+   "px": 10081.5,
+   "py": 7913,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Hurúmpa"
+  },
+  {
+   "name": "Hotuuknga",
+   "kind": "city",
+   "px": 8504.5,
+   "py": 8425,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Hotuuknga"
+  },
+  {
+   "name": "Kecheeknga",
+   "kind": "city",
+   "px": 6812,
+   "py": 7800,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kecheeknga"
+  },
+  {
+   "name": "'Ongoovanga",
+   "kind": "city",
+   "px": 7182,
+   "py": 8436,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "'Ongoovanga"
+  },
+  {
+   "name": "Puntitavjatnga",
+   "kind": "city",
+   "px": 7826.5,
+   "py": 7335.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Puntitavjatnga"
+  },
+  {
+   "name": "Pavaar Pomooxaroochon",
+   "kind": "city",
+   "px": 7099,
+   "py": 7587.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pavaar  Pomooxaroochon"
+  },
+  {
+   "name": "Sonaanga",
+   "kind": "city",
+   "px": 7964.5,
+   "py": 7401.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sonaanga"
+  },
+  {
+   "name": "Jotatnga",
+   "kind": "city",
+   "px": 7878,
+   "py": 5801,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Jotatnga"
+  },
+  {
+   "name": "Shevaanga",
+   "kind": "city",
+   "px": 8046.5,
+   "py": 7574.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Shevaanga"
+  },
+  {
+   "name": "Juyunga",
+   "kind": "city",
+   "px": 8212.5,
+   "py": 7633,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Juyunga"
+  },
+  {
+   "name": "Houtgna",
+   "kind": "city",
+   "px": 7934,
+   "py": 7614,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Houtgna"
+  },
+  {
+   "name": "'Ixša",
+   "kind": "city",
+   "px": 4617,
+   "py": 7067,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "'Ixša"
+  },
+  {
+   "name": "Sišolop",
+   "kind": "city",
+   "px": 4489.5,
+   "py": 6869,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sišolop"
+  },
+  {
+   "name": "Syuxtun",
+   "kind": "city",
+   "px": 3332.5,
+   "py": 6406.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Syuxtun"
+  },
+  {
+   "name": "Šimiyi",
+   "kind": "city",
+   "px": 5053.5,
+   "py": 7153,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Šimiyi"
+  },
+  {
+   "name": "Naxaaw'nga",
+   "kind": "city",
+   "px": 7905,
+   "py": 8019.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Naxaaw'nga"
+  },
+  {
+   "name": "Jurunga",
+   "kind": "city",
+   "px": 9859.5,
+   "py": 7626,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Jurunga"
+  },
+  {
+   "name": "Shiishongna",
+   "kind": "city",
+   "px": 9525.5,
+   "py": 8284.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Shiishongna"
+  },
+  {
+   "name": "Wa'atsngna",
+   "kind": "city",
+   "px": 9905,
+   "py": 7530.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Wa'atsngna"
+  },
+  {
+   "name": "Seonga",
+   "kind": "city",
+   "px": 8023.5,
+   "py": 8190.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Seonga"
+  },
+  {
+   "name": "Jaysonga",
+   "kind": "city",
+   "px": 8217.5,
+   "py": 8300,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Jaysonga"
+  },
+  {
+   "name": "Kenyaangna",
+   "kind": "city",
+   "px": 8467,
+   "py": 9174,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kenyaangna"
+  },
+  {
+   "name": "Toibinga",
+   "kind": "city",
+   "px": 9018,
+   "py": 7595.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Toibinga"
+  },
+  {
+   "name": "Kuukaamonga",
+   "kind": "city",
+   "px": 9448,
+   "py": 7471.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kuukaamonga"
+  },
+  {
+   "name": "Huutnga",
+   "kind": "city",
+   "px": 7674,
+   "py": 8114.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Huutnga"
+  },
+  {
+   "name": "Šimiyi",
+   "kind": "city",
+   "px": 5858.5,
+   "py": 6823,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Šimiyi"
+  },
+  {
+   "name": "Teméekunga",
+   "kind": "city",
+   "px": 10743.5,
+   "py": 9628,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Teméekunga"
+  },
+  {
+   "name": "Mixéelum Pompáwvo",
+   "kind": "city",
+   "px": 10951.5,
+   "py": 10934.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mixéelum Pompáwvo"
+  },
+  {
+   "name": "Páalimay",
+   "kind": "city",
+   "px": 10152.5,
+   "py": 10789,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Páalimay"
+  },
+  {
+   "name": "Uwa’ ’Maay",
+   "kind": "city",
+   "px": 12323.5,
+   "py": 15282.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Uwa’ ’Maay"
+  },
+  {
+   "name": "Hacunmat",
+   "kind": "city",
+   "px": 11278.5,
+   "py": 12052.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Hacunmat"
+  },
+  {
+   "name": "Waakwa'tay",
+   "kind": "city",
+   "px": 11000,
+   "py": 13520,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Waakwa'tay"
+  },
+  {
+   "name": "Séx’i",
+   "kind": "city",
+   "px": 12490,
+   "py": 8437,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Séx’i"
+  },
+  {
+   "name": "Tomome",
+   "kind": "city",
+   "px": 9026.5,
+   "py": 9524.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tomome"
+  },
+  {
+   "name": "Amupunga",
+   "kind": "city",
+   "px": 7564.5,
+   "py": 8211,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Amupunga"
+  },
+  {
+   "name": "'Rsanchanga",
+   "kind": "city",
+   "px": 8012.5,
+   "py": 7702,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "'Rsanchanga"
+  },
+  {
+   "name": "Pemuu'nga",
+   "kind": "region",
+   "px": 7054,
+   "py": 10061.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pemuu'nga"
+  },
+  {
+   "name": "Kiinkepar",
+   "kind": "region",
+   "px": 6844,
+   "py": 11705.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kiinkepar"
+  },
+  {
+   "name": "'Ichunash",
+   "kind": "region",
+   "px": 3882,
+   "py": 10476,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Ichunash"
+  },
+  {
+   "name": "Tchunashngna",
+   "kind": "region",
+   "px": 5238,
+   "py": 9684.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tchunashngna"
+  },
+  {
+   "name": "Limuw",
+   "kind": "region",
+   "px": 3115.5,
+   "py": 7831,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Limuw"
+  },
+  {
+   "name": "'Anyapakh",
+   "kind": "region",
+   "px": 4199,
+   "py": 7824,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Anyapakh"
+  },
+  {
+   "name": "Wi'ma",
+   "kind": "region",
+   "px": 2117.5,
+   "py": 7962,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wi'ma"
+  },
+  {
+   "name": "Tuqan",
+   "kind": "region",
+   "px": 1347,
+   "py": 7716,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 28,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tuqan"
+  },
+  {
+   "name": "Sehaat",
+   "kind": "town",
+   "px": 7976,
+   "py": 7977,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Sehaat"
+  },
+  {
+   "name": "Motuucheynga",
+   "kind": "town",
+   "px": 7973,
+   "py": 8744.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Motuucheynga"
+  },
+  {
+   "name": "Peruksngna",
+   "kind": "town",
+   "px": 8251,
+   "py": 7730.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Peruksngna"
+  },
+  {
+   "name": "Ahwingna",
+   "kind": "town",
+   "px": 8396,
+   "py": 7748.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ahwingna"
+  },
+  {
+   "name": "Asuksanga",
+   "kind": "town",
+   "px": 8529.5,
+   "py": 7375.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Asuksanga"
+  },
+  {
+   "name": "Jutucanga",
+   "kind": "town",
+   "px": 8943.5,
+   "py": 8294,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Jutucanga"
+  },
+  {
+   "name": "Jutucanga",
+   "kind": "town",
+   "px": 9196.5,
+   "py": 8414,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Jutucanga  copy"
+  },
+  {
+   "name": "Guayinga",
+   "kind": "town",
+   "px": 9361,
+   "py": 8197,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Guayinga"
+  },
+  {
+   "name": "Uchunga",
+   "kind": "town",
+   "px": 9285,
+   "py": 7936.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Uchunga"
+  },
+  {
+   "name": "Homohuanga",
+   "kind": "town",
+   "px": 10196,
+   "py": 7582.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Homohuanga"
+  },
+  {
+   "name": "Yucaipat",
+   "kind": "town",
+   "px": 10984.5,
+   "py": 7711.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Yucaipat"
+  },
+  {
+   "name": "Maalki",
+   "kind": "town",
+   "px": 11725.5,
+   "py": 8087,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Maalki"
+  },
+  {
+   "name": "Kíš čáwal",
+   "kind": "town",
+   "px": 12087.5,
+   "py": 8092,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kíš čáwal"
+  },
+  {
+   "name": "Kauissimtcem Hempki",
+   "kind": "town",
+   "px": 12495,
+   "py": 8731.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kauissimtcem Hempki"
+  },
+  {
+   "name": "Kaunukvela",
+   "kind": "town",
+   "px": 11710,
+   "py": 9085,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaunukvela"
+  },
+  {
+   "name": "Chis-hill-mo",
+   "kind": "town",
+   "px": 12154,
+   "py": 8648,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Chis-hill-mo"
+  },
+  {
+   "name": "E-va-we",
+   "kind": "town",
+   "px": 11953,
+   "py": 8334.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "E-va-we"
+  },
+  {
+   "name": "Jaguara",
+   "kind": "town",
+   "px": 11295.5,
+   "py": 8604,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Jaguara"
+  },
+  {
+   "name": "Īlwukwinet",
+   "kind": "town",
+   "px": 12390.5,
+   "py": 9652.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Īlwukwinet"
+  },
+  {
+   "name": "Natcuta",
+   "kind": "town",
+   "px": 12518,
+   "py": 9643.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Natcuta"
+  },
+  {
+   "name": "Pauki",
+   "kind": "town",
+   "px": 12321.5,
+   "py": 9615,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pauki"
+  },
+  {
+   "name": "Ataki",
+   "kind": "town",
+   "px": 12957,
+   "py": 9862,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ataki"
+  },
+  {
+   "name": "Wiliya",
+   "kind": "town",
+   "px": 12571.5,
+   "py": 9773.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wiliya"
+  },
+  {
+   "name": "Tcia",
+   "kind": "town",
+   "px": 12541.5,
+   "py": 9843,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tcia"
+  },
+  {
+   "name": "San ye wet",
+   "kind": "town",
+   "px": 12550.5,
+   "py": 9355.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "San ye wet"
+  },
+  {
+   "name": "Weal um mo",
+   "kind": "town",
+   "px": 12415.5,
+   "py": 9370,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Weal um mo"
+  },
+  {
+   "name": "AVII HANUPACH",
+   "kind": "park",
+   "px": 12290,
+   "py": 8741,
+   "angle": 57.3,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     15,
+     77,
+     15
+    ]
+   },
+   "layer": "A V I I    H A N U P A C H"
+  },
+  {
+   "name": "Joak’aj",
+   "kind": "park",
+   "px": 9367,
+   "py": 6800,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     15,
+     77,
+     15
+    ]
+   },
+   "layer": "Joak’aj"
+  },
+  {
+   "name": "Kalawpa",
+   "kind": "park",
+   "px": 9704,
+   "py": 8835,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     15,
+     77,
+     15
+    ]
+   },
+   "layer": "Kalawpa"
+  },
+  {
+   "name": "Ewiiy Hellyaa",
+   "kind": "park",
+   "px": 11369,
+   "py": 11271.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     24,
+     128,
+     59
+    ]
+   },
+   "layer": "Ewiiy Hellyaa"
+  },
+  {
+   "name": "Cushi-Pi",
+   "kind": "park",
+   "px": 12506,
+   "py": 11432,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     24,
+     128,
+     59
+    ]
+   },
+   "layer": "Cushi-Pi"
+  },
+  {
+   "name": "Wìyal ʔámuyka",
+   "kind": "park",
+   "px": 12742.5,
+   "py": 9481.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     24,
+     128,
+     59
+    ]
+   },
+   "layer": "Wìyal ʔámuyka"
+  },
+  {
+   "name": "Aīakaīc",
+   "kind": "park",
+   "px": 12180,
+   "py": 8467,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     24,
+     128,
+     59
+    ]
+   },
+   "layer": "Aīakaīc"
+  },
+  {
+   "name": "Kuuchamaa",
+   "kind": "park",
+   "px": 11998,
+   "py": 12757,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     24,
+     128,
+     59
+    ]
+   },
+   "layer": "Kuuchamaa"
+  },
+  {
+   "name": "$íikapa",
+   "kind": "park",
+   "px": 11741,
+   "py": 10055.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     24,
+     128,
+     59
+    ]
+   },
+   "layer": "$íikapa"
+  },
+  {
+   "name": "Kas’ele’w",
+   "kind": "park",
+   "px": 6246,
+   "py": 7109,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 30,
+    "color": [
+     15,
+     77,
+     15
+    ]
+   },
+   "layer": "Kas’ele’w"
+  },
+  {
+   "name": "Apuritaimnga",
+   "kind": "town",
+   "px": 11418.5,
+   "py": 7179.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Apuritaimnga"
+  },
+  {
+   "name": "Cochovipanga",
+   "kind": "town",
+   "px": 11556.5,
+   "py": 6919.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Cochovipanga"
+  },
+  {
+   "name": "Paxauxa",
+   "kind": "town",
+   "px": 9569,
+   "py": 8080.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Paxauxa"
+  },
+  {
+   "name": "Pimocanga",
+   "kind": "town",
+   "px": 8742,
+   "py": 7948.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pimocanga"
+  },
+  {
+   "name": "Wapijanga",
+   "kind": "town",
+   "px": 8990.5,
+   "py": 7820.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wapijanga"
+  },
+  {
+   "name": "Passinonga",
+   "kind": "town",
+   "px": 9104,
+   "py": 7949.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Passinonga"
+  },
+  {
+   "name": "Momwahomo- mutngna",
+   "kind": "town",
+   "px": 8734,
+   "py": 7396.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Momwahomo- mutngna"
+  },
+  {
+   "name": "Torojoatnga",
+   "kind": "town",
+   "px": 9079.5,
+   "py": 7506.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Torojoatnga"
+  },
+  {
+   "name": "Asucsanga",
+   "kind": "town",
+   "px": 8584.5,
+   "py": 7186,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Asucsanga"
+  },
+  {
+   "name": "Jaibenga",
+   "kind": "town",
+   "px": 8326.5,
+   "py": 7254.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Jaibenga"
+  },
+  {
+   "name": "Cuquina",
+   "kind": "town",
+   "px": 9231,
+   "py": 8642,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Cuquina"
+  },
+  {
+   "name": "Gorumya",
+   "kind": "town",
+   "px": 9776.5,
+   "py": 8430.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Gorumya"
+  },
+  {
+   "name": "Pahavnga",
+   "kind": "town",
+   "px": 9837,
+   "py": 8349.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pahavnga"
+  },
+  {
+   "name": "Paxavxa",
+   "kind": "town",
+   "px": 9860,
+   "py": 8845.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Paxavxa"
+  },
+  {
+   "name": "Neti",
+   "kind": "town",
+   "px": 11176,
+   "py": 12207,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Neti"
+  },
+  {
+   "name": "Matt Tuumuw",
+   "kind": "town",
+   "px": 11643.5,
+   "py": 12032.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Matt Tuumuw"
+  },
+  {
+   "name": "Kwelhyemak",
+   "kind": "town",
+   "px": 11766.5,
+   "py": 11752.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kwelhyemak"
+  },
+  {
+   "name": "Lhya'aw Nyewa",
+   "kind": "town",
+   "px": 12032,
+   "py": 11643.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Lhya'aw Nyewa"
+  },
+  {
+   "name": "Equilishamak",
+   "kind": "town",
+   "px": 11819.5,
+   "py": 11711.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Equilishamak"
+  },
+  {
+   "name": "Matkwatay",
+   "kind": "town",
+   "px": 11973.5,
+   "py": 11858.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Matkwatay"
+  },
+  {
+   "name": "Hapatul",
+   "kind": "town",
+   "px": 12117,
+   "py": 12036.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hapatul"
+  },
+  {
+   "name": "Matt t’arr wa",
+   "kind": "town",
+   "px": 12309,
+   "py": 11858,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Matt t’arr wa"
+  },
+  {
+   "name": "Ha Maatayum",
+   "kind": "town",
+   "px": 12350.5,
+   "py": 11790,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ha Maatayum"
+  },
+  {
+   "name": "Eel-sha- har",
+   "kind": "town",
+   "px": 12427.5,
+   "py": 11847,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Eel-sha- har"
+  },
+  {
+   "name": "Hutstah- tah-miltah",
+   "kind": "town",
+   "px": 12357,
+   "py": 11514,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hutstah- tah-miltah"
+  },
+  {
+   "name": "Hualcucuish",
+   "kind": "town",
+   "px": 12379.5,
+   "py": 11294,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hualcucuish"
+  },
+  {
+   "name": "Wechlja",
+   "kind": "town",
+   "px": 12312.5,
+   "py": 11356.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wechlja"
+  },
+  {
+   "name": "Kwii 'Emak",
+   "kind": "town",
+   "px": 12398,
+   "py": 11409,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kwii 'Emak"
+  },
+  {
+   "name": "'Uy Nyeha",
+   "kind": "town",
+   "px": 12217.5,
+   "py": 11303.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Uy Nyeha"
+  },
+  {
+   "name": "'Ewaay",
+   "kind": "town",
+   "px": 12436,
+   "py": 11319.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Ewaay"
+  },
+  {
+   "name": "Pelhychaa",
+   "kind": "town",
+   "px": 12408,
+   "py": 11596.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pelhychaa"
+  },
+  {
+   "name": "Hamchaa",
+   "kind": "town",
+   "px": 11336,
+   "py": 12236,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hamchaa"
+  },
+  {
+   "name": "Ha-a-Pluur",
+   "kind": "town",
+   "px": 11401.5,
+   "py": 11831,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ha-a-Pluur"
+  },
+  {
+   "name": "Ewiiksiaay",
+   "kind": "town",
+   "px": 11056,
+   "py": 11934.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ewiiksiaay"
+  },
+  {
+   "name": "Sinyweche",
+   "kind": "town",
+   "px": 11225,
+   "py": 11866.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Sinyweche"
+  },
+  {
+   "name": "Net Muc",
+   "kind": "town",
+   "px": 11222,
+   "py": 11732.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Net Muc"
+  },
+  {
+   "name": "Kanapui",
+   "kind": "town",
+   "px": 11394,
+   "py": 11592,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kanapui"
+  },
+  {
+   "name": "Aha Kutap",
+   "kind": "town",
+   "px": 11358,
+   "py": 11462.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Aha Kutap"
+  },
+  {
+   "name": "Samaraqoy",
+   "kind": "town",
+   "px": 11597,
+   "py": 11064,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Samaraqoy"
+  },
+  {
+   "name": "Pa'muu",
+   "kind": "town",
+   "px": 11340.5,
+   "py": 11186,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pa'muu"
+  },
+  {
+   "name": "Ewiiy Hellyaa",
+   "kind": "town",
+   "px": 11269,
+   "py": 11348.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ewiiy Hellyaa"
+  },
+  {
+   "name": "Pawaii",
+   "kind": "town",
+   "px": 11069.5,
+   "py": 11463.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pawaii"
+  },
+  {
+   "name": "Aqapai",
+   "kind": "town",
+   "px": 10724,
+   "py": 11557,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Aqapai"
+  },
+  {
+   "name": "Ahwel-awa",
+   "kind": "town",
+   "px": 10480,
+   "py": 11415,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ahwel-awa"
+  },
+  {
+   "name": "Heyal",
+   "kind": "town",
+   "px": 10433.5,
+   "py": 11284.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Heyal"
+  },
+  {
+   "name": "Kalaumai",
+   "kind": "town",
+   "px": 10428,
+   "py": 11342,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kalaumai"
+  },
+  {
+   "name": "Ajopunquile",
+   "kind": "town",
+   "px": 10415.5,
+   "py": 11030.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ajopunquile"
+  },
+  {
+   "name": "Hakutl",
+   "kind": "town",
+   "px": 10412.5,
+   "py": 11137,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hakutl"
+  },
+  {
+   "name": "Páala",
+   "kind": "town",
+   "px": 10954,
+   "py": 10066,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Páala"
+  },
+  {
+   "name": "Halom",
+   "kind": "town",
+   "px": 10282.5,
+   "py": 11019,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Halom"
+  },
+  {
+   "name": "'Emaapa",
+   "kind": "town",
+   "px": 11670.5,
+   "py": 11214.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Emaapa"
+  },
+  {
+   "name": "'Eshpank",
+   "kind": "town",
+   "px": 11900.5,
+   "py": 11085.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Eshpank"
+  },
+  {
+   "name": "Awáanga",
+   "kind": "town",
+   "px": 11567,
+   "py": 9796.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Awáanga"
+  },
+  {
+   "name": "Táawila",
+   "kind": "town",
+   "px": 10530,
+   "py": 8969,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Táawila"
+  },
+  {
+   "name": "Awikilkil",
+   "kind": "town",
+   "px": 11016.5,
+   "py": 11130,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Awikilkil"
+  },
+  {
+   "name": "Ahta'",
+   "kind": "town",
+   "px": 11015.5,
+   "py": 11068,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ahta'"
+  },
+  {
+   "name": "Amukatkatl",
+   "kind": "town",
+   "px": 11122,
+   "py": 11042,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Amukatkatl"
+  },
+  {
+   "name": "Ahtamu'",
+   "kind": "town",
+   "px": 11259.5,
+   "py": 11018,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ahtamu'"
+  },
+  {
+   "name": "'Elhykwanaan",
+   "kind": "town",
+   "px": 12110.5,
+   "py": 10853.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Elhykwanaan"
+  },
+  {
+   "name": "Ajata",
+   "kind": "town",
+   "px": 12091.5,
+   "py": 10733,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ajata"
+  },
+  {
+   "name": "Kumehall",
+   "kind": "town",
+   "px": 11995.5,
+   "py": 10776,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kumehall"
+  },
+  {
+   "name": "Hatapil",
+   "kind": "town",
+   "px": 11855,
+   "py": 10487.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hatapil"
+  },
+  {
+   "name": "Akhay Uwach",
+   "kind": "town",
+   "px": 12135,
+   "py": 10462.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Akhay Uwach"
+  },
+  {
+   "name": "Halalup",
+   "kind": "town",
+   "px": 12155,
+   "py": 10494.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Halalup"
+  },
+  {
+   "name": "Kúupanga",
+   "kind": "town",
+   "px": 12240,
+   "py": 10370.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kúupanga"
+  },
+  {
+   "name": "'Ephii",
+   "kind": "town",
+   "px": 12520.5,
+   "py": 10271.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Ephii"
+  },
+  {
+   "name": "Pat-cha-wal",
+   "kind": "town",
+   "px": 12586.5,
+   "py": 10282,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pat-cha-wal"
+  },
+  {
+   "name": "Hokwitka",
+   "kind": "town",
+   "px": 12651,
+   "py": 10325,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hokwitka"
+  },
+  {
+   "name": "Ho-la-kal",
+   "kind": "town",
+   "px": 12379.5,
+   "py": 10437,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ho-la-kal"
+  },
+  {
+   "name": "Pekat",
+   "kind": "town",
+   "px": 12073.5,
+   "py": 10263,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pekat"
+  },
+  {
+   "name": "Milkwanan",
+   "kind": "town",
+   "px": 12014,
+   "py": 10616,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Milkwanan"
+  },
+  {
+   "name": "Hapaw",
+   "kind": "town",
+   "px": 12161,
+   "py": 10710,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hapaw"
+  },
+  {
+   "name": "Kukwas",
+   "kind": "town",
+   "px": 12056,
+   "py": 10532,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kukwas"
+  },
+  {
+   "name": "Tahwii",
+   "kind": "town",
+   "px": 12223,
+   "py": 10601,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tahwii"
+  },
+  {
+   "name": "Tukumak",
+   "kind": "town",
+   "px": 11852,
+   "py": 10675,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tukumak"
+  },
+  {
+   "name": "Choup Naawa",
+   "kind": "town",
+   "px": 11810.5,
+   "py": 10732,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Choup Naawa"
+  },
+  {
+   "name": "Hatunapay",
+   "kind": "town",
+   "px": 12123.5,
+   "py": 10953,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hatunapay"
+  },
+  {
+   "name": "Hamuchak",
+   "kind": "town",
+   "px": 12154.5,
+   "py": 11064,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hamuchak"
+  },
+  {
+   "name": "Kwa'amaj",
+   "kind": "town",
+   "px": 12282,
+   "py": 11074.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kwa'amaj"
+  },
+  {
+   "name": "Kuqkwil",
+   "kind": "town",
+   "px": 12459,
+   "py": 11082.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kuqkwil"
+  },
+  {
+   "name": "Ewiinalhy",
+   "kind": "town",
+   "px": 12628.5,
+   "py": 10971.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ewiinalhy"
+  },
+  {
+   "name": "Hortluke",
+   "kind": "town",
+   "px": 13068.5,
+   "py": 10942,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hortluke"
+  },
+  {
+   "name": "Hakwa",
+   "kind": "town",
+   "px": 13391,
+   "py": 11453,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hakwa"
+  },
+  {
+   "name": "Winal",
+   "kind": "town",
+   "px": 13607,
+   "py": 10770,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Winal"
+  },
+  {
+   "name": "Wi’i",
+   "kind": "town",
+   "px": 13620,
+   "py": 10956.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wi’i"
+  },
+  {
+   "name": "Ha myul",
+   "kind": "town",
+   "px": 11534,
+   "py": 12317.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ha myul"
+  },
+  {
+   "name": "Alyshuhwii",
+   "kind": "town",
+   "px": 10865,
+   "py": 12781.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Alyshuhwii"
+  },
+  {
+   "name": "Meti",
+   "kind": "town",
+   "px": 10893,
+   "py": 12487,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Meti"
+  },
+  {
+   "name": "Apusquel",
+   "kind": "town",
+   "px": 11036.5,
+   "py": 12528.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Apusquel"
+  },
+  {
+   "name": "We-ilmex",
+   "kind": "town",
+   "px": 11994.5,
+   "py": 13252,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "We-ilmex"
+  },
+  {
+   "name": "Mat G'tay",
+   "kind": "town",
+   "px": 11817.5,
+   "py": 13643.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mat G'tay"
+  },
+  {
+   "name": "Iškišup",
+   "kind": "town",
+   "px": 12076.5,
+   "py": 14178,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Iškišup"
+  },
+  {
+   "name": "Ekwisup",
+   "kind": "town",
+   "px": 12220,
+   "py": 14434.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ekwisup"
+  },
+  {
+   "name": "Ha'ttay",
+   "kind": "town",
+   "px": 12072.5,
+   "py": 14675.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ha'ttay"
+  },
+  {
+   "name": "Matt’hainaal",
+   "kind": "town",
+   "px": 12199.5,
+   "py": 14607,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Matt’hainaal"
+  },
+  {
+   "name": "Oha 'Tinyur",
+   "kind": "town",
+   "px": 12423.5,
+   "py": 14459.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Oha 'Tinyur"
+  },
+  {
+   "name": "Šiltiš",
+   "kind": "town",
+   "px": 12625.5,
+   "py": 14427,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Šiltiš"
+  },
+  {
+   "name": "Wanya Puuwam",
+   "kind": "town",
+   "px": 12327.5,
+   "py": 14019,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wanya Puuwam"
+  },
+  {
+   "name": "Kwa-kwa",
+   "kind": "town",
+   "px": 11425.5,
+   "py": 13504,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kwa-kwa"
+  },
+  {
+   "name": "Eneykwa",
+   "kind": "town",
+   "px": 12667,
+   "py": 14142.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Eneykwa"
+  },
+  {
+   "name": "Krowaet",
+   "kind": "town",
+   "px": 11773,
+   "py": 14143.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Krowaet"
+  },
+  {
+   "name": "Kwar Nuwa",
+   "kind": "town",
+   "px": 12051,
+   "py": 15148.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kwar Nuwa"
+  },
+  {
+   "name": "Ha’karui",
+   "kind": "town",
+   "px": 12747,
+   "py": 16068,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ha’karui"
+  },
+  {
+   "name": "Tehan",
+   "kind": "town",
+   "px": 11410.5,
+   "py": 14012,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tehan"
+  },
+  {
+   "name": "Tekate",
+   "kind": "town",
+   "px": 12265.5,
+   "py": 12847,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tekate"
+  },
+  {
+   "name": "Milg'tay",
+   "kind": "town",
+   "px": 12664.5,
+   "py": 12575.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Milg'tay"
+  },
+  {
+   "name": "Pátskunga",
+   "kind": "town",
+   "px": 9683,
+   "py": 9373.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pátskunga"
+  },
+  {
+   "name": "Alume",
+   "kind": "town",
+   "px": 9521.5,
+   "py": 9129,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Alume"
+  },
+  {
+   "name": "Juyunga",
+   "kind": "town",
+   "px": 8029.5,
+   "py": 8087,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Juyunga"
+  },
+  {
+   "name": "Puitudinga",
+   "kind": "town",
+   "px": 9251,
+   "py": 9508.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Puitudinga"
+  },
+  {
+   "name": "Toovunnga",
+   "kind": "town",
+   "px": 9219,
+   "py": 9718,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Toovunnga"
+  },
+  {
+   "name": "Hechmai",
+   "kind": "town",
+   "px": 9518.5,
+   "py": 10018,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hechmai"
+  },
+  {
+   "name": "'Úshmay",
+   "kind": "town",
+   "px": 9832,
+   "py": 10286.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Úshmay"
+  },
+  {
+   "name": "Chakapa",
+   "kind": "town",
+   "px": 9962,
+   "py": 10129.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Chakapa"
+  },
+  {
+   "name": "Pange",
+   "kind": "town",
+   "px": 9433,
+   "py": 9960,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pange"
+  },
+  {
+   "name": "Axatcme",
+   "kind": "town",
+   "px": 9287.5,
+   "py": 9591.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Axatcme"
+  },
+  {
+   "name": "Sajanga",
+   "kind": "town",
+   "px": 9338.5,
+   "py": 9563.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Sajanga"
+  },
+  {
+   "name": "Piwiva",
+   "kind": "town",
+   "px": 9503,
+   "py": 9494,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Piwiva"
+  },
+  {
+   "name": "Huumai",
+   "kind": "town",
+   "px": 9525,
+   "py": 9363,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Huumai"
+  },
+  {
+   "name": "Lukupinga",
+   "kind": "town",
+   "px": 9290,
+   "py": 9054.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Lukupinga"
+  },
+  {
+   "name": "Chokiishnga",
+   "kind": "town",
+   "px": 7866.5,
+   "py": 8158.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Chokiishnga"
+  },
+  {
+   "name": "Waachnga",
+   "kind": "town",
+   "px": 6985,
+   "py": 7985.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Waachnga"
+  },
+  {
+   "name": "Komiikranga",
+   "kind": "town",
+   "px": 6698,
+   "py": 7674.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Komiikranga"
+  },
+  {
+   "name": "Koruu'vanga",
+   "kind": "town",
+   "px": 6935,
+   "py": 7690.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Koruu'vanga"
+  },
+  {
+   "name": "Pwinkuipar",
+   "kind": "town",
+   "px": 7053.5,
+   "py": 8126.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pwinkuipar"
+  },
+  {
+   "name": "Huachongna",
+   "kind": "town",
+   "px": 7107,
+   "py": 7775.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Huachongna"
+  },
+  {
+   "name": "Ongobehangna",
+   "kind": "town",
+   "px": 6110.5,
+   "py": 7733.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ongobehangna"
+  },
+  {
+   "name": "Topaa'nga",
+   "kind": "town",
+   "px": 6552.5,
+   "py": 7527.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Topaa'nga"
+  },
+  {
+   "name": "Kaspat Kaslo’w",
+   "kind": "town",
+   "px": 6373,
+   "py": 7362.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaspat Kaslo’w"
+  },
+  {
+   "name": "Humaliwo",
+   "kind": "town",
+   "px": 6283,
+   "py": 7718,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Humaliwo"
+  },
+  {
+   "name": "Loxostox'ni",
+   "kind": "town",
+   "px": 5742,
+   "py": 7712,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Loxostox'ni"
+  },
+  {
+   "name": "Muwu",
+   "kind": "town",
+   "px": 5541,
+   "py": 7678.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Muwu"
+  },
+  {
+   "name": "Sumo",
+   "kind": "town",
+   "px": 5967.5,
+   "py": 7780.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Sumo"
+  },
+  {
+   "name": "Hipuk",
+   "kind": "town",
+   "px": 5895.5,
+   "py": 7353.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hipuk"
+  },
+  {
+   "name": "Saptuhuy",
+   "kind": "town",
+   "px": 5731,
+   "py": 7375.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Saptuhuy"
+  },
+  {
+   "name": "Muwu",
+   "kind": "town",
+   "px": 5130,
+   "py": 7496.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Muwu"
+  },
+  {
+   "name": "'Alqilkowi",
+   "kind": "town",
+   "px": 5453.5,
+   "py": 7653.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Alqilkowi"
+  },
+  {
+   "name": "Simomo",
+   "kind": "town",
+   "px": 5198,
+   "py": 7367.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Simomo"
+  },
+  {
+   "name": "Kimištax",
+   "kind": "town",
+   "px": 5710.5,
+   "py": 6625,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kimištax"
+  },
+  {
+   "name": "Canaputegont",
+   "kind": "town",
+   "px": 4823,
+   "py": 6928,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Canaputegont"
+  },
+  {
+   "name": "Micqanaqan",
+   "kind": "town",
+   "px": 4492.5,
+   "py": 6814,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Micqanaqan"
+  },
+  {
+   "name": "Misnagua",
+   "kind": "town",
+   "px": 4236,
+   "py": 6715,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Misnagua"
+  },
+  {
+   "name": "Suku",
+   "kind": "town",
+   "px": 3986.5,
+   "py": 6520,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Suku"
+  },
+  {
+   "name": "Šalawa",
+   "kind": "town",
+   "px": 3528.5,
+   "py": 6360,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Šalawa"
+  },
+  {
+   "name": "'Alka'aš",
+   "kind": "town",
+   "px": 3015.5,
+   "py": 6356,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Alka'aš"
+  },
+  {
+   "name": "Wililik",
+   "kind": "town",
+   "px": 3093,
+   "py": 5951,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wililik"
+  },
+  {
+   "name": "Šnaxalayəwəš",
+   "kind": "town",
+   "px": 3699.5,
+   "py": 6073.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Šnaxalayəwəš"
+  },
+  {
+   "name": "Siwaya",
+   "kind": "town",
+   "px": 3588.5,
+   "py": 5827,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Siwaya"
+  },
+  {
+   "name": "Miəsəp",
+   "kind": "town",
+   "px": 3417.5,
+   "py": 5772,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Miəsəp"
+  },
+  {
+   "name": "Lisahux",
+   "kind": "town",
+   "px": 3417.5,
+   "py": 4824,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Lisahux"
+  },
+  {
+   "name": "Tsnojotso",
+   "kind": "town",
+   "px": 3449.5,
+   "py": 5615,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tsnojotso"
+  },
+  {
+   "name": "Kuyam",
+   "kind": "town",
+   "px": 3909,
+   "py": 4763,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kuyam"
+  },
+  {
+   "name": "Taslipun",
+   "kind": "town",
+   "px": 4822,
+   "py": 4486.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Taslipun"
+  },
+  {
+   "name": "Takuy",
+   "kind": "town",
+   "px": 5527,
+   "py": 4571.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Takuy  copy"
+  },
+  {
+   "name": "Matapxwelexwel",
+   "kind": "town",
+   "px": 5599,
+   "py": 4605.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Matapxwelexwel"
+  },
+  {
+   "name": "Kaštəq",
+   "kind": "town",
+   "px": 5873.5,
+   "py": 4920.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaštəq"
+  },
+  {
+   "name": "Kulshra'jek",
+   "kind": "town",
+   "px": 5787,
+   "py": 5040.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kulshra'jek"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10483,
+   "py": 6623,
+   "angle": 73.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Paayme Paxaayt",
+   "kind": "water",
+   "px": 7718.5,
+   "py": 7856,
+   "angle": 38.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paayme Paxaayt"
+  },
+  {
+   "name": "Janat",
+   "kind": "water",
+   "px": 11918,
+   "py": 10526.5,
+   "angle": 38.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Janat"
+  },
+  {
+   "name": "Paayme Paxaayt",
+   "kind": "water",
+   "px": 7329,
+   "py": 7318.5,
+   "angle": -21.9,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paayme Paxaayt copy 2"
+  },
+  {
+   "name": "Paayme Paxaayt",
+   "kind": "water",
+   "px": 7053.5,
+   "py": 7318,
+   "angle": 17.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paayme Paxaayt copy 3"
+  },
+  {
+   "name": "Paayme Paxaayt",
+   "kind": "water",
+   "px": 6834,
+   "py": 7228,
+   "angle": 22.7,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paayme Paxaayt copy 4"
+  },
+  {
+   "name": "Paayme Paxaayt",
+   "kind": "water",
+   "px": 6625,
+   "py": 7172.5,
+   "angle": 9.7,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paayme Paxaayt copy 5"
+  },
+  {
+   "name": "Paxaayt",
+   "kind": "water",
+   "px": 7585.5,
+   "py": 7520.5,
+   "angle": 38.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paxaayt"
+  },
+  {
+   "name": "Paayme",
+   "kind": "water",
+   "px": 7528.5,
+   "py": 7464,
+   "angle": 7.4,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paayme"
+  },
+  {
+   "name": "Paayme Paxaayt",
+   "kind": "water",
+   "px": 7749,
+   "py": 8110,
+   "angle": -81.9,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paayme Paxaayt copy"
+  },
+  {
+   "name": "Paayme Paxaayt",
+   "kind": "water",
+   "px": 7669,
+   "py": 8399.5,
+   "angle": -81.9,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paayme  Paxaayt"
+  },
+  {
+   "name": "Kahoo' Paxaayt",
+   "kind": "water",
+   "px": 8452.5,
+   "py": 8920.5,
+   "angle": -63.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Kahoo'  Paxaayt"
+  },
+  {
+   "name": "Kahoo' Paxaayt",
+   "kind": "water",
+   "px": 8594.5,
+   "py": 8614.5,
+   "angle": -63.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Kahoo'  Paxaayt copy"
+  },
+  {
+   "name": "Kahoo' Paxaayt",
+   "kind": "water",
+   "px": 9418,
+   "py": 8135.5,
+   "angle": -51,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Kahoo'  Paxaayt copy 3"
+  },
+  {
+   "name": "Kahoo' Paxaayt",
+   "kind": "water",
+   "px": 9752,
+   "py": 7956,
+   "angle": 16,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Kahoo'  Paxaayt copy 4"
+  },
+  {
+   "name": "Kahoo' Paxaayt",
+   "kind": "water",
+   "px": 10053,
+   "py": 7843,
+   "angle": -56.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Kahoo'  Paxaayt copy 5"
+  },
+  {
+   "name": "Kahoo'",
+   "kind": "water",
+   "px": 10547,
+   "py": 7517,
+   "angle": -4.6,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Kahoo'"
+  },
+  {
+   "name": "Kahoo'",
+   "kind": "water",
+   "px": 10997,
+   "py": 7337,
+   "angle": -4.6,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Kahoo'  copy"
+  },
+  {
+   "name": "Kahoo'",
+   "kind": "water",
+   "px": 11355,
+   "py": 7217,
+   "angle": -4.6,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Kahoo'  copy 2"
+  },
+  {
+   "name": "Paxaayt",
+   "kind": "water",
+   "px": 10634.5,
+   "py": 7528.5,
+   "angle": 20.9,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paxaayt"
+  },
+  {
+   "name": "Kahoo'",
+   "kind": "water",
+   "px": 10246.5,
+   "py": 7667.5,
+   "angle": -56.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Kahoo'"
+  },
+  {
+   "name": "Paxaayt",
+   "kind": "water",
+   "px": 10305.5,
+   "py": 7611.5,
+   "angle": -28.2,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paxaayt"
+  },
+  {
+   "name": "Paxaayt",
+   "kind": "water",
+   "px": 11090.5,
+   "py": 7320.5,
+   "angle": -28.2,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paxaayt copy 2"
+  },
+  {
+   "name": "Paxaayt",
+   "kind": "water",
+   "px": 11520.5,
+   "py": 7168.5,
+   "angle": 2.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paxaayt copy 3"
+  },
+  {
+   "name": "Yamesével",
+   "kind": "water",
+   "px": 12568,
+   "py": 8240.5,
+   "angle": -67.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Yamesével"
+  },
+  {
+   "name": "Yamesével",
+   "kind": "water",
+   "px": 12527,
+   "py": 8004.5,
+   "angle": 62.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Yamesével copy"
+  },
+  {
+   "name": "Paxaayt",
+   "kind": "water",
+   "px": 11093.5,
+   "py": 5899.5,
+   "angle": -28.2,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paxaayt copy"
+  },
+  {
+   "name": "Kahoo' Paxaayt",
+   "kind": "water",
+   "px": 8840.5,
+   "py": 8348.5,
+   "angle": -5.7,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Kahoo'  Paxaayt copy 2"
+  },
+  {
+   "name": "Kahoo'",
+   "kind": "water",
+   "px": 9121.5,
+   "py": 8291,
+   "angle": -27.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Kahoo'"
+  },
+  {
+   "name": "Paxaayt",
+   "kind": "water",
+   "px": 9178,
+   "py": 8286.5,
+   "angle": 20,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Paxaayt"
+  },
+  {
+   "name": "Kayəwəš",
+   "kind": "water",
+   "px": 5121,
+   "py": 7413,
+   "angle": -76.2,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Kayəwəš"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10410.5,
+   "py": 6141.5,
+   "angle": 83.4,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10343.5,
+   "py": 5969.5,
+   "angle": 57.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10190.5,
+   "py": 5777.5,
+   "angle": 57.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10150,
+   "py": 5634,
+   "angle": 86.6,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10149,
+   "py": 5477,
+   "angle": -85.7,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10173,
+   "py": 5322,
+   "angle": -77.2,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10237.5,
+   "py": 5188.5,
+   "angle": -57.2,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10344.5,
+   "py": 5092.5,
+   "angle": -36.4,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10566.5,
+   "py": 4969.5,
+   "angle": -45.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10645.5,
+   "py": 4828.5,
+   "angle": -45.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10743.5,
+   "py": 4726.5,
+   "angle": -45.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10881,
+   "py": 4666,
+   "angle": -15.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 11004,
+   "py": 4666,
+   "angle": -15.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 11188.5,
+   "py": 4660.5,
+   "angle": 64.9,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 11293,
+   "py": 4726.5,
+   "angle": 9.9,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 11399,
+   "py": 4767.5,
+   "angle": 46.9,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 11490,
+   "py": 4773.5,
+   "angle": -3.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 11600,
+   "py": 4739.5,
+   "angle": -3.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 11699.5,
+   "py": 4715,
+   "angle": -23.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 11802.5,
+   "py": 4686,
+   "angle": -3.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 11930.5,
+   "py": 4661.5,
+   "angle": -23.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 12071.5,
+   "py": 4622,
+   "angle": -8.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 12214.5,
+   "py": 4582,
+   "angle": -23.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 12363.5,
+   "py": 4519,
+   "angle": -23.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 12498.5,
+   "py": 4461,
+   "angle": -73.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 12575,
+   "py": 4389.5,
+   "angle": -3.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 12679,
+   "py": 4379.5,
+   "angle": -33.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 12718,
+   "py": 4292.5,
+   "angle": -53.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10443,
+   "py": 5021,
+   "angle": -5.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10462.5,
+   "py": 6270.5,
+   "angle": 60.3,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Nákaviat",
+   "kind": "water",
+   "px": 10491.5,
+   "py": 6402,
+   "angle": -73.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Nákaviat"
+  },
+  {
+   "name": "Tacikoho",
+   "kind": "town",
+   "px": 6010.5,
+   "py": 4678,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tacikoho"
+  },
+  {
+   "name": "Čipowhi",
+   "kind": "town",
+   "px": 5846.5,
+   "py": 4652.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Čipowhi"
+  },
+  {
+   "name": "Halau",
+   "kind": "town",
+   "px": 4976,
+   "py": 3670,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Halau"
+  },
+  {
+   "name": "Sxenen",
+   "kind": "town",
+   "px": 4033.5,
+   "py": 4514.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Sxenen"
+  },
+  {
+   "name": "Sxaliwilimu'",
+   "kind": "town",
+   "px": 2962.5,
+   "py": 4367,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Sxaliwilimu'"
+  },
+  {
+   "name": "Ko'owšup",
+   "kind": "town",
+   "px": 3048.5,
+   "py": 3878.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ko'owšup"
+  },
+  {
+   "name": "Snihuax",
+   "kind": "town",
+   "px": 3370,
+   "py": 5993,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Snihuax"
+  },
+  {
+   "name": "Anisq'oyo'",
+   "kind": "town",
+   "px": 2841.5,
+   "py": 6395.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Anisq'oyo'"
+  },
+  {
+   "name": "S'axpilil",
+   "kind": "town",
+   "px": 2897.5,
+   "py": 6261.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "S'axpilil"
+  },
+  {
+   "name": "Wišap",
+   "kind": "town",
+   "px": 3003.5,
+   "py": 5791.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wišap"
+  },
+  {
+   "name": "Anacbuc",
+   "kind": "town",
+   "px": 2844.5,
+   "py": 6281,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Anacbuc"
+  },
+  {
+   "name": "Kuyamu",
+   "kind": "town",
+   "px": 2567,
+   "py": 6295,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kuyamu"
+  },
+  {
+   "name": "Teqepš",
+   "kind": "town",
+   "px": 2572.5,
+   "py": 5822.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Teqepš"
+  },
+  {
+   "name": "Mikiw",
+   "kind": "town",
+   "px": 2531.5,
+   "py": 6251,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mikiw"
+  },
+  {
+   "name": "'Axwin",
+   "kind": "town",
+   "px": 2421.5,
+   "py": 6212,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Axwin"
+  },
+  {
+   "name": "Qasil",
+   "kind": "town",
+   "px": 2210.5,
+   "py": 6192.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Qasil"
+  },
+  {
+   "name": "Šəš Uči'",
+   "kind": "town",
+   "px": 2068.5,
+   "py": 6149,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Šəš Uči'"
+  },
+  {
+   "name": "Šahuču",
+   "kind": "town",
+   "px": 1607.5,
+   "py": 5681,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Šahuču"
+  },
+  {
+   "name": "Stuk",
+   "kind": "town",
+   "px": 2925,
+   "py": 5597,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Stuk"
+  },
+  {
+   "name": "'Aqicum",
+   "kind": "town",
+   "px": 2728.5,
+   "py": 5467.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Aqicum"
+  },
+  {
+   "name": "'Alaxulapu",
+   "kind": "town",
+   "px": 2069.5,
+   "py": 5725.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Alaxulapu"
+  },
+  {
+   "name": "Kalawašaq",
+   "kind": "town",
+   "px": 2314.5,
+   "py": 5764.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kalawašaq"
+  },
+  {
+   "name": "Tuxmu'",
+   "kind": "town",
+   "px": 1951.5,
+   "py": 6176,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tuxmu'"
+  },
+  {
+   "name": "Tehaja",
+   "kind": "town",
+   "px": 1466.5,
+   "py": 6198.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tehaja"
+  },
+  {
+   "name": "Kaštayət",
+   "kind": "town",
+   "px": 1564.5,
+   "py": 6177.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaštayət"
+  },
+  {
+   "name": "'Itiyaqs",
+   "kind": "town",
+   "px": 1488,
+   "py": 5875.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Itiyaqs"
+  },
+  {
+   "name": "Xalam",
+   "kind": "town",
+   "px": 1181,
+   "py": 5992,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Xalam"
+  },
+  {
+   "name": "Stipu",
+   "kind": "town",
+   "px": 1182.5,
+   "py": 5472,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Stipu"
+  },
+  {
+   "name": "Amuu",
+   "kind": "town",
+   "px": 1201,
+   "py": 5574.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Amuu"
+  },
+  {
+   "name": "Sipuk",
+   "kind": "town",
+   "px": 1288,
+   "py": 5601.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Sipuk"
+  },
+  {
+   "name": "Laxšakupi",
+   "kind": "town",
+   "px": 1112,
+   "py": 5420.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Laxšakupi"
+  },
+  {
+   "name": "'Awašlayək",
+   "kind": "town",
+   "px": 1751.5,
+   "py": 5239.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Awašlayək"
+  },
+  {
+   "name": "'Asaka",
+   "kind": "town",
+   "px": 2138.5,
+   "py": 5111,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Asaka"
+  },
+  {
+   "name": "Soxtonokmu'",
+   "kind": "town",
+   "px": 2302.5,
+   "py": 5196,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Soxtonokmu'"
+  },
+  {
+   "name": "Hawaməw",
+   "kind": "town",
+   "px": 2603.5,
+   "py": 5174.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 26,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hawaməw"
+  },
+  {
+   "name": "Ciwikon",
+   "kind": "town",
+   "px": 4158,
+   "py": 5188,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ciwikon"
+  },
+  {
+   "name": "Guyam",
+   "kind": "town",
+   "px": 1952.5,
+   "py": 5064,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Guyam"
+  },
+  {
+   "name": "Guelecme",
+   "kind": "town",
+   "px": 3439,
+   "py": 5062,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Guelecme"
+  },
+  {
+   "name": "S'axpilil",
+   "kind": "town",
+   "px": 858.5,
+   "py": 5021.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "S'axpilil"
+  },
+  {
+   "name": "Lopse",
+   "kind": "town",
+   "px": 724,
+   "py": 4807,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Lopse"
+  },
+  {
+   "name": "Atajes",
+   "kind": "town",
+   "px": 517.5,
+   "py": 4547,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Atajes"
+  },
+  {
+   "name": "'Alexlele",
+   "kind": "town",
+   "px": 813,
+   "py": 4508,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Alexlele"
+  },
+  {
+   "name": "Nipumu'",
+   "kind": "town",
+   "px": 1048,
+   "py": 4159.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Nipumu'"
+  },
+  {
+   "name": "Temesati",
+   "kind": "town",
+   "px": 944,
+   "py": 3991.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Temesati"
+  },
+  {
+   "name": "Tsquieu",
+   "kind": "town",
+   "px": 1310,
+   "py": 4116,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tsquieu"
+  },
+  {
+   "name": "Wasna",
+   "kind": "town",
+   "px": 1382.5,
+   "py": 4006.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wasna"
+  },
+  {
+   "name": "Šelaqini",
+   "kind": "town",
+   "px": 800,
+   "py": 3858.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Šelaqini"
+  },
+  {
+   "name": "Pismu'",
+   "kind": "town",
+   "px": 653,
+   "py": 3706,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pismu'"
+  },
+  {
+   "name": "Šepxato",
+   "kind": "town",
+   "px": 310.5,
+   "py": 3668.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Šepxato"
+  },
+  {
+   "name": "Huenejel",
+   "kind": "town",
+   "px": 1898,
+   "py": 4190.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Huenejel"
+  },
+  {
+   "name": "Heqep",
+   "kind": "town",
+   "px": 2260,
+   "py": 4404,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Heqep"
+  },
+  {
+   "name": "Tiłhini",
+   "kind": "town",
+   "px": 513,
+   "py": 3307,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tiłhini"
+  },
+  {
+   "name": "Kasmali",
+   "kind": "town",
+   "px": 921.5,
+   "py": 4823,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kasmali"
+  },
+  {
+   "name": "'Axwapš",
+   "kind": "town",
+   "px": 952.5,
+   "py": 4608.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Axwapš"
+  },
+  {
+   "name": "'Anaqwuk",
+   "kind": "town",
+   "px": 1152,
+   "py": 4777.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Anaqwuk"
+  },
+  {
+   "name": "Swei",
+   "kind": "town",
+   "px": 1598.5,
+   "py": 4742.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Swei"
+  },
+  {
+   "name": "Siswa'",
+   "kind": "town",
+   "px": 1774.5,
+   "py": 4842,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Siswa'"
+  },
+  {
+   "name": "Step",
+   "kind": "town",
+   "px": 990.5,
+   "py": 5099,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Step"
+  },
+  {
+   "name": "Saqsiyol",
+   "kind": "town",
+   "px": 1186,
+   "py": 5119.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Saqsiyol"
+  },
+  {
+   "name": "Xonxoni Ata'",
+   "kind": "town",
+   "px": 1977.5,
+   "py": 5433,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Xonxoni Ata'"
+  },
+  {
+   "name": "'Onomyo",
+   "kind": "town",
+   "px": 1717,
+   "py": 6191.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Onomyo"
+  },
+  {
+   "name": "'Anawpe",
+   "kind": "town",
+   "px": 1804,
+   "py": 6019.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Anawpe"
+  },
+  {
+   "name": "'Upop",
+   "kind": "town",
+   "px": 1081.5,
+   "py": 6211.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Upop"
+  },
+  {
+   "name": "Šišolop",
+   "kind": "town",
+   "px": 1204.5,
+   "py": 6190.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Šišolop"
+  },
+  {
+   "name": "Ləšəl",
+   "kind": "town",
+   "px": 1319,
+   "py": 6194,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ləšəl"
+  },
+  {
+   "name": "Silimaqštuš",
+   "kind": "town",
+   "px": 970.5,
+   "py": 5996.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Silimaqštuš"
+  },
+  {
+   "name": "Noqto'",
+   "kind": "town",
+   "px": 664,
+   "py": 5873.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Noqto'"
+  },
+  {
+   "name": "Saqaya",
+   "kind": "town",
+   "px": 3141,
+   "py": 5490,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Saqaya"
+  },
+  {
+   "name": "'Anaxuwi",
+   "kind": "town",
+   "px": 1871.5,
+   "py": 5795,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Anaxuwi"
+  },
+  {
+   "name": "Elijman",
+   "kind": "town",
+   "px": 2727.5,
+   "py": 5833.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Elijman"
+  },
+  {
+   "name": "Lompo'",
+   "kind": "town",
+   "px": 813,
+   "py": 5459.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Lompo'"
+  },
+  {
+   "name": "Lompo'",
+   "kind": "town",
+   "px": 1105,
+   "py": 5590.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Lompo'  copy"
+  },
+  {
+   "name": "Taxiwax",
+   "kind": "town",
+   "px": 2161,
+   "py": 6167.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Taxiwax"
+  },
+  {
+   "name": "Kaswa'",
+   "kind": "town",
+   "px": 3109,
+   "py": 6210,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaswa'"
+  },
+  {
+   "name": "Mismatuk",
+   "kind": "town",
+   "px": 3123,
+   "py": 6140,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mismatuk"
+  },
+  {
+   "name": "Xanayam",
+   "kind": "town",
+   "px": 3310,
+   "py": 6209,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Xanayam"
+  },
+  {
+   "name": "Qoloq",
+   "kind": "town",
+   "px": 3712.5,
+   "py": 6383.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Qoloq"
+  },
+  {
+   "name": "Mišopšno",
+   "kind": "town",
+   "px": 3907,
+   "py": 6483.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mišopšno"
+  },
+  {
+   "name": "Quvuy",
+   "kind": "town",
+   "px": 4408,
+   "py": 6777,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Quvuy"
+  },
+  {
+   "name": "Malpwan",
+   "kind": "town",
+   "px": 4523.5,
+   "py": 4324.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Malpwan"
+  },
+  {
+   "name": "Wogitiu",
+   "kind": "town",
+   "px": 3532.5,
+   "py": 3222,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wogitiu"
+  },
+  {
+   "name": "Tulamniu",
+   "kind": "town",
+   "px": 4305,
+   "py": 3537,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tulamniu"
+  },
+  {
+   "name": "Čwayək",
+   "kind": "town",
+   "px": 4298.5,
+   "py": 6669.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Čwayək"
+  },
+  {
+   "name": "Sulukukəy",
+   "kind": "town",
+   "px": 4316,
+   "py": 6469.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Sulukukəy"
+  },
+  {
+   "name": "Matapxaw",
+   "kind": "town",
+   "px": 5201,
+   "py": 5631,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Matapxaw"
+  },
+  {
+   "name": "Sujuiyojos",
+   "kind": "town",
+   "px": 5690.5,
+   "py": 5409.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Sujuiyojos"
+  },
+  {
+   "name": "Kamšomšomoy",
+   "kind": "town",
+   "px": 4325.5,
+   "py": 6315.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kamšomšomoy"
+  },
+  {
+   "name": "S'oməs",
+   "kind": "town",
+   "px": 4468.5,
+   "py": 6393,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "S'oməs"
+  },
+  {
+   "name": "Čološəš",
+   "kind": "town",
+   "px": 2733,
+   "py": 7665,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Čološəš"
+  },
+  {
+   "name": "Xičwən",
+   "kind": "town",
+   "px": 2306.5,
+   "py": 7856,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Xičwən"
+  },
+  {
+   "name": "Silimihi",
+   "kind": "town",
+   "px": 2100.5,
+   "py": 7778,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Silimihi"
+  },
+  {
+   "name": "Nyakla",
+   "kind": "town",
+   "px": 1864.5,
+   "py": 7841.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Nyakla"
+  },
+  {
+   "name": "Nemxelxel",
+   "kind": "town",
+   "px": 1730.5,
+   "py": 7840,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Nemxelxel"
+  },
+  {
+   "name": "Nawani",
+   "kind": "town",
+   "px": 1915.5,
+   "py": 8106.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Nawani"
+  },
+  {
+   "name": "Geluascuy",
+   "kind": "town",
+   "px": 2799.5,
+   "py": 7784.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Geluascuy"
+  },
+  {
+   "name": "Talakaya'mu",
+   "kind": "town",
+   "px": 2930,
+   "py": 7644.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Talakaya'mu"
+  },
+  {
+   "name": "Lalale",
+   "kind": "town",
+   "px": 3173,
+   "py": 7669,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Lalale"
+  },
+  {
+   "name": "Maščal",
+   "kind": "town",
+   "px": 3299,
+   "py": 7715,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Maščal"
+  },
+  {
+   "name": "Kaxas",
+   "kind": "town",
+   "px": 3410,
+   "py": 7789.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kaxas"
+  },
+  {
+   "name": "Nimatlala",
+   "kind": "town",
+   "px": 3341,
+   "py": 7764,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Nimatlala"
+  },
+  {
+   "name": "Lu'upš",
+   "kind": "town",
+   "px": 3689,
+   "py": 7666.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Lu'upš"
+  },
+  {
+   "name": "Swaxəl",
+   "kind": "town",
+   "px": 3760.5,
+   "py": 7712,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Swaxəl"
+  },
+  {
+   "name": "Nanawani",
+   "kind": "town",
+   "px": 3763,
+   "py": 7787.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Nanawani"
+  },
+  {
+   "name": "Šawa",
+   "kind": "town",
+   "px": 3180.5,
+   "py": 7964,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Šawa"
+  },
+  {
+   "name": "Liyam",
+   "kind": "town",
+   "px": 3304,
+   "py": 7951,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Liyam"
+  },
+  {
+   "name": "Nilalhuyu",
+   "kind": "town",
+   "px": 2457,
+   "py": 7937.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Nilalhuyu"
+  },
+  {
+   "name": "Nilalhuyu",
+   "kind": "town",
+   "px": 2208,
+   "py": 8152.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Nilalhuyu  copy"
+  },
+  {
+   "name": "Tuqan",
+   "kind": "town",
+   "px": 1384,
+   "py": 7669,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tuqan"
+  },
+  {
+   "name": "'A'hway",
+   "kind": "town",
+   "px": 4812,
+   "py": 6259.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'A'hway"
+  },
+  {
+   "name": "Sis'a",
+   "kind": "town",
+   "px": 4993.5,
+   "py": 6284,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Sis'a"
+  },
+  {
+   "name": "Sa'aqtikoy",
+   "kind": "town",
+   "px": 4926,
+   "py": 6838.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Sa'aqtikoy"
+  },
+  {
+   "name": "Sisxulkuy",
+   "kind": "town",
+   "px": 4864,
+   "py": 6645.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Sisxulkuy"
+  },
+  {
+   "name": "Kačantuk",
+   "kind": "town",
+   "px": 5033.5,
+   "py": 6638,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kačantuk"
+  },
+  {
+   "name": "Lalimanux",
+   "kind": "town",
+   "px": 5369.5,
+   "py": 7109,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Lalimanux"
+  },
+  {
+   "name": "Kayəwəs",
+   "kind": "town",
+   "px": 5453,
+   "py": 6999,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kayəwəs"
+  },
+  {
+   "name": "Šumpašə",
+   "kind": "town",
+   "px": 5622.5,
+   "py": 6899.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Šumpašə"
+  },
+  {
+   "name": "S'apwə",
+   "kind": "town",
+   "px": 5626.5,
+   "py": 7224.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "S'apwə"
+  },
+  {
+   "name": "Ta'lopop",
+   "kind": "town",
+   "px": 6159.5,
+   "py": 7437.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ta'lopop"
+  },
+  {
+   "name": "Tevaaxa'nga",
+   "kind": "town",
+   "px": 7737,
+   "py": 8408.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tevaaxa'nga"
+  },
+  {
+   "name": "Amaunga",
+   "kind": "town",
+   "px": 7706,
+   "py": 8469,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Amaunga"
+  },
+  {
+   "name": "'Ahwaanga",
+   "kind": "town",
+   "px": 7678.5,
+   "py": 8566.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Ahwaanga"
+  },
+  {
+   "name": "Swaanga",
+   "kind": "town",
+   "px": 7380.5,
+   "py": 8567.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Swaanga"
+  },
+  {
+   "name": "Tajauta",
+   "kind": "town",
+   "px": 7476.5,
+   "py": 8068.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tajauta"
+  },
+  {
+   "name": "Toveemonga",
+   "kind": "town",
+   "px": 7265.5,
+   "py": 8794,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Toveemonga"
+  },
+  {
+   "name": "Povuu'nga",
+   "kind": "town",
+   "px": 7911,
+   "py": 8598.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Povuu'nga"
+  },
+  {
+   "name": "Totanga",
+   "kind": "town",
+   "px": 8688,
+   "py": 8394,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Totanga"
+  },
+  {
+   "name": "'Akuuronga",
+   "kind": "town",
+   "px": 8045.5,
+   "py": 7435.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Akuuronga"
+  },
+  {
+   "name": "Weniingna",
+   "kind": "town",
+   "px": 8739.5,
+   "py": 7499.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Weniingna"
+  },
+  {
+   "name": "'Aluupkenga",
+   "kind": "town",
+   "px": 8106.5,
+   "py": 7276.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "'Aluupkenga"
+  },
+  {
+   "name": "Haahamonga",
+   "kind": "town",
+   "px": 7757,
+   "py": 7168.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Haahamonga"
+  },
+  {
+   "name": "Pámqum",
+   "kind": "town",
+   "px": 7620,
+   "py": 7262.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pámqum"
+  },
+  {
+   "name": "Sisitkanonga",
+   "kind": "town",
+   "px": 8037.5,
+   "py": 7223.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Sisitkanonga"
+  },
+  {
+   "name": "Wikangna",
+   "kind": "town",
+   "px": 7453.5,
+   "py": 7023.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Wikangna"
+  },
+  {
+   "name": "Pimokanga",
+   "kind": "town",
+   "px": 7533,
+   "py": 6785.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Pimokanga"
+  },
+  {
+   "name": "Muuhonga",
+   "kind": "town",
+   "px": 7014,
+   "py": 6781.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Muuhonga  copy"
+  },
+  {
+   "name": "Tohuunga",
+   "kind": "town",
+   "px": 7404,
+   "py": 6904.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tohuunga"
+  },
+  {
+   "name": "Ashaawanga",
+   "kind": "town",
+   "px": 6483.5,
+   "py": 6790.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ashaawanga"
+  },
+  {
+   "name": "X’i’im",
+   "kind": "town",
+   "px": 6306,
+   "py": 6921.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "X’i’im"
+  },
+  {
+   "name": "Ta'apu",
+   "kind": "town",
+   "px": 6147,
+   "py": 6683.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Ta'apu"
+  },
+  {
+   "name": "Payuchina",
+   "kind": "town",
+   "px": 5625,
+   "py": 5879.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Payuchina"
+  },
+  {
+   "name": "Tochonanga",
+   "kind": "town",
+   "px": 6736.5,
+   "py": 6581.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tochonanga"
+  },
+  {
+   "name": "Tobimonga",
+   "kind": "town",
+   "px": 6875.5,
+   "py": 6523.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tobimonga"
+  },
+  {
+   "name": "Tsavayuʔuŋ",
+   "kind": "town",
+   "px": 6510,
+   "py": 6361.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tsavayuʔuŋ"
+  },
+  {
+   "name": "Juunga",
+   "kind": "town",
+   "px": 6224,
+   "py": 6228,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Juunga"
+  },
+  {
+   "name": "Tihachipia",
+   "kind": "town",
+   "px": 6954,
+   "py": 3841.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tihachipia"
+  },
+  {
+   "name": "Piru",
+   "kind": "town",
+   "px": 6044.5,
+   "py": 6191.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Piru"
+  },
+  {
+   "name": "Etseng",
+   "kind": "town",
+   "px": 6063,
+   "py": 6049,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Etseng"
+  },
+  {
+   "name": "Kuvung",
+   "kind": "town",
+   "px": 6008,
+   "py": 5920,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kuvung"
+  },
+  {
+   "name": "Huyung",
+   "kind": "town",
+   "px": 6059,
+   "py": 5948,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Huyung"
+  },
+  {
+   "name": "Kamulus",
+   "kind": "town",
+   "px": 6033.5,
+   "py": 6363,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kamulus"
+  },
+  {
+   "name": "ʔakavávya",
+   "kind": "town",
+   "px": 6049,
+   "py": 6307.5,
+   "style": {
+    "font": "DejaVuSans",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "ʔakavávya"
+  },
+  {
+   "name": "S'eqp'e",
+   "kind": "town",
+   "px": 5542,
+   "py": 6170.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "S'eqp'e"
+  },
+  {
+   "name": "Maxaxal",
+   "kind": "town",
+   "px": 5452.5,
+   "py": 6275,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Maxaxal"
+  },
+  {
+   "name": "Alalhew",
+   "kind": "town",
+   "px": 5282,
+   "py": 6389,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Alalhew"
+  },
+  {
+   "name": "Mupu",
+   "kind": "town",
+   "px": 5173,
+   "py": 6493,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mupu"
+  },
+  {
+   "name": "Piʔiŋ",
+   "kind": "town",
+   "px": 6482,
+   "py": 5950.5,
+   "style": {
+    "font": "DejaVuSans",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Piʔiŋ"
+  },
+  {
+   "name": "Tɨ́kkattsiŋ",
+   "kind": "town",
+   "px": 6372,
+   "py": 5804,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tɨ́kkattsiŋ"
+  },
+  {
+   "name": "Najabatanga",
+   "kind": "town",
+   "px": 6342,
+   "py": 5743.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Najabatanga"
+  },
+  {
+   "name": "Kwaruŋ",
+   "kind": "town",
+   "px": 7046.5,
+   "py": 5487,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kwaruŋ"
+  },
+  {
+   "name": "Mapipinga",
+   "kind": "town",
+   "px": 7320,
+   "py": 6021,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mapipinga"
+  },
+  {
+   "name": "Giringa",
+   "kind": "town",
+   "px": 7602.5,
+   "py": 5692.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Giringa"
+  },
+  {
+   "name": "Tochaburanga",
+   "kind": "town",
+   "px": 7025,
+   "py": 5672.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tochaburanga"
+  },
+  {
+   "name": "Kwitsa'o",
+   "kind": "town",
+   "px": 6330,
+   "py": 5314,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kwitsa'o"
+  },
+  {
+   "name": "Cacuycuyjanga",
+   "kind": "town",
+   "px": 6306,
+   "py": 5394.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Cacuycuyjanga"
+  },
+  {
+   "name": "Hwiʔtahevya",
+   "kind": "town",
+   "px": 6302.5,
+   "py": 5218.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hwiʔtahevya"
+  },
+  {
+   "name": "Chibuna",
+   "kind": "town",
+   "px": 7399.5,
+   "py": 4744,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Chibuna"
+  },
+  {
+   "name": "Tameonga",
+   "kind": "town",
+   "px": 8663.5,
+   "py": 5735,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tameonga"
+  },
+  {
+   "name": "Quissaunga",
+   "kind": "town",
+   "px": 7860,
+   "py": 6270,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Quissaunga"
+  },
+  {
+   "name": "Japchinga",
+   "kind": "town",
+   "px": 8147.5,
+   "py": 6586.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Japchinga"
+  },
+  {
+   "name": "Puninga",
+   "kind": "town",
+   "px": 8194,
+   "py": 6040.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Puninga"
+  },
+  {
+   "name": "Guapeat",
+   "kind": "town",
+   "px": 8205,
+   "py": 6072.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Guapeat"
+  },
+  {
+   "name": "Joatngna",
+   "kind": "town",
+   "px": 9248,
+   "py": 7018,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Joatngna"
+  },
+  {
+   "name": "Tusicanga",
+   "kind": "town",
+   "px": 10004,
+   "py": 7071.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tusicanga"
+  },
+  {
+   "name": "Tomijainga",
+   "kind": "town",
+   "px": 8596,
+   "py": 6060,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Tomijainga"
+  },
+  {
+   "name": "Amuscopianga",
+   "kind": "town",
+   "px": 9867,
+   "py": 6809.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Amuscopianga"
+  },
+  {
+   "name": "Topipanga",
+   "kind": "town",
+   "px": 11104,
+   "py": 4674.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Topipanga"
+  },
+  {
+   "name": "Kai’uvat",
+   "kind": "town",
+   "px": 10533,
+   "py": 3822,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Kai’uvat"
+  },
+  {
+   "name": "Atongainga",
+   "kind": "town",
+   "px": 10308,
+   "py": 6368.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Atongainga"
+  },
+  {
+   "name": "Guapianga",
+   "kind": "town",
+   "px": 10249,
+   "py": 6727.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Guapianga"
+  },
+  {
+   "name": "Sumpase",
+   "kind": "town",
+   "px": 5457.5,
+   "py": 5819,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Sumpase"
+  },
+  {
+   "name": "Coyonga",
+   "kind": "town",
+   "px": 6069,
+   "py": 6489,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Coyonga"
+  },
+  {
+   "name": "'OCHUUNGA",
+   "kind": "neighborhood",
+   "px": 7666,
+   "py": 7607,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "'OCHUUNGA"
+  },
+  {
+   "name": "MAAWNGA",
+   "kind": "neighborhood",
+   "px": 7506.5,
+   "py": 7537,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "MAAWNGA"
+  },
+  {
+   "name": "APACHIANGA",
+   "kind": "neighborhood",
+   "px": 7654.5,
+   "py": 7738,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "APACHIANGA"
+  },
+  {
+   "name": "WENOT",
+   "kind": "neighborhood",
+   "px": 7688.5,
+   "py": 7796,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "WENOT"
+  },
+  {
+   "name": "AJAARVONGNA",
+   "kind": "neighborhood",
+   "px": 8523.5,
+   "py": 7850,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "AJAARVONGNA"
+  },
+  {
+   "name": "$OVÓOVA",
+   "kind": "neighborhood",
+   "px": 11372,
+   "py": 8547,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "$OVÓOVA"
+  },
+  {
+   "name": "HA KUPIN",
+   "kind": "neighborhood",
+   "px": 12241,
+   "py": 10344,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "HA KUPIN"
+  },
+  {
+   "name": "AWAKUPIN",
+   "kind": "neighborhood",
+   "px": 12199,
+   "py": 10319,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "AWAKUPIN"
+  },
+  {
+   "name": "MOYONGA",
+   "kind": "neighborhood",
+   "px": 8633,
+   "py": 9255,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "MOYONGA"
+  },
+  {
+   "name": "GENGA",
+   "kind": "neighborhood",
+   "px": 8647,
+   "py": 9143,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "GENGA"
+  },
+  {
+   "name": "MATT KUSA'AY",
+   "kind": "neighborhood",
+   "px": 10594.5,
+   "py": 12175,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "MATT KUSA'AY"
+  },
+  {
+   "name": "MATT XTAAT",
+   "kind": "neighborhood",
+   "px": 10778.5,
+   "py": 12417.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "MATT  XTAAT"
+  },
+  {
+   "name": "HATAM",
+   "kind": "neighborhood",
+   "px": 10790.5,
+   "py": 12301.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "HATAM"
+  },
+  {
+   "name": "MATT 'ETTAY",
+   "kind": "neighborhood",
+   "px": 11245,
+   "py": 12783.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "MATT 'ETTAY"
+  },
+  {
+   "name": "CHEWAAYP",
+   "kind": "neighborhood",
+   "px": 10911,
+   "py": 12748,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "CHEWAAYP"
+  },
+  {
+   "name": "MILL LEXOX",
+   "kind": "neighborhood",
+   "px": 10955,
+   "py": 12907,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "MILL LEXOX"
+  },
+  {
+   "name": "ONAP",
+   "kind": "neighborhood",
+   "px": 10498,
+   "py": 11904.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "ONAP"
+  },
+  {
+   "name": "'IILL TAAWAA",
+   "kind": "neighborhood",
+   "px": 10521.5,
+   "py": 11669.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "'IILL TAAWAA"
+  },
+  {
+   "name": "HAKUSAH",
+   "kind": "neighborhood",
+   "px": 10219,
+   "py": 10825.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "HAKUSAH"
+  },
+  {
+   "name": "AWIL NYAWA",
+   "kind": "neighborhood",
+   "px": 10723.5,
+   "py": 11489.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "AWIL NYAWA"
+  },
+  {
+   "name": "AMAT KWANYIL",
+   "kind": "neighborhood",
+   "px": 10844.5,
+   "py": 11355.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "AMAT KWANYIL"
+  },
+  {
+   "name": "SINYAU- PICHKARA",
+   "kind": "neighborhood",
+   "px": 10972,
+   "py": 11205,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "SINYAU- PICHKARA"
+  },
+  {
+   "name": "HAPAI",
+   "kind": "neighborhood",
+   "px": 10661.5,
+   "py": 11335.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "HAPAI"
+  },
+  {
+   "name": "HAMO",
+   "kind": "neighborhood",
+   "px": 10503,
+   "py": 11991.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "HAMO"
+  },
+  {
+   "name": "MATT KULAAXUUY",
+   "kind": "neighborhood",
+   "px": 10384.5,
+   "py": 11917,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "MATT KULAAXUUY"
+  },
+  {
+   "name": "MATLAHUAYL",
+   "kind": "neighborhood",
+   "px": 10429,
+   "py": 11841.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "MATLAHUAYL"
+  },
+  {
+   "name": "MILH 'EWA",
+   "kind": "neighborhood",
+   "px": 11170,
+   "py": 11759.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "MILH 'EWA"
+  },
+  {
+   "name": "HAPAI",
+   "kind": "neighborhood",
+   "px": 10471.5,
+   "py": 12205.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "HAPAI"
+  },
+  {
+   "name": "AMAT KUNYILY",
+   "kind": "neighborhood",
+   "px": 10461,
+   "py": 12375.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "AMAT KUNYILY"
+  },
+  {
+   "name": "EMAT KUSEYAAY",
+   "kind": "neighborhood",
+   "px": 10824,
+   "py": 12079.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "EMAT KUSEYAAY"
+  },
+  {
+   "name": "NIPAGUAY",
+   "kind": "neighborhood",
+   "px": 10951.5,
+   "py": 12080,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "NIPAGUAY"
+  },
+  {
+   "name": "JHLUMÚK",
+   "kind": "region",
+   "px": 12298,
+   "py": 14500.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 30,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "J H L U M Ú K"
+  },
+  {
+   "name": "SAA'ANGA",
+   "kind": "neighborhood",
+   "px": 7065.5,
+   "py": 7930,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "SAA'ANGA"
+  },
+  {
+   "name": "KAWEE'NGA",
+   "kind": "neighborhood",
+   "px": 7297,
+   "py": 7362,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "KAWEE'NGA"
+  },
+  {
+   "name": "KAWEE'NGA",
+   "kind": "neighborhood",
+   "px": 6907,
+   "py": 6968,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "KAWEE'NGA  copy"
+  },
+  {
+   "name": "SAWAYYANGA",
+   "kind": "neighborhood",
+   "px": 7000,
+   "py": 7036,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "SAWAYYANGA"
+  },
+  {
+   "name": "SIUTCANGA",
+   "kind": "neighborhood",
+   "px": 6760,
+   "py": 7308,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "SIUTCANGA"
+  },
+  {
+   "name": "QUAPA",
+   "kind": "neighborhood",
+   "px": 6697.5,
+   "py": 7224,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "QUAPA"
+  },
+  {
+   "name": "ATAVSANGNA",
+   "kind": "neighborhood",
+   "px": 6475.5,
+   "py": 7136.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "ATAVSANGNA"
+  },
+  {
+   "name": "MOMÓNGA",
+   "kind": "neighborhood",
+   "px": 6466.5,
+   "py": 6960,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "MOMÓNGA"
+  },
+  {
+   "name": "KAŠIʔWEY",
+   "kind": "neighborhood",
+   "px": 6438.5,
+   "py": 6881,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "KAŠIʔWEY"
+  },
+  {
+   "name": "SITIPTIP",
+   "kind": "neighborhood",
+   "px": 6436.5,
+   "py": 7007,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "SITIPTIP"
+  },
+  {
+   "name": "HELIYƏK",
+   "kind": "neighborhood",
+   "px": 2884.5,
+   "py": 6372,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "HELIYƏK"
+  },
+  {
+   "name": "KAMEXMEY",
+   "kind": "neighborhood",
+   "px": 4414.5,
+   "py": 6846.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "KAMEXMEY"
+  },
+  {
+   "name": "HUWAM",
+   "kind": "neighborhood",
+   "px": 6403,
+   "py": 7161.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "HUWAM"
+  },
+  {
+   "name": "TOTONGA",
+   "kind": "neighborhood",
+   "px": 6683.5,
+   "py": 7033.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "TOTONGA"
+  },
+  {
+   "name": "'ACHOOYKOMENGA",
+   "kind": "neighborhood",
+   "px": 6833,
+   "py": 6938,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "'ACHOOYKOMENGA"
+  },
+  {
+   "name": "CEEGENGA",
+   "kind": "neighborhood",
+   "px": 6728,
+   "py": 6871.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "CEEGENGA"
+  },
+  {
+   "name": "PASHEEKNGA",
+   "kind": "neighborhood",
+   "px": 6841.5,
+   "py": 6803,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "PASHEEKNGA"
+  },
+  {
+   "name": "ACHOIS",
+   "kind": "neighborhood",
+   "px": 6918.5,
+   "py": 6886,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "ACHOIS"
+  },
+  {
+   "name": "PAKOOYNGA",
+   "kind": "neighborhood",
+   "px": 7115.5,
+   "py": 6971.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "PAKOOYNGA"
+  },
+  {
+   "name": "WIQÁNGA",
+   "kind": "neighborhood",
+   "px": 7149,
+   "py": 7093,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "WIQÁNGA"
+  },
+  {
+   "name": "MOKAWEE'NGA",
+   "kind": "neighborhood",
+   "px": 7366.5,
+   "py": 7440,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "MOKAWEE'NGA"
+  },
+  {
+   "name": "'AATAVEANGA",
+   "kind": "neighborhood",
+   "px": 7380.5,
+   "py": 8678,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "'AATAVEANGA"
+  },
+  {
+   "name": "MAASAVNGA",
+   "kind": "neighborhood",
+   "px": 7106,
+   "py": 8602,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "MAASAVNGA"
+  },
+  {
+   "name": "CHAAWVENGA",
+   "kind": "neighborhood",
+   "px": 7353.5,
+   "py": 8732.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "CHAAWVENGA"
+  },
+  {
+   "name": "KIINKENGA",
+   "kind": "neighborhood",
+   "px": 7355.5,
+   "py": 8837.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "KIINKENGA"
+  },
+  {
+   "name": "XUUXONGA",
+   "kind": "neighborhood",
+   "px": 7453.5,
+   "py": 8794.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "XUUXONGA"
+  }
+ ]
+}

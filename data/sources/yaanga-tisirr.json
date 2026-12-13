@@ -1,0 +1,307 @@
+{
+  "psd": "sources/Yaanga-Tisirr (40) (1).psd",
+  "added": "2026-12-13T00:44:36Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 363,
+      "examples": [
+        "Sehaat @7976,7977",
+        "Motuucheynga @7973,8745",
+        "Peruksngna @8251,7731",
+        "Ahwingna @8396,7749",
+        "Asuksanga @8530,7376"
+      ],
+      "suggestedFrom": "myaamionki"
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 14,
+      "maxSize": 16,
+      "count": 61,
+      "examples": [
+        "Nákaviat @10483,6623",
+        "Paayme Paxaayt @7719,7856",
+        "Janat @11918,10527",
+        "Paxaayt @7586,7521",
+        "Paayme @7529,7464"
+      ]
+    },
+    {
+      "kind": "neighborhood",
+      "font": "Roboto-Bold",
+      "color": [
+        121,
+        121,
+        132
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 57,
+      "examples": [
+        "'OCHUUNGA @7666,7607",
+        "MAAWNGA @7507,7537",
+        "APACHIANGA @7655,7738",
+        "WENOT @7689,7796",
+        "AJAARVONGNA @8524,7850"
+      ],
+      "suggestedFrom": "myaamionki"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 27,
+      "maxSize": 29,
+      "count": 30,
+      "examples": [
+        "Sonaanga @7965,7402",
+        "Jotatnga @7878,5801",
+        "Shevaanga @8047,7575",
+        "Juyunga @8213,7633",
+        "Houtgna @7934,7614"
+      ],
+      "suggestedFrom": "myaamionki"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 11,
+      "examples": [
+        "Juyuanga @7696,8657",
+        "Woilu @5292,2981",
+        "Pasbenga @8645,8728",
+        "Lukupangna @8352,9086",
+        "Wa'aachnga @10331,7465"
+      ],
+      "suggestedFrom": "myaamionki"
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 27,
+      "maxSize": 29,
+      "count": 8,
+      "examples": [
+        "Pemuu'nga @7054,10062",
+        "Kiinkepar @6844,11706",
+        "'Ichunash @3882,10476",
+        "Tchunashngna @5238,9685",
+        "Limuw @3116,7831"
+      ],
+      "suggestedFrom": "myaamionki"
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        24,
+        128,
+        59
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 6,
+      "examples": [
+        "Ewiiy Hellyaa @11369,11272",
+        "Cushi-Pi @12506,11432",
+        "Wìyal ʔámuyka @12743,9482",
+        "Aīakaīc @12180,8467",
+        "Kuuchamaa @11998,12757"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 4,
+      "examples": [
+        "AVII HANUPACH @12290,8741",
+        "Joak’aj @9367,6800",
+        "Kalawpa @9704,8835",
+        "Kas’ele’w @6246,7109"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 3,
+      "examples": [
+        "Yaanga @7538,7666",
+        "Tisirr @10700,12348",
+        "Yaw Tekwan @11077,12981"
+      ],
+      "suggestedFrom": "myaamionki"
+    },
+    {
+      "kind": "town",
+      "font": "DejaVuSans",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 2,
+      "examples": [
+        "ʔakavávya @6049,6308",
+        "Piʔiŋ @6482,5951"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 17,
+      "maxSize": 19,
+      "count": 1,
+      "examples": [
+        "Kayəwəš @5121,7413"
+      ]
+    },
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 25,
+      "maxSize": 27,
+      "count": 1,
+      "examples": [
+        "Hawaməw @2604,5175"
+      ]
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Bold",
+      "color": [
+        121,
+        121,
+        132
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 1,
+      "examples": [
+        "JHLUMÚK @12298,14501"
+      ]
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "name": "Woilu",
+      "note": "Bakersfield",
+      "lat": 35.37329,
+      "lon": -119.01871
+    },
+    {
+      "name": "Syuxtun",
+      "note": "Santa Barbara",
+      "lat": 34.411177,
+      "lon": -119.691737
+    },
+    {
+      "name": "Sišolop",
+      "note": "Ventura",
+      "lat": 34.27834,
+      "lon": -119.29317
+    },
+    {
+      "name": "Yaanga",
+      "note": "Los Angeles",
+      "lat": 34.0522,
+      "lon": -118.2437
+    },
+    {
+      "name": "Kuukaamonga",
+      "note": "Rancho Cucamonga",
+      "lat": 34.1064,
+      "lon": -117.59311
+    },
+    {
+      "name": "Séx’i",
+      "note": "Palm Springs",
+      "lat": 33.8303,
+      "lon": -116.54529
+    },
+    {
+      "name": "Teméekunga",
+      "note": "Temecula",
+      "lat": 33.49364,
+      "lon": -117.14836
+    },
+    {
+      "name": "Tisirr",
+      "note": "San Diego",
+      "lat": 32.711128,
+      "lon": -117.162574
+    },
+    {
+      "name": "Waakwa'tay",
+      "note": "Rosarito",
+      "lat": 32.36368,
+      "lon": -117.05446
+    },
+    {
+      "name": "Uwa’ ’Maay",
+      "note": "Ensenada",
+      "lat": 31.856244,
+      "lon": -116.605707
+    }
+  ]
+}
