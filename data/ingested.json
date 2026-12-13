@@ -232,6 +232,17 @@
       "extractor": 3,
       "configSha": "1e0a15e737740a3b85a64b1bf690cb96e1b966cb887356ef1b120e66b89028f3",
       "labels": 121
+    },
+    "336c2918b75ef98d263dd6732120045958e54703e39642c90ba6ad16f52f5c9d": {
+      "slug": "illahee",
+      "file": "sources/Illahee (6).psd",
+      "bytes": 18706979,
+      "status": "active",
+      "firstIngestedAt": "2026-12-13T05:11:11Z",
+      "lastExtractedAt": "2026-12-13T05:14:25.990Z",
+      "extractor": 3,
+      "configSha": "0201dec605dd18e458c0b2d031b950d1ba5dfc1be0999f63653b911832c5b3a0",
+      "labels": 52
     }
   }
 }
