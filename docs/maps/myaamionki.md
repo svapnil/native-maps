@@ -98,3 +98,17 @@ trace the Detroit and St. Clair Rivers up to Port Huron.
   "Exceeded memory limit". I made my crops with a scratch script that passes
   `totalMemoryLimit: undefined` and respects the crop lock. No project script
   was changed.
+
+## Additional hydronym and settlement corrections
+
+- Restored 200 incomplete hydronym labels, including
+  Deshkan-ziibi, using original PSD layer evidence
+  and linguistic review.
+- Standardized initial capitalization.
+- Corrected Kiihkayonki and Wiihkapaakani-Ašiihkiwi.
+- Preserved Kiteepihkwana as a settlement distinct
+  from Kiteepihkwana siipiiwi.
+- Removed the redundant Kickapoo Village descriptor.
+- Retained 916 labels with unchanged control-point residuals.
+- Three unmatched river descriptors remain unresolved.
+- Original PSD remains unmodified.

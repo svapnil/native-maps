@@ -221,7 +221,8082 @@
     }
   ],
   "joinToNearest": [],
-  "extraLabels": [],
+  "extraLabels": [
+    {
+      "name": "Deshkan-ziibi",
+      "kind": "water",
+      "px": 24737,
+      "py": 4236,
+      "angle": -42.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Deshkan-ziibi",
+      "kind": "water",
+      "px": 25071,
+      "py": 4098,
+      "angle": -42.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Deshkan-ziibi",
+      "kind": "water",
+      "px": 25284.5,
+      "py": 3981.5,
+      "angle": -2.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Deshkan-ziibi",
+      "kind": "water",
+      "px": 25605,
+      "py": 3726,
+      "angle": -52.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Deshkan-ziibi",
+      "kind": "water",
+      "px": 25828.5,
+      "py": 3477,
+      "angle": -7.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Taawaawa siipiiwi/",
+      "kind": "water",
+      "px": 21460.5,
+      "py": 6980,
+      "angle": -18.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Taawaawa siipiiwi/",
+      "kind": "water",
+      "px": 21015.5,
+      "py": 7381,
+      "angle": -73.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Taawaawa siipiiwi/",
+      "kind": "water",
+      "px": 20417,
+      "py": 7779,
+      "angle": 1.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kaahkaahkiaki siipiwi",
+      "kind": "water",
+      "px": 7422.5,
+      "py": 13712,
+      "angle": 68,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kaahkaahkiaki siipiiwi",
+      "kind": "water",
+      "px": 7497,
+      "py": 12684,
+      "angle": -78.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kaahkaahkiaki siipiiwi",
+      "kind": "water",
+      "px": 7475,
+      "py": 13288,
+      "angle": -78.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kaahkaahkiaki siipiiwi",
+      "kind": "water",
+      "px": 7494.5,
+      "py": 13001.5,
+      "angle": -90.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ceenkwihtanonki",
+      "kind": "city",
+      "px": 13878.5,
+      "py": 14102,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 30,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Šotó htą́wą",
+      "kind": "city",
+      "px": 2105.5,
+      "py": 18387,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 30,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Kaahkaahkiaki siipiiwi",
+      "kind": "water",
+      "px": 5211.5,
+      "py": 17477.5,
+      "angle": -4.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kaahkaahkiaki siipiiwi",
+      "kind": "water",
+      "px": 4836,
+      "py": 18109,
+      "angle": -54.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 13612,
+      "py": 14769.5,
+      "angle": -60.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 13488,
+      "py": 14961.5,
+      "angle": -60.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 11678,
+      "py": 16471.5,
+      "angle": -60.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 11859.5,
+      "py": 16196.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 12122.5,
+      "py": 15948.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 12552.5,
+      "py": 15667,
+      "angle": -25.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 12312.5,
+      "py": 15741,
+      "angle": 9.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 11578,
+      "py": 17043.5,
+      "angle": -60.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 11342.5,
+      "py": 17252,
+      "angle": 29.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 11095.5,
+      "py": 17405.5,
+      "angle": -50.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 10821.5,
+      "py": 17703.5,
+      "angle": -50.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 10705.5,
+      "py": 17959.5,
+      "angle": -50.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 10711,
+      "py": 18408,
+      "angle": 59.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 10646,
+      "py": 18783,
+      "angle": -30.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 10020,
+      "py": 18833,
+      "angle": -30.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 10427.5,
+      "py": 18734,
+      "angle": 41.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 11520,
+      "py": 16753.5,
+      "angle": -60.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 13308,
+      "py": 15118,
+      "angle": -20.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 12910.5,
+      "py": 15542.5,
+      "angle": -25.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 13061,
+      "py": 15225,
+      "angle": -85.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsapakwasiipi",
+      "kind": "water",
+      "px": 13160.5,
+      "py": 16010.5,
+      "angle": 34.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsapakwasiipi",
+      "kind": "water",
+      "px": 13431.5,
+      "py": 16009.5,
+      "angle": 4.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsapakwasiipi",
+      "kind": "water",
+      "px": 13674.5,
+      "py": 16018.5,
+      "angle": 4.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsapakwasiipi",
+      "kind": "water",
+      "px": 12885,
+      "py": 16066,
+      "angle": -13.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsapakwasiipi",
+      "kind": "water",
+      "px": 12626.5,
+      "py": 15947,
+      "angle": 36.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsapakwasiipi",
+      "kind": "water",
+      "px": 12478,
+      "py": 15809,
+      "angle": 46.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 13687,
+      "py": 14416,
+      "angle": -80.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 13838,
+      "py": 14231.5,
+      "angle": -66.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 13766,
+      "py": 13967.5,
+      "angle": -71.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ceenkwihtanki",
+      "kind": "water",
+      "px": 13952.5,
+      "py": 13896.5,
+      "angle": -56.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ceenkwihtanki",
+      "kind": "water",
+      "px": 14106.5,
+      "py": 13769,
+      "angle": -36,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ceenkwihtanki",
+      "kind": "water",
+      "px": 14361,
+      "py": 13621.5,
+      "angle": -56,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ceenkwihtanki",
+      "kind": "water",
+      "px": 14553.5,
+      "py": 13418,
+      "angle": -31,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ceenkwihtanki",
+      "kind": "water",
+      "px": 14910.5,
+      "py": 13336,
+      "angle": -31,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 16775.5,
+      "py": 13735.5,
+      "angle": -86,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 16809.5,
+      "py": 13499,
+      "angle": -81,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 16841,
+      "py": 13288,
+      "angle": -49,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 16965.5,
+      "py": 13041,
+      "angle": -81,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 16903.5,
+      "py": 14233.5,
+      "angle": -86,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 16919.5,
+      "py": 14441.5,
+      "angle": -86,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 16843,
+      "py": 14656,
+      "angle": -66,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 16800,
+      "py": 14809.5,
+      "angle": -89,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 16987,
+      "py": 15356.5,
+      "angle": -39,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 16713,
+      "py": 15124.5,
+      "angle": -39,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 16780,
+      "py": 15278.5,
+      "angle": 21,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 17324.5,
+      "py": 15574,
+      "angle": 51,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 17539.5,
+      "py": 15864.5,
+      "angle": 31,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 17781.5,
+      "py": 16068.5,
+      "angle": 31,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 17862.5,
+      "py": 16224,
+      "angle": 73,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapiki-nipi",
+      "kind": "water",
+      "px": 16840,
+      "py": 14063,
+      "angle": 54,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahseni siipiiwi",
+      "kind": "water",
+      "px": 19494.5,
+      "py": 14316.5,
+      "angle": -71,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahseni siipiiwi",
+      "kind": "water",
+      "px": 19688.5,
+      "py": 13854,
+      "angle": 59,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahseni siipiiwi /",
+      "kind": "water",
+      "px": 19635.5,
+      "py": 13253,
+      "angle": 59,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahseni siipiiwi",
+      "kind": "water",
+      "px": 19500.5,
+      "py": 12826,
+      "angle": 59,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahseni siipiiwi",
+      "kind": "water",
+      "px": 19534.5,
+      "py": 12450,
+      "angle": -76,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahseni siipiiwi",
+      "kind": "water",
+      "px": 19968,
+      "py": 11955,
+      "angle": -21,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mhɔani",
+      "kind": "water",
+      "px": 23162.5,
+      "py": 13792,
+      "angle": -34,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mhɔani",
+      "kind": "water",
+      "px": 23384.5,
+      "py": 13621,
+      "angle": -34,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ceenkwihtanki",
+      "kind": "water",
+      "px": 15256.5,
+      "py": 13158,
+      "angle": -31,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ceenkwihtanki",
+      "kind": "water",
+      "px": 15501.5,
+      "py": 13172,
+      "angle": -11,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ceenkwihtanki",
+      "kind": "water",
+      "px": 15704,
+      "py": 13023,
+      "angle": -44,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ceenkwihtanki",
+      "kind": "water",
+      "px": 15841.5,
+      "py": 13028.5,
+      "angle": -89,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 13866,
+      "py": 13750.5,
+      "angle": -71.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 14013.5,
+      "py": 13595.5,
+      "angle": -61.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 14216,
+      "py": 13334.5,
+      "angle": -54.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 14334.5,
+      "py": 12945.5,
+      "angle": -24.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 14555.5,
+      "py": 12748.5,
+      "angle": -24.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 14927,
+      "py": 12727.5,
+      "angle": -4.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 15242,
+      "py": 12778.5,
+      "angle": -4.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 15495,
+      "py": 12767.5,
+      "angle": -4.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 15771,
+      "py": 12563.5,
+      "angle": -26.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 16223,
+      "py": 12520,
+      "angle": 28.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 16411.5,
+      "py": 12606,
+      "angle": -66.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 16714,
+      "py": 12595.5,
+      "angle": -26.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 17010,
+      "py": 12544,
+      "angle": 8.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 17249,
+      "py": 12515.5,
+      "angle": -11.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 17489.5,
+      "py": 12504,
+      "angle": -6.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 17509.5,
+      "py": 12634.5,
+      "angle": -56.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapikamiiki",
+      "kind": "water",
+      "px": 17407.5,
+      "py": 12810,
+      "angle": -88.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Apeehsionki",
+      "kind": "water",
+      "px": 12534,
+      "py": 10959.5,
+      "angle": -28.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Apeehsionki",
+      "kind": "water",
+      "px": 12829,
+      "py": 10944.5,
+      "angle": 16.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Aašipehkwa",
+      "kind": "water",
+      "px": 12788,
+      "py": 10738.5,
+      "angle": -23.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Aašipehkwa",
+      "kind": "water",
+      "px": 13201,
+      "py": 10700.5,
+      "angle": -3.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Aašipehkwa",
+      "kind": "water",
+      "px": 13609,
+      "py": 10651,
+      "angle": 26.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahseninki",
+      "kind": "water",
+      "px": 13759.5,
+      "py": 10776.5,
+      "angle": 41.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahseninki",
+      "kind": "water",
+      "px": 12890,
+      "py": 10730.5,
+      "angle": -23.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahseninki",
+      "kind": "water",
+      "px": 13302,
+      "py": 10680.5,
+      "angle": -23.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Apeehsionki",
+      "kind": "water",
+      "px": 13143,
+      "py": 10922.5,
+      "angle": -28.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Apeehsionki",
+      "kind": "water",
+      "px": 13417,
+      "py": 10934,
+      "angle": 21.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Apeehsionki",
+      "kind": "water",
+      "px": 13707.5,
+      "py": 10916.5,
+      "angle": 6.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Apeehsionki",
+      "kind": "water",
+      "px": 13988.5,
+      "py": 10885,
+      "angle": 1.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Apeehsionki",
+      "kind": "water",
+      "px": 14187.5,
+      "py": 10884,
+      "angle": 1.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Apeehsionki",
+      "kind": "water",
+      "px": 14355.5,
+      "py": 10951,
+      "angle": 71.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Apeehsionki",
+      "kind": "water",
+      "px": 14433.5,
+      "py": 11137,
+      "angle": 71.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Pwaawikamisiipi",
+      "kind": "water",
+      "px": 15946,
+      "py": 9828.5,
+      "angle": -31.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Pwaawikamisiipi",
+      "kind": "water",
+      "px": 16126,
+      "py": 9691,
+      "angle": -66.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Pwaawikamisiipi",
+      "kind": "water",
+      "px": 16211,
+      "py": 9483,
+      "angle": -66.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Pwaawikamisiipi",
+      "kind": "water",
+      "px": 16392.5,
+      "py": 9383.5,
+      "angle": -16.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Pwaawikamisiipi",
+      "kind": "water",
+      "px": 16604,
+      "py": 9337.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Neekawikami",
+      "kind": "water",
+      "px": 16331.5,
+      "py": 9265,
+      "angle": -70.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Taawaawa siipiiwi",
+      "kind": "water",
+      "px": 17210.5,
+      "py": 9068.5,
+      "angle": -21.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsasiipi",
+      "kind": "water",
+      "px": 16947,
+      "py": 8863.5,
+      "angle": -61.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsasiipi",
+      "kind": "water",
+      "px": 17074,
+      "py": 8708.5,
+      "angle": -61.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsasiipi",
+      "kind": "water",
+      "px": 17216.5,
+      "py": 8575,
+      "angle": -71.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsasiipi",
+      "kind": "water",
+      "px": 17425,
+      "py": 8369,
+      "angle": -51.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsasiipi",
+      "kind": "water",
+      "px": 17574.5,
+      "py": 8189,
+      "angle": -31.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsasiipi",
+      "kind": "water",
+      "px": 17720,
+      "py": 8062.5,
+      "angle": -41.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsasiipi",
+      "kind": "water",
+      "px": 17845,
+      "py": 7883.5,
+      "angle": -41.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsasiipi",
+      "kind": "water",
+      "px": 18073,
+      "py": 7424,
+      "angle": -36.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsasiipi",
+      "kind": "water",
+      "px": 18275,
+      "py": 7226,
+      "angle": -36.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsasiipi",
+      "kind": "water",
+      "px": 18457,
+      "py": 6992.5,
+      "angle": -61.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsasiipi",
+      "kind": "water",
+      "px": 18618.5,
+      "py": 6753,
+      "angle": -46.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsasiipi",
+      "kind": "water",
+      "px": 18806.5,
+      "py": 6552,
+      "angle": -46.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsasiipi",
+      "kind": "water",
+      "px": 18937,
+      "py": 6350.5,
+      "angle": -69.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kociihsasiipi",
+      "kind": "water",
+      "px": 18016.5,
+      "py": 7605,
+      "angle": -71.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Taawaawa siipiiwi",
+      "kind": "water",
+      "px": 17604.5,
+      "py": 8807.5,
+      "angle": -41.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Taawaawa siipiiwi",
+      "kind": "water",
+      "px": 18267,
+      "py": 8518.5,
+      "angle": -21.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Taawaawa siipiiwi",
+      "kind": "water",
+      "px": 19608,
+      "py": 8136.5,
+      "angle": -26.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahpwaakana siipiiwi",
+      "kind": "water",
+      "px": 14999,
+      "py": 11349,
+      "angle": -31.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 15533.5,
+      "py": 10316.5,
+      "angle": 48.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 15311.5,
+      "py": 10181.5,
+      "angle": 48.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 15972.5,
+      "py": 10589.5,
+      "angle": 53.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 16207,
+      "py": 10848,
+      "angle": 35.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 16601,
+      "py": 11182,
+      "angle": 35.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 16867,
+      "py": 11399,
+      "angle": 20.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 17117,
+      "py": 11565,
+      "angle": 30.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eecipoonkwaawisiipi",
+      "kind": "water",
+      "px": 17249.5,
+      "py": 11718.5,
+      "angle": 70.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Weepinkweeki-siipiiwi",
+      "kind": "water",
+      "px": 7866.5,
+      "py": 12786.5,
+      "angle": -17.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahkohpina siipiiwi",
+      "kind": "water",
+      "px": 3683.5,
+      "py": 15391.5,
+      "angle": -44.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahkohpina siipiiwi",
+      "kind": "water",
+      "px": 3478.5,
+      "py": 15638.5,
+      "angle": -59.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahkohpina siipiiwi",
+      "kind": "water",
+      "px": 3251.5,
+      "py": 15877.5,
+      "angle": -44.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweewiihkwa siipiiwi",
+      "kind": "water",
+      "px": 5245,
+      "py": 14718,
+      "angle": -18.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweewiihkwa siipiiwi",
+      "kind": "water",
+      "px": 4972,
+      "py": 14841.5,
+      "angle": -38.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweewiihkwa siipiiwi",
+      "kind": "water",
+      "px": 4708,
+      "py": 15034.5,
+      "angle": -33.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweewiihkwa siipiiwi",
+      "kind": "water",
+      "px": 4500.5,
+      "py": 14900,
+      "angle": 56.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweewiihkwa siipiiwi",
+      "kind": "water",
+      "px": 5514,
+      "py": 14708.5,
+      "angle": 21.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweewiihkwa siipiiwi",
+      "kind": "water",
+      "px": 5680.5,
+      "py": 14869.5,
+      "angle": 41.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweewiihkwa siipiiwi",
+      "kind": "water",
+      "px": 5643.5,
+      "py": 15081.5,
+      "angle": -48.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Níi ohką́ska hci",
+      "kind": "town",
+      "px": 2491.5,
+      "py": 18277.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Wiihkapaakani-Ašiihkiwi",
+      "kind": "town",
+      "px": 9300.5,
+      "py": 12817,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Peeyankihšionki",
+      "kind": "town",
+      "px": 10135.5,
+      "py": 13372.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Akaawiahkionki",
+      "kind": "town",
+      "px": 12576.5,
+      "py": 12731,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Aciipihkahkionki",
+      "kind": "town",
+      "px": 9621.5,
+      "py": 18330.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Pinkwaawilenionki",
+      "kind": "town",
+      "px": 19452.5,
+      "py": 12679.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Waayaahtanonki",
+      "kind": "town",
+      "px": 11461,
+      "py": 11755.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Wiipicahkionki",
+      "kind": "town",
+      "px": 15810,
+      "py": 9851.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Kineepikomeekwa",
+      "kind": "town",
+      "px": 13301,
+      "py": 10339.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Kokomo minooteeni",
+      "kind": "town",
+      "px": 13948.5,
+      "py": 11369,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Iihkipihsinonki",
+      "kind": "town",
+      "px": 14138,
+      "py": 10342.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Kiteepihkwana",
+      "kind": "town",
+      "px": 12054,
+      "py": 11238.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Wakigen",
+      "kind": "city",
+      "px": 8958.5,
+      "py": 4078,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 30,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Mskoke",
+      "kind": "city",
+      "px": 9266.5,
+      "py": 5380,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 30,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 7860.5,
+      "py": 8006.5,
+      "angle": 13.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 8075.5,
+      "py": 8302,
+      "angle": 78.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 8297.5,
+      "py": 8497,
+      "angle": 18.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 8626,
+      "py": 8687.5,
+      "angle": 59.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweehkiki siipiiwi",
+      "kind": "water",
+      "px": 9315.5,
+      "py": 8853.5,
+      "angle": -40.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweehkiki siipiiwi",
+      "kind": "water",
+      "px": 9838.5,
+      "py": 8763.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweehkiki siipiiwi",
+      "kind": "water",
+      "px": 10354,
+      "py": 8712.5,
+      "angle": -19.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweehkiki siipiiwi",
+      "kind": "water",
+      "px": 10710,
+      "py": 8506.5,
+      "angle": -24.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweehkiki siipiiwi",
+      "kind": "water",
+      "px": 10981,
+      "py": 8316,
+      "angle": -23.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweehkiki siipiiwi",
+      "kind": "water",
+      "px": 11407,
+      "py": 8468,
+      "angle": 34.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweehkiki siipiiwi",
+      "kind": "water",
+      "px": 11720.5,
+      "py": 8413,
+      "angle": -26.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweehkiki siipiiwi",
+      "kind": "water",
+      "px": 12092.5,
+      "py": 8235.5,
+      "angle": -49.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamoonakamiiki",
+      "kind": "water",
+      "px": 12107,
+      "py": 8263,
+      "angle": -39.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamoonakamiiki",
+      "kind": "water",
+      "px": 12427.5,
+      "py": 8197.5,
+      "angle": 20.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamoonakamiiki",
+      "kind": "water",
+      "px": 13129,
+      "py": 8337.5,
+      "angle": 5.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamoonakamiiki",
+      "kind": "water",
+      "px": 13386,
+      "py": 8190,
+      "angle": 65.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamoonakamiiki",
+      "kind": "water",
+      "px": 13528.5,
+      "py": 8010.5,
+      "angle": -34.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamoonakamiiki",
+      "kind": "water",
+      "px": 13823.5,
+      "py": 7851.5,
+      "angle": -74.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamoonakamiiki",
+      "kind": "water",
+      "px": 12777,
+      "py": 8289.5,
+      "angle": 10.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweehkiki siipiiwi",
+      "kind": "water",
+      "px": 12293.5,
+      "py": 7876,
+      "angle": -61.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweehkiki siipiiwi",
+      "kind": "water",
+      "px": 12654.5,
+      "py": 7491.5,
+      "angle": -24.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweehkiki siipiiwi",
+      "kind": "water",
+      "px": 13001.5,
+      "py": 7345.5,
+      "angle": -24.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 13547,
+      "py": 6481.5,
+      "angle": 91.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 13354.5,
+      "py": 6149,
+      "angle": 11.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 13286,
+      "py": 5913.5,
+      "angle": 73.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 13219,
+      "py": 5480.5,
+      "angle": 68.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 13096.5,
+      "py": 5267,
+      "angle": -6.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 14052.5,
+      "py": 6774.5,
+      "angle": -2.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 14518.5,
+      "py": 6691,
+      "angle": -2.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihšiiwiateehi siipiiwi",
+      "kind": "water",
+      "px": 14547.5,
+      "py": 6818,
+      "angle": 39.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihšiiwiateehi siipiiwi",
+      "kind": "water",
+      "px": 14676.5,
+      "py": 6997,
+      "angle": 39.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihšiiwiateehi siipiiwi",
+      "kind": "water",
+      "px": 14815,
+      "py": 7248.5,
+      "angle": 92.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihšiiwiateehi siipiiwi",
+      "kind": "water",
+      "px": 15141,
+      "py": 7432,
+      "angle": -2.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihšiiwiateehi siipiiwi",
+      "kind": "water",
+      "px": 15625,
+      "py": 7618,
+      "angle": -2.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihšiiwiateehi siipiiwi",
+      "kind": "water",
+      "px": 15949,
+      "py": 7484,
+      "angle": -2.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihšiiwiateehi siipiiwi",
+      "kind": "water",
+      "px": 15924.5,
+      "py": 7326,
+      "angle": -72.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihšiiwiateehi siipiiwi",
+      "kind": "water",
+      "px": 16328,
+      "py": 7362.5,
+      "angle": 17.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 14825.5,
+      "py": 6596,
+      "angle": -20.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 14947,
+      "py": 6438,
+      "angle": -65.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 15199.5,
+      "py": 6200.5,
+      "angle": -36.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 15355.5,
+      "py": 5905.5,
+      "angle": -96.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 15573.5,
+      "py": 5681.5,
+      "angle": -46.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 15812.5,
+      "py": 5577.5,
+      "angle": -36.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 16144,
+      "py": 5506.5,
+      "angle": 23.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 16468.5,
+      "py": 5513.5,
+      "angle": -26.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 16732.5,
+      "py": 5287.5,
+      "angle": -26.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 16973.5,
+      "py": 5412,
+      "angle": 40.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 17160.5,
+      "py": 5662,
+      "angle": 90.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Saakiiwee siipiiwi",
+      "kind": "water",
+      "px": 17359,
+      "py": 5797,
+      "angle": -9.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nadwézibe",
+      "kind": "water",
+      "px": 16222.5,
+      "py": 5378,
+      "angle": -9.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nadwézibe",
+      "kind": "water",
+      "px": 16422.5,
+      "py": 5224,
+      "angle": -54.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nadwézibe",
+      "kind": "water",
+      "px": 16664.5,
+      "py": 5110,
+      "angle": -34.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nadwézibe",
+      "kind": "water",
+      "px": 16862.5,
+      "py": 4964.5,
+      "angle": -42.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nadwézibe",
+      "kind": "water",
+      "px": 17018.5,
+      "py": 4741.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nadwézibe",
+      "kind": "water",
+      "px": 17464,
+      "py": 4800.5,
+      "angle": -10.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nadwézibe",
+      "kind": "water",
+      "px": 17247.5,
+      "py": 4773.5,
+      "angle": 44.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 7487,
+      "py": 7947,
+      "angle": -29.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Šikaakwa siipiiwi",
+      "kind": "water",
+      "px": 9458,
+      "py": 5788,
+      "angle": 44,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Šikaakwa siipiiwi",
+      "kind": "water",
+      "px": 9242,
+      "py": 5565,
+      "angle": 23.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 7111,
+      "py": 8075,
+      "angle": -21.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 6861,
+      "py": 8166.5,
+      "angle": -34.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 6514.5,
+      "py": 8169.5,
+      "angle": 20.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 6189.5,
+      "py": 8076,
+      "angle": 17.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 5905,
+      "py": 8152,
+      "angle": -2.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 5441,
+      "py": 8153.5,
+      "angle": 2.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihsoolatenwi",
+      "kind": "park",
+      "px": 8107.5,
+      "py": 7407,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25.1,
+        "color": [
+          15,
+          77,
+          15
+        ]
+      }
+    },
+    {
+      "name": "Neekawikamionki",
+      "kind": "park",
+      "px": 11349.5,
+      "py": 6824,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25.1,
+        "color": [
+          15,
+          77,
+          15
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 5196,
+      "py": 8158.5,
+      "angle": -17.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 4890.5,
+      "py": 8162.5,
+      "angle": 17.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 4568.5,
+      "py": 8460,
+      "angle": -77.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 2157,
+      "py": 7197.5,
+      "angle": -77.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 2533,
+      "py": 6861.5,
+      "angle": -77.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 2820.5,
+      "py": 6732.5,
+      "angle": -20.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 3109.5,
+      "py": 6555.5,
+      "angle": -50.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 3426,
+      "py": 6395.5,
+      "angle": -77.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 3719.5,
+      "py": 6359,
+      "angle": 42.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 4064.5,
+      "py": 6188,
+      "angle": -62.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 4443.5,
+      "py": 5851,
+      "angle": -62.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 4649,
+      "py": 5518.5,
+      "angle": -82.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 4712,
+      "py": 5094,
+      "angle": -52.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 4921,
+      "py": 4881,
+      "angle": -52.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 5257,
+      "py": 4727,
+      "angle": -52.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 5395.5,
+      "py": 4278,
+      "angle": -92.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 5433.5,
+      "py": 4078,
+      "angle": -92.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 5463,
+      "py": 3815.5,
+      "angle": 27.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekihtanki-siipiiwi",
+      "kind": "water",
+      "px": 5287.5,
+      "py": 3760,
+      "angle": -27.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 4244.5,
+      "py": 5850,
+      "angle": -2.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 2348,
+      "py": 7047.5,
+      "angle": -7.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 2002,
+      "py": 7350.5,
+      "angle": -27.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 1664,
+      "py": 7424.5,
+      "angle": -27.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 1391,
+      "py": 7626.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenisiipi",
+      "kind": "water",
+      "px": 1066.5,
+      "py": 7615.5,
+      "angle": -20.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihsi-siipiiwi",
+      "kind": "water",
+      "px": 1270,
+      "py": 7386.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihsi-siipiiwi / Ñítaⁿ",
+      "kind": "water",
+      "px": 838,
+      "py": 7548.5,
+      "angle": -40.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihsi-siipiiwi",
+      "kind": "water",
+      "px": 1572,
+      "py": 7159.5,
+      "angle": -20.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihsi-siipiiwi",
+      "kind": "water",
+      "px": 337.5,
+      "py": 7634.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 4635,
+      "py": 8840.5,
+      "angle": -72.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 4497,
+      "py": 9079.5,
+      "angle": -52.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 4332,
+      "py": 9417.5,
+      "angle": -62.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 4154,
+      "py": 9873.5,
+      "angle": -62.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 3988.5,
+      "py": 10165,
+      "angle": -87.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 3980,
+      "py": 10530,
+      "angle": -52.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 3727,
+      "py": 10867,
+      "angle": -47.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 3397,
+      "py": 11118,
+      "angle": 7.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 1105.5,
+      "py": 17123,
+      "angle": 52.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihsi-siipiiwi",
+      "kind": "water",
+      "px": 1030.5,
+      "py": 17485.5,
+      "angle": -5.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihsi-siipiiwi",
+      "kind": "water",
+      "px": 1324,
+      "py": 17183,
+      "angle": -35.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihsi-siipiiwi",
+      "kind": "water",
+      "px": 1895.5,
+      "py": 17294.5,
+      "angle": 9.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihsi-siipiiwi",
+      "kind": "water",
+      "px": 2121.5,
+      "py": 17969.5,
+      "angle": -40.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Niišóce",
+      "kind": "water",
+      "px": 2102.5,
+      "py": 17658.5,
+      "angle": 34.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Niišóce",
+      "kind": "water",
+      "px": 1801,
+      "py": 17411.5,
+      "angle": 14.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Niišóce",
+      "kind": "water",
+      "px": 652,
+      "py": 18203.5,
+      "angle": -15.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Niišóce",
+      "kind": "water",
+      "px": 1485,
+      "py": 17641.5,
+      "angle": 14.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Niišóce",
+      "kind": "water",
+      "px": 1130,
+      "py": 18143,
+      "angle": -65.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihsi-siipiiwi",
+      "kind": "water",
+      "px": 2001.5,
+      "py": 18641.5,
+      "angle": -55.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mihsi-siipiiwi",
+      "kind": "water",
+      "px": 2355,
+      "py": 17671.5,
+      "angle": -75.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kinwikami",
+      "kind": "water",
+      "px": 9925,
+      "py": 6977,
+      "angle": 22,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kinwikami",
+      "kind": "water",
+      "px": 10181,
+      "py": 7021,
+      "angle": 22,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Myéwés-",
+      "kind": "water",
+      "px": 11762,
+      "py": 6605,
+      "angle": -23.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Myéwés-zibiwé",
+      "kind": "water",
+      "px": 11857,
+      "py": 6671,
+      "angle": 66.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Aptë gizhêk",
+      "kind": "town",
+      "px": 8715,
+      "py": 4722.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Zhabné",
+      "kind": "town",
+      "px": 5961,
+      "py": 6417,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Mihswaahkwahiki",
+      "kind": "town",
+      "px": 13870,
+      "py": 6830,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Tahkinkamionki",
+      "kind": "town",
+      "px": 14860,
+      "py": 10174,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Bawating",
+      "kind": "town",
+      "px": 13591,
+      "py": 6170.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Mkopenak",
+      "kind": "town",
+      "px": 10904.5,
+      "py": 7160.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Winmėk",
+      "kind": "town",
+      "px": 12580.5,
+      "py": 9193,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Giwani",
+      "kind": "town",
+      "px": 13136.5,
+      "py": 9325.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Zhepshiwanëk",
+      "kind": "town",
+      "px": 15549,
+      "py": 6785.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Ndowathoyėk",
+      "kind": "town",
+      "px": 14027.5,
+      "py": 5569.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Byankik",
+      "kind": "town",
+      "px": 13852.5,
+      "py": 4693.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Pepéya",
+      "kind": "town",
+      "px": 14656,
+      "py": 4652.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Médewen",
+      "kind": "town",
+      "px": 14966,
+      "py": 4671,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Nadwézibik",
+      "kind": "town",
+      "px": 16567,
+      "py": 5166,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Wzawkik",
+      "kind": "town",
+      "px": 13016,
+      "py": 5048,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Ktthegmik",
+      "kind": "town",
+      "px": 12581.5,
+      "py": 5928.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    },
+    {
+      "name": "Saakiiweeyonki",
+      "kind": "city",
+      "px": 13606.5,
+      "py": 6776.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Kaawinšaahkionki",
+      "kind": "city",
+      "px": 10220.5,
+      "py": 15243,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Gzigmezé",
+      "kind": "city",
+      "px": 15541.5,
+      "py": 4362.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Mihšiiwiateehi",
+      "kind": "city",
+      "px": 14410,
+      "py": 6748,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Pimiteewi",
+      "kind": "region",
+      "px": 3877,
+      "py": 10561.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          15,
+          77,
+          15
+        ]
+      }
+    },
+    {
+      "name": "Pimiteewi",
+      "kind": "region",
+      "px": 4032,
+      "py": 9989.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          15,
+          77,
+          15
+        ]
+      }
+    },
+    {
+      "name": "Pimiteewi",
+      "kind": "region",
+      "px": 4236,
+      "py": 9703.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          15,
+          77,
+          15
+        ]
+      }
+    },
+    {
+      "name": "Kiihkayonki",
+      "kind": "city",
+      "px": 16845,
+      "py": 9088,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 30,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 10356.5,
+      "py": 13722.5,
+      "angle": 25.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 10160.5,
+      "py": 13168,
+      "angle": 87.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 9933.5,
+      "py": 13221.5,
+      "angle": 32.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 9657.5,
+      "py": 12817,
+      "angle": 37.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 9268.5,
+      "py": 12610,
+      "angle": 92.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 9122.5,
+      "py": 12152,
+      "angle": 99.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 8654,
+      "py": 11844,
+      "angle": 58,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 8361.5,
+      "py": 11666,
+      "angle": -16.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 7791.5,
+      "py": 11314,
+      "angle": 55.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 7697.5,
+      "py": 10927,
+      "angle": 89.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 8899,
+      "py": 12094.5,
+      "angle": -2.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 10450,
+      "py": 14169.5,
+      "angle": 69.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 10540,
+      "py": 14476,
+      "angle": 71.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 10925.5,
+      "py": 14541,
+      "angle": -24.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 11158.5,
+      "py": 14424,
+      "angle": -56,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 11233.5,
+      "py": 14178.5,
+      "angle": -42.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 11929.5,
+      "py": 13600,
+      "angle": -40.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 12418,
+      "py": 13333,
+      "angle": -10.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 10523.5,
+      "py": 13776,
+      "angle": -18,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 10962.5,
+      "py": 13573,
+      "angle": -34.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 11287.5,
+      "py": 13402,
+      "angle": -34.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 11500,
+      "py": 13146.5,
+      "angle": -82.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 11811,
+      "py": 12912.5,
+      "angle": -30.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 12256.5,
+      "py": 12683.5,
+      "angle": -12.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 12720,
+      "py": 12655.5,
+      "angle": 9.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 13080,
+      "py": 12534,
+      "angle": -29.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 13411.5,
+      "py": 12386,
+      "angle": -4.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 10172.5,
+      "py": 12550,
+      "angle": -60,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 10589.5,
+      "py": 12198.5,
+      "angle": -66,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 11049.5,
+      "py": 11915,
+      "angle": -31.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 11499,
+      "py": 11687.5,
+      "angle": -6.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 11730.5,
+      "py": 11540.5,
+      "angle": -83.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 12017,
+      "py": 11275.5,
+      "angle": -28.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiteepihkwana siipiiwi",
+      "kind": "water",
+      "px": 12072.5,
+      "py": 11179.5,
+      "angle": -28.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 10309.5,
+      "py": 14395.5,
+      "angle": 98.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Aankwaahsakwa siipiiwi",
+      "kind": "water",
+      "px": 14624,
+      "py": 16425,
+      "angle": 59.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "/ Ahseni siipiiwi",
+      "kind": "water",
+      "px": 18391,
+      "py": 15775,
+      "angle": -101,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiteepihkwana siipiiwi",
+      "kind": "water",
+      "px": 12979,
+      "py": 8772.5,
+      "angle": 11.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiteepihkwana siipiiwi",
+      "kind": "water",
+      "px": 13482.5,
+      "py": 8953.5,
+      "angle": 1.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiteepihkwana siipiiwi",
+      "kind": "water",
+      "px": 14496,
+      "py": 8466.5,
+      "angle": 11.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiteepihkwana siipiiwi",
+      "kind": "water",
+      "px": 14916.5,
+      "py": 8424.5,
+      "angle": 41.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiteepihkwana siipiiwi",
+      "kind": "water",
+      "px": 13966.5,
+      "py": 8745,
+      "angle": -78.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiteepihkwana siipiiwi",
+      "kind": "water",
+      "px": 14168.5,
+      "py": 8534.5,
+      "angle": -58.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eemihkwaana siipiiwi",
+      "kind": "water",
+      "px": 3361.5,
+      "py": 8841,
+      "angle": 52.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 10356,
+      "py": 13723.5,
+      "angle": 25.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 10160.5,
+      "py": 13168,
+      "angle": 87.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 9933.5,
+      "py": 13223,
+      "angle": 32.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 9657.5,
+      "py": 12818,
+      "angle": 37.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 9268,
+      "py": 12610,
+      "angle": 92.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 9121,
+      "py": 12152,
+      "angle": 99.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 8654,
+      "py": 11845,
+      "angle": 58,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 8362.5,
+      "py": 11666.5,
+      "angle": -16.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 7791,
+      "py": 11314.5,
+      "angle": 55.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 8110,
+      "py": 11570,
+      "angle": 48.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 7697.5,
+      "py": 10927,
+      "angle": 89.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 7996.5,
+      "py": 10540,
+      "angle": -35.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 8899,
+      "py": 12094.5,
+      "angle": -2.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kaahkaahkiaki siipiiwi",
+      "kind": "water",
+      "px": 7341.5,
+      "py": 14220.5,
+      "angle": -73,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kaahkaahkiaki siipiiwi",
+      "kind": "water",
+      "px": 7413.5,
+      "py": 14693.5,
+      "angle": -73,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kaahkaahkiaki siipiiwi",
+      "kind": "water",
+      "px": 6838.5,
+      "py": 14855,
+      "angle": -43,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kaahkaahkiaki siipiiwi",
+      "kind": "water",
+      "px": 6482.5,
+      "py": 15018,
+      "angle": -53,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kaahkaahkiaki siipiiwi",
+      "kind": "water",
+      "px": 6284.5,
+      "py": 15350,
+      "angle": -54.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kaahkaahkiaki siipiiwi",
+      "kind": "water",
+      "px": 6142.5,
+      "py": 15824,
+      "angle": -94.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kaahkaahkiaki siipiiwi",
+      "kind": "water",
+      "px": 5719,
+      "py": 16443.5,
+      "angle": -64.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kaahkaahkiaki siipiiwi",
+      "kind": "water",
+      "px": 5379,
+      "py": 16887.5,
+      "angle": -64.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 10450,
+      "py": 14170.5,
+      "angle": 69.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 10540.5,
+      "py": 14476.5,
+      "angle": 71.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 10748.5,
+      "py": 14644,
+      "angle": -8.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 10926.5,
+      "py": 14540.5,
+      "angle": -24.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 11160,
+      "py": 14423.5,
+      "angle": -56,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 11235,
+      "py": 14178,
+      "angle": -42.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 11574,
+      "py": 13896,
+      "angle": -42.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 11931,
+      "py": 13599.5,
+      "angle": -40.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Eehsipana siipiiwi",
+      "kind": "water",
+      "px": 12418.5,
+      "py": 13333,
+      "angle": -10.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 9384,
+      "py": 18921,
+      "angle": -30.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 9723.5,
+      "py": 18230,
+      "angle": -20.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 9912,
+      "py": 17708,
+      "angle": 59.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 9906.5,
+      "py": 17141,
+      "angle": 49.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 9538,
+      "py": 16426.5,
+      "angle": -50.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Aankwaahsakwa siipiiwi",
+      "kind": "water",
+      "px": 10869.5,
+      "py": 18684.5,
+      "angle": 16.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Aankwaahsakwa siipiiwi",
+      "kind": "water",
+      "px": 12806,
+      "py": 17613.5,
+      "angle": 34.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Aankwaahsakwa siipiiwi",
+      "kind": "water",
+      "px": 12534,
+      "py": 17780.5,
+      "angle": 34.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Aankwaahsakwa siipiiwi",
+      "kind": "water",
+      "px": 12249.5,
+      "py": 17887,
+      "angle": 69.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Aankwaahsakwa siipiiwi",
+      "kind": "water",
+      "px": 13379,
+      "py": 17863,
+      "angle": -30.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Aankwaahsakwa siipiiwi",
+      "kind": "water",
+      "px": 13700,
+      "py": 17844,
+      "angle": -15.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Aankwaahsakwa siipiiwi",
+      "kind": "water",
+      "px": 13934,
+      "py": 17634.5,
+      "angle": -40.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Aankwaahsakwa siipiiwi",
+      "kind": "water",
+      "px": 14486,
+      "py": 17210.5,
+      "angle": -40.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 10523,
+      "py": 13775.5,
+      "angle": -18,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 10962.5,
+      "py": 13573,
+      "angle": -34.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 11287.5,
+      "py": 13402,
+      "angle": -34.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 11500,
+      "py": 13146,
+      "angle": -82.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 11810,
+      "py": 12911.5,
+      "angle": -30.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 12256,
+      "py": 12683.5,
+      "angle": -12.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 12720.5,
+      "py": 12655.5,
+      "angle": 9.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 13079.5,
+      "py": 12533,
+      "angle": -29.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahsenaamiši siipiiwi",
+      "kind": "water",
+      "px": 13412,
+      "py": 12386,
+      "angle": -4.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 10174,
+      "py": 12550.5,
+      "angle": -60,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 10591,
+      "py": 12199,
+      "angle": -66,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 11050.5,
+      "py": 11915.5,
+      "angle": -31.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 11499,
+      "py": 11687.5,
+      "angle": -6.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 12017.5,
+      "py": 11276,
+      "angle": -28.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Pinšiwaamootayi siipiiwi",
+      "kind": "water",
+      "px": 11853,
+      "py": 11489,
+      "angle": 61.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Pinšiwaamootayi siipiiwi",
+      "kind": "water",
+      "px": 12144.5,
+      "py": 11519.5,
+      "angle": -18.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Pinšiwaamootayi siipiiwi",
+      "kind": "water",
+      "px": 12796.5,
+      "py": 11399.5,
+      "angle": -18.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Pinšiwaamootayi siipiiwi",
+      "kind": "water",
+      "px": 13198.5,
+      "py": 11387.5,
+      "angle": 11.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Pinšiwaamootayi siipiiwi",
+      "kind": "water",
+      "px": 13704.5,
+      "py": 11410,
+      "angle": -38.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Pinšiwaamootayi siipiiwi",
+      "kind": "water",
+      "px": 14192.5,
+      "py": 11353.5,
+      "angle": 1.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Pinšiwaamootayi siipiiwi",
+      "kind": "water",
+      "px": 14544,
+      "py": 11509.5,
+      "angle": 36.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Pinšiwaamootayi siipiiwi",
+      "kind": "water",
+      "px": 14304.5,
+      "py": 11731.5,
+      "angle": 1.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Pinšiwaamootayi siipiiwi",
+      "kind": "water",
+      "px": 14029.5,
+      "py": 11816.5,
+      "angle": -17.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 12346.5,
+      "py": 10908,
+      "angle": -28.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Apeehsia siipiiwi",
+      "kind": "water",
+      "px": 13079.5,
+      "py": 11090.5,
+      "angle": 16.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 12612.5,
+      "py": 10605,
+      "angle": -33.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 12951,
+      "py": 10379.5,
+      "angle": -11.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 15628,
+      "py": 9864.5,
+      "angle": -11.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 16039.5,
+      "py": 10036,
+      "angle": 30.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nimacihsinwi siipiiwi",
+      "kind": "water",
+      "px": 15489,
+      "py": 11446,
+      "angle": 35.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nimacihsinwi siipiiwi",
+      "kind": "water",
+      "px": 15158.5,
+      "py": 10860.5,
+      "angle": 18.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nimacihsinwi siipiiwi",
+      "kind": "water",
+      "px": 14789,
+      "py": 10668,
+      "angle": -31.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nimacihsinwi siipiiwi",
+      "kind": "water",
+      "px": 14335.5,
+      "py": 10446,
+      "angle": 23.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nimacihsinwi siipiiwi",
+      "kind": "water",
+      "px": 15819,
+      "py": 11728,
+      "angle": 35.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nimacihsinwi siipiiwi",
+      "kind": "water",
+      "px": 16297,
+      "py": 11999,
+      "angle": 35.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nimacihsinwi siipiiwi",
+      "kind": "water",
+      "px": 16680,
+      "py": 12105.5,
+      "angle": 5.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nimacihsinwi siipiiwi",
+      "kind": "water",
+      "px": 17114,
+      "py": 12141.5,
+      "angle": 5.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nimacihsinwi siipiiwi",
+      "kind": "water",
+      "px": 17592.5,
+      "py": 12122.5,
+      "angle": -14.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nimacihsinwi siipiiwi",
+      "kind": "water",
+      "px": 17965,
+      "py": 12109,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 16615.5,
+      "py": 10179,
+      "angle": 30.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 16801.5,
+      "py": 10416,
+      "angle": 30.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 17119.5,
+      "py": 10658,
+      "angle": 60.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 17291.5,
+      "py": 10848.5,
+      "angle": 15.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 17567.5,
+      "py": 11023.5,
+      "angle": -24.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 18584,
+      "py": 11212,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nameewa siipiiwi",
+      "kind": "water",
+      "px": 19044.5,
+      "py": 10959.5,
+      "angle": 90.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nameewa siipiiwi",
+      "kind": "water",
+      "px": 18704,
+      "py": 10659.5,
+      "angle": 18.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nameewa siipiiwi",
+      "kind": "water",
+      "px": 18148,
+      "py": 10477,
+      "angle": 28.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nameewa siipiiwi",
+      "kind": "water",
+      "px": 17672,
+      "py": 10197,
+      "angle": 28.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nameewa siipiiwi",
+      "kind": "water",
+      "px": 17064,
+      "py": 9664,
+      "angle": 28.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Nameewa siipiiwi",
+      "kind": "water",
+      "px": 16826,
+      "py": 9292,
+      "angle": 58.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 17923.5,
+      "py": 11078.5,
+      "angle": -14.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 13374,
+      "py": 10390.5,
+      "angle": 8.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 13801,
+      "py": 10389,
+      "angle": -11.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahpwaakana siipiiwi",
+      "kind": "water",
+      "px": 13775,
+      "py": 10460,
+      "angle": 13.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahpwaakana siipiiwi",
+      "kind": "water",
+      "px": 13965,
+      "py": 10633.5,
+      "angle": 53.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahpwaakana siipiiwi",
+      "kind": "water",
+      "px": 14352.5,
+      "py": 10752,
+      "angle": -6.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahpwaakana siipiiwi",
+      "kind": "water",
+      "px": 14726,
+      "py": 10926.5,
+      "angle": 83.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Ahpwaakana siipiiwi",
+      "kind": "water",
+      "px": 15037,
+      "py": 11055.5,
+      "angle": 83.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 14326.5,
+      "py": 10327.5,
+      "angle": 28.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 14718.5,
+      "py": 10204.5,
+      "angle": -21.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 15053.5,
+      "py": 10072.5,
+      "angle": -21.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kineepikomeekwa siipiiwi",
+      "kind": "water",
+      "px": 13346,
+      "py": 10306.5,
+      "angle": -11.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kineepikomeekwa siipiiwi",
+      "kind": "water",
+      "px": 13881.5,
+      "py": 10119.5,
+      "angle": 38.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kineepikomeekwa siipiiwi",
+      "kind": "water",
+      "px": 14177.5,
+      "py": 9959.5,
+      "angle": -6.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kineepikomeekwa siipiiwi",
+      "kind": "water",
+      "px": 14501.5,
+      "py": 9725,
+      "angle": -11.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kineepikomeekwa siipiiwi",
+      "kind": "water",
+      "px": 15060,
+      "py": 9355.5,
+      "angle": -51.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kineepikomeekwa siipiiwi",
+      "kind": "water",
+      "px": 15458.5,
+      "py": 9071,
+      "angle": -21.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kineepikomeekwa siipiiwi",
+      "kind": "water",
+      "px": 15927.5,
+      "py": 8812,
+      "angle": -31.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kineepikomeekwa siipiiwi",
+      "kind": "water",
+      "px": 16382,
+      "py": 8679.5,
+      "angle": -16.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiteepihkwana siipiiwi",
+      "kind": "water",
+      "px": 12072,
+      "py": 11180,
+      "angle": -28.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiteepihkwana siipiiwi",
+      "kind": "water",
+      "px": 12145,
+      "py": 10660,
+      "angle": -58.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiteepihkwana siipiiwi",
+      "kind": "water",
+      "px": 12080,
+      "py": 10020,
+      "angle": -28.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiteepihkwana siipiiwi",
+      "kind": "water",
+      "px": 12478.5,
+      "py": 9422.5,
+      "angle": -38.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiteepihkwana siipiiwi",
+      "kind": "water",
+      "px": 12676.5,
+      "py": 9058.5,
+      "angle": -38.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 10308,
+      "py": 14395.5,
+      "angle": 98.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 10211,
+      "py": 14920,
+      "angle": 88.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 9935,
+      "py": 15558.5,
+      "angle": -6.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Waapaahšiki siipiiwi",
+      "kind": "water",
+      "px": 9675.5,
+      "py": 16039.5,
+      "angle": 53.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweewiihkwa siipiiwi",
+      "kind": "water",
+      "px": 4358,
+      "py": 14597.5,
+      "angle": 56.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweewiihkwa siipiiwi",
+      "kind": "water",
+      "px": 3992,
+      "py": 14346.5,
+      "angle": 56.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Mahweewiihkwa siipiiwi",
+      "kind": "water",
+      "px": 3987,
+      "py": 14108,
+      "angle": -48.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Inoka siipiiwi",
+      "kind": "water",
+      "px": 8931,
+      "py": 8990.5,
+      "angle": 35,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekamiiki siipiiwi",
+      "kind": "water",
+      "px": 9039.5,
+      "py": 9147,
+      "angle": -39.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekamiiki siipiiwi",
+      "kind": "water",
+      "px": 8990.5,
+      "py": 9322.5,
+      "angle": 50.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekamiiki siipiiwi",
+      "kind": "water",
+      "px": 9052,
+      "py": 9541.5,
+      "angle": 85.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekamiiki siipiiwi",
+      "kind": "water",
+      "px": 9136,
+      "py": 10102.5,
+      "angle": -54.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekamiiki siipiiwi",
+      "kind": "water",
+      "px": 9293,
+      "py": 10193.5,
+      "angle": -54.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekamiiki siipiiwi",
+      "kind": "water",
+      "px": 9574,
+      "py": 10128.5,
+      "angle": -54.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekamiiki siipiiwi",
+      "kind": "water",
+      "px": 9914,
+      "py": 10078.5,
+      "angle": -54.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekamiiki siipiiwi",
+      "kind": "water",
+      "px": 10355,
+      "py": 9977.5,
+      "angle": -44.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekamiiki siipiiwi",
+      "kind": "water",
+      "px": 10619,
+      "py": 9833.5,
+      "angle": -44.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekamiiki siipiiwi",
+      "kind": "water",
+      "px": 10926,
+      "py": 9656.5,
+      "angle": -34.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekamiiki siipiiwi",
+      "kind": "water",
+      "px": 11032.5,
+      "py": 9440,
+      "angle": 50.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekamiiki siipiiwi",
+      "kind": "water",
+      "px": 10831.5,
+      "py": 9236.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekamiiki siipiiwi",
+      "kind": "water",
+      "px": 8976,
+      "py": 9869.5,
+      "angle": -54.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 5513.5,
+      "py": 8370.5,
+      "angle": 62.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 5944.5,
+      "py": 8750,
+      "angle": 17.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 6211.5,
+      "py": 9245.5,
+      "angle": 67.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 6413.5,
+      "py": 9624.5,
+      "angle": 67.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 6788.5,
+      "py": 9932.5,
+      "angle": 42.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 7083,
+      "py": 10074,
+      "angle": -17.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 7375,
+      "py": 10045.5,
+      "angle": 37.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Oonsaalamooni siipiiwi",
+      "kind": "water",
+      "px": 7842,
+      "py": 10087.5,
+      "angle": 37.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Peekamiiki siipiiwi",
+      "kind": "water",
+      "px": 2207,
+      "py": 17654.5,
+      "angle": -30.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiinoonki siipiiwi",
+      "kind": "water",
+      "px": 10648,
+      "py": 7209,
+      "angle": -18,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiinoonki siipiiwi",
+      "kind": "water",
+      "px": 10607.5,
+      "py": 7404,
+      "angle": 62,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiinoonki siipiiwi",
+      "kind": "water",
+      "px": 10660,
+      "py": 7633,
+      "angle": -8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      }
+    },
+    {
+      "name": "Kiteepihkwana",
+      "kind": "town",
+      "px": 12054,
+      "py": 11238.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      }
+    }
+  ],
   "controlPoints": [
     {
       "name": "Oshkasha",
@@ -262,7 +8337,7 @@
       "lon": -82.5098
     },
     {
-      "name": "kiiihkayonki",
+      "name": "Kiihkayonki",
       "note": "Fort Wayne, IN (downtown)",
       "lat": 41.0793,
       "lon": -85.1394
@@ -274,7 +8349,7 @@
       "lon": -84.1936
     },
     {
-      "name": "kokomo minooteeni",
+      "name": "Kokomo minooteeni",
       "note": "Kokomo, IN",
       "lat": 40.4864,
       "lon": -86.1336
@@ -287,7 +8362,7 @@
       "lon": -86.158
     },
     {
-      "name": "kaawinšaahkionki",
+      "name": "Kaawinšaahkionki",
       "note": "Terre Haute, IN (downtown)",
       "lat": 39.4667,
       "lon": -87.4139
@@ -306,7 +8381,7 @@
       "lon": -82.9824
     },
     {
-      "name": "šotó htą́wą",
+      "name": "Šotó htą́wą",
       "note": "St. Louis, MO (downtown)",
       "lat": 38.627,
       "lon": -90.1994
@@ -318,6 +8393,121 @@
     "ziibi",
     "sí·pu",
     "zibiwé",
-    "Village"
+    "Village",
+    "Deshkan",
+    "kiiihkayonki",
+    "taawaawa siipiiwi/",
+    "kaahkaahkiaki siipiwi",
+    "kaahkaahkiaki siipiiwi",
+    "ceenkwihtanonki",
+    "šotó htą́wą",
+    "waapaahšiki",
+    "oonsaalamooni",
+    "kaahkaahkiaki",
+    "eehsipana",
+    "waapikamiiki",
+    "aankwaahsakwa",
+    "kociihsapakwasiipi",
+    "ceenkwihtanki",
+    "waapiki-nipi",
+    "ahseni siipiiwi",
+    "ahseni siipiiwi /",
+    "mhɔani",
+    "ahsenaamiši",
+    "pinšiwaamootayi",
+    "apeehsionki",
+    "aašipehkwa",
+    "ahseninki",
+    "apeehsia",
+    "pwaawikamisiipi",
+    "neekawikami",
+    "nimacihsinwi",
+    "nameewa",
+    "taawaawa siipiiwi",
+    "kociihsasiipi",
+    "ahpwaakana",
+    "ahpwaakana siipiiwi",
+    "kineepikomeekwa",
+    "oonsaalamooni siipiiwi",
+    "eecipoonkwaawisiipi",
+    "kiteepihkwana",
+    "weepinkweeki-siipiiwi",
+    "mahkohpina siipiiwi",
+    "mahweewiihkwa siipiiwi",
+    "mahweewiihkwa",
+    "níi ohką́ska hci",
+    "wiihkapaakani ašiihkiwi",
+    "peeyankihšionki",
+    "akaawiahkionki",
+    "aciipihkahkionki",
+    "pinkwaawilenionki",
+    "waayaahtanonki",
+    "wiipicahkionki",
+    "kokomo minooteeni",
+    "iihkipihsinonki",
+    "wakigen",
+    "mskoke",
+    "inoka siipiiwi",
+    "inoka",
+    "peekamiiki",
+    "mahweehkiki siipiiwi",
+    "oonsaalamoonakamiiki",
+    "saakiiwee siipiiwi",
+    "mihšiiwiateehi siipiiwi",
+    "nadwézibe",
+    "šikaakwa siipiiwi",
+    "mihsoolatenwi",
+    "neekawikamionki",
+    "ahsenisiipi",
+    "peekihtanki-siipiiwi",
+    "mihsi-siipiiwi",
+    "mihsi-siipiiwi / Ñítaⁿ",
+    "niišóce",
+    "kinwikami",
+    "kiinoonki",
+    "myéwés-",
+    "myéwés-zibiwé",
+    "aptë gizhêk",
+    "zhabné",
+    "mihswaahkwahiki",
+    "tahkinkamionki",
+    "bawating",
+    "mkopenak",
+    "winmėk",
+    "giwani",
+    "zhepshiwanëk",
+    "ndowathoyėk",
+    "byankik",
+    "pepéya",
+    "médewen",
+    "nadwézibik",
+    "wzawkik",
+    "ktthegmik",
+    "saakiiweeyonki",
+    "kaawinšaahkionki",
+    "gzigmezé",
+    "mihšiiwiateehi",
+    "pimiteewi",
+    "kiihkayonki",
+    "Waapaahšiki",
+    "Oonsaalamooni",
+    "Eehsipana",
+    "Ahsenaamiši",
+    "Kiteepihkwana",
+    "Aankwaahsakwa",
+    "/ahseni",
+    "Eemihkwaana",
+    "Kaahkaahkiaki",
+    "Pinšiwaamootayi",
+    "Apeehsia",
+    "Nimacihsinwi",
+    "Nameewa",
+    "Ahpwaakana",
+    "Kineepikomeekwa",
+    "Mahweewiihkwa",
+    "Inoka",
+    "Peekamiiki",
+    "Kiinoonki",
+    "Kickapoo Village"
   ]
 }
