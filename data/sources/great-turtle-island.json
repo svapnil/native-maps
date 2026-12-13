@@ -1,0 +1,509 @@
+{
+  "psd": "sources/GreatTurtleIsland (62) (2) (2) (5).psd",
+  "added": "2026-12-13T06:35:59Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 14,
+      "maxSize": 16,
+      "count": 1417,
+      "examples": [
+        "Sun'aq @4885,4433",
+        "Masiqsiraq @4820,4413",
+        "Nuniaq @4765,4558",
+        "Kasukuak @4643,4622",
+        "Kal'ut @4606,4464"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 17,
+      "maxSize": 19,
+      "count": 233,
+      "examples": [
+        "Trʼachenhniłʼode @5527,2391",
+        "Kwänlin @7257,3625",
+        "Aushin @-1799,5548",
+        "Nimuoro @-3579,7548",
+        "Yamwakkanay @-4113,7152"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 231,
+      "examples": [
+        "Qik'rtaq @4746,4514",
+        "Unimax @3298,5167",
+        "Sivuqaq @2472,2872",
+        "Eheelex Arıılar @-1433,227",
+        "Umqiḷir @1199,49"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 191,
+      "examples": [
+        "Dgheyay Kaq' @5228,3483",
+        "Chenque @16484,21178",
+        "Shekutimi @15991,6543",
+        "To:giya:sdi: ᏙᎩᏯᏍᏗ @14422,8899",
+        "Arachuchi @14636,9046"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 125,
+      "examples": [
+        "Nanvarpak @4538,3952",
+        "Nàkhų̄ Män @7099,3762",
+        "Mén @7283,3804",
+        "Chó @7320,3796",
+        "Tàa'an Män @7237,3507"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 22,
+      "maxSize": 24,
+      "count": 89,
+      "examples": [
+        "Manaháhta·n @15589,8023",
+        "Coaquannock @15429,8161",
+        "Potapskut @15294,8295",
+        "Totaunt @15990,7721",
+        "Atemaxac @11583,11233"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 17,
+      "maxSize": 19,
+      "count": 33,
+      "examples": [
+        "Deenaalee @5139,2928",
+        "Yanranay @-101,555",
+        "Eeniwa @-4212,7634",
+        "Pali Aike @16176,22500",
+        "Wáika @9055,7888"
+      ],
+      "suggestedFrom": "ski-kigk-v2"
+    },
+    {
+      "kind": "TODO",
+      "font": "DejaVuSans",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 14,
+      "maxSize": 16,
+      "count": 13,
+      "examples": [
+        "Łíídlı̨ı̨ Kų́ę́ @9125,3297",
+        "ʔiWLaLLoonʔa @9067,7752",
+        "₵aⱡnu ʔakuqnuk @9613,6168",
+        "ʔa·kisqnuk @9858,6121",
+        "ʔaknukⱡuk @9726,5939"
+      ]
+    },
+    {
+      "kind": "TODO",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 9,
+      "maxSize": 11,
+      "count": 10,
+      "examples": [
+        "ch @8840,8204",
+        "w @8715,6764",
+        "θ @8939,6551",
+        "u @17625,6104"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 5,
+      "examples": [
+        "w @8950,6474",
+        "z @8987,6631"
+      ],
+      "suggestedFrom": "romi-anadolu-balkanlar"
+    },
+    {
+      "kind": "TODO",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 9,
+      "maxSize": 11,
+      "count": 4,
+      "examples": [
+        "j @-786,5046",
+        "y @8773,7359",
+        "h @8980,8119"
+      ]
+    },
+    {
+      "kind": "TODO",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 12,
+      "maxSize": 14,
+      "count": 3,
+      "examples": [
+        "h @8945,8040"
+      ]
+    },
+    {
+      "kind": "TODO",
+      "font": "DejaVuSans",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 2,
+      "examples": [
+        "ˇ @12460,7488",
+        "ˀOgap’o:geh @11229,8903"
+      ]
+    },
+    {
+      "kind": "water",
+      "font": "DejaVuSans",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 2,
+      "examples": [
+        "ʔejëretúecho @10831,4864",
+        "ʔews @9045,7728"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 14,
+      "maxSize": 16,
+      "count": 2,
+      "examples": [
+        "z @8964,6700"
+      ],
+      "suggestedFrom": "romi-anadolu-balkanlar"
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Medium",
+      "color": [
+        58,
+        60,
+        77
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 1,
+      "examples": [
+        "YAWATISUYU @13341,14134"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "TODO",
+      "font": "DejaVuSans",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 9,
+      "maxSize": 11,
+      "count": 1,
+      "examples": [
+        "ʔ @8953,7839"
+      ]
+    },
+    {
+      "kind": "TODO",
+      "font": "DejaVuSans",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 13,
+      "maxSize": 15,
+      "count": 1,
+      "examples": [
+        "ʔolxón @8953,8635"
+      ]
+    },
+    {
+      "kind": "TODO",
+      "font": "Roboto-Bold",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 10,
+      "maxSize": 12,
+      "count": 1,
+      "examples": [
+        "h @12277,7650"
+      ]
+    },
+    {
+      "kind": "TODO",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 13,
+      "maxSize": 15,
+      "count": 1,
+      "examples": [
+        "Í·suwą @14601,8937"
+      ]
+    },
+    {
+      "kind": "TODO",
+      "font": "Roboto-Medium",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 1,
+      "examples": [
+        "u @17703,5440"
+      ]
+    },
+    {
+      "kind": "TODO",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 13,
+      "maxSize": 15,
+      "count": 1,
+      "examples": [
+        "w @9697,6725"
+      ]
+    },
+    {
+      "kind": "TODO",
+      "font": "DejaVuSans",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 1,
+      "examples": [
+        "ʔol-ulato @9040,8471"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 12,
+      "maxSize": 14,
+      "count": 1,
+      "examples": [
+        "w @8822,6387"
+      ],
+      "suggestedFrom": "polaba-uzica-cesko-slovensko-panonia-i-slovenija"
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "note": "Edmonton",
+      "px": 10198.5,
+      "py": 5447.5,
+      "lat": 53.5461,
+      "lon": -113.4938
+    },
+    {
+      "note": "Vancouver",
+      "px": 8885.5,
+      "py": 6378.5,
+      "lat": 49.2827,
+      "lon": -123.1207
+    },
+    {
+      "note": "Montreal",
+      "px": 15647.5,
+      "py": 7142.5,
+      "lat": 45.5019,
+      "lon": -73.5674
+    },
+    {
+      "note": "Boston",
+      "px": 15990.5,
+      "py": 7737.5,
+      "lat": 42.3601,
+      "lon": -71.0589
+    },
+    {
+      "note": "Chicago",
+      "px": 13728.5,
+      "py": 7826.5,
+      "lat": 41.8781,
+      "lon": -87.6298
+    },
+    {
+      "note": "Philadelphia",
+      "px": 15429.5,
+      "py": 8177.5,
+      "lat": 39.9526,
+      "lon": -75.1652
+    },
+    {
+      "note": "Los Angeles",
+      "px": 9549.5,
+      "py": 9186.5,
+      "lat": 34.0522,
+      "lon": -118.2437
+    },
+    {
+      "note": "Managua",
+      "px": 13922.5,
+      "py": 12469.5,
+      "lat": 12.114,
+      "lon": -86.2362
+    },
+    {
+      "note": "Quito",
+      "px": 14982.5,
+      "py": 14162.5,
+      "lat": -0.1807,
+      "lon": -78.4678
+    },
+    {
+      "note": "Lima",
+      "px": 15175.5,
+      "py": 15790.5,
+      "lat": -12.0464,
+      "lon": -77.0428
+    },
+    {
+      "note": "Santiago",
+      "px": 16049.5,
+      "py": 18982.5,
+      "lat": -33.4489,
+      "lon": -70.6693
+    },
+    {
+      "note": "Sao Paulo",
+      "px": 19328.5,
+      "py": 17445.5,
+      "lat": -23.5505,
+      "lon": -46.6333
+    }
+  ],
+  "continental": {
+    "orthography": "data/orthography/great-turtle-island.json"
+  }
+}

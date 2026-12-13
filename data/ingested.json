@@ -243,6 +243,17 @@
       "extractor": 3,
       "configSha": "fc7beed9daf9c3c076b428031a72c30bc54331a34be4ceae71bff1908f9dadf0",
       "labels": 51
+    },
+    "59530d6cba4e944532429b7131836176259e3a56b8ecacdabd70df37edddac08": {
+      "slug": "great-turtle-island",
+      "file": "sources/GreatTurtleIsland (62) (2) (2) (5).psd",
+      "bytes": 412807112,
+      "status": "active",
+      "firstIngestedAt": "2026-12-13T06:35:59Z",
+      "lastExtractedAt": "2026-12-13T08:12:51.386Z",
+      "extractor": 3,
+      "configSha": "245294887c5736bdfa206ad5dc0fe47f57494bf3c58a5edd449d54126bf8802a",
+      "labels": 2248
     }
   }
 }

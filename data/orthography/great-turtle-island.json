@@ -1,0 +1,1283 @@
+{
+  "source": "great-turtle-island",
+  "corrections": [
+    {
+      "case": 3,
+      "original": "K'ùä Män",
+      "corrected": "K'ùǟ Mǟn",
+      "px": 6869,
+      "py": 3562.5,
+      "status": "fixed",
+      "fragmentIds": [
+        365,
+        366
+      ]
+    },
+    {
+      "case": 4,
+      "original": "Nàkhų̄ Män",
+      "corrected": "Nàkhų̄ Mǟn",
+      "px": 7099,
+      "py": 3762,
+      "status": "fixed",
+      "fragmentIds": [
+        371
+      ]
+    },
+    {
+      "case": 5,
+      "original": "Tàa'an Män",
+      "corrected": "Tàa'an Mǟn",
+      "px": 7237,
+      "py": 3507,
+      "status": "fixed",
+      "fragmentIds": [
+        375
+      ]
+    },
+    {
+      "case": 6,
+      "original": "Äshèyi Män",
+      "corrected": "Äshèyi Mǟn",
+      "px": 6959.5,
+      "py": 3426,
+      "status": "fixed",
+      "fragmentIds": [
+        378,
+        384
+      ]
+    },
+    {
+      "case": 7,
+      "original": "Łù'à Män",
+      "corrected": "Łù'à Mǟn",
+      "px": 6754.5,
+      "py": 3480.5,
+      "status": "fixed",
+      "fragmentIds": [
+        380
+      ]
+    },
+    {
+      "case": 8,
+      "original": "Üa K'ènji",
+      "corrected": "Ǜa K'ènji",
+      "px": 6765,
+      "py": 3411.5,
+      "status": "fixed",
+      "fragmentIds": [
+        382
+      ]
+    },
+    {
+      "case": 9,
+      "original": "Män",
+      "corrected": "Mǟn",
+      "px": 6903,
+      "py": 3426.5,
+      "status": "fixed",
+      "fragmentIds": [
+        386
+      ]
+    },
+    {
+      "case": 10,
+      "original": "Tsé Noodǫǫz",
+      "corrected": "Tsé Noodǫ́ǫ́z",
+      "px": 10773,
+      "py": 9159.5,
+      "status": "fixed",
+      "fragmentIds": [
+        462,
+        463
+      ]
+    },
+    {
+      "case": 11,
+      "original": "Alĭ Sonak",
+      "corrected": "Alĭ Ṣonak",
+      "px": 10513.5,
+      "py": 9639.5,
+      "status": "fixed",
+      "fragmentIds": [
+        485
+      ]
+    },
+    {
+      "case": 12,
+      "original": "Yáx̣ayk",
+      "corrected": "Yáx̣aykʸ",
+      "px": 8747,
+      "py": 7363,
+      "status": "fixed",
+      "fragmentIds": [
+        499
+      ]
+    },
+    {
+      "case": 13,
+      "original": "Uk·arí ám·a·",
+      "corrected": "Uk·aríˀám·a·",
+      "px": 8951.5,
+      "py": 7841.5,
+      "status": "verified",
+      "fragmentIds": [
+        510
+      ]
+    },
+    {
+      "case": 14,
+      "original": "P ask’awal",
+      "corrected": "Pʰask’awal",
+      "px": 9004,
+      "py": 8123.5,
+      "status": "fixed",
+      "fragmentIds": [
+        515
+      ]
+    },
+    {
+      "case": 15,
+      "original": "Wáika",
+      "corrected": "Wáik̓a",
+      "px": 9055,
+      "py": 7887.5,
+      "status": "verified",
+      "fragmentIds": [
+        520
+      ]
+    },
+    {
+      "case": 16,
+      "original": "ten-tah -tung",
+      "corrected": "ten-tahᶜʰ-tung",
+      "px": 8832.5,
+      "py": 8209,
+      "status": "fixed",
+      "fragmentIds": [
+        522
+      ]
+    },
+    {
+      "case": 17,
+      "original": "Tšėške'mahoéve'ho'éno",
+      "corrected": "Tšėške'mȧhoéve'ho'éno",
+      "px": 11127,
+      "py": 7005.5,
+      "status": "verified",
+      "fragmentIds": [
+        536
+      ]
+    },
+    {
+      "case": 18,
+      "original": "Iinakanítwi",
+      "corrected": "Iinakanítwi̱",
+      "px": 11954,
+      "py": 7014.5,
+      "status": "fixed",
+      "fragmentIds": [
+        541
+      ]
+    },
+    {
+      "case": 19,
+      "original": "Neetuhčipiriínu",
+      "corrected": "Neetu̱hčipiriínu̱",
+      "px": 11700,
+      "py": 6638,
+      "status": "fixed",
+      "fragmentIds": [
+        553,
+        554
+      ]
+    },
+    {
+      "case": 20,
+      "original": "Niineetuhčitákux",
+      "corrected": "Niineetu̱hčitáku̱x",
+      "px": 11873.5,
+      "py": 6725.5,
+      "status": "fixed",
+      "fragmentIds": [
+        556,
+        557
+      ]
+    },
+    {
+      "case": 21,
+      "original": "Niineetuhkatáux",
+      "corrected": "Niineetu̱hkatáu̱x",
+      "px": 11900.5,
+      "py": 6775.5,
+      "status": "fixed",
+      "fragmentIds": [
+        559,
+        560
+      ]
+    },
+    {
+      "case": 22,
+      "original": "Dlǫʼí Yázhí",
+      "corrected": "Dlǫ́ʼí Yázhí",
+      "px": 10915,
+      "py": 8949.5,
+      "status": "fixed",
+      "fragmentIds": [
+        600
+      ]
+    },
+    {
+      "case": 23,
+      "original": "Ntsʼutkʼani",
+      "corrected": "Ntsʼu̱tkʼani",
+      "px": 12148,
+      "py": 11265.5,
+      "status": "fixed",
+      "fragmentIds": [
+        646
+      ]
+    },
+    {
+      "case": 24,
+      "original": "Di³ti²chi³a",
+      "corrected": "Di³ti²chi³a⁵",
+      "px": 16147,
+      "py": 14699,
+      "status": "fixed",
+      "fragmentIds": [
+        677
+      ]
+    },
+    {
+      "case": 25,
+      "original": "Bináascíitɔɔh",
+      "corrected": "Bináascíitɔ́ɔ́h",
+      "px": 10966,
+      "py": 6560.5,
+      "status": "fixed",
+      "fragmentIds": [
+        703,
+        705
+      ]
+    },
+    {
+      "case": 26,
+      "original": "'Ɔwuhbaayéθou'",
+      "corrected": "'Ɔwuhbaayéθou'",
+      "px": 10586,
+      "py": 6670,
+      "status": "verified",
+      "fragmentIds": [
+        704
+      ]
+    },
+    {
+      "case": 27,
+      "original": "'Ɔhnɔɔkɔɔsiinóck'i",
+      "corrected": "'Ɔhnɔɔkɔ́ɔsiinóck'i",
+      "px": 10421,
+      "py": 6551.5,
+      "status": "fixed",
+      "fragmentIds": [
+        707
+      ]
+    },
+    {
+      "case": 28,
+      "original": "'Ɔɔθɔtɔɔno'",
+      "corrected": "'Ɔ́ɔθɔtɔ́ɔ́no'",
+      "px": 10358,
+      "py": 6504.5,
+      "status": "fixed",
+      "fragmentIds": [
+        708,
+        711,
+        712
+      ]
+    },
+    {
+      "case": 29,
+      "original": "Nɔɔkinéíhííítaan'ɔ",
+      "corrected": "Nɔ́ɔ́kinéíhííítaan'ɔ",
+      "px": 10878.5,
+      "py": 6647.5,
+      "status": "fixed",
+      "fragmentIds": [
+        709,
+        710
+      ]
+    },
+    {
+      "case": 30,
+      "original": "'Ɔhtɔθɔhɔ'",
+      "corrected": "'Ɔ́htɔθɔ́hɔ'",
+      "px": 10718,
+      "py": 6544.5,
+      "status": "fixed",
+      "fragmentIds": [
+        713,
+        714
+      ]
+    },
+    {
+      "case": 31,
+      "original": "'Ín' 'Óhuunɔkyɔhɔɔɔkiinh",
+      "corrected": "'Ín' 'Óhuunɔkyɔ́hɔ́ɔɔkiinh",
+      "px": 10328,
+      "py": 7032,
+      "status": "verified",
+      "fragmentIds": [
+        715,
+        716
+      ]
+    },
+    {
+      "case": 32,
+      "original": "'Ɔɔsɔɔwuh",
+      "corrected": "'Ɔ́ɔ́sɔɔwuh",
+      "px": 10752,
+      "py": 6823.5,
+      "status": "fixed",
+      "fragmentIds": [
+        717,
+        718
+      ]
+    },
+    {
+      "case": 33,
+      "original": "Kɔscíííh",
+      "corrected": "Kɔ́scíííh",
+      "px": 10865.5,
+      "py": 6680.5,
+      "status": "fixed",
+      "fragmentIds": [
+        719
+      ]
+    },
+    {
+      "case": 34,
+      "original": "Ktunwa·kanmituk_mi¢qaqas",
+      "corrected": "Ktunwa·kanmituk_mi¢̓qaqas",
+      "px": 9558,
+      "py": 6004,
+      "status": "verified",
+      "fragmentIds": [
+        852
+      ]
+    },
+    {
+      "case": 35,
+      "original": "ʔa·kisqnuk",
+      "corrected": "ʔa·kisq̓nuk",
+      "px": 9858,
+      "py": 6121,
+      "status": "fixed",
+      "fragmentIds": [
+        855
+      ]
+    },
+    {
+      "case": 36,
+      "original": "Ya·kinqawa¢ikaʔki",
+      "corrected": "Ya·kinq̓awa¢̓ikaʔki",
+      "px": 10023.5,
+      "py": 6493,
+      "status": "fixed",
+      "fragmentIds": [
+        896,
+        897
+      ]
+    },
+    {
+      "case": 37,
+      "original": "ʔa·qanqunaʔwuʔk",
+      "corrected": "ʔa·q̓anq̓unaʔwuʔk",
+      "px": 9681,
+      "py": 6566,
+      "status": "fixed",
+      "fragmentIds": [
+        905,
+        907
+      ]
+    },
+    {
+      "case": 38,
+      "original": "Skʔwílaʔ",
+      "corrected": "Sk̓ʔwílaʔ",
+      "px": 9624,
+      "py": 6601.5,
+      "status": "fixed",
+      "fragmentIds": [
+        906
+      ]
+    },
+    {
+      "case": 39,
+      "original": "Kiksiⱡuk",
+      "corrected": "Kik̓siⱡuk",
+      "px": 10088,
+      "py": 6796.5,
+      "status": "fixed",
+      "fragmentIds": [
+        909
+      ]
+    },
+    {
+      "case": 40,
+      "original": "Táalmaxs",
+      "corrected": "Táalmax̱s",
+      "px": 9811,
+      "py": 6907.5,
+      "status": "fixed",
+      "fragmentIds": [
+        911
+      ]
+    },
+    {
+      "case": 41,
+      "original": "Sayxsayqiin",
+      "corrected": "Sayx̱sayqiin",
+      "px": 9840,
+      "py": 7050.5,
+      "status": "fixed",
+      "fragmentIds": [
+        912
+      ]
+    },
+    {
+      "case": 42,
+      "original": "Keex’",
+      "corrected": "Ḵeex̱’",
+      "px": 7407.5,
+      "py": 4612.5,
+      "status": "fixed",
+      "fragmentIds": [
+        923,
+        924
+      ]
+    },
+    {
+      "case": 43,
+      "original": "Higdáa Gándlaay",
+      "corrected": "Higdáa G̱ándlaay",
+      "px": 7559.5,
+      "py": 5046,
+      "status": "fixed",
+      "fragmentIds": [
+        931
+      ]
+    },
+    {
+      "case": 44,
+      "original": "Kichxáan",
+      "corrected": "Kichx̱áan",
+      "px": 7719,
+      "py": 5012.5,
+      "status": "fixed",
+      "fragmentIds": [
+        935
+      ]
+    },
+    {
+      "case": 45,
+      "original": "Tʼanageey",
+      "corrected": "Tʼanag̱eey",
+      "px": 7234,
+      "py": 4408,
+      "status": "fixed",
+      "fragmentIds": [
+        939
+      ]
+    },
+    {
+      "case": 46,
+      "original": "K'udeis'x'e",
+      "corrected": "K'udeis'x̱'e",
+      "px": 7095.5,
+      "py": 4361.5,
+      "status": "fixed",
+      "fragmentIds": [
+        941
+      ]
+    },
+    {
+      "case": 47,
+      "original": "Gitlaxtʼaamiks",
+      "corrected": "Gitlax̱tʼaamiks",
+      "px": 8070,
+      "py": 5045.5,
+      "status": "fixed",
+      "fragmentIds": [
+        955
+      ]
+    },
+    {
+      "case": 48,
+      "original": "Gingolx",
+      "corrected": "Ging̱olx",
+      "px": 7951,
+      "py": 5091,
+      "status": "fixed",
+      "fragmentIds": [
+        957
+      ]
+    },
+    {
+      "case": 49,
+      "original": "K'uuna Llnagaay",
+      "corrected": "Ḵ'uuna Llnagaay",
+      "px": 7722.5,
+      "py": 5557,
+      "status": "fixed",
+      "fragmentIds": [
+        965
+      ]
+    },
+    {
+      "case": 50,
+      "original": "SGang Gwaay Llanagaay",
+      "corrected": "SG̱ang Gwaay Llanagaay",
+      "px": 7777.5,
+      "py": 5803.5,
+      "status": "fixed",
+      "fragmentIds": [
+        967
+      ]
+    },
+    {
+      "case": 51,
+      "original": "Duzche ᑐᙇᙞ",
+      "corrected": "Duẕche ᑐᙇᙞ",
+      "px": 8664.5,
+      "py": 5167,
+      "status": "fixed",
+      "fragmentIds": [
+        969
+      ]
+    },
+    {
+      "case": 52,
+      "original": "Nakʼazdli ᘇᘀᙇᘬ",
+      "corrected": "Nakʼaẕdli ᘇᘀᙇᘬ",
+      "px": 8725.5,
+      "py": 5256,
+      "status": "fixed",
+      "fragmentIds": [
+        972
+      ]
+    },
+    {
+      "case": 53,
+      "original": "Tu·dʔaxuɬ",
+      "corrected": "T̓u·dʔaxuɬ",
+      "px": 8634.5,
+      "py": 6613.5,
+      "status": "verified",
+      "fragmentIds": [
+        982
+      ]
+    },
+    {
+      "case": 54,
+      "original": "K ínaył",
+      "corrected": "Kʷínaył",
+      "px": 8726.5,
+      "py": 6770,
+      "status": "fixed",
+      "fragmentIds": [
+        985
+      ]
+    },
+    {
+      "case": 55,
+      "original": "Páasxa",
+      "corrected": "Páasx̱a",
+      "px": 9537,
+      "py": 7022.5,
+      "status": "fixed",
+      "fragmentIds": [
+        992
+      ]
+    },
+    {
+      "case": 56,
+      "original": "Smák əč",
+      "corrected": "Smák̓ʷəč",
+      "px": 8893,
+      "py": 6454.5,
+      "status": "fixed",
+      "fragmentIds": [
+        997,
+        1027
+      ]
+    },
+    {
+      "case": 57,
+      "original": "Čščayčáɬč",
+      "corrected": "Čšč̓ayč̓áɬč",
+      "px": 8844.5,
+      "py": 6608,
+      "status": "fixed",
+      "fragmentIds": [
+        998,
+        1001
+      ]
+    },
+    {
+      "case": 58,
+      "original": "Cx̣iləš",
+      "corrected": "C̓x̣il̓əš",
+      "px": 8752,
+      "py": 6860.5,
+      "status": "verified",
+      "fragmentIds": [
+        999,
+        1000
+      ]
+    },
+    {
+      "case": 59,
+      "original": "Səsə́wteyə'",
+      "corrected": "Səsə́w̓t̓eyə'",
+      "px": 9034,
+      "py": 6559,
+      "status": "verified",
+      "fragmentIds": [
+        1002,
+        1004
+      ]
+    },
+    {
+      "case": 60,
+      "original": "Čɬclclé",
+      "corrected": "Čɬc̓lc̓lé",
+      "px": 10109.5,
+      "py": 6984.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1005,
+        1021
+      ]
+    },
+    {
+      "case": 61,
+      "original": "Kwataqnuk",
+      "corrected": "K̓wataq̓nuk",
+      "px": 10108,
+      "py": 6719,
+      "status": "fixed",
+      "fragmentIds": [
+        1006,
+        1007
+      ]
+    },
+    {
+      "case": 62,
+      "original": "ʔa·qasⱡaʔnuq",
+      "corrected": "ʔa·qasⱡaʔnuq̓",
+      "px": 9871,
+      "py": 6537,
+      "status": "fixed",
+      "fragmentIds": [
+        1008
+      ]
+    },
+    {
+      "case": 63,
+      "original": "Yak",
+      "corrected": "Yak̓",
+      "px": 9846,
+      "py": 6432.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1009
+      ]
+    },
+    {
+      "case": 64,
+      "original": "₵aⱡnu ʔakuqnuk",
+      "corrected": "₵aⱡnu ʔakuq̓nuk",
+      "px": 9612.5,
+      "py": 6168,
+      "status": "fixed",
+      "fragmentIds": [
+        1010
+      ]
+    },
+    {
+      "case": 65,
+      "original": "Kakanmituk ʔa·kaqⱡaʔhaⱡ",
+      "corrected": "K̓akanmituk ʔa·kaq̓ⱡaʔhaⱡ",
+      "px": 9814,
+      "py": 6481,
+      "status": "fixed",
+      "fragmentIds": [
+        1011,
+        1012
+      ]
+    },
+    {
+      "case": 66,
+      "original": "Kłtx̣ wtíws",
+      "corrected": "Kłtx̣ʷwtíw̓s",
+      "px": 9600.5,
+      "py": 6525.5,
+      "status": "verified",
+      "fragmentIds": [
+        1013,
+        1031
+      ]
+    },
+    {
+      "case": 67,
+      "original": "Snkwíltn",
+      "corrected": "Snk̓wíltn",
+      "px": 9614,
+      "py": 6443.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1014
+      ]
+    },
+    {
+      "case": 68,
+      "original": "Kłyipws",
+      "corrected": "Kłyipw̓s",
+      "px": 9483.5,
+      "py": 6501,
+      "status": "fixed",
+      "fragmentIds": [
+        1015
+      ]
+    },
+    {
+      "case": 69,
+      "original": "Swiws",
+      "corrected": "Swiw̓s",
+      "px": 9357,
+      "py": 6431,
+      "status": "fixed",
+      "fragmentIds": [
+        1016
+      ]
+    },
+    {
+      "case": 70,
+      "original": "Pelltíqt",
+      "corrected": "Pelltíq̓t",
+      "px": 9095,
+      "py": 5983,
+      "status": "fixed",
+      "fragmentIds": [
+        1017
+      ]
+    },
+    {
+      "case": 71,
+      "original": "Twnasqt",
+      "corrected": "Twnasq̓t",
+      "px": 9388,
+      "py": 6491.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1018
+      ]
+    },
+    {
+      "case": 72,
+      "original": "Łqéɬmls",
+      "corrected": "Łq̓éɬml̓s",
+      "px": 10115,
+      "py": 6934,
+      "status": "verified",
+      "fragmentIds": [
+        1019,
+        1020
+      ]
+    },
+    {
+      "case": 73,
+      "original": "Kaⱡiⱡqanⱡumak",
+      "corrected": "K̓aⱡiⱡq̓anⱡumak",
+      "px": 10398.5,
+      "py": 6917,
+      "status": "verified",
+      "fragmentIds": [
+        1023,
+        1024,
+        1907,
+        1908,
+        1909
+      ]
+    },
+    {
+      "case": 74,
+      "original": "T x̣ ínəs",
+      "corrected": "Tᶿx̣ʷínəs",
+      "px": 8956,
+      "py": 6554.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1025,
+        1026
+      ]
+    },
+    {
+      "case": 75,
+      "original": "Sx čk íyəŋ",
+      "corrected": "Sxʷčkʷíyəŋ",
+      "px": 8889.5,
+      "py": 6643,
+      "status": "fixed",
+      "fragmentIds": [
+        1028,
+        1029
+      ]
+    },
+    {
+      "case": 76,
+      "original": "Nx̣estetk eʔ",
+      "corrected": "Nx̣estetkʷeʔ",
+      "px": 9621.5,
+      "py": 6644.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1030
+      ]
+    },
+    {
+      "case": 77,
+      "original": "Swéləx̣",
+      "corrected": "Swél̓əx̣",
+      "px": 8915.5,
+      "py": 6515.5,
+      "status": "verified",
+      "fragmentIds": [
+        1033
+      ]
+    },
+    {
+      "case": 78,
+      "original": "Skwikw",
+      "corrected": "Sḵwiḵw",
+      "px": 8908,
+      "py": 6192.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1034,
+        1035
+      ]
+    },
+    {
+      "case": 79,
+      "original": "Ní Ubthátha T áⁿwaⁿgthaⁿ",
+      "corrected": "Ní Ubthátha Tʰáⁿwaⁿgthaⁿ",
+      "px": 12310,
+      "py": 7646,
+      "status": "fixed",
+      "fragmentIds": [
+        1099
+      ]
+    },
+    {
+      "case": 80,
+      "original": "Tukanikitu",
+      "corrected": "Tukani̱kitu",
+      "px": 11531,
+      "py": 8984.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1165
+      ]
+    },
+    {
+      "case": 81,
+      "original": "Mishta-minishtik",
+      "corrected": "Mishta-minishtikᵘ",
+      "px": 17567.5,
+      "py": 6106.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1302
+      ]
+    },
+    {
+      "case": 82,
+      "original": "Ganë’daweö’",
+      "corrected": "Ganë́’daweö’",
+      "px": 14863.5,
+      "py": 7733.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1321
+      ]
+    },
+    {
+      "case": 83,
+      "original": "Onë’dagö:h",
+      "corrected": "Onë́’dagö:h",
+      "px": 14946.5,
+      "py": 7765,
+      "status": "fixed",
+      "fragmentIds": [
+        1332
+      ]
+    },
+    {
+      "case": 84,
+      "original": "Ji:nyödahsésgeh",
+      "corrected": "Ji:nyö́dahsésgeh",
+      "px": 15012,
+      "py": 7634,
+      "status": "fixed",
+      "fragmentIds": [
+        1334
+      ]
+    },
+    {
+      "case": 85,
+      "original": "Įyohnoga",
+      "corrected": "Į́yoȟnoga",
+      "px": 11631.5,
+      "py": 6400,
+      "status": "verified",
+      "fragmentIds": [
+        1350
+      ]
+    },
+    {
+      "case": 86,
+      "original": "Travul Lewfu",
+      "corrected": "Travul Ḻewfu",
+      "px": 15945.5,
+      "py": 20206.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1454
+      ]
+    },
+    {
+      "case": 87,
+      "original": "Wai ka Kálü",
+      "corrected": "Waiʲka Kálü",
+      "px": 17321.5,
+      "py": 19737.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1460
+      ]
+    },
+    {
+      "case": 88,
+      "original": "Ituhtaáwe",
+      "corrected": "Itu̱htaáwe",
+      "px": 11890,
+      "py": 6885,
+      "status": "fixed",
+      "fragmentIds": [
+        1776
+      ]
+    },
+    {
+      "case": 89,
+      "original": "Akami-uapishk",
+      "corrected": "Akami-uapishkᵘ",
+      "px": 17640.5,
+      "py": 5446,
+      "status": "fixed",
+      "fragmentIds": [
+        1801
+      ]
+    },
+    {
+      "case": 90,
+      "original": "Siseqiymexs",
+      "corrected": "Siseqiymex̱s",
+      "px": 9790,
+      "py": 7173.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1804
+      ]
+    },
+    {
+      "case": 91,
+      "original": "Báasnɔɔɔbé'",
+      "corrected": "Báasnɔ́ɔ́ɔ́bé'",
+      "px": 10327.5,
+      "py": 5901.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1805,
+        1806,
+        1807
+      ]
+    },
+    {
+      "case": 92,
+      "original": "He Sápa",
+      "corrected": "Ȟe Sápa",
+      "px": 11565,
+      "py": 7453,
+      "status": "fixed",
+      "fragmentIds": [
+        1815
+      ]
+    },
+    {
+      "case": 93,
+      "original": "Ge’e Su:dagĭ",
+      "corrected": "Ge’e Ṣu:dagĭ",
+      "px": 10191.5,
+      "py": 9614,
+      "status": "fixed",
+      "fragmentIds": [
+        1829
+      ]
+    },
+    {
+      "case": 94,
+      "original": "X̣ átk əm",
+      "corrected": "X̣ʷátkʷəm",
+      "px": 8972.5,
+      "py": 6479,
+      "status": "fixed",
+      "fragmentIds": [
+        1850,
+        1853
+      ]
+    },
+    {
+      "case": 95,
+      "original": "D əɬig əd",
+      "corrected": "Dᶻəɬigʷəd",
+      "px": 9011,
+      "py": 6635,
+      "status": "fixed",
+      "fragmentIds": [
+        1851,
+        1852
+      ]
+    },
+    {
+      "case": 96,
+      "original": "Sƛ’x̣etk",
+      "corrected": "Sƛ’x̣etkʷ",
+      "px": 9659.5,
+      "py": 6732.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1854
+      ]
+    },
+    {
+      "case": 97,
+      "original": "P as Puysono",
+      "corrected": "Pʰas Puysono",
+      "px": 8985,
+      "py": 8048.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1871
+      ]
+    },
+    {
+      "case": 98,
+      "original": "Sa’t kawk",
+      "corrected": "Sa’tʰkawkʰ",
+      "px": 8913,
+      "py": 7755.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1873,
+        1874
+      ]
+    },
+    {
+      "case": 99,
+      "original": "'Ɔhkiníθ'a",
+      "corrected": "'Ɔ́hkiníθ'a",
+      "px": 10498,
+      "py": 6734.5,
+      "status": "fixed",
+      "fragmentIds": [
+        1906
+      ]
+    },
+    {
+      "case": 100,
+      "original": "Tɔwɔɔnnéíhiibiθɔɔkyaanííítaan'ɔ",
+      "corrected": "Tɔwɔ́ɔ́nnéíhiibiθɔ́ɔ́kyaanííítaan'ɔ",
+      "px": 10530.5,
+      "py": 7097,
+      "status": "fixed",
+      "fragmentIds": [
+        1910,
+        1911,
+        1912,
+        1913
+      ]
+    },
+    {
+      "case": 101,
+      "original": "Njunthe",
+      "corrected": "Nju̱nthe",
+      "px": 12213.5,
+      "py": 11323,
+      "status": "fixed",
+      "fragmentIds": [
+        1929
+      ]
+    },
+    {
+      "case": 102,
+      "original": "Nguhmu",
+      "corrected": "Ngu̱hmu",
+      "px": 12302,
+      "py": 11336,
+      "status": "fixed",
+      "fragmentIds": [
+        1931
+      ]
+    },
+    {
+      "case": 103,
+      "original": "Dó:šo:wsë:h",
+      "corrected": "Dó:šo:wsë́:h",
+      "px": 14923,
+      "py": 7656,
+      "status": "fixed",
+      "fragmentIds": [
+        1993
+      ]
+    },
+    {
+      "case": 104,
+      "original": "Balbásha’",
+      "corrected": "Balbá̱sha’",
+      "px": 13395.5,
+      "py": 9829,
+      "status": "fixed",
+      "fragmentIds": [
+        2010
+      ]
+    },
+    {
+      "case": 105,
+      "original": "Nənéyməx",
+      "corrected": "Nənéyməxʷ",
+      "px": 8769.5,
+      "py": 6391,
+      "status": "fixed",
+      "fragmentIds": [
+        2153
+      ]
+    },
+    {
+      "case": 106,
+      "original": "X əné’nəč",
+      "corrected": "Xʷəné’nəč",
+      "px": 8829,
+      "py": 6471,
+      "status": "fixed",
+      "fragmentIds": [
+        2274
+      ]
+    },
+    {
+      "case": 107,
+      "original": "Shee Kaax",
+      "corrected": "Shee Kaax̱",
+      "px": 7143.5,
+      "py": 4408,
+      "status": "fixed",
+      "fragmentIds": [
+        2281
+      ]
+    },
+    {
+      "case": 108,
+      "original": "Xaayda Gwaay",
+      "corrected": "X̱aayda Gwaay",
+      "px": 7653.5,
+      "py": 5560,
+      "status": "fixed",
+      "fragmentIds": [
+        2282
+      ]
+    },
+    {
+      "case": 109,
+      "original": "Yawuʔnik ʔa·kuqnuk",
+      "corrected": "Yawuʔnik̓ ʔa·kuq̓nuk",
+      "px": 10109.5,
+      "py": 6665.5,
+      "status": "verified",
+      "fragmentIds": [
+        2368,
+        2369
+      ]
+    },
+    {
+      "case": 110,
+      "original": "Dá?aw",
+      "corrected": "Dáʔaw",
+      "px": 9308,
+      "py": 8329.5,
+      "status": "verified",
+      "fragmentIds": [
+        2415
+      ]
+    },
+    {
+      "case": 111,
+      "original": "Cuk Son",
+      "corrected": "Cuk Ṣon",
+      "px": 10538.5,
+      "py": 9467.5,
+      "status": "fixed",
+      "fragmentIds": [
+        2474
+      ]
+    },
+    {
+      "original": "Sd íd əl’alič",
+      "corrected": "Sdᶻídᶻəl’alič",
+      "px": 8993.5,
+      "py": 6705.5,
+      "status": "verified",
+      "fragmentIds": [
+        2452,
+        2453
+      ]
+    },
+    {
+      "original": "Hpahı̨̨",
+      "corrected": "Hpahį́įska",
+      "px": 12528.5,
+      "py": 8736,
+      "status": "verified",
+      "fragmentIds": [
+        1149,
+        1151
+      ],
+      "suppressLayers": [
+        {
+          "name": "í",
+          "px": 12547,
+          "py": 8733
+        },
+        {
+          "name": "įska",
+          "px": 12561.5,
+          "py": 8736
+        }
+      ]
+    }
+  ],
+  "offCanvasCases": [
+    1,
+    2
+  ]
+}

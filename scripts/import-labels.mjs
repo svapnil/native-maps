@@ -66,9 +66,13 @@ function georeferencer(controlPoints) {
 const fold = (s) => s.normalize('NFC').toLowerCase().replace(/[\s\-‐–·.:'’ʼ]/g, '');
 
 // ---- load + georeference every source ----------------------------------------
+const priorities = JSON.parse(
+  readFileSync(join(root, 'data/source-priorities.json'), 'utf8')
+);
+
 const sources = readdirSync(labelsDir).filter((f) => f.endsWith('.json')).map((file) => {
   const doc = JSON.parse(readFileSync(join(labelsDir, file), 'utf8'));
-  return { file, doc, name: doc.source ?? file, added: doc.added ?? '' };
+  return { file, doc, name: doc.source ?? file, added: doc.added ?? '', priority: priorities[doc.source ?? file] ?? 0 };
 });
 // not georeferenced yet (freshly added PSD): leave it out rather than fail
 for (let i = sources.length - 1; i >= 0; i--) {
@@ -81,7 +85,7 @@ for (let i = sources.length - 1; i >= 0; i--) {
   }
 }
 // oldest first; later sources override earlier ones
-sources.sort((a, b) => a.added.localeCompare(b.added) || a.file.localeCompare(b.file));
+sources.sort((a, b) => a.priority - b.priority || a.added.localeCompare(b.added) || a.file.localeCompare(b.file));
 
 const byHash = new Map();
 for (const s of sources) {
@@ -128,7 +132,7 @@ for (let i = 1; i < sources.length; i++) {
     const alive = older.labels.filter((l) => !l.supersededBy);
     const overlap = alive.filter((l) => inFootprint(l, newer.footprint));
     const matched = overlap.filter((l) => sameNameNearby(l, newer.labels));
-    const isRevision = overlap.length >= REVISION_MIN_LABELS && matched.length / overlap.length >= REVISION_SHARE;
+    const isRevision = older.priority === newer.priority && overlap.length >= REVISION_MIN_LABELS && matched.length / overlap.length >= REVISION_SHARE;
     const drop = isRevision ? overlap : alive.filter((l) => sameNameNearby(l, newer.labels));
     for (const l of drop) l.supersededBy = newer.name;
     if (drop.length) {
