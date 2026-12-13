@@ -165,6 +165,17 @@
       "extractor": 3,
       "configSha": "0c11d49d1ae47721be553b3a9dcb79de7911ea5824614600722fa15750694a58",
       "labels": 635
+    },
+    "fce3da7167b0c80bf0cbbe02d0275af35505055614be8f2cf5d21eb24e5478cc": {
+      "slug": "yaanga-tisirr",
+      "file": "sources/Yaanga-Tisirr (40) (1).psd",
+      "bytes": 199011888,
+      "status": "active",
+      "firstIngestedAt": "2026-12-13T00:44:36Z",
+      "lastExtractedAt": "2026-12-13T02:26:51Z",
+      "extractor": 3,
+      "configSha": "cfcb4d601c471f34da8a666c9e505a6ef4fffb9a9c6c9f741d4501d8aa960c30",
+      "labels": 546
     }
   }
 }
