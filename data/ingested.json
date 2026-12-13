@@ -176,6 +176,40 @@
       "extractor": 3,
       "configSha": "cfcb4d601c471f34da8a666c9e505a6ef4fffb9a9c6c9f741d4501d8aa960c30",
       "labels": 546
+    },
+    "1696e36df4075e1ad14076d36f9346d3295bd0d138a2eee88824bdb3de1156d0": {
+      "slug": "ski-kigk",
+      "file": "sources/Ski kigk(1).psd",
+      "bytes": 1840057,
+      "status": "removed",
+      "firstIngestedAt": "2026-12-13T03:04:09Z",
+      "lastExtractedAt": "2026-12-13T03:53:06.891Z",
+      "extractor": 3,
+      "configSha": "7134082ac75a4fb6703c19c136dbd4b918256ec9050d73ddff474988536fbc40",
+      "labels": 3,
+      "removedAt": "2026-12-13T03:53:06.891Z"
+    },
+    "0e489c23e211b86e4b05c75a605440dd8b1f532a85423ba6a5798b8b44ac3aa6": {
+      "slug": "teejop",
+      "file": "sources/teejóp (1).psd",
+      "bytes": 3709647,
+      "status": "active",
+      "firstIngestedAt": "2026-12-13T03:04:14Z",
+      "lastExtractedAt": "2026-12-13T03:53:06.891Z",
+      "extractor": 3,
+      "configSha": "e3dbeaa68dddfe1a92d2e56d2ba5c5b54b41926d5379e8ad4fc95f7d185df7ba",
+      "labels": 14
+    },
+    "23766999c1f86eb8ac2ae15e28830a6b6de998c91834f9d8c2c99641d54fac95": {
+      "slug": "ski-kigk-v2",
+      "file": "sources/Ski_kigk (1) (1).psd",
+      "bytes": 3082363,
+      "status": "active",
+      "firstIngestedAt": "2026-12-13T03:46:31Z",
+      "lastExtractedAt": "2026-12-13T03:53:06.891Z",
+      "extractor": 3,
+      "configSha": "fe232f67399e8af05e06ad23dd5973eb82b4c328df4f2a26beae0aadb5504173",
+      "labels": 12
     }
   }
 }
