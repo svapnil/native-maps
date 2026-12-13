@@ -13,6 +13,7 @@ import { basename, join, dirname, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readPsdText, styleOf, cleanText, classify, colorDist, eachLayer, round } from './lib/psd.mjs';
 import { sha256File } from './lib/hash.mjs';
+import { buildContinentalLabels } from './lib/continental.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -25,7 +26,7 @@ export async function extractPsd(configPath, { log = console.log } = {}) {
   const config = JSON.parse(readFileSync(configPath, 'utf8'));
   if (!config.added) throw new Error(`${configPath}: missing "added" (ISO timestamp; later sources win when deduping)`);
   const todo = (config.kinds ?? []).filter((r) => !['city', 'town', 'neighborhood', 'region', 'water', 'park', 'ignore'].includes(r.kind));
-  if (todo.length) throw new Error(`${configPath}: ${todo.length} kinds rule(s) without a valid kind (e.g. ${JSON.stringify(todo[0])}). Set each to city|town|neighborhood|region|water|park|ignore.`);
+  if (todo.length && !config.continental) throw new Error(`${configPath}: ${todo.length} kinds rule(s) without a valid kind (e.g. ${JSON.stringify(todo[0])}). Set each to city|town|neighborhood|region|water|park|ignore.`);
 
   const psdPath = join(root, config.psd);
   const sha256 = await sha256File(psdPath);
@@ -38,7 +39,24 @@ export async function extractPsd(configPath, { log = console.log } = {}) {
   const rasterized = [];
   const exclude = new Set(config.exclude ?? []);
 
-  eachLayer(psd, (l, hidden) => {
+  if (config.continental) {
+    const orthography = JSON.parse(readFileSync(
+      join(root, config.continental.orthography), 'utf8'
+    ));
+
+    const result = buildContinentalLabels(
+      psd, config, orthography
+    );
+
+    labels.push(...result.labels);
+
+    log('Continental extraction report:');
+    log(JSON.stringify({
+      ...result.report,
+      unanchored: result.report.unanchored.length
+    }, null, 2));
+
+  } else eachLayer(psd, (l, hidden) => {
     if (!l.text) {
       if (!hidden && /\p{L}{3,}/u.test(l.name) && !/^(Layer|image|Background|Shape|Screenshot)\b|copy\b|^\d|_n$/i.test(l.name.trim()))
         rasterized.push({ layer: l.name.trim(), px: round((l.left + l.right) / 2), py: round((l.top + l.bottom) / 2) });
