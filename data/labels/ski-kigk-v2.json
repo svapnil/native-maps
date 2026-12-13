@@ -1,0 +1,236 @@
+{
+ "source": "ski-kigk-v2",
+ "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/ski-kigk-v2.json and re-run",
+ "added": "2026-12-13T03:46:31Z",
+ "image": {
+  "file": "sources/Ski_kigk (1) (1).psd",
+  "sha256": "23766999c1f86eb8ac2ae15e28830a6b6de998c91834f9d8c2c99641d54fac95",
+  "width": 2000,
+  "height": 795
+ },
+ "controlPoints": [
+  {
+   "label": "Ski:kigk / Phoenix",
+   "px": 609,
+   "py": 429,
+   "lat": 33.44838,
+   "lon": -112.07404
+  },
+  {
+   "label": "Vaṣai S-vaṣonĭ / Scottsdale",
+   "px": 817,
+   "py": 337,
+   "lat": 33.49417,
+   "lon": -111.92605
+  },
+  {
+   "label": "Oidbaḍ / Tempe",
+   "px": 800,
+   "py": 469.5,
+   "lat": 33.42551,
+   "lon": -111.94001
+  }
+ ],
+ "labels": [
+  {
+   "name": "Ski:kigk",
+   "kind": "city",
+   "px": 609,
+   "py": 429,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ski:kigk"
+  },
+  {
+   "name": "Vaṣai S-vaṣonĭ",
+   "kind": "city",
+   "px": 817,
+   "py": 337,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Vaṣai S-vaṣonĭ"
+  },
+  {
+   "name": "Oidbaḍ",
+   "kind": "town",
+   "px": 800,
+   "py": 469.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Oidbaḍ"
+  },
+  {
+   "name": "Gakoḍk",
+   "kind": "park",
+   "px": 1530.5,
+   "py": 463,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     15,
+     77,
+     15
+    ]
+   },
+   "layer": "Gakoḍk"
+  },
+  {
+   "name": "Hagoosgeed",
+   "kind": "town",
+   "px": 1370.5,
+   "py": 486,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Hagoosgeed"
+  },
+  {
+   "name": "Valin Thak",
+   "kind": "town",
+   "px": 190.5,
+   "py": 452.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Valin Thak"
+  },
+  {
+   "name": "Onk Akimel",
+   "kind": "water",
+   "px": 637.5,
+   "py": 477,
+   "angle": 6.4,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Onk Akimel"
+  },
+  {
+   "name": "Onk Akimel",
+   "kind": "water",
+   "px": 1109.5,
+   "py": 338,
+   "angle": -29.4,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Onk Akimel copy"
+  },
+  {
+   "name": "Onk Akimel",
+   "kind": "water",
+   "px": 1451.5,
+   "py": 233.5,
+   "angle": 5.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Onk Akimel copy 3"
+  },
+  {
+   "name": "Onk Akimel",
+   "kind": "water",
+   "px": 1748.5,
+   "py": 185.5,
+   "angle": 9.6,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Onk Akimel copy 4"
+  },
+  {
+   "name": "Onk Akimel",
+   "kind": "water",
+   "px": 314.5,
+   "py": 539,
+   "angle": -6.2,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Onk Akimel copy 2"
+  },
+  {
+   "name": "Wi:kchsawa",
+   "kind": "region",
+   "px": 1697,
+   "py": 341,
+   "angle": 52.7,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 40,
+    "color": [
+     15,
+     77,
+     15
+    ]
+   },
+   "notes": "Mountain range; removed typographic letter spacing from PSD label.",
+   "layer": null,
+   "manual": true
+  }
+ ]
+}
