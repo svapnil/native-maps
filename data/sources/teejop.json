@@ -1,0 +1,102 @@
+{
+  "psd": "sources/teejóp (1).psd",
+  "added": "2026-12-13T03:04:14Z",
+  "kinds": [
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 8,
+      "examples": [
+        "Wonkshekhomikla @923,609",
+        "Tchee-ho-bo-kee-xa-te-la @1262,889",
+        "Kichunkochheperrah @899,1021",
+        "Sahoochatela @1460,1385",
+        "Gooskawean @1139,165"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 4,
+      "examples": [
+        "Neosho @1138,499",
+        "Mnedoké @1061,378",
+        "Mnomen @1407,949",
+        "Shohetaka @782,749"
+      ],
+      "suggestedFrom": "myaamionki"
+    },
+    {
+      "kind": "neighborhood",
+      "font": "Roboto-Bold",
+      "color": [
+        121,
+        121,
+        132
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 1,
+      "examples": [
+        "MO-PAH-SAYLA @915,741"
+      ],
+      "suggestedFrom": "myaamionki"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 1,
+      "examples": [
+        "Teejóp @1008,869"
+      ],
+      "suggestedFrom": "myaamionki"
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "px": 1625,
+      "py": 345,
+      "lat": 43.137391,
+      "lon": -89.29615,
+      "note": "I-90/94 × US-151"
+    },
+    {
+      "px": 1690,
+      "py": 622,
+      "lat": 43.102865,
+      "lon": -89.28426,
+      "note": "I-90/94 × WI-30"
+    },
+    {
+      "px": 1735,
+      "py": 1070,
+      "lat": 43.046492,
+      "lon": -89.277424,
+      "note": "I-90 × US-12/18"
+    }
+  ]
+}

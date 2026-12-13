@@ -1,0 +1,271 @@
+{
+ "source": "teejop",
+ "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/teejop.json and re-run",
+ "added": "2026-12-13T03:04:14Z",
+ "image": {
+  "file": "sources/teejóp (1).psd",
+  "sha256": "0e489c23e211b86e4b05c75a605440dd8b1f532a85423ba6a5798b8b44ac3aa6",
+  "width": 2065,
+  "height": 1577
+ },
+ "controlPoints": [
+  {
+   "label": "I-90/94 × US-151",
+   "px": 1625,
+   "py": 345,
+   "lat": 43.137391,
+   "lon": -89.29615,
+   "note": "I-90/94 × US-151"
+  },
+  {
+   "label": "I-90/94 × WI-30",
+   "px": 1690,
+   "py": 622,
+   "lat": 43.102865,
+   "lon": -89.28426,
+   "note": "I-90/94 × WI-30"
+  },
+  {
+   "label": "I-90 × US-12/18",
+   "px": 1735,
+   "py": 1070,
+   "lat": 43.046492,
+   "lon": -89.277424,
+   "note": "I-90 × US-12/18"
+  }
+ ],
+ "labels": [
+  {
+   "name": "Neosho",
+   "kind": "town",
+   "px": 1138,
+   "py": 499,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Neosho"
+  },
+  {
+   "name": "Mnedoké",
+   "kind": "town",
+   "px": 1060.5,
+   "py": 378,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mnedoké"
+  },
+  {
+   "name": "Mnomen",
+   "kind": "town",
+   "px": 1407,
+   "py": 948.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Mnomen"
+  },
+  {
+   "name": "Shohetaka",
+   "kind": "town",
+   "px": 781.5,
+   "py": 749,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 25,
+    "color": [
+     77,
+     77,
+     84
+    ]
+   },
+   "layer": "Shohetaka"
+  },
+  {
+   "name": "MO-PAH-SAYLA",
+   "kind": "neighborhood",
+   "px": 915,
+   "py": 740.5,
+   "style": {
+    "font": "Roboto-Bold",
+    "size": 20,
+    "color": [
+     121,
+     121,
+     132
+    ]
+   },
+   "layer": "MO-PAH-SAYLA"
+  },
+  {
+   "name": "Wonkshekhomikla",
+   "kind": "water",
+   "px": 923,
+   "py": 608.5,
+   "angle": 49.4,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Wonkshekhomikla"
+  },
+  {
+   "name": "Tchee-ho-bo-kee-xa-te-la",
+   "kind": "water",
+   "px": 1262,
+   "py": 889,
+   "angle": -39.2,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Tchee-ho-bo-kee-xa-te-la"
+  },
+  {
+   "name": "Kichunkochheperrah",
+   "kind": "water",
+   "px": 898.5,
+   "py": 1021,
+   "angle": -18.3,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Kichunkochheperrah"
+  },
+  {
+   "name": "Sahoochatela",
+   "kind": "water",
+   "px": 1459.5,
+   "py": 1384.5,
+   "angle": -68.9,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Sahoochatela"
+  },
+  {
+   "name": "Gooskawean",
+   "kind": "water",
+   "px": 1139,
+   "py": 165,
+   "angle": -48.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Gooskawean"
+  },
+  {
+   "name": "Gooskahawean",
+   "kind": "water",
+   "px": 1239.5,
+   "py": 727.5,
+   "angle": 41.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Gooskahawean"
+  },
+  {
+   "name": "Gooskahawean",
+   "kind": "water",
+   "px": 1411.5,
+   "py": 1080.5,
+   "angle": 41.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Gooskahawean  copy"
+  },
+  {
+   "name": "Gooskahawean",
+   "kind": "water",
+   "px": 1681,
+   "py": 1483,
+   "angle": 21.7,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Gooskahawean  copy 2"
+  },
+  {
+   "name": "Teejóp",
+   "kind": "city",
+   "px": 1008,
+   "py": 869,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 30,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Teejóp"
+  }
+ ]
+}
