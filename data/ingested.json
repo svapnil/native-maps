@@ -73,10 +73,10 @@
       "bytes": 465856710,
       "status": "active",
       "firstIngestedAt": "2026-12-09T05:17:33Z",
-      "lastExtractedAt": "2026-12-09T05:25:16Z",
+      "lastExtractedAt": "2026-12-13T06:13:57.059Z",
       "extractor": 3,
-      "configSha": "60cc1729933ff37d412cb5c2c34c13a78696ab90f6ca8856344487cb0b4f35ba",
-      "labels": 917
+      "configSha": "b72c784efaf4313aef26ab9174f99375a060e84f96b3380e5e06bc8d14b3044e",
+      "labels": 916
     },
     "dbe368bf94a9f3cf2813f6ce17f6bbef5d4898e091bf37cc51e66e148724aba5": {
       "slug": "oahu",
