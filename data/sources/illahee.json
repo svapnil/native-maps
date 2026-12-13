@@ -1,0 +1,232 @@
+{
+  "psd": "sources/Illahee (6).psd",
+  "added": "2026-12-13T05:11:11Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 20,
+      "examples": [
+        "Cathlacommahtup @1552,1469",
+        "Gałák’anasisi @1739,1329",
+        "K’ášxəkš @2173,2602",
+        "Čaká·wa @2086,2624",
+        "Łáq’imaš @2273,2499"
+      ],
+      "suggestedFrom": "kiawa"
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 15,
+      "examples": [
+        "Iyagatł Imał @1800,1409",
+        "Wilé·mat @1778,1692",
+        "Chachíif @630,2254",
+        "Tch’aká mámpit ueihépet @1913,2381"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 5,
+      "examples": [
+        "Niq’ímaš @2803,2568"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 4,
+      "examples": [
+        "Iyagatł Imał @2135,1564"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "neighborhood",
+      "font": "Roboto-Bold",
+      "color": [
+        121,
+        121,
+        132
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 4,
+      "examples": [
+        "NIMÁŁX̣ INIX @1666,1533",
+        "GAŁÁWAKŠIN @1696,1499",
+        "GAŁAŁÁLA @2173,1593",
+        "NIČÁQ LI @2601,1768"
+      ],
+      "suggestedFrom": "kiawa"
+    },
+    {
+      "kind": "ignore",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 2,
+      "examples": [
+        "w @2962,1662"
+      ]
+    },
+    {
+      "kind": "ignore",
+      "font": "Roboto-Bold",
+      "color": [
+        121,
+        121,
+        132
+      ],
+      "minSize": 13,
+      "maxSize": 15,
+      "count": 2,
+      "examples": [
+        "W @1684,1525"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 1,
+      "examples": [
+        "Chinook Village @1988,1929"
+      ],
+      "suggestedFrom": "kiawa"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 1,
+      "examples": [
+        "Chagéip’i @1602,2059"
+      ],
+      "suggestedFrom": "kiawa"
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 17,
+      "count": 1,
+      "examples": [
+        "Iyagatł Imał @3483,1674"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 1,
+      "examples": [
+        "Niq’ímaš @2601,2483"
+      ],
+      "suggestedFrom": "celticland"
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "note": "Interstate Bridge",
+      "px": 1974,
+      "py": 1551,
+      "lat": 45.606667,
+      "lon": -122.680833
+    },
+    {
+      "note": "Glenn Jackson Bridge",
+      "px": 2327,
+      "py": 1599,
+      "lat": 45.593056,
+      "lon": -122.548611
+    },
+    {
+      "note": "St Johns Bridge",
+      "px": 1751,
+      "py": 1635,
+      "lat": 45.58508,
+      "lon": -122.76477
+    },
+    {
+      "note": "Fremont Bridge",
+      "px": 1968,
+      "py": 1818,
+      "lat": 45.53778,
+      "lon": -122.68306
+    },
+    {
+      "note": "Ross Island Bridge",
+      "px": 2017,
+      "py": 1959,
+      "lat": 45.50111,
+      "lon": -122.66444
+    }
+  ],
+  "exclude": [
+    "Chinook Village"
+  ]
+}
