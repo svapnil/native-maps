@@ -14,6 +14,9 @@ import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { parseArgs } from 'node:util';
 import { extractPsd, EXTRACTOR_VERSION } from './psd-extract.mjs';
+import {
+  extractPng, PNG_EXTRACTOR_VERSION, pngDimensions
+} from './png-extract.mjs';
 import { sha256File, sha256Text } from './lib/hash.mjs';
 import { loadLedger, saveLedger } from './lib/ledger.mjs';
 import { readPsdText, styleClusters, colorDist } from './lib/psd.mjs';
@@ -41,10 +44,29 @@ function loadConfigs() {
   });
 }
 
+function sourceFile(config) {
+  return config.format === 'png'
+    ? config.image.file : config.psd;
+}
+
+function extractorVersion(config) {
+  return config.format === 'png'
+    ? PNG_EXTRACTOR_VERSION : EXTRACTOR_VERSION;
+}
+
+async function extractSource(configPath) {
+  const config = JSON.parse(
+    readFileSync(configPath, 'utf8')
+  );
+  return config.format === 'png'
+    ? extractPng(configPath)
+    : extractPsd(configPath);
+}
+
 async function hashConfigs(configs) {
   for (const c of configs) {
-    const psd = join(root, c.config.psd);
-    if (!existsSync(psd)) throw new Error(`${rel(c.path)}: PSD not found: ${c.config.psd}`);
+    const psd = join(root, sourceFile(c.config));
+    if (!existsSync(psd)) throw new Error(`${rel(c.path)}: Source image not found: ${sourceFile(c.config)}`);
     c.psdPath = psd;
     c.sha256 = await sha256File(psd);
   }
@@ -52,7 +74,7 @@ async function hashConfigs(configs) {
   const bySha = Object.groupBy(configs, (c) => c.sha256);
   const dups = Object.values(bySha).filter((g) => g.length > 1);
   if (dups.length) {
-    for (const g of dups) console.error(`✗ the same PSD (sha256 ${short(g[0].sha256)}…) is configured ${g.length} times: ${g.map((c) => rel(c.path)).join(', ')}`);
+    for (const g of dups) console.error(`✗ the same source image (sha256 ${short(g[0].sha256)}…) is configured ${g.length} times: ${g.map((c) => rel(c.path)).join(', ')}`);
     throw new Error('remove the duplicate config(s) before building');
   }
 }
@@ -75,7 +97,7 @@ function staleReason(c, ledger) {
   if (e.slug !== c.slug) return `file was ingested under the old slug "${e.slug}"`;
   if (!out || out.sha256 !== c.sha256) return 'labels file missing or from another file';
   if (e.configSha !== c.configSha) return 'config changed';
-  if (e.extractor !== EXTRACTOR_VERSION) return `extractor v${e.extractor} → v${EXTRACTOR_VERSION}`;
+  if (e.extractor !== extractorVersion(c.config)) return `extractor v${e.extractor} → ${extractorVersion(c.config)}`;
   return null;
 }
 
@@ -89,8 +111,8 @@ async function build() {
   for (const c of configs) {
     const reason = opts.force ? 'forced' : staleReason(c, ledger);
     if (!reason) { console.log(`✓ ${c.slug}: up to date (${short(c.sha256)})`); continue; }
-    console.log(`↻ ${c.slug}: ${reason} — extracting ${c.config.psd}`);
-    const { labelCount } = await extractPsd(c.path);
+    console.log(`↻ ${c.slug}: ${reason} — extracting ${sourceFile(c.config)}`);
+    const { labelCount } = await extractSource(c.path);
     extracted++;
     // an older file for this slug (PSD edited/replaced in place) is now replaced
     for (const [sha, e] of Object.entries(ledger.files))
@@ -98,12 +120,12 @@ async function build() {
     const prev = ledger.files[c.sha256];
     ledger.files[c.sha256] = {
       slug: c.slug,
-      file: c.config.psd,
+      file: sourceFile(c.config),
       bytes: statSync(c.psdPath).size,
       status: 'active',
       firstIngestedAt: prev?.firstIngestedAt ?? now(),
       lastExtractedAt: now(),
-      extractor: EXTRACTOR_VERSION,
+      extractor: extractorVersion(c.config),
       configSha: c.configSha,
       labels: labelCount,
     };
@@ -129,14 +151,14 @@ async function build() {
 
 // ---- status ----------------------------------------------------------------------
 function findPsds(dir) {
-  return readdirSync(dir, { recursive: true }).filter((f) => /\.psd$/i.test(f)).map((f) => join(dir, f)).sort();
+  return readdirSync(dir, { recursive: true }).filter((f) => /\.(psd|png)$/i.test(f)).map((f) => join(dir, f)).sort();
 }
 
 async function status() {
   const ledger = loadLedger();
   const configs = loadConfigs();
   for (const c of configs) {
-    c.psdPath = join(root, c.config.psd);
+    c.psdPath = join(root, sourceFile(c.config));
     c.sha256 = existsSync(c.psdPath) ? await sha256File(c.psdPath) : null;
   }
   const psds = findPsds(SOURCES_DIR);
@@ -160,7 +182,7 @@ async function status() {
       if (reason) line('•', path, `configured as "${cfg.slug}", needs build: ${reason}${geo}`);
       else line('✓', path, `ingested as "${cfg.slug}" — ${e.labels} labels, first ${e.firstIngestedAt.slice(0, 10)}, last extracted ${e.lastExtractedAt.slice(0, 10)}${geo}`);
     } else if (cfg) {
-      line('=', path, `duplicate: byte-identical to ${cfg.config.psd} (ingested as "${cfg.slug}") — ignore or delete`);
+      line('=', path, `duplicate: byte-identical to ${sourceFile(cfg.config)} (ingested as "${cfg.slug}") — ignore or delete`);
     } else if (e?.status === 'removed') {
       line('–', path, `was ingested as "${e.slug}", removed ${e.removedAt.slice(0, 10)} — \`ingest add --readd\` to bring it back${twin ? ` (also byte-identical to ${rel(twin.p)})` : ''}`);
     } else if (e?.status === 'replaced') {
@@ -171,29 +193,29 @@ async function status() {
       line('○', path, 'new — `npm run ingest -- add "' + path + '"`');
     }
   }
-  for (const c of configs) if (!c.sha256) line('✗', c.config.psd, `configured as "${c.slug}" but the file is missing`);
+  for (const c of configs) if (!c.sha256) line('✗', sourceFile(c.config), `configured as "${c.slug}" but the file is missing`);
   console.log(`\n${Object.entries(counts).map(([k, v]) => `${k} ${v}`).join('   ')}    (✓ ingested · • needs build · = duplicate · – removed/replaced · ○ new · ✗ missing)`);
 }
 
 // ---- add ---------------------------------------------------------------------------
-const baseName = (p) => basename(p).replace(/\.psd$/i, '').replace(/(\s*\(\d+\)|\s*\(copy\))+\s*$/i, '').trim();
+const baseName = (p) => basename(p).replace(/\.(psd|png)$/i, '').replace(/(\s*\(\d+\)|\s*\(copy\))+\s*$/i, '').trim();
 const slugify = (s) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 async function add(file) {
   if (!file) throw new Error('usage: npm run ingest -- add <path/to/file.psd> [--slug name]');
   const psdPath = resolve(file);
   if (!existsSync(psdPath)) throw new Error(`not found: ${file}`);
-  if (!/\.psd$/i.test(psdPath)) throw new Error('only .psd files can be ingested');
+  if (!/\.(psd|png)$/i.test(psdPath)) throw new Error('only .psd and .png files can be ingested');
   if (!psdPath.startsWith(SOURCES_DIR + sep)) throw new Error(`copy the file into sources/ first (it must live in the project, outside the app bundle): ${file}`);
 
   const ledger = loadLedger();
   const configs = loadConfigs();
-  for (const c of configs) c.sha256 = existsSync(join(root, c.config.psd)) ? await sha256File(join(root, c.config.psd)) : null;
+  for (const c of configs) c.sha256 = existsSync(join(root, sourceFile(c.config))) ? await sha256File(join(root, sourceFile(c.config))) : null;
   const sha256 = await sha256File(psdPath);
 
   // ---- duplicate checks
   const cfg = configs.find((c) => c.sha256 === sha256);
-  if (cfg) throw new Error(`already ingested: byte-identical to ${cfg.config.psd} (config data/sources/${cfg.slug}.json)`);
+  if (cfg) throw new Error(`already ingested: byte-identical to ${sourceFile(cfg.config)} (config data/sources/${cfg.slug}.json)`);
   const e = ledger.files[sha256];
   if (e?.status === 'active') throw new Error(`already ingested as "${e.slug}" (${e.file})`);
   if (e && !opts.readd) throw new Error(`this file was ingested before as "${e.slug}" and is now ${e.status}; pass --readd to ingest it again`);
@@ -203,9 +225,33 @@ async function add(file) {
   if (existsSync(join(CONFIG_DIR, `${slug}.json`))) throw new Error(`data/sources/${slug}.json already exists; pass --slug to pick another name`);
 
   // ---- likely another version of a map we already have?
-  const sameMap = configs.filter((c) => baseName(c.config.psd) === baseName(psdPath));
+  const sameMap = configs.filter((c) => baseName(sourceFile(c.config)) === baseName(psdPath));
   for (const c of sameMap)
-    console.log(`ℹ looks like another version of "${c.slug}" (${c.config.psd}).\n  Both will be imported; the newer "added" wins, and if most of the old map's labels reappear the old map is replaced in the overlap.\n  If this file supersedes it entirely, delete data/sources/${c.slug}.json instead.`);
+    console.log(`ℹ looks like another version of "${c.slug}" (${sourceFile(c.config)}).\n  Both will be imported; the newer "added" wins, and if most of the old map's labels reappear the old map is replaced in the overlap.\n  If this file supersedes it entirely, delete data/sources/${c.slug}.json instead.`);
+
+  if (/\\.png$/i.test(psdPath)) {
+    const config = {
+      source: slug,
+      format: 'png',
+      added: now(),
+      image: {
+        file: rel(psdPath),
+        sha256,
+        ...pngDimensions(psdPath)
+      },
+      controlPoints: [],
+      extraLabels: []
+    };
+
+    const out = join(CONFIG_DIR, `${slug}.json`);
+    writeFileSync(
+      out, JSON.stringify(config, null, 2) + '\\n'
+    );
+
+    console.log(`Created ${rel(out)}`);
+    console.log('Add controlPoints and extraLabels.');
+    return;
+  }
 
   // ---- survey styles and suggest kinds from already-ingested maps (exact style matches only)
   console.log(`surveying ${rel(psdPath)}…`);
@@ -252,7 +298,7 @@ async function check(slug) {
   const configPath = join(CONFIG_DIR, `${slug}.json`);
   if (!existsSync(configPath)) throw new Error(`no config data/sources/${slug}.json`);
   console.log(`extracting ${slug}…`);
-  const { outPath } = await extractPsd(configPath);
+  const { outPath } = await extractSource(configPath);
   const dir = join(root, '.cache/check', slug);
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(join(dir, 'labels'), { recursive: true });

@@ -1852,22 +1852,6 @@
    "layer": "<sangamon> siipiiwi"
   },
   {
-   "name": "Onödowá’ga:’ Village",
-   "kind": "city",
-   "px": 23056,
-   "py": 13350,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 30,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Onödowá’ga:’ Village"
-  },
-  {
    "name": "<sangamon> siipiiwi",
    "kind": "water",
    "px": 7404.5,
