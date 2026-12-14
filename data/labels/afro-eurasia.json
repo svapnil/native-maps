@@ -73432,6 +73432,26 @@
    "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
    "layer": null,
    "manual": true
+  },
+  {
+   "name": "Paphos Πάφος",
+   "kind": "city",
+   "px": 9335,
+   "py": 6191,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Cyprus.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Larnaca Λάρνακα",
+   "kind": "city",
+   "px": 9553,
+   "py": 6159,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Cyprus.",
+   "layer": null,
+   "manual": true
   }
  ]
 }
