@@ -57931,45 +57931,6 @@
    "anchor": "embedded-dot-proposed"
   },
   {
-   "name": "Kamışlı\nКамышлы",
-   "kind": "town",
-   "px": 11663,
-   "py": 2370,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 12,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": null,
-   "parts": [
-    {
-     "name": "Kamışlı",
-     "px": 11696,
-     "py": 2366
-    },
-    {
-     "name": "Камышлы",
-     "px": 11696.5,
-     "py": 2377
-    }
-   ],
-   "notes": "Kamyshin city centre; corrected erroneous embedded-dot association.",
-   "variants": [
-    "Kamışlı",
-    "Камышлы"
-   ],
-   "textPx": 11696.25,
-   "textPy": 2371.5,
-   "anchor": "manual-geographic",
-   "lat": 50.0885,
-   "lon": 45.41277,
-   "manual": true
-  },
-  {
    "name": "Jänıbek\nЖәнібек",
    "kind": "town",
    "px": 11962,
@@ -71190,6 +71151,2285 @@
    "py": 5052,
    "anchor": "manual-visual",
    "notes": "Reconstructed five fragmented text layers using original Corfu settlement marker.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Kamışlı\nКамышлы",
+   "kind": "town",
+   "px": 11663,
+   "py": 2370,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": null,
+   "parts": [
+    {
+     "name": "Kamışlı",
+     "px": 11696,
+     "py": 2366
+    },
+    {
+     "name": "Камышлы",
+     "px": 11696.5,
+     "py": 2377
+    }
+   ],
+   "notes": "Kamyshin city centre; corrected erroneous embedded-dot association.",
+   "variants": [
+    "Kamışlı",
+    "Камышлы"
+   ],
+   "textPx": 11696.25,
+   "textPy": 2371.5,
+   "anchor": "manual-geographic",
+   "lat": 50.0885,
+   "lon": 45.41277,
+   "manual": true
+  },
+  {
+   "name": "Addi Arkay",
+   "kind": "town",
+   "px": 10361,
+   "py": 10477,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Debark ደባርቅ",
+   "kind": "town",
+   "px": 10332,
+   "py": 10532,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Dabat ዳባት",
+   "kind": "town",
+   "px": 10308,
+   "py": 10565,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Gondar ጎንደር",
+   "kind": "city",
+   "px": 10250,
+   "py": 10635,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Aykel አይከል",
+   "kind": "town",
+   "px": 10180,
+   "py": 10646,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Kola Diba",
+   "kind": "town",
+   "px": 10228,
+   "py": 10668,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Gorgora ጎርጎራ",
+   "kind": "town",
+   "px": 10220,
+   "py": 10704,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Delgi",
+   "kind": "town",
+   "px": 10178,
+   "py": 10711,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Sekota ሰቆጣ",
+   "kind": "town",
+   "px": 10539,
+   "py": 10630,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Lalibela ላሊበላ",
+   "kind": "town",
+   "px": 10541,
+   "py": 10742,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Kobo ቆቦ",
+   "kind": "town",
+   "px": 10648,
+   "py": 10721,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Weldiya ወልድያ",
+   "kind": "town",
+   "px": 10642,
+   "py": 10781,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Mersa መርሳ",
+   "kind": "town",
+   "px": 10650,
+   "py": 10808,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ambassel አምባሰል",
+   "kind": "town",
+   "px": 10577,
+   "py": 10792,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Wereta",
+   "kind": "town",
+   "px": 10295,
+   "py": 10762,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Debre Tabor ደብረ ታቦር",
+   "kind": "town",
+   "px": 10352,
+   "py": 10773,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Hamusit Mender",
+   "kind": "town",
+   "px": 10270,
+   "py": 10787,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Bahir Dar ባሕር ዳር",
+   "kind": "city",
+   "px": 10239,
+   "py": 10824,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Merawi",
+   "kind": "town",
+   "px": 10197,
+   "py": 10856,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Durbete",
+   "kind": "town",
+   "px": 10159,
+   "py": 10867,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Dangla",
+   "kind": "town",
+   "px": 10140,
+   "py": 10885,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Adet",
+   "kind": "town",
+   "px": 10257,
+   "py": 10885,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ajebar አጀባር",
+   "kind": "town",
+   "px": 10577,
+   "py": 10889,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Hayk ሐይቅ",
+   "kind": "town",
+   "px": 10656,
+   "py": 10874,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Dese ደሴ",
+   "kind": "town",
+   "px": 10643,
+   "py": 10907,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Kombolcha ኮምቦልቻ",
+   "kind": "town",
+   "px": 10664,
+   "py": 10915,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Harbu",
+   "kind": "town",
+   "px": 10681,
+   "py": 10949,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Kemise",
+   "kind": "town",
+   "px": 10683,
+   "py": 10985,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Motta ሞጣ",
+   "kind": "town",
+   "px": 10328,
+   "py": 10919,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Mertule Maryam",
+   "kind": "town",
+   "px": 10398,
+   "py": 10958,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Injibara እንጅባራ",
+   "kind": "town",
+   "px": 10156,
+   "py": 10941,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Tilili",
+   "kind": "town",
+   "px": 10172,
+   "py": 10964,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Bure",
+   "kind": "town",
+   "px": 10179,
+   "py": 10985,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Finote Selam ፍኖተ ሰላም",
+   "kind": "town",
+   "px": 10216,
+   "py": 10992,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Chagni",
+   "kind": "town",
+   "px": 10078,
+   "py": 10942,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Mekane Selam",
+   "kind": "town",
+   "px": 10488,
+   "py": 10981,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Bichena",
+   "kind": "town",
+   "px": 10387,
+   "py": 11037,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Amanuel",
+   "kind": "town",
+   "px": 10272,
+   "py": 11038,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Lake Tana ጣና ሐይቅ",
+   "kind": "water",
+   "px": 10240,
+   "py": 10749,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Debre Markos ደብረ ማርቆስ",
+   "kind": "town",
+   "px": 10301,
+   "py": 11057,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Dejen",
+   "kind": "town",
+   "px": 10374,
+   "py": 11087,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Mehal Meda",
+   "kind": "town",
+   "px": 10651,
+   "py": 11063,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ataye",
+   "kind": "town",
+   "px": 10704,
+   "py": 11055,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Alem Ketema አለም ከተማ",
+   "kind": "town",
+   "px": 10532,
+   "py": 11108,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Shewa Robit ሸዋ ሮቢት",
+   "kind": "town",
+   "px": 10695,
+   "py": 11119,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Debre Sina ደብረ ሲና",
+   "kind": "town",
+   "px": 10674,
+   "py": 11146,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Debre Birhan ደብረ ብርሃን",
+   "kind": "town",
+   "px": 10628,
+   "py": 11178,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Holataa",
+   "kind": "town",
+   "px": 10441,
+   "py": 11290,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Yanbu ينبع",
+   "kind": "city",
+   "px": 10362.5,
+   "py": 8429.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Badr بدر",
+   "kind": "town",
+   "px": 10494.9,
+   "py": 8492.3,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ar Rayis الرايس",
+   "kind": "town",
+   "px": 10459.5,
+   "py": 8531.3,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Mastorah مستورة",
+   "kind": "town",
+   "px": 10498.5,
+   "py": 8627.1,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al-Abwa الأبواء",
+   "kind": "town",
+   "px": 10545.8,
+   "py": 8623.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Rabigh رابغ",
+   "kind": "town",
+   "px": 10539.9,
+   "py": 8685.1,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Thuwal ثول",
+   "kind": "town",
+   "px": 10552.9,
+   "py": 8790.4,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "King Abdullah Economic City مدينة الملك عبد الله الاقتصادية",
+   "kind": "town",
+   "px": 10549.3,
+   "py": 8754.9,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Khulais خليص",
+   "kind": "town",
+   "px": 10595.4,
+   "py": 8814,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Dahaban ذهبان",
+   "kind": "town",
+   "px": 10552.9,
+   "py": 8857.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Jeddah جدة",
+   "kind": "city",
+   "px": 10562.3,
+   "py": 8935.9,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Makkah مكة",
+   "kind": "city",
+   "px": 10681.8,
+   "py": 8956,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Taif الطائف",
+   "kind": "city",
+   "px": 10792.9,
+   "py": 8982,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Jumum الجموم",
+   "kind": "town",
+   "px": 10659.3,
+   "py": 8919.3,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "As Sayl al Kabir السيل الكبير",
+   "kind": "town",
+   "px": 10743.2,
+   "py": 8918.1,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Madrakah مدركة",
+   "kind": "town",
+   "px": 10716,
+   "py": 8843.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Kamil الكامل",
+   "kind": "town",
+   "px": 10675.8,
+   "py": 8790.4,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Mahani المحاني",
+   "kind": "town",
+   "px": 10789.4,
+   "py": 8750.2,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ashayrah عشيرة",
+   "kind": "town",
+   "px": 10828.4,
+   "py": 8896.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Radwan رضوان",
+   "kind": "town",
+   "px": 10945.4,
+   "py": 8822.3,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Khurmah الخرمة",
+   "kind": "town",
+   "px": 11082.6,
+   "py": 8855.4,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Gharith الغريف",
+   "kind": "town",
+   "px": 11055.4,
+   "py": 8920.5,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Turbah تربة",
+   "kind": "town",
+   "px": 11008.1,
+   "py": 8997.4,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ranyah رنية",
+   "kind": "town",
+   "px": 11232.8,
+   "py": 8986.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Qia قيا",
+   "kind": "town",
+   "px": 10893.4,
+   "py": 9028.2,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ash Shafa الشفا",
+   "kind": "town",
+   "px": 10768.1,
+   "py": 9027,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Abu Rakh أبو راكة",
+   "kind": "town",
+   "px": 10930.1,
+   "py": 9057.7,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Maysaan ميسان",
+   "kind": "town",
+   "px": 10865,
+   "py": 9092,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Adham أضم",
+   "kind": "town",
+   "px": 10872.1,
+   "py": 9151.2,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ghomygah غميقة",
+   "kind": "town",
+   "px": 10797.6,
+   "py": 9173.7,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Lith الليث",
+   "kind": "town",
+   "px": 10764.5,
+   "py": 9204.4,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Almojermah المجيرمة",
+   "kind": "town",
+   "px": 10661.7,
+   "py": 9145.3,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Almandaq المندق",
+   "kind": "town",
+   "px": 10888.7,
+   "py": 9212.7,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Qilwah قلوة",
+   "kind": "town",
+   "px": 10933.6,
+   "py": 9239.9,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Bahah الباحة",
+   "kind": "city",
+   "px": 10982.1,
+   "py": 9231.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Baljurashi بلجرشي",
+   "kind": "town",
+   "px": 11001,
+   "py": 9257.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Aqiq العقيق",
+   "kind": "town",
+   "px": 11012.8,
+   "py": 9180.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Makhwah المخواة",
+   "kind": "town",
+   "px": 10970.3,
+   "py": 9280.1,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Almuzaylif المظيلف",
+   "kind": "town",
+   "px": 10905.2,
+   "py": 9320.3,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Namerah نمرة",
+   "kind": "town",
+   "px": 11014,
+   "py": 9315.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Qunfudhah القنفذة",
+   "kind": "town",
+   "px": 10908.8,
+   "py": 9400.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "AlQouz القوز",
+   "kind": "town",
+   "px": 10952.5,
+   "py": 9428,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Sabt Aljarah سبت الجارة",
+   "kind": "town",
+   "px": 10970.3,
+   "py": 9371.2,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Almajaridah المجاردة",
+   "kind": "town",
+   "px": 11060.1,
+   "py": 9399.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Bariq بارق",
+   "kind": "town",
+   "px": 11063.7,
+   "py": 9438.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Sabt Al Alayah سبت العلاية",
+   "kind": "town",
+   "px": 11072,
+   "py": 9312.1,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Bani Amr بني عمرو",
+   "kind": "town",
+   "px": 11088.5,
+   "py": 9351.1,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Namas النماص",
+   "kind": "town",
+   "px": 11111,
+   "py": 9402,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Tanomah تنومة",
+   "kind": "town",
+   "px": 11115.7,
+   "py": 9436.3,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Billasmar بللسمر",
+   "kind": "town",
+   "px": 11122.8,
+   "py": 9467,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Muhayil محايل عسير",
+   "kind": "town",
+   "px": 11087.3,
+   "py": 9512,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Qana قنا",
+   "kind": "town",
+   "px": 11077.9,
+   "py": 9553.4,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Amaq عمق",
+   "kind": "town",
+   "px": 10980.9,
+   "py": 9528.5,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Birk البرك",
+   "kind": "town",
+   "px": 10992.7,
+   "py": 9575.9,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Abha أبها",
+   "kind": "city",
+   "px": 11171.3,
+   "py": 9568.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ahad Rafidah أحد رفيدة",
+   "kind": "town",
+   "px": 11228,
+   "py": 9581.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Harajah الحرجة",
+   "kind": "town",
+   "px": 11323.8,
+   "py": 9633.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Dhahran Al Janub ظهران الجنوب",
+   "kind": "town",
+   "px": 11334.5,
+   "py": 9690.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Shuqaiq الشقيق",
+   "kind": "town",
+   "px": 11082.6,
+   "py": 9671.7,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Baish بيش",
+   "kind": "town",
+   "px": 11176,
+   "py": 9734.4,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Sabya صبيا",
+   "kind": "town",
+   "px": 11187.8,
+   "py": 9777,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Jazan جازان",
+   "kind": "city",
+   "px": 11181.9,
+   "py": 9820.7,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Damad ضمد",
+   "kind": "town",
+   "px": 11218.6,
+   "py": 9788.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Abu Arish أبو عريش",
+   "kind": "town",
+   "px": 11232.8,
+   "py": 9816,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Samtah صامطة",
+   "kind": "town",
+   "px": 11250.5,
+   "py": 9883.4,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Fayfa فيفا",
+   "kind": "town",
+   "px": 11277.7,
+   "py": 9762.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Addayer الدائر",
+   "kind": "town",
+   "px": 11289.5,
+   "py": 9745,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Bisha بيشة",
+   "kind": "town",
+   "px": 11185.5,
+   "py": 9232.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Tabalah تبالة",
+   "kind": "town",
+   "px": 11120.4,
+   "py": 9230.4,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Samakh صمخ",
+   "kind": "town",
+   "px": 11220.9,
+   "py": 9360.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Tathleeth تثليث",
+   "kind": "town",
+   "px": 11349.8,
+   "py": 9320.3,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Jash جاش",
+   "kind": "town",
+   "px": 11313.2,
+   "py": 9348.7,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Hamdhah الحمضة",
+   "kind": "town",
+   "px": 11367.6,
+   "py": 9409.1,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Madha المضة",
+   "kind": "town",
+   "px": 11306.1,
+   "py": 9455.2,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Yaara يعرى",
+   "kind": "town",
+   "px": 11257.6,
+   "py": 9483.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Tereeb طريب",
+   "kind": "town",
+   "px": 11299,
+   "py": 9510.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Amoah الأمواه",
+   "kind": "town",
+   "px": 11380.6,
+   "py": 9481.2,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "New Muwayh المويه الجديد",
+   "kind": "town",
+   "px": 11030.6,
+   "py": 8757.3,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Dhalm ظلم",
+   "kind": "town",
+   "px": 11106.2,
+   "py": 8701.7,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Afif عفيف",
+   "kind": "town",
+   "px": 11243.4,
+   "py": 8465.1,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Surayheah السريحية",
+   "kind": "town",
+   "px": 11087.3,
+   "py": 8471,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Heelan هيلان",
+   "kind": "town",
+   "px": 11023.5,
+   "py": 8530.1,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Difainah الدفينة",
+   "kind": "town",
+   "px": 11080.2,
+   "py": 8585.7,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Naseayef النصايف",
+   "kind": "town",
+   "px": 11040,
+   "py": 8624.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Roknah الركنة",
+   "kind": "town",
+   "px": 11028.2,
+   "py": 8579.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Albadreah البادرية",
+   "kind": "town",
+   "px": 11012.8,
+   "py": 8657.9,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Hafir Kishb حفر كشب",
+   "kind": "town",
+   "px": 10924.2,
+   "py": 8681.5,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Umm Aldoom أم الدوم",
+   "kind": "town",
+   "px": 10960.8,
+   "py": 8720.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Nimran نمران",
+   "kind": "town",
+   "px": 10910,
+   "py": 8719.4,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Mahd adh Dhahab مهد الذهب",
+   "kind": "town",
+   "px": 10863.9,
+   "py": 8542,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ad Dumayriyah الضميرية",
+   "kind": "town",
+   "px": 10783.4,
+   "py": 8448.5,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Omaq العمق",
+   "kind": "town",
+   "px": 10892.2,
+   "py": 8455.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Wadi Reem وادي ريم",
+   "kind": "town",
+   "px": 10609.6,
+   "py": 8454.4,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Alyutamah اليتمة",
+   "kind": "town",
+   "px": 10645.1,
+   "py": 8485.2,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Faqirah الفقير",
+   "kind": "town",
+   "px": 10660.5,
+   "py": 8562.1,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Wadi Al Fora'a وادي الفرع",
+   "kind": "town",
+   "px": 10672.3,
+   "py": 8582.2,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "As Suwayriqiyah السويرقية",
+   "kind": "town",
+   "px": 10772.8,
+   "py": 8577.4,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Madinah المدينة المنورة",
+   "kind": "city",
+   "px": 10643,
+   "py": 8353,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Furaysh الفريش",
+   "kind": "town",
+   "px": 10582,
+   "py": 8402,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Mindassah المندسة",
+   "kind": "town",
+   "px": 10588,
+   "py": 8320,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Mulaylih المليليح",
+   "kind": "town",
+   "px": 10567,
+   "py": 8288,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "As Suwadirah الصويدرة",
+   "kind": "town",
+   "px": 10737,
+   "py": 8306,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Dther دثير",
+   "kind": "town",
+   "px": 10738,
+   "py": 8267,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Henakiyah الحناكية",
+   "kind": "town",
+   "px": 10812,
+   "py": 8266,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Nkheel النخيل",
+   "kind": "town",
+   "px": 10803,
+   "py": 8227,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Humaij الهيمج",
+   "kind": "town",
+   "px": 10938,
+   "py": 8240,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Bilghah بلغة",
+   "kind": "town",
+   "px": 11007,
+   "py": 8259,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Hisu الحسو",
+   "kind": "town",
+   "px": 11006,
+   "py": 8325,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Talal طلال",
+   "kind": "town",
+   "px": 11073,
+   "py": 8315,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ash Shuwaytin الشواطين",
+   "kind": "town",
+   "px": 11105,
+   "py": 8367,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Sukhaiberah صخيبـرة",
+   "kind": "town",
+   "px": 10945,
+   "py": 8382,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Thrab ثرب",
+   "kind": "town",
+   "px": 11030,
+   "py": 8401,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Sufait صفيط",
+   "kind": "town",
+   "px": 10825,
+   "py": 8126,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ata عطا",
+   "kind": "town",
+   "px": 11213,
+   "py": 8107,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Hulayfah As Sufla الحليفة السفلى",
+   "kind": "town",
+   "px": 10861,
+   "py": 8039,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Figrah الفقرة",
+   "kind": "town",
+   "px": 10497,
+   "py": 8372,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Yanbu Al-Nakhal ينبع النخل",
+   "kind": "town",
+   "px": 10429,
+   "py": 8378,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Tal'at Naza تلعة نزا",
+   "kind": "town",
+   "px": 10397,
+   "py": 8365,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Nabah النباه",
+   "kind": "town",
+   "px": 10280,
+   "py": 8377,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Shadakh الشدخ",
+   "kind": "town",
+   "px": 10279,
+   "py": 8306,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Shabhah الشبحة",
+   "kind": "town",
+   "px": 10301,
+   "py": 8285,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Alfera الفرع",
+   "kind": "town",
+   "px": 10362,
+   "py": 8250,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Ais العيص",
+   "kind": "town",
+   "px": 10371,
+   "py": 8234,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Faqa'ali الفقعلي",
+   "kind": "town",
+   "px": 10426,
+   "py": 8315,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Umluj أملج",
+   "kind": "town",
+   "px": 10216,
+   "py": 8240,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Khuff خف",
+   "kind": "town",
+   "px": 10228,
+   "py": 8184,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Hanak حنك",
+   "kind": "town",
+   "px": 10165,
+   "py": 8134,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Marameh المرامية",
+   "kind": "town",
+   "px": 10325,
+   "py": 8118,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Sulailah Juhainah سليلة جهينة",
+   "kind": "town",
+   "px": 10421,
+   "py": 8141,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "As Salilah السليلة",
+   "kind": "town",
+   "px": 10443,
+   "py": 8136,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Tara'ah ترعة",
+   "kind": "town",
+   "px": 10430,
+   "py": 8212,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Shajwa شجوى",
+   "kind": "town",
+   "px": 10528,
+   "py": 8235,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Zobran زبران",
+   "kind": "town",
+   "px": 10574,
+   "py": 8127,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Beda'a Ben Khalaf بدع بن خلف",
+   "kind": "town",
+   "px": 10716,
+   "py": 8101,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Samhah سمحة",
+   "kind": "town",
+   "px": 10594,
+   "py": 8063,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Eshash العشاش",
+   "kind": "town",
+   "px": 10599,
+   "py": 8032,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Isharah عشيرة",
+   "kind": "town",
+   "px": 10486,
+   "py": 8014,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Masader مصادر",
+   "kind": "town",
+   "px": 10353,
+   "py": 8022,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Mogayra مغيراء",
+   "kind": "town",
+   "px": 10360,
+   "py": 7956,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Fadhla فضلا",
+   "kind": "town",
+   "px": 10338,
+   "py": 7953,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "AlUla العلا",
+   "kind": "town",
+   "px": 10337,
+   "py": 7924,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Hegra الحجر",
+   "kind": "town",
+   "px": 10332,
+   "py": 7874,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Bada بدا",
+   "kind": "town",
+   "px": 10155,
+   "py": 7857,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Faraah الفرعة",
+   "kind": "town",
+   "px": 10181,
+   "py": 7810,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Nashifah النشيفة",
+   "kind": "town",
+   "px": 10212,
+   "py": 7829,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Buriekah البريكة",
+   "kind": "town",
+   "px": 10311,
+   "py": 7766,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Aradah عردة",
+   "kind": "town",
+   "px": 10449,
+   "py": 7837,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Jadid الجديد",
+   "kind": "town",
+   "px": 10491,
+   "py": 7847,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Qarat Al-Hayran قارة الحيران",
+   "kind": "town",
+   "px": 10481,
+   "py": 7790,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Kutayb الكتيب",
+   "kind": "town",
+   "px": 10513,
+   "py": 7747,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Tayma تيماء",
+   "kind": "town",
+   "px": 10444,
+   "py": 7716,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Mudaysis مديسيس",
+   "kind": "town",
+   "px": 10376,
+   "py": 7697,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Jarish جريش",
+   "kind": "town",
+   "px": 10449,
+   "py": 7636,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "As Suwwanah الصوانة",
+   "kind": "town",
+   "px": 10470,
+   "py": 7675,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Sa'dah صعدة",
+   "kind": "town",
+   "px": 11394.9,
+   "py": 9816.8,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Harad حرض",
+   "kind": "town",
+   "px": 11271.9,
+   "py": 9917.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Huth حوث",
+   "kind": "town",
+   "px": 11437.1,
+   "py": 9952.7,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al-Mahabishah المحابشة",
+   "kind": "town",
+   "px": 11339.8,
+   "py": 10006.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Hajjah حجة",
+   "kind": "town",
+   "px": 11370.3,
+   "py": 10054.7,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Amran عمران",
+   "kind": "town",
+   "px": 11434.8,
+   "py": 10060.5,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Sanaa صنعاء",
+   "kind": "city",
+   "px": 11480.5,
+   "py": 10119.1,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Bajil باجل",
+   "kind": "town",
+   "px": 11312.9,
+   "py": 10174.2,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Hudaydah الحديدة",
+   "kind": "city",
+   "px": 11254.3,
+   "py": 10224.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Alqabin القبن",
+   "kind": "town",
+   "px": 11365.6,
+   "py": 10245.7,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Bayt al Faqih بيت الفقيه",
+   "kind": "town",
+   "px": 11318.8,
+   "py": 10276.2,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ma'bar معبر",
+   "kind": "town",
+   "px": 11496.9,
+   "py": 10224.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Zabid زبيد",
+   "kind": "town",
+   "px": 11317.6,
+   "py": 10335.9,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Jarrahi الجراحي",
+   "kind": "town",
+   "px": 11332.8,
+   "py": 10350,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Yarim يريم",
+   "kind": "town",
+   "px": 11509.8,
+   "py": 10319.5,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ibb إب",
+   "kind": "city",
+   "px": 11472.3,
+   "py": 10380.5,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Qa'idah القاعدة",
+   "kind": "town",
+   "px": 11466.4,
+   "py": 10415.6,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Al Khawkhah الخوخة",
+   "kind": "town",
+   "px": 11307,
+   "py": 10407.4,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Taizz تعز",
+   "kind": "city",
+   "px": 11445.3,
+   "py": 10453.1,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Mocha المخا",
+   "kind": "town",
+   "px": 11305.9,
+   "py": 10501.2,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "At Turbah التربة",
+   "kind": "town",
+   "px": 11465.2,
+   "py": 10522.3,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Dhubab ذباب",
+   "kind": "town",
+   "px": 11335.2,
+   "py": 10571.5,
+   "anchor": "manual-visual",
+   "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen.",
    "layer": null,
    "manual": true
   }
