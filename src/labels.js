@@ -33,7 +33,26 @@ const KINDS = [
     // keep source casing: "MERIOKE" is letter-spaced caps, "Metouac" a large plain label
     layout: {
       'text-size': ['interpolate', ['linear'], ['zoom'], 5, 10, 7, 12, 12, 17],
-      'text-letter-spacing': ['case', ['==', ['get', 'name'], ['upcase', ['get', 'name']]], 0.35, 0.02],
+      'text-letter-spacing': [
+        'case',
+        ['!=', ['coalesce', ['get', 'angle'], 0], 0], 0.22,
+        ['==', ['get', 'name'], ['upcase', ['get', 'name']]], 0.35,
+        0.02
+      ],
+      'text-rotate': ['coalesce', ['get', 'angle'], 0],
+      'text-rotation-alignment': 'map',
+      'text-field': [
+        'case',
+        ['>=', ['index-of', '\n', ['get', 'name']], 0],
+        ['format',
+          ['slice', ['get', 'name'], 0, ['index-of', '\n', ['get', 'name']]],
+          { 'font-scale': 1.0 },
+          '\n', {},
+          ['slice', ['get', 'name'], ['+', ['index-of', '\n', ['get', 'name']], 1]],
+          { 'font-scale': 0.65 }
+        ],
+        ['get', 'name']
+      ],
     },
     paint: { 'text-color': ['case', ['==', ['get', 'name'], ['upcase', ['get', 'name']]], '#7f8489', '#45484d'] },
   },

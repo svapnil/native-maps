@@ -416,7 +416,28 @@
     }
   ],
   "joinToNearest": [],
-  "extraLabels": [],
+  "extraLabels": [
+    {
+      "name": "Šəwanháki\nMetouac",
+      "kind": "region",
+      "px": 15745.5,
+      "py": 8013,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 40.81,
+      "lon": -73.02,
+      "angle": -18,
+      "anchor": "manual-geographic",
+      "notes": "Indigenous names for Long Island. Šəwanháki is the primary Lenape name; Metouac is retained as an alternative historical name. Island label position selected cartographically."
+    }
+  ],
   "controlPoints": [
     {
       "note": "Edmonton",
@@ -512,6 +533,7 @@
     "Arachuchi",
     "Absegami",
     "Potapskut",
-    "Mahaskahod"
+    "Mahaskahod",
+    "Metouac"
   ]
 }
