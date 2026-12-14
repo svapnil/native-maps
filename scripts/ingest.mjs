@@ -229,7 +229,7 @@ async function add(file) {
   for (const c of sameMap)
     console.log(`ℹ looks like another version of "${c.slug}" (${sourceFile(c.config)}).\n  Both will be imported; the newer "added" wins, and if most of the old map's labels reappear the old map is replaced in the overlap.\n  If this file supersedes it entirely, delete data/sources/${c.slug}.json instead.`);
 
-  if (/\\.png$/i.test(psdPath)) {
+  if (/\.png$/i.test(psdPath)) {
     const config = {
       source: slug,
       format: 'png',
@@ -245,7 +245,7 @@ async function add(file) {
 
     const out = join(CONFIG_DIR, `${slug}.json`);
     writeFileSync(
-      out, JSON.stringify(config, null, 2) + '\\n'
+      out, JSON.stringify(config, null, 2) + '\n'
     );
 
     console.log(`Created ${rel(out)}`);

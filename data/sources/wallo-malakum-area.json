@@ -1,0 +1,1319 @@
+{
+  "source": "wallo-malakum-area",
+  "format": "png",
+  "added": "2026-12-14T22:23:09Z",
+  "image": {
+    "file": "sources/WalloMalakumArea (2) (1).png",
+    "sha256": "4ec99c3aaa5603fb0d07f21ad26d1152b5e11a1d915a687a2baaf5707559518a",
+    "width": 8000,
+    "height": 12000
+  },
+  "controlPoints": [
+    {
+      "label": "Santa Rosa approximate centre",
+      "px": 2395,
+      "py": 2733,
+      "lat": 38.4405,
+      "lon": -122.7144
+    },
+    {
+      "label": "Sacramento approximate centre",
+      "px": 5923,
+      "py": 2080,
+      "lat": 38.5816,
+      "lon": -121.4944
+    },
+    {
+      "label": "Stockton approximate centre",
+      "px": 6503,
+      "py": 4489,
+      "lat": 37.9577,
+      "lon": -121.2908
+    },
+    {
+      "label": "San Francisco approximate label anchor",
+      "px": 3266,
+      "py": 5212,
+      "lat": 37.76,
+      "lon": -122.42
+    },
+    {
+      "label": "Oakland approximate centre",
+      "px": 3669,
+      "py": 5057,
+      "lat": 37.8044,
+      "lon": -122.2712
+    },
+    {
+      "label": "San Jose approximate centre",
+      "px": 4780,
+      "py": 6763,
+      "lat": 37.3382,
+      "lon": -121.8863
+    }
+  ],
+  "extraLabels": [
+    {
+      "name": "Tebti",
+      "kind": "town",
+      "px": 3499,
+      "py": 874,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Lopa",
+      "kind": "town",
+      "px": 3560,
+      "py": 944,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Imil",
+      "kind": "town",
+      "px": 3912,
+      "py": 1255,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Kisi",
+      "kind": "town",
+      "px": 4029,
+      "py": 1510,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Yo'doi",
+      "kind": "town",
+      "px": 5242,
+      "py": 1229,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Wolok",
+      "kind": "town",
+      "px": 5574,
+      "py": 1398,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Bohema Mem",
+      "kind": "water",
+      "px": 4992,
+      "py": 915,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": 24.0
+    },
+    {
+      "name": "Bohema Mem",
+      "kind": "water",
+      "px": 5154,
+      "py": 1114,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": -23.0
+    },
+    {
+      "name": "Bohema Mem",
+      "kind": "water",
+      "px": 5370,
+      "py": 1411,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": 74.0
+    },
+    {
+      "name": "Bohema Mem",
+      "kind": "water",
+      "px": 5642,
+      "py": 1549,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": -69.0
+    },
+    {
+      "name": "Ashachatliu",
+      "kind": "town",
+      "px": 1199,
+      "py": 2684,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Pipoholma",
+      "kind": "town",
+      "px": 1886,
+      "py": 1750,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Netstul",
+      "kind": "town",
+      "px": 2039,
+      "py": 1769,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Owotelpeti",
+      "kind": "town",
+      "px": 2124,
+      "py": 1803,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Malachahl",
+      "kind": "town",
+      "px": 1915,
+      "py": 2002,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Wotokkaton",
+      "kind": "town",
+      "px": 1946,
+      "py": 2058,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Kalme",
+      "kind": "town",
+      "px": 1939,
+      "py": 2204,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Mutistul",
+      "kind": "town",
+      "px": 2502,
+      "py": 1975,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Tselmenan",
+      "kind": "town",
+      "px": 2747,
+      "py": 2114,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Maiyakama",
+      "kind": "town",
+      "px": 2823,
+      "py": 2218,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Potiquiyomi",
+      "kind": "town",
+      "px": 2262,
+      "py": 2410,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Hukabetawi",
+      "kind": "city",
+      "px": 2366,
+      "py": 2718,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Wilok",
+      "kind": "town",
+      "px": 2653,
+      "py": 2616,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Wilikos",
+      "kind": "town",
+      "px": 2769,
+      "py": 2750,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Batiklechawi",
+      "kind": "town",
+      "px": 2070,
+      "py": 2837,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Oyeyomi",
+      "kind": "town",
+      "px": 1788,
+      "py": 2932,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Moso",
+      "kind": "town",
+      "px": 4330,
+      "py": 1699,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Tsemanoma",
+      "kind": "town",
+      "px": 3130,
+      "py": 2420,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Anakatonoma",
+      "kind": "town",
+      "px": 3103,
+      "py": 2456,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Lumentakala",
+      "kind": "town",
+      "px": 3344,
+      "py": 2580,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Kaimus",
+      "kind": "town",
+      "px": 3409,
+      "py": 2840,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Churup",
+      "kind": "town",
+      "px": 5025,
+      "py": 1592,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Wijiina",
+      "kind": "town",
+      "px": 5625,
+      "py": 1643,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Nawean",
+      "kind": "town",
+      "px": 5720,
+      "py": 1910,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Liway",
+      "kind": "town",
+      "px": 4552,
+      "py": 2376,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Pitsokut",
+      "kind": "town",
+      "px": 6549,
+      "py": 1536,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Yodok",
+      "kind": "town",
+      "px": 6867,
+      "py": 1808,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Pushune",
+      "kind": "city",
+      "px": 5923,
+      "py": 2080,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Mulpumni",
+      "kind": "town",
+      "px": 5945,
+      "py": 2660,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "SEK",
+      "kind": "neighborhood",
+      "px": 6088,
+      "py": 2119,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "SAMA",
+      "kind": "neighborhood",
+      "px": 5940,
+      "py": 2306,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Bohema Mem",
+      "kind": "water",
+      "px": 5748,
+      "py": 2009,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": 76.0
+    },
+    {
+      "name": "Bohema Mem",
+      "kind": "water",
+      "px": 5811,
+      "py": 2415,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": -12.0
+    },
+    {
+      "name": "Bohema Mem",
+      "kind": "water",
+      "px": 5867,
+      "py": 2801,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": 64.0
+    },
+    {
+      "name": "Pulyalakum",
+      "kind": "town",
+      "px": 1362,
+      "py": 3023,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Tiwuthuya",
+      "kind": "town",
+      "px": 1345,
+      "py": 3142,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Kennekono",
+      "kind": "town",
+      "px": 1631,
+      "py": 3045,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Uliyomi",
+      "kind": "town",
+      "px": 1818,
+      "py": 3089,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Epawalt",
+      "kind": "town",
+      "px": 1779,
+      "py": 3145,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Awachi",
+      "kind": "town",
+      "px": 1558,
+      "py": 3242,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Shotommowi",
+      "kind": "town",
+      "px": 1682,
+      "py": 3317,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Sakloki",
+      "kind": "town",
+      "px": 1653,
+      "py": 3392,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Ultumia",
+      "kind": "town",
+      "px": 1830,
+      "py": 3409,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Payinecha",
+      "kind": "town",
+      "px": 2308,
+      "py": 3086,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Kotati",
+      "kind": "town",
+      "px": 2405,
+      "py": 3108,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Susuli",
+      "kind": "town",
+      "px": 2456,
+      "py": 3329,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Lekatiwut",
+      "kind": "town",
+      "px": 2599,
+      "py": 3402,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Peta Luuma",
+      "kind": "town",
+      "px": 2755,
+      "py": 3436,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Etem",
+      "kind": "town",
+      "px": 2612,
+      "py": 3458,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Meleya",
+      "kind": "town",
+      "px": 2420,
+      "py": 3589,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Amayelle",
+      "kind": "town",
+      "px": 2721,
+      "py": 3628,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Echakolum",
+      "kind": "town",
+      "px": 1869,
+      "py": 3747,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Tcukamos",
+      "kind": "park",
+      "px": 2743,
+      "py": 3783,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Olompolli",
+      "kind": "town",
+      "px": 2825,
+      "py": 3810,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Chokecha",
+      "kind": "town",
+      "px": 2811,
+      "py": 3936,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Ewu",
+      "kind": "town",
+      "px": 2900,
+      "py": 4067,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Shotomkocha",
+      "kind": "town",
+      "px": 2915,
+      "py": 4196,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Echatemal",
+      "kind": "town",
+      "px": 2534,
+      "py": 4123,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Tocaloma",
+      "kind": "town",
+      "px": 2257,
+      "py": 4143,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Olemaloke",
+      "kind": "town",
+      "px": 2172,
+      "py": 4186,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Omota Huyi",
+      "kind": "park",
+      "px": 1560,
+      "py": 4310,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Ewa",
+      "kind": "town",
+      "px": 2956,
+      "py": 4305,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Tuli",
+      "kind": "town",
+      "px": 3065,
+      "py": 3162,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Huchi",
+      "kind": "town",
+      "px": 3133,
+      "py": 3242,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Temblek",
+      "kind": "town",
+      "px": 3019,
+      "py": 3366,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Wugiliwa",
+      "kind": "town",
+      "px": 3150,
+      "py": 3443,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Napato",
+      "kind": "city",
+      "px": 3628,
+      "py": 3220,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Tulukai",
+      "kind": "town",
+      "px": 3696,
+      "py": 3283,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Soneto",
+      "kind": "town",
+      "px": 4087,
+      "py": 3249,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Yulyul",
+      "kind": "town",
+      "px": 4114,
+      "py": 3424,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Suskol",
+      "kind": "town",
+      "px": 3596,
+      "py": 3565,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Aguasto",
+      "kind": "town",
+      "px": 3725,
+      "py": 3939,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Sogorea Te'",
+      "kind": "town",
+      "px": 3868,
+      "py": 4075,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Kowishal",
+      "kind": "town",
+      "px": 2992,
+      "py": 3924,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "ʔol-ulato",
+      "kind": "town",
+      "px": 4506,
+      "py": 3004,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Tolenas",
+      "kind": "town",
+      "px": 4530,
+      "py": 3803,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Bohema Mem",
+      "kind": "water",
+      "px": 5722,
+      "py": 3203,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": 59.0
+    },
+    {
+      "name": "Bohema Mem",
+      "kind": "water",
+      "px": 5550,
+      "py": 3696,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": 20.0
+    },
+    {
+      "name": "Bohema Mem",
+      "kind": "water",
+      "px": 5205,
+      "py": 4019,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": -33.0
+    },
+    {
+      "name": "Bohema Mem",
+      "kind": "water",
+      "px": 5811,
+      "py": 3439,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": 4.0
+    },
+    {
+      "name": "Baulin",
+      "kind": "town",
+      "px": 2485,
+      "py": 4591,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Tamalpais",
+      "kind": "park",
+      "px": 2786,
+      "py": 4584,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Awaniwi",
+      "kind": "town",
+      "px": 2931,
+      "py": 4428,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Liwanelowa",
+      "kind": "town",
+      "px": 3067,
+      "py": 4887,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Alisti Titaninmi",
+      "kind": "town",
+      "px": 3230,
+      "py": 4987,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "lat": 37.824,
+      "lon": -122.371
+    },
+    {
+      "name": "TUCHAYUNE",
+      "kind": "neighborhood",
+      "px": 3395,
+      "py": 5028,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "PETLENUC",
+      "kind": "neighborhood",
+      "px": 3125,
+      "py": 5059,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "SITLINTAC",
+      "kind": "neighborhood",
+      "px": 3329,
+      "py": 5166,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Šuučuy",
+      "kind": "city",
+      "px": 3266,
+      "py": 5212,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "OMPUROMO",
+      "kind": "neighborhood",
+      "px": 3019,
+      "py": 5397,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "AMUCTAC",
+      "kind": "neighborhood",
+      "px": 3286,
+      "py": 5370,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "TUBSINTA",
+      "kind": "neighborhood",
+      "px": 3329,
+      "py": 5402,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Šipliškin",
+      "kind": "park",
+      "px": 3201,
+      "py": 5470,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Xučyun",
+      "kind": "city",
+      "px": 3669,
+      "py": 5057,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Jalquin",
+      "kind": "town",
+      "px": 4240,
+      "py": 5545,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Buriburi",
+      "kind": "town",
+      "px": 3271,
+      "py": 5693,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Pruristic",
+      "kind": "town",
+      "px": 3050,
+      "py": 5744,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Wallo Malakum",
+      "kind": "water",
+      "px": 3201,
+      "py": 4615,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": 49.0
+    },
+    {
+      "name": "Wallo Malakum",
+      "kind": "water",
+      "px": 3375,
+      "py": 4865,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": 75.0
+    },
+    {
+      "name": "Wallo Malakum",
+      "kind": "water",
+      "px": 3560,
+      "py": 5368,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": 70.0
+    },
+    {
+      "name": "Wallo Malakum",
+      "kind": "water",
+      "px": 3783,
+      "py": 5708,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": 53.0
+    },
+    {
+      "name": "Lisjan",
+      "kind": "water",
+      "px": 3871,
+      "py": 5307,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": 59.0
+    },
+    {
+      "name": "Lisjan",
+      "kind": "water",
+      "px": 3963,
+      "py": 5334,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Lisjan",
+      "kind": "water",
+      "px": 4094,
+      "py": 5329,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Lisjan",
+      "kind": "water",
+      "px": 4208,
+      "py": 5324,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Lisjan",
+      "kind": "water",
+      "px": 4322,
+      "py": 5244,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": 52.0
+    },
+    {
+      "name": "Pasasimas",
+      "kind": "city",
+      "px": 6503,
+      "py": 4489,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Timigtac",
+      "kind": "town",
+      "px": 3038,
+      "py": 5857,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Altagmu",
+      "kind": "town",
+      "px": 3264,
+      "py": 5828,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "RAMAY",
+      "kind": "region",
+      "px": 3310,
+      "py": 5952,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Uturbe",
+      "kind": "town",
+      "px": 3524,
+      "py": 5937,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Ormostac",
+      "kind": "town",
+      "px": 3616,
+      "py": 6066,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Satunumno",
+      "kind": "town",
+      "px": 3062,
+      "py": 6151,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Cachanigtac",
+      "kind": "town",
+      "px": 3715,
+      "py": 6183,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Chagunte",
+      "kind": "town",
+      "px": 3213,
+      "py": 6319,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Siputca",
+      "kind": "town",
+      "px": 4041,
+      "py": 6251,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Tuibun",
+      "kind": "town",
+      "px": 4230,
+      "py": 5952,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Máyyan Šaatosikma",
+      "kind": "park",
+      "px": 4220,
+      "py": 5998,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Polsomi",
+      "kind": "town",
+      "px": 4330,
+      "py": 6479,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Olpen",
+      "kind": "town",
+      "px": 3621,
+      "py": 6605,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Torose",
+      "kind": "town",
+      "px": 3312,
+      "py": 6685,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Zucigim",
+      "kind": "town",
+      "px": 3354,
+      "py": 6797,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "ʔolxón",
+      "kind": "town",
+      "px": 3303,
+      "py": 6833,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Partacsi",
+      "kind": "town",
+      "px": 4128,
+      "py": 7025,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Wallo Malakum",
+      "kind": "water",
+      "px": 4179,
+      "py": 6229,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "angle": 42.0
+    },
+    {
+      "name": "Socoisuka",
+      "kind": "town",
+      "px": 4586,
+      "py": 6707,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Tamyen",
+      "kind": "city",
+      "px": 4780,
+      "py": 6763,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "RÍPIN WAREEPTAK",
+      "kind": "neighborhood",
+      "px": 4720,
+      "py": 6921,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Somontac",
+      "kind": "town",
+      "px": 4574,
+      "py": 7142,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "ʔacista",
+      "kind": "town",
+      "px": 4077,
+      "py": 7461,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Cotoni",
+      "kind": "town",
+      "px": 3885,
+      "py": 7949,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Sayanta",
+      "kind": "town",
+      "px": 4440,
+      "py": 7796,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Chalumu",
+      "kind": "town",
+      "px": 4382,
+      "py": 8095,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Sokel",
+      "kind": "town",
+      "px": 4761,
+      "py": 8080,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Chitactac",
+      "kind": "town",
+      "px": 5470,
+      "py": 7881,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Kuluulistak",
+      "kind": "town",
+      "px": 5753,
+      "py": 7986,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Huumuntak",
+      "kind": "town",
+      "px": 5814,
+      "py": 8561,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Kootehtak",
+      "kind": "town",
+      "px": 6214,
+      "py": 8537,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Wačruntak",
+      "kind": "town",
+      "px": 5188,
+      "py": 8866,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Kalenta Ruk",
+      "kind": "town",
+      "px": 5042,
+      "py": 8932,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "ʔensen",
+      "kind": "town",
+      "px": 5363,
+      "py": 9361,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Aačistak",
+      "kind": "town",
+      "px": 4771,
+      "py": 9451,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional.",
+      "lat": 36.6002,
+      "lon": -121.8947
+    },
+    {
+      "name": "Exse'ein",
+      "kind": "town",
+      "px": 4707,
+      "py": 9663,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Haššowwen",
+      "kind": "town",
+      "px": 5669,
+      "py": 10256,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    },
+    {
+      "name": "Ekgiagan",
+      "kind": "town",
+      "px": 6428,
+      "py": 10082,
+      "anchor": "manual-raster",
+      "notes": "Visual transcription from WalloMalakumArea PNG; orthography and anchor provisional."
+    }
+  ]
+}

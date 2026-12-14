@@ -483,6 +483,86 @@
       "lon": -74.92227,
       "anchor": "manual-geographic",
       "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Pʌ̨·hsa·k",
+      "kind": "town",
+      "px": 15263.5,
+      "py": 4817,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "notes": "Orthographic correction of PSD label 'Pʌ·hsa·k'"
+    },
+    {
+      "name": "Akʌ̨·mʌ̨·ma·k",
+      "kind": "town",
+      "px": 15496.5,
+      "py": 4848,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "notes": "Orthographic correction of PSD label 'Akʌ·mʌ·ma·k'"
+    },
+    {
+      "name": "Wʌ̨·pəməsək",
+      "kind": "town",
+      "px": 15673,
+      "py": 4423.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "notes": "Orthographic correction of PSD label 'Wʌ·pəməsək'"
+    },
+    {
+      "name": "Si·pʌ̨·ma·k",
+      "kind": "town",
+      "px": 15673.5,
+      "py": 4905.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "notes": "Orthographic correction of PSD label 'Si·pʌ·ma·k'"
+    },
+    {
+      "name": "Aʌ̨·kawi·",
+      "kind": "city",
+      "px": 14556,
+      "py": 3369,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 30,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "notes": "Orthographic correction of PSD label 'Aʌ·kawi·'"
     }
   ],
   "controlPoints": [
@@ -592,6 +672,11 @@
   "exclude": [
     "Metouac",
     "sí·pu",
-    "Ləná·p·e·y"
+    "Ləná·p·e·y",
+    "Pʌ·hsa·k",
+    "Akʌ·mʌ·ma·k",
+    "Wʌ·pəməsək",
+    "Si·pʌ·ma·k",
+    "Aʌ·kawi·"
   ]
 }

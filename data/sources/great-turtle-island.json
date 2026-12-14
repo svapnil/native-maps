@@ -436,6 +436,46 @@
       "angle": -18,
       "anchor": "manual-geographic",
       "notes": "Indigenous names for Long Island. Šəwanháki is the primary Lenape name; Metouac is retained as an alternative historical name. Island label position selected cartographically."
+    },
+    {
+      "name": "Tukani̱kitʉ",
+      "kind": "town",
+      "px": 11530.5,
+      "py": 8998,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Tukanikitu",
+      "lat": 35.171723,
+      "lon": -103.7249662,
+      "anchor": "manual-geographic",
+      "notes": "Manual cartographic placement correction; canyon anchor approximate."
+    },
+    {
+      "name": "Gómgájâun",
+      "kind": "town",
+      "px": 11834.5,
+      "py": 9344,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Gómgájâun",
+      "lat": 33.082,
+      "lon": -101.52,
+      "anchor": "manual-geographic",
+      "notes": "Manual cartographic placement correction; canyon anchor approximate."
     }
   ],
   "controlPoints": [
@@ -534,6 +574,8 @@
     "Absegami",
     "Potapskut",
     "Mahaskahod",
-    "Metouac"
+    "Metouac",
+    "Tukani̱kitu",
+    "Gómgájâun"
   ]
 }
