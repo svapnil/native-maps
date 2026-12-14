@@ -505,5 +505,13 @@
   ],
   "continental": {
     "orthography": "data/orthography/great-turtle-island.json"
-  }
+  },
+  "exclude": [
+    "Manaháhta·n",
+    "Wátsa·",
+    "Arachuchi",
+    "Absegami",
+    "Potapskut",
+    "Mahaskahod"
+  ]
 }

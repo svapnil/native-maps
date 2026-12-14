@@ -1395,7 +1395,7 @@
       "name": "Mtsensk Мценск",
       "kind": "town",
       "px": 10091.4,
-      "py": 1445.0,
+      "py": 1445,
       "anchor": "manual-provisional",
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
@@ -1403,7 +1403,7 @@
       "name": "Naryshkino Нарышкино",
       "kind": "town",
       "px": 9935.2,
-      "py": 1548.0,
+      "py": 1548,
       "anchor": "manual-provisional",
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
@@ -1467,7 +1467,7 @@
       "name": "Pokrovskoe Покровское",
       "kind": "town",
       "px": 10143.5,
-      "py": 1651.0,
+      "py": 1651,
       "anchor": "manual-provisional",
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
@@ -1594,7 +1594,7 @@
     {
       "name": "Ripky Ріпки",
       "kind": "town",
-      "px": 9092.0,
+      "px": 9092,
       "py": 1884.1,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
@@ -1619,7 +1619,7 @@
       "name": "Koryukivka Корюківка",
       "kind": "town",
       "px": 9305.7,
-      "py": 1900.0,
+      "py": 1900,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
     },
@@ -1658,7 +1658,7 @@
     {
       "name": "Yampil' Ямпіль",
       "kind": "town",
-      "px": 9583.0,
+      "px": 9583,
       "py": 1847.7,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
@@ -1730,8 +1730,8 @@
     {
       "name": "Terny Терни",
       "kind": "town",
-      "px": 9617.0,
-      "py": 2125.0,
+      "px": 9617,
+      "py": 2125,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
     },
@@ -1755,7 +1755,7 @@
       "name": "Nedryhailiv Недригайлів",
       "kind": "town",
       "px": 9601.1,
-      "py": 2175.0,
+      "py": 2175,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
     },
@@ -1802,7 +1802,7 @@
     {
       "name": "Baturyn Батурин",
       "kind": "town",
-      "px": 9417.0,
+      "px": 9417,
       "py": 2023.9,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
@@ -1882,7 +1882,7 @@
     {
       "name": "Zhurivka Згурівка",
       "kind": "town",
-      "px": 9217.0,
+      "px": 9217,
       "py": 2268.2,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
@@ -1891,7 +1891,7 @@
       "name": "Yahotyn Яготин",
       "kind": "town",
       "px": 9219.3,
-      "py": 2333.0,
+      "py": 2333,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
     },
@@ -2035,7 +2035,7 @@
       "name": "Smila Сміла",
       "kind": "town",
       "px": 9230.7,
-      "py": 2625.0,
+      "py": 2625,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
     },
@@ -2091,7 +2091,7 @@
       "name": "Vatutyne Ватутіне",
       "kind": "town",
       "px": 9085.2,
-      "py": 2717.0,
+      "py": 2717,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
     },
@@ -2146,7 +2146,7 @@
     {
       "name": "Orzhytsya Оржиця",
       "kind": "town",
-      "px": 9383.0,
+      "px": 9383,
       "py": 2470.5,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
@@ -2170,7 +2170,7 @@
     {
       "name": "Myrhorod Миргород",
       "kind": "town",
-      "px": 9550.0,
+      "px": 9550,
       "py": 2420.5,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
@@ -2178,7 +2178,7 @@
     {
       "name": "Vyrishal'ne Вирішальне",
       "kind": "town",
-      "px": 9525.0,
+      "px": 9525,
       "py": 2381.8,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
@@ -2187,7 +2187,7 @@
       "name": "Lokhvytsya Лохвиця",
       "kind": "town",
       "px": 9486.4,
-      "py": 2333.0,
+      "py": 2333,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
     },
@@ -2202,7 +2202,7 @@
     {
       "name": "Hadyach Гадяч",
       "kind": "town",
-      "px": 9617.0,
+      "px": 9617,
       "py": 2302.3,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
@@ -2234,8 +2234,8 @@
     {
       "name": "Dykanka Диканька",
       "kind": "town",
-      "px": 9717.0,
-      "py": 2458.0,
+      "px": 9717,
+      "py": 2458,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
     },
@@ -2251,7 +2251,7 @@
       "name": "Semenivka Семенівка",
       "kind": "town",
       "px": 9473.9,
-      "py": 2525.0,
+      "py": 2525,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
     },
@@ -2275,14 +2275,14 @@
       "name": "Horishni Plavni Горішні Плавні",
       "kind": "town",
       "px": 9552.3,
-      "py": 2725.0,
+      "py": 2725,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
     },
     {
       "name": "Kobelyaky Кобеляки",
       "kind": "town",
-      "px": 9658.0,
+      "px": 9658,
       "py": 2648.9,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
@@ -2315,7 +2315,7 @@
       "name": "Nova Praha Нова Прага",
       "kind": "town",
       "px": 9421.6,
-      "py": 2842.0,
+      "py": 2842,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
     },
@@ -2323,7 +2323,7 @@
       "name": "Novhorodka Новгородка",
       "kind": "town",
       "px": 9377.3,
-      "py": 2867.0,
+      "py": 2867,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from northeast audit; approximate position"
     },
@@ -2338,7 +2338,7 @@
     {
       "name": "Kryve Ozero Криве Озеро",
       "kind": "town",
-      "px": 8958.0,
+      "px": 8958,
       "py": 2979.5,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
@@ -2347,7 +2347,7 @@
       "name": "Savran' Саврань",
       "kind": "town",
       "px": 8929.5,
-      "py": 2942.0,
+      "py": 2942,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
     },
@@ -2370,7 +2370,7 @@
     {
       "name": "Anan'iv Ананьїв",
       "kind": "town",
-      "px": 8892.0,
+      "px": 8892,
       "py": 3047.7,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
@@ -2386,7 +2386,7 @@
     {
       "name": "Vradiivka Врадіївка",
       "kind": "town",
-      "px": 9000.0,
+      "px": 9000,
       "py": 3028.4,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
@@ -2435,7 +2435,7 @@
       "name": "Nova Odesa Нова Одеса",
       "kind": "town",
       "px": 9221.6,
-      "py": 3150.0,
+      "py": 3150,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
     },
@@ -2475,7 +2475,7 @@
       "name": "Ustynivka Устинівка",
       "kind": "town",
       "px": 9355.7,
-      "py": 2975.0,
+      "py": 2975,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
     },
@@ -2491,7 +2491,7 @@
       "name": "Bobrynets' Бобринець",
       "kind": "town",
       "px": 9286.4,
-      "py": 2950.0,
+      "py": 2950,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
     },
@@ -2602,7 +2602,7 @@
     {
       "name": "Krynky Кринки",
       "kind": "town",
-      "px": 9458.0,
+      "px": 9458,
       "py": 3328.4,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
@@ -2618,7 +2618,7 @@
     {
       "name": "Skadovs'k Скадовськ",
       "kind": "town",
-      "px": 9425.0,
+      "px": 9425,
       "py": 3470.5,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
@@ -2634,7 +2634,7 @@
     {
       "name": "Zaliznyi Port Залізний Порт",
       "kind": "town",
-      "px": 9267.0,
+      "px": 9267,
       "py": 3479.5,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
@@ -2651,7 +2651,7 @@
       "name": "Chaplynka Чаплинка",
       "kind": "town",
       "px": 9536.4,
-      "py": 3408.0,
+      "py": 3408,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
     },
@@ -2690,7 +2690,7 @@
     {
       "name": "Nyzhni Sirohozy Нижні Сірогози",
       "kind": "town",
-      "px": 9692.0,
+      "px": 9692,
       "py": 3264.8,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
@@ -2746,7 +2746,7 @@
     {
       "name": "Ochakiv Очаків",
       "kind": "town",
-      "px": 9175.0,
+      "px": 9175,
       "py": 3335.2,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
@@ -2762,7 +2762,7 @@
     {
       "name": "Ovidiopol' Овідіополь",
       "kind": "town",
-      "px": 8942.0,
+      "px": 8942,
       "py": 3444.3,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
@@ -2770,7 +2770,7 @@
     {
       "name": "Bilyaivka Біляївка",
       "kind": "town",
-      "px": 8958.0,
+      "px": 8958,
       "py": 3381.8,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
@@ -2818,7 +2818,7 @@
     {
       "name": "Kiliya Кілія",
       "kind": "town",
-      "px": 8758.0,
+      "px": 8758,
       "py": 3638.6,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
@@ -2835,7 +2835,7 @@
       "name": "Prymors'ke Приморське",
       "kind": "town",
       "px": 8823.9,
-      "py": 3625.0,
+      "py": 3625,
       "anchor": "manual-provisional",
       "notes": "Recovered visible Ukrainian raster label from southeast audit; approximate position"
     },
@@ -3538,7 +3538,7 @@
     {
       "name": "Amman عمان",
       "kind": "city",
-      "px": 9971.0,
+      "px": 9971,
       "py": 6805.5,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
@@ -3546,7 +3546,7 @@
     {
       "name": "Irbid إربد",
       "kind": "city",
-      "px": 9960.0,
+      "px": 9960,
       "py": 6674.7,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
@@ -3578,7 +3578,7 @@
     {
       "name": "Madaba مادبا",
       "kind": "town",
-      "px": 9949.0,
+      "px": 9949,
       "py": 6854.9,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
@@ -3587,7 +3587,7 @@
       "name": "Azraq الأزرق",
       "kind": "town",
       "px": 10136.8,
-      "py": 6833.0,
+      "py": 6833,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
@@ -3602,8 +3602,8 @@
     {
       "name": "Basira بصيرا",
       "kind": "town",
-      "px": 9915.0,
-      "py": 7067.0,
+      "px": 9915,
+      "py": 7067,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
@@ -3626,7 +3626,7 @@
     {
       "name": "Ma'an معان",
       "kind": "town",
-      "px": 9938.0,
+      "px": 9938,
       "py": 7180.2,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
@@ -3659,7 +3659,7 @@
       "name": "Magna مقنا",
       "kind": "town",
       "px": 9759.1,
-      "py": 7556.0,
+      "py": 7556,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
@@ -3714,7 +3714,7 @@
     {
       "name": "Al Hadithah الحديثة",
       "kind": "town",
-      "px": 10195.0,
+      "px": 10195,
       "py": 6908.8,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
@@ -3779,7 +3779,7 @@
       "name": "Al Shirqat الشرقاط",
       "kind": "town",
       "px": 11302.3,
-      "py": 6028.0,
+      "py": 6028,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
@@ -3827,7 +3827,7 @@
       "name": "Tikrit تكريت",
       "kind": "city",
       "px": 11383.5,
-      "py": 6230.0,
+      "py": 6230,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
@@ -3850,7 +3850,7 @@
     {
       "name": "Rawa راوة",
       "kind": "town",
-      "px": 11063.0,
+      "px": 11063,
       "py": 6257.1,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
@@ -3859,7 +3859,7 @@
       "name": "Anah عنه",
       "kind": "town",
       "px": 11076.5,
-      "py": 6309.0,
+      "py": 6309,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
@@ -3891,7 +3891,7 @@
       "name": "Tulaiha توليها",
       "kind": "town",
       "px": 10893.7,
-      "py": 6581.0,
+      "py": 6581,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
@@ -3914,7 +3914,7 @@
     {
       "name": "Abayt أبيط",
       "kind": "town",
-      "px": 10552.0,
+      "px": 10552,
       "py": 7627.9,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
@@ -3963,7 +3963,7 @@
       "name": "Al Selselah الصلصلة",
       "kind": "town",
       "px": 10621.8,
-      "py": 8209.0,
+      "py": 8209,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
@@ -4010,8 +4010,8 @@
     {
       "name": "Al Fawwarah الفوارة",
       "kind": "town",
-      "px": 11199.0,
-      "py": 8034.0,
+      "px": 11199,
+      "py": 8034,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
@@ -4082,7 +4082,7 @@
     {
       "name": "Uyun Al Jawa عيون الجواء",
       "kind": "town",
-      "px": 11344.0,
+      "px": 11344,
       "py": 7954.7,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
@@ -4106,7 +4106,7 @@
     {
       "name": "Dukhna دخنة",
       "kind": "town",
-      "px": 11396.0,
+      "px": 11396,
       "py": 8185.7,
       "anchor": "manual-provisional",
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
@@ -9031,6 +9031,57 @@
         "lat": 40.620572,
         "lon": 20.775257
       }
+    },
+    {
+      "name": "Agios Georgios\nΔήμος Αγίου Γεωργίου Κερκύρας",
+      "variants": [
+        "Agios Georgios",
+        "Δήμος Αγίου Γεωργίου Κερκύρας"
+      ],
+      "kind": "town",
+      "px": 7016,
+      "py": 5052,
+      "anchor": "manual-visual",
+      "notes": "Reconstructed five fragmented text layers using original Corfu settlement marker."
+    },
+    {
+      "name": "Kamışlı\nКамышлы",
+      "kind": "town",
+      "px": 11663,
+      "py": 2370,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": null,
+      "parts": [
+        {
+          "name": "Kamışlı",
+          "px": 11696,
+          "py": 2366
+        },
+        {
+          "name": "Камышлы",
+          "px": 11696.5,
+          "py": 2377
+        }
+      ],
+      "notes": "Kamyshin city centre; corrected erroneous embedded-dot association.",
+      "variants": [
+        "Kamışlı",
+        "Камышлы"
+      ],
+      "textPx": 11696.25,
+      "textPy": 2371.5,
+      "anchor": "manual-geographic",
+      "lat": 50.0885,
+      "lon": 45.41277,
+      "manual": true
     }
   ],
   "controlPoints": [
@@ -9139,7 +9190,7 @@
     "dots": "data/orthography/afro-eurasia-dots.json",
     "metadataHashes": {
       "merges": "df0602427cb1bc2e9496fffde5f205517570a6894aa8ded0050f0abd800f3a8c",
-      "orthography": "c5d8e5f0bc5263065b6bd72386d3ba6dbe035b735b45a10625e06e28fb0aa4df",
+      "orthography": "a85a54ee234937df73aea409302b606b88e2d03e799dd335f8859e596997a781",
       "dots": "6118add2fe831747a1ac4648790b1f2b7344cc96fefd6da9a5b5476208fd8678"
     }
   },
@@ -9238,6 +9289,8 @@
     "Κορυτσά",
     "Curceaua",
     "Korçë",
-    "Korytsa"
+    "Korytsa",
+    "Kamışlı",
+    "Камышлы"
   ]
 }

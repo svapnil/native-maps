@@ -6125,22 +6125,6 @@
    "layer": "Shekutimi"
   },
   {
-   "name": "Absegami",
-   "kind": "town",
-   "px": 15528.5,
-   "py": 8291,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 15,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Absegami"
-  },
-  {
    "name": "Kuluulistak",
    "kind": "town",
    "px": 9095.5,
@@ -14381,22 +14365,6 @@
    "layer": "Calaakaatha"
   },
   {
-   "name": "Mahaskahod",
-   "kind": "town",
-   "px": 15101.5,
-   "py": 8463,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 15,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Mahaskahod"
-  },
-  {
    "name": "Monahassanaugh",
    "kind": "town",
    "px": 14943.5,
@@ -21949,22 +21917,6 @@
    "layer": "I·suwą́raʔ"
   },
   {
-   "name": "Wátsa·",
-   "kind": "town",
-   "px": 14651.5,
-   "py": 9062,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 15,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Wátsa·"
-  },
-  {
    "name": "Kináʔ Ki·",
    "kind": "town",
    "px": 14623.5,
@@ -23707,22 +23659,6 @@
     ]
    },
    "layer": "To:giya:sdi: ᏙᎩᏯᏍᏗ"
-  },
-  {
-   "name": "Arachuchi",
-   "kind": "town",
-   "px": 14635.5,
-   "py": 9031,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 20,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Arachuchi"
   },
   {
    "name": "Peshtank",
@@ -32941,22 +32877,6 @@
    "layer": "Ka'skonhtsherá:kon"
   },
   {
-   "name": "Manaháhta·n",
-   "kind": "city",
-   "px": 15587.5,
-   "py": 8043.5,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 23,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Manaháhta·n"
-  },
-  {
    "name": "Coaquannock",
    "kind": "city",
    "px": 15429.5,
@@ -32971,22 +32891,6 @@
     ]
    },
    "layer": "Coaquannock"
-  },
-  {
-   "name": "Potapskut",
-   "kind": "city",
-   "px": 15232.5,
-   "py": 8291.5,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 23,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Potapskut"
   },
   {
    "name": "Totaunt",

@@ -40271,128 +40271,6 @@
    "anchor": "text-centre-fallback"
   },
   {
-   "name": "Κερκύρας",
-   "kind": "town",
-   "px": 6985,
-   "py": 5074.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 12,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Κερκύρας",
-   "parts": [
-    {
-     "name": "Κερκύρας",
-     "px": 6985,
-     "py": 5074.5
-    }
-   ],
-   "anchor": "text-centre-fallback"
-  },
-  {
-   "name": "Georgios",
-   "kind": "town",
-   "px": 6987,
-   "py": 5039,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 12,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Georgios",
-   "parts": [
-    {
-     "name": "Georgios",
-     "px": 6987,
-     "py": 5039
-    }
-   ],
-   "anchor": "text-centre-fallback"
-  },
-  {
-   "name": "Agios",
-   "kind": "town",
-   "px": 6995.5,
-   "py": 5027,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 12,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Agios",
-   "parts": [
-    {
-     "name": "Agios",
-     "px": 6995.5,
-     "py": 5027
-    }
-   ],
-   "anchor": "text-centre-fallback"
-  },
-  {
-   "name": "Δήμος Αγίος",
-   "kind": "town",
-   "px": 6976.5,
-   "py": 5050.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 12,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Δήμος Αγίος",
-   "parts": [
-    {
-     "name": "Δήμος Αγίος",
-     "px": 6976.5,
-     "py": 5050.5
-    }
-   ],
-   "anchor": "text-centre-fallback"
-  },
-  {
-   "name": "Γεωργίου",
-   "kind": "town",
-   "px": 7017,
-   "py": 5053,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 12,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Γεωργίου",
-   "parts": [
-    {
-     "name": "Γεωργίου",
-     "px": 6986.5,
-     "py": 5062.5
-    }
-   ],
-   "textPx": 6986.5,
-   "textPy": 5062.5,
-   "anchor": "embedded-dot-proposed"
-  },
-  {
    "name": "Pejë",
    "kind": "town",
    "px": 7126,
@@ -58066,7 +57944,7 @@
      0
     ]
    },
-   "layer": "Kamışlı",
+   "layer": null,
    "parts": [
     {
      "name": "Kamışlı",
@@ -58079,14 +57957,17 @@
      "py": 2377
     }
    ],
-   "notes": "Reconstructed multilingual label",
+   "notes": "Kamyshin city centre; corrected erroneous embedded-dot association.",
    "variants": [
     "Kamışlı",
     "Камышлы"
    ],
    "textPx": 11696.25,
    "textPy": 2371.5,
-   "anchor": "embedded-dot-proposed"
+   "anchor": "manual-geographic",
+   "lat": 50.0885,
+   "lon": 45.41277,
+   "manual": true
   },
   {
    "name": "Jänıbek\nЖәнібек",
@@ -71296,6 +71177,20 @@
     "lat": 40.620572,
     "lon": 20.775257
    },
+   "manual": true
+  },
+  {
+   "name": "Agios Georgios\nΔήμος Αγίου Γεωργίου Κερκύρας",
+   "variants": [
+    "Agios Georgios",
+    "Δήμος Αγίου Γεωργίου Κερκύρας"
+   ],
+   "kind": "town",
+   "px": 7016,
+   "py": 5052,
+   "anchor": "manual-visual",
+   "notes": "Reconstructed five fragmented text layers using original Corfu settlement marker.",
+   "layer": null,
    "manual": true
   }
  ]
