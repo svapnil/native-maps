@@ -10,7 +10,7 @@ const KINDS = [
     paint: { 'text-color': '#6f7378' },
   },
   {
-    kind: 'water', minzoom: 9,
+    kind: 'water', minzoom: 7,
     layout: {
       'text-font': ['Noto Sans Italic'], 'text-size': 11.5, 'text-letter-spacing': 0.05,
       // keep the river-following angle from the source map
@@ -19,27 +19,27 @@ const KINDS = [
     paint: { 'text-color': '#3f7dc4', 'text-halo-color': 'rgba(170,218,255,0.6)' },
   },
   {
-    kind: 'park', minzoom: 9,
+    kind: 'park', minzoom: 8,
     layout: { 'text-size': 12 },
     paint: { 'text-color': '#3c8a3f' },
   },
   {
-    kind: 'town', minzoom: 8,
-    layout: { 'text-size': ['interpolate', ['linear'], ['zoom'], 8, 11, 12, 14] },
+    kind: 'town', minzoom: 6,
+    layout: { 'text-size': ['interpolate', ['linear'], ['zoom'], 6, 9.5, 8, 11, 12, 14] },
     paint: { 'text-color': '#3c4043' },
   },
   {
-    kind: 'region', minzoom: 7,
+    kind: 'region', minzoom: 5,
     // keep source casing: "MERIOKE" is letter-spaced caps, "Metouac" a large plain label
     layout: {
-      'text-size': ['interpolate', ['linear'], ['zoom'], 7, 12, 12, 17],
+      'text-size': ['interpolate', ['linear'], ['zoom'], 5, 10, 7, 12, 12, 17],
       'text-letter-spacing': ['case', ['==', ['get', 'name'], ['upcase', ['get', 'name']]], 0.35, 0.02],
     },
     paint: { 'text-color': ['case', ['==', ['get', 'name'], ['upcase', ['get', 'name']]], '#7f8489', '#45484d'] },
   },
   {
-    kind: 'city', minzoom: 5,
-    layout: { 'text-size': ['interpolate', ['linear'], ['zoom'], 6, 13, 12, 19] },
+    kind: 'city', minzoom: 4,
+    layout: { 'text-size': ['interpolate', ['linear'], ['zoom'], 4, 11, 6, 13, 12, 19] },
     paint: { 'text-color': '#202124' },
   },
 ];
@@ -55,7 +55,7 @@ export function addPlaceLabels(map, data) {
       source: 'places',
       minzoom,
       filter: ['==', ['get', 'kind'], kind],
-      layout: { 'text-field': ['get', 'name'], 'text-font': FONT, 'text-max-width': 8, 'text-padding': 3, ...layout },
+      layout: { 'text-field': ['get', 'name'], 'text-font': FONT, 'text-max-width': 8, 'text-padding': 2, ...layout },
       paint: { ...HALO, ...paint },
     });
   }

@@ -254,6 +254,28 @@
       "extractor": 3,
       "configSha": "245294887c5736bdfa206ad5dc0fe47f57494bf3c58a5edd449d54126bf8802a",
       "labels": 2248
+    },
+    "772913ab6a6bfb46b715ed4ad9cc27bc22e65f591970827b7f1d077fa6179cf9": {
+      "slug": "afro-eurasia",
+      "file": "sources/Romi(Ρώμη)-Caucasus-Ukraina-Tatarstan-Africa (10) (6) (5).psd",
+      "bytes": 285239474,
+      "status": "active",
+      "firstIngestedAt": "2026-12-13T21:48:39Z",
+      "lastExtractedAt": "2026-12-14T04:00:33.788Z",
+      "extractor": 3,
+      "configSha": "13537f64259a5bc602294e64d9af31f5420ed983181219a358579a15dc4e2e25",
+      "labels": 2939
+    },
+    "952e50fb17b066436fd84b5ddbd704aa403c9283559c3f402e4c1e813a748d69": {
+      "slug": "constantinople-regional",
+      "file": "sources/Constantinople (3) (1) (1).psd",
+      "bytes": 9881693,
+      "status": "active",
+      "firstIngestedAt": "2026-12-14T03:32:56Z",
+      "lastExtractedAt": "2026-12-14T04:00:33.788Z",
+      "extractor": 3,
+      "configSha": "ba77024f82661924022aa8a7d3a28270e6afd2b75b84c262dc8f925325a5fad1",
+      "labels": 41
     }
   }
 }

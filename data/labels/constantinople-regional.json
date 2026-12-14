@@ -1,0 +1,761 @@
+{
+ "source": "constantinople-regional",
+ "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/constantinople-regional.json and re-run",
+ "added": "2026-12-14T03:32:56Z",
+ "image": {
+  "file": "sources/Constantinople (3) (1) (1).psd",
+  "sha256": "952e50fb17b066436fd84b5ddbd704aa403c9283559c3f402e4c1e813a748d69",
+  "width": 3000,
+  "height": 1765
+ },
+ "controlPoints": [
+  {
+   "label": "Third Bosporus Bridge; provisional pixel midpoint",
+   "px": 1908,
+   "py": 610,
+   "lat": 41.2031,
+   "lon": 29.1117,
+   "note": "Third Bosporus Bridge; provisional pixel midpoint"
+  },
+  {
+   "label": "Second Bosporus Bridge; provisional pixel midpoint",
+   "px": 1864,
+   "py": 829,
+   "lat": 41.0913,
+   "lon": 29.062,
+   "note": "Second Bosporus Bridge; provisional pixel midpoint"
+  },
+  {
+   "label": "First Bosporus Bridge; reused geographic anchor",
+   "px": 1822,
+   "py": 921,
+   "lat": 41.04555,
+   "lon": 29.03425,
+   "note": "First Bosporus Bridge; reused geographic anchor"
+  },
+  {
+   "label": "Osmangazi Bridge; provisional pixel midpoint",
+   "px": 2508,
+   "py": 1480,
+   "lat": 40.7552,
+   "lon": 29.5157,
+   "note": "Osmangazi Bridge; provisional pixel midpoint"
+  },
+  {
+   "label": "GeoNames: Tsorlou Τσόρλου; approximate text-centre anchor",
+   "px": 29.5,
+   "py": 707,
+   "lat": 41.16069,
+   "lon": 27.80093,
+   "note": "GeoNames: Tsorlou Τσόρλου; approximate text-centre anchor"
+  },
+  {
+   "label": "GeoNames: Silymbria Σηλυμβρία; approximate text-centre anchor",
+   "px": 658,
+   "py": 858,
+   "lat": 41.07393,
+   "lon": 28.24644,
+   "note": "GeoNames: Silymbria Σηλυμβρία; approximate text-centre anchor"
+  },
+  {
+   "label": "GeoNames: Metrai Μέτραι; approximate text-centre anchor",
+   "px": 971,
+   "py": 731,
+   "lat": 41.14073,
+   "lon": 28.45967,
+   "note": "GeoNames: Metrai Μέτραι; approximate text-centre anchor"
+  },
+  {
+   "label": "GeoNames: Athyras Αθύρας; approximate text-centre anchor",
+   "px": 1157.5,
+   "py": 959,
+   "lat": 41.02072,
+   "lon": 28.58502,
+   "note": "GeoNames: Athyras Αθύρας; approximate text-centre anchor"
+  },
+  {
+   "label": "GeoNames: Khili Χηλή; approximate text-centre anchor",
+   "px": 2644.5,
+   "py": 671,
+   "lat": 41.17891,
+   "lon": 29.61085,
+   "note": "GeoNames: Khili Χηλή; approximate text-centre anchor"
+  },
+  {
+   "label": "GeoNames: Livyssa Λίβυσσα; approximate text-centre anchor",
+   "px": 2399,
+   "py": 1384,
+   "lat": 40.80276,
+   "lon": 29.43068,
+   "note": "GeoNames: Livyssa Λίβυσσα; approximate text-centre anchor"
+  },
+  {
+   "label": "GeoNames: Prainetos Πραινετός; approximate text-centre anchor",
+   "px": 2654.5,
+   "py": 1601,
+   "lat": 40.69129,
+   "lon": 29.61649,
+   "note": "GeoNames: Prainetos Πραινετός; approximate text-centre anchor"
+  }
+ ],
+ "labels": [
+  {
+   "name": "Athyras Αθύρας",
+   "kind": "town",
+   "px": 1157.5,
+   "py": 959,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Athyras Αθύρας"
+  },
+  {
+   "name": "Agios Stefanos Άγιος Στέφανος",
+   "kind": "town",
+   "px": 1496.5,
+   "py": 1069.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Agios Stefanos Άγιος Στέφανος"
+  },
+  {
+   "name": "Metrai Μέτραι",
+   "kind": "town",
+   "px": 971,
+   "py": 731,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Metrai Μέτραι"
+  },
+  {
+   "name": "Xenos Ξένος",
+   "kind": "town",
+   "px": 1312.5,
+   "py": 927,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Xenos Ξένος"
+  },
+  {
+   "name": "Silymbria Σηλυμβρία",
+   "kind": "town",
+   "px": 658,
+   "py": 858,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Silymbria Σηλυμβρία"
+  },
+  {
+   "name": "Kouperio Κουπέριο",
+   "kind": "town",
+   "px": 301,
+   "py": 452,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kouperio Κουπέριο"
+  },
+  {
+   "name": "Tsorlou Τσόρλου",
+   "kind": "city",
+   "px": 29.5,
+   "py": 707,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tsorlou Τσόρλου"
+  },
+  {
+   "name": "Livyssa Λίβυσσα",
+   "kind": "city",
+   "px": 2399,
+   "py": 1384,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Livyssa Λίβυσσα"
+  },
+  {
+   "name": "Diolkidis Διολκίδης",
+   "kind": "city",
+   "px": 2950.5,
+   "py": 1552,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Diolkidis Διολκίδης"
+  },
+  {
+   "name": "Πρίγκηπος",
+   "kind": "region",
+   "px": 1931,
+   "py": 1284.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Πρίγκηπος"
+  },
+  {
+   "name": "Pylai Πύλαι",
+   "kind": "city",
+   "px": 2172,
+   "py": 1668.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pylai Πύλαι"
+  },
+  {
+   "name": "Elaiona Akra Ελαιώνα Άκρα",
+   "kind": "town",
+   "px": 1611,
+   "py": 1028,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Elaiona Akra Ελαιώνα Άκρα"
+  },
+  {
+   "name": "Skoutario Σκουτάριο",
+   "kind": "town",
+   "px": 1806,
+   "py": 948,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Skoutario  Σκουτάριο"
+  },
+  {
+   "name": "Amikos Αμικός",
+   "kind": "town",
+   "px": 1911.5,
+   "py": 749,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Amikos  Αμικός"
+  },
+  {
+   "name": "Koralla Κόραλλα",
+   "kind": "town",
+   "px": 1975,
+   "py": 787,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Koralla Κόραλλα"
+  },
+  {
+   "name": "Iero Ιερό",
+   "kind": "town",
+   "px": 1888,
+   "py": 669,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Iero Ιερό"
+  },
+  {
+   "name": "Rhegion Ρήγιο",
+   "kind": "town",
+   "px": 1428.5,
+   "py": 988,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Rhegion Ρήγιο"
+  },
+  {
+   "name": "Peteinokhorio Πετεινοχωρίο",
+   "kind": "town",
+   "px": 1597,
+   "py": 659,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Peteinokhorio Πετεινοχωρίο"
+  },
+  {
+   "name": "Pyrgos Πύργος",
+   "kind": "town",
+   "px": 1632,
+   "py": 700,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pyrgos Πύργος"
+  },
+  {
+   "name": "Kylleos Κυλλαίος",
+   "kind": "town",
+   "px": 1812,
+   "py": 523,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kylleos Κυλλαίος"
+  },
+  {
+   "name": "Fanario Φανάριο",
+   "kind": "town",
+   "px": 1917.5,
+   "py": 555,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Fanario Φανάριο"
+  },
+  {
+   "name": "Chalcedon Χαλκηδών",
+   "kind": "town",
+   "px": 1878.5,
+   "py": 1045,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Chalcedon  Χαλκηδών"
+  },
+  {
+   "name": "Kartalimin Καρταλιμήν",
+   "kind": "town",
+   "px": 2036.5,
+   "py": 1197,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kartalimin  Καρταλιμήν"
+  },
+  {
+   "name": "Prainetos Πραινετός",
+   "kind": "town",
+   "px": 2654.5,
+   "py": 1601,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Prainetos  Πραινετός"
+  },
+  {
+   "name": "Elaia Ελαία",
+   "kind": "town",
+   "px": 2838.5,
+   "py": 1437,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Elaia  Ελαία"
+  },
+  {
+   "name": "Βόσπορος",
+   "kind": "water",
+   "px": 1860.5,
+   "py": 791.5,
+   "angle": -53.9,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Βόσπορος"
+  },
+  {
+   "name": "Προποντίδα",
+   "kind": "water",
+   "px": 1611.5,
+   "py": 1137.5,
+   "angle": -12.2,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Προποντίδα"
+  },
+  {
+   "name": "Αθύρας",
+   "kind": "water",
+   "px": 1121.5,
+   "py": 897.5,
+   "angle": 57.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Αθύρας"
+  },
+  {
+   "name": "Αθύρας",
+   "kind": "water",
+   "px": 1065.5,
+   "py": 725.5,
+   "angle": 60.1,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Αθύρας copy"
+  },
+  {
+   "name": "Βόσπορος",
+   "kind": "water",
+   "px": 1901.5,
+   "py": 635.5,
+   "angle": -49.7,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 11,
+    "color": [
+     16,
+     77,
+     170
+    ]
+   },
+   "layer": "Βόσπορος copy"
+  },
+  {
+   "name": "Mega Reuma Μέγα Ρεύμα",
+   "kind": "town",
+   "px": 1816,
+   "py": 878,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mega Reuma  Μέγα Ρεύμα"
+  },
+  {
+   "name": "Khili Χηλή",
+   "kind": "town",
+   "px": 2644.5,
+   "py": 671,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 12,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Khili Χηλή"
+  },
+  {
+   "name": "FINOUPOLI ΦΙΝΟΎΠΟΛΗ",
+   "kind": "neighborhood",
+   "px": 1823.5,
+   "py": 691,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 12,
+    "color": [
+     64,
+     64,
+     64
+    ]
+   },
+   "layer": "FINOUPOLI ΦΙΝΟΎΠΟΛΗ"
+  },
+  {
+   "name": "DIPLOKIONIO ΔΙΠΛΟΚΙΌΝΙΟ",
+   "kind": "neighborhood",
+   "px": 1767.5,
+   "py": 921.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 10,
+    "color": [
+     64,
+     64,
+     64
+    ]
+   },
+   "layer": "DIPLOKIONIO ΔΙΠΛΟΚΙΌΝΙΟ"
+  },
+  {
+   "name": "MAKROKHORI ΜΑΚΡΟΧΏΡΙ",
+   "kind": "neighborhood",
+   "px": 1490,
+   "py": 1042.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 10,
+    "color": [
+     64,
+     64,
+     64
+    ]
+   },
+   "layer": "MAKROKHORI ΜΑΚΡΟΧΏΡΙ"
+  },
+  {
+   "name": "PIKRIDIO ΠΙΚΡΊΔΙΟ",
+   "kind": "neighborhood",
+   "px": 1683,
+   "py": 921.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 10,
+    "color": [
+     64,
+     64,
+     64
+    ]
+   },
+   "layer": "PIKRIDIO ΠΙΚΡΊΔΙΟ"
+  },
+  {
+   "name": "TATAVLA ΤΑΤΑΎΛΑ",
+   "kind": "neighborhood",
+   "px": 1721.5,
+   "py": 900,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 10,
+    "color": [
+     64,
+     64,
+     64
+    ]
+   },
+   "layer": "TATAVLA ΤΑΤΑΎΛΑ"
+  },
+  {
+   "name": "KOSMIDIO ΚΟΣΜΊΔΙΟ",
+   "kind": "neighborhood",
+   "px": 1675.5,
+   "py": 872.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 10,
+    "color": [
+     64,
+     64,
+     64
+    ]
+   },
+   "layer": "KOSMIDIO ΚΟΣΜΊΔΙΟ"
+  },
+  {
+   "name": "PERA ΠΈΡΑ",
+   "kind": "neighborhood",
+   "px": 1724,
+   "py": 951,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 10,
+    "color": [
+     64,
+     64,
+     64
+    ]
+   },
+   "layer": "PERA ΠΈΡΑ"
+  },
+  {
+   "name": "FANARI ΦΑΝΆΡΙ",
+   "kind": "neighborhood",
+   "px": 1686.5,
+   "py": 947,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 10,
+    "color": [
+     64,
+     64,
+     64
+    ]
+   },
+   "layer": "FANARI ΦΑΝΆΡΙ"
+  },
+  {
+   "name": "Constantinople\nΚωνσταντινούπολη",
+   "variants": [
+    "Constantinople",
+    "Κωνσταντινούπολη"
+   ],
+   "kind": "city",
+   "px": 1715,
+   "py": 987.75,
+   "notes": "Consolidated bilingual city label.",
+   "layer": null,
+   "manual": true
+  }
+ ]
+}
