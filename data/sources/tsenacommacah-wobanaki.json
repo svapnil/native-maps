@@ -83,6 +83,486 @@
       "px": 13753,
       "py": 4721.5,
       "notes": "rasterized in PSD (layer 'Lusum')"
+    },
+    {
+      "name": "Šəwanháki\nMetouac",
+      "kind": "region",
+      "px": 14924.5,
+      "py": 4725.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "lat": 40.81,
+      "lon": -73.02,
+      "angle": -18,
+      "anchor": "manual-geographic",
+      "notes": "Indigenous names for Long Island. Šəwanháki is the primary Lenape name; Metouac is retained as an alternative historical name. Island label position selected cartographically."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 10232.5,
+      "py": 7055.5,
+      "angle": 20.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 40.184433,
+      "lon": -74.742654,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 10220.5,
+      "py": 7234.5,
+      "angle": 4.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 40.137409,
+      "lon": -74.746771,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 9847,
+      "py": 7444,
+      "angle": -23.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 40.082332,
+      "lon": -74.874921,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 9217.5,
+      "py": 7843.5,
+      "angle": -16.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 39.97718,
+      "lon": -75.090907,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 8655.5,
+      "py": 8317.5,
+      "angle": 2.0,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 39.852209,
+      "lon": -75.283733,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 9925,
+      "py": 6723.5,
+      "angle": 71.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 40.271564,
+      "lon": -74.848159,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 9745,
+      "py": 6526.5,
+      "angle": 44.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 40.323212,
+      "lon": -74.909918,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 9602,
+      "py": 6246,
+      "angle": 61.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 40.396683,
+      "lon": -74.958982,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 9311.5,
+      "py": 6111.5,
+      "angle": 81.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 40.431884,
+      "lon": -75.058655,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 9293,
+      "py": 5677,
+      "angle": 55.0,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 40.545475,
+      "lon": -75.065002,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 8965,
+      "py": 5193,
+      "angle": 126.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 40.671781,
+      "lon": -75.177541,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 9034.5,
+      "py": 4772,
+      "angle": 12.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 40.781451,
+      "lon": -75.153695,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 9337,
+      "py": 4404,
+      "angle": 63.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 40.877167,
+      "lon": -75.049905,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 9681.5,
+      "py": 3404.5,
+      "angle": -31.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 41.136437,
+      "lon": -74.931705,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 9889.5,
+      "py": 3009,
+      "angle": -59.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 41.238748,
+      "lon": -74.860339,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 10064,
+      "py": 2741,
+      "angle": -44.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 41.307986,
+      "lon": -74.800467,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 10325,
+      "py": 2562,
+      "angle": -24.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 41.354189,
+      "lon": -74.710916,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 10228,
+      "py": 2254,
+      "angle": -29.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 41.433613,
+      "lon": -74.744198,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Ləná·p·e·y sí·pu",
+      "kind": "water",
+      "px": 9709,
+      "py": 2060.5,
+      "angle": 27.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "lat": 41.483462,
+      "lon": -74.92227,
+      "anchor": "manual-geographic",
+      "notes": "Restored complete Delaware River hydronym; original position and rotation preserved."
+    },
+    {
+      "name": "Pʌ̨·hsa·k",
+      "kind": "town",
+      "px": 15263.5,
+      "py": 4817,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "notes": "Orthographic correction of PSD label 'Pʌ·hsa·k'"
+    },
+    {
+      "name": "Akʌ̨·mʌ̨·ma·k",
+      "kind": "town",
+      "px": 15496.5,
+      "py": 4848,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "notes": "Orthographic correction of PSD label 'Akʌ·mʌ·ma·k'"
+    },
+    {
+      "name": "Wʌ̨·pəməsək",
+      "kind": "town",
+      "px": 15673,
+      "py": 4423.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "notes": "Orthographic correction of PSD label 'Wʌ·pəməsək'"
+    },
+    {
+      "name": "Si·pʌ̨·ma·k",
+      "kind": "town",
+      "px": 15673.5,
+      "py": 4905.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "notes": "Orthographic correction of PSD label 'Si·pʌ·ma·k'"
+    },
+    {
+      "name": "Aʌ̨·kawi·",
+      "kind": "city",
+      "px": 14556,
+      "py": 3369,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 30,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "notes": "Orthographic correction of PSD label 'Aʌ·kawi·'"
     }
   ],
   "controlPoints": [
@@ -188,5 +668,15 @@
       "lat": 38.6837,
       "lon": -77.2603
     }
+  ],
+  "exclude": [
+    "Metouac",
+    "sí·pu",
+    "Ləná·p·e·y",
+    "Pʌ·hsa·k",
+    "Akʌ·mʌ·ma·k",
+    "Wʌ·pəməsək",
+    "Si·pʌ·ma·k",
+    "Aʌ·kawi·"
   ]
 }

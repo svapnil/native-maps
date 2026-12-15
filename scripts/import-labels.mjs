@@ -79,7 +79,7 @@ for (let i = sources.length - 1; i >= 0; i--) {
   if (sources[i].doc.skipImport) {
     console.log(`⚠ ${sources[i].file}: skipImport — ${sources[i].doc.skipImport}`);
     sources.splice(i, 1);
-  } else if ((sources[i].doc.controlPoints?.length ?? 0) < 2) {
+  } else if (sources[i].doc.coordinateMode !== 'geographic' && (sources[i].doc.controlPoints?.length ?? 0) < 2) {
     console.log(`⚠ ${sources[i].file}: fewer than 2 control points — not imported yet`);
     sources.splice(i, 1);
   }
@@ -101,7 +101,20 @@ for (const s of sources) {
 
 for (const s of sources) {
   console.log(`${s.file}  (added ${s.added || '?'}):`);
-  const toLngLat = georeferencer(s.doc.controlPoints);
+  const geographic = s.doc.coordinateMode === 'geographic';
+
+  if (geographic) {
+    for (const l of s.doc.labels) {
+      if (!Number.isFinite(l.lat) || !Number.isFinite(l.lon) ||
+          Math.abs(l.lat) > 90 || Math.abs(l.lon) > 180) {
+        throw new Error(`Invalid geographic coordinates: ${s.name}: ${l.name}`);
+      }
+    }
+  }
+
+  const toLngLat = geographic
+    ? null
+    : georeferencer(s.doc.controlPoints);
   s.labels = s.doc.labels.map((l) => {
     const [lon, lat] = l.lat != null ? [l.lon, l.lat] : toLngLat(l.px, l.py);
     return { ...l, lon, lat, key: fold(l.name), source: s.name };
@@ -110,7 +123,7 @@ for (const s of sources) {
   // grown to cover the source's own labels (text can overhang the canvas edge)
   const { width, height } = s.doc.image ?? {};
   const pts = s.labels.map((l) => [l.lon, l.lat]);
-  if (width && height && s.doc.controlPoints.length >= 2) pts.push(toLngLat(0, 0), toLngLat(width, height));
+  if (!geographic && width && height && s.doc.controlPoints.length >= 2) pts.push(toLngLat(0, 0), toLngLat(width, height));
   if (pts.length) s.footprint = {
     w: Math.min(...pts.map((p) => p[0])), e: Math.max(...pts.map((p) => p[0])),
     s: Math.min(...pts.map((p) => p[1])), n: Math.max(...pts.map((p) => p[1])),
@@ -132,7 +145,7 @@ for (let i = 1; i < sources.length; i++) {
     const alive = older.labels.filter((l) => !l.supersededBy);
     const overlap = alive.filter((l) => inFootprint(l, newer.footprint));
     const matched = overlap.filter((l) => sameNameNearby(l, newer.labels));
-    const isRevision = older.priority === newer.priority && overlap.length >= REVISION_MIN_LABELS && matched.length / overlap.length >= REVISION_SHARE;
+    const isRevision = newer.doc.coordinateMode !== 'geographic' && older.doc.coordinateMode !== 'geographic' && older.priority === newer.priority && overlap.length >= REVISION_MIN_LABELS && matched.length / overlap.length >= REVISION_SHARE;
     const drop = isRevision ? overlap : alive.filter((l) => sameNameNearby(l, newer.labels));
     for (const l of drop) l.supersededBy = newer.name;
     if (drop.length) {

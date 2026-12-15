@@ -1,0 +1,864 @@
+{
+  "coordinateMode": "geographic",
+  "added": "2026-12-15T07:34:36.100321+00:00",
+  "labels": [
+    {
+      "name": "Ru thong\nརུ་ཐོང",
+      "kind": "town",
+      "lat": 33.384167,
+      "lon": 79.73,
+      "notes": "日土镇 Rìtǔ Zhèn, Rutog, Ngari; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Yong chu\nཡོང་ཆུ",
+      "kind": "town",
+      "lat": 32.92864,
+      "lon": 93.14801,
+      "notes": "永曲乡 Yǒngqū Xiāng, Nyainrong, Nagqu; ; Sources: https://mapcarta.com/N3318450277; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Seng ge kha 'bab\nསེང་གེ་ཁ་འབབ",
+      "kind": "city",
+      "lat": 32.502222,
+      "lon": 80.0975,
+      "notes": "狮泉河镇 Shīquánhé Zhèn, Gar, Ngari; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Spang mer\nསྤང་མེར",
+      "kind": "town",
+      "lat": 32.47186,
+      "lon": 92.03822,
+      "notes": "Bangmer, Amdo, Nagqu; ; Sources: https://mapcarta.com/N2706003969; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Dge rgyas\nདགེ་རྒྱས",
+      "kind": "town",
+      "lat": 32.393056,
+      "lon": 81.139722,
+      "notes": "革吉镇 Géjí Zhèn, Ngari; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Sger rtse\nསྒེར་རྩེ",
+      "kind": "town",
+      "lat": 32.305,
+      "lon": 84.059444,
+      "notes": "改则镇 Gǎizé Zhèn, Ngari; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Mtsho dmar\nམཚོ་དམར",
+      "kind": "town",
+      "lat": 32.16075,
+      "lon": 91.45153,
+      "notes": "措玛乡 Cuòmǎ Xiāng, Amdo, Nagqu; ; Sources: https://mapcarta.com/N2708807453; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Nyi ma\nཉི་མ",
+      "kind": "town",
+      "lat": 31.789444,
+      "lon": 87.233611,
+      "notes": "尼玛镇 Nímǎ Zhèn, Nagqu; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "'jo mda'\nའཇོ་མདའ",
+      "kind": "town",
+      "lat": 31.498889,
+      "lon": 98.213333,
+      "notes": "江达镇 Jiāngdá Zhèn, Qamdo; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Mtho ling\nམཐོ་ལིང",
+      "kind": "town",
+      "lat": 31.480833,
+      "lon": 79.801667,
+      "notes": "托林镇 Tuōlín Zhèn, Zanda, Ngari; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Nag chu\nནག་ཆུ",
+      "kind": "city",
+      "lat": 31.4775,
+      "lon": 92.053056,
+      "notes": "那曲 Nàqū, Nagqu; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Steng chen\nསྟེང་ཆེན",
+      "kind": "town",
+      "lat": 31.414444,
+      "lon": 95.595556,
+      "notes": "丁青镇 Dīngqīng Zhèn, Qamdo; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Ri bo che\nརི་བོ་ཆེ",
+      "kind": "town",
+      "lat": 31.370833,
+      "lon": 96.503889,
+      "notes": "类乌齐镇 Lèiwūqí Zhèn, Riwoqê, Qamdo; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Sa mdo\nས་མདོ",
+      "kind": "town",
+      "lat": 31.218611,
+      "lon": 96.601111,
+      "notes": "桑多镇 Sāngduō Zhèn, Riwoqê, Qamdo; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Chab mdo\nཆབ་མདོ",
+      "kind": "city",
+      "lat": 31.144444,
+      "lon": 97.1775,
+      "notes": "昌都 Chāngdū, Qamdo; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Mtsho chen\nམཚོ་ཆེན",
+      "kind": "town",
+      "lat": 31.020833,
+      "lon": 85.1575,
+      "notes": "措勤镇 Cuòqín Zhèn, Ngari; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Shan rtsa\nཤན་རྩ",
+      "kind": "town",
+      "lat": 30.931389,
+      "lon": 88.707222,
+      "notes": "申扎镇 Shēnzhā Zhèn, Nagqu; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rdzi tho\nརྫི་ཐོ",
+      "kind": "town",
+      "lat": 30.743611,
+      "lon": 95.824167,
+      "notes": "孜托镇 Zītuō Zhèn, Lhorong, Qamdo; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Dkyil thang\nདཀྱིལ་ཐང",
+      "kind": "town",
+      "lat": 30.732222,
+      "lon": 97.346389,
+      "notes": "吉塘镇 Jítáng Zhèn, Chagyab, Qamdo; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Yos chags\nཡོས་ཆགས",
+      "kind": "town",
+      "lat": 30.59324,
+      "lon": 91.88104,
+      "notes": "油恰乡 Yóuqià Xiāng, Seni, Nagqu; ; Sources: https://mapcarta.com/28503354; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Byams mdun\nབྱམས་མདུན",
+      "kind": "town",
+      "lat": 30.573611,
+      "lon": 97.975,
+      "notes": "Qamdün, Chagyab, Qamdo; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "'dam chu kha\nའདམ་ཆུ་ཁ",
+      "kind": "town",
+      "lat": 30.477778,
+      "lon": 91.105278,
+      "notes": "当曲卡镇 Dāngqǔkǎ Zhèn, Damxung, Lhasa; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Pad ma\nཔད་མ",
+      "kind": "town",
+      "lat": 30.056111,
+      "lon": 96.918056,
+      "notes": "白玛镇 Báimǎ Zhèn, Baxoi, Qamdo; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Klu nang\nཀླུ་ནང",
+      "kind": "town",
+      "lat": 29.948889,
+      "lon": 94.798056,
+      "notes": "鲁朗镇 Lǔlǎng Zhèn, Nyingchi; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Dga' ldan chos 'khor\nདགའ་ལྡན་ཆོས་འཁོར",
+      "kind": "town",
+      "lat": 29.899167,
+      "lon": 91.257222,
+      "notes": "甘丹曲果镇 Gāndānqūguǒ Zhèn, Lhünzhub, Lhasa; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Khrab rmog\nཁྲབ་རྨོག",
+      "kind": "town",
+      "lat": 29.859167,
+      "lon": 95.770556,
+      "notes": "扎木镇 Zhāmù Zhèn, Bomê, Nyingchi; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rnam gling\nརྣམ་གླིང",
+      "kind": "town",
+      "lat": 29.685278,
+      "lon": 89.095556,
+      "notes": "南木林镇 Nánmùlín Zhèn, Xigazê; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Lha sa\nལྷ་ས",
+      "kind": "city",
+      "lat": 29.65,
+      "lon": 91.1,
+      "notes": "拉萨 Lāsà, Lhasa; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Nying khri\nཉིང་ཁྲི",
+      "kind": "town",
+      "lat": 29.577222,
+      "lon": 94.483611,
+      "notes": "林芝镇 Línzhī Zhèn, Nyingchi (old town); ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Dar rong\nདར་རོང",
+      "kind": "town",
+      "lat": 29.434444,
+      "lon": 90.163056,
+      "notes": "塔荣镇 Tǎróng Zhèn, Nyêmo, Lhasa; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Me tog\nམེ་ཏོག",
+      "kind": "town",
+      "lat": 29.3275,
+      "lon": 95.330278,
+      "notes": "墨脱镇 Mòtuō Zhèn, Nyingchi; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "'phrang sgo\nའཕྲང་སྒོ",
+      "kind": "town",
+      "lat": 29.298056,
+      "lon": 84.435278,
+      "notes": "昌果乡 Chāngguǒ Xiāng, Saga, Xigazê; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Skyid gshongs\nསྐྱིད་གཤོངས",
+      "kind": "town",
+      "lat": 29.292778,
+      "lon": 90.981667,
+      "notes": "吉雄镇 Jíxióng Zhèn, Konggar, Lhoka; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Gzhis ka rtse\nགཞིས་ཀ་རྩེ",
+      "kind": "city",
+      "lat": 29.2725,
+      "lon": 88.881111,
+      "notes": "日喀则 Rìkāzé, Xigazê; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rtsed thang\nརྩེད་ཐང",
+      "kind": "city",
+      "lat": 29.243611,
+      "lon": 91.7725,
+      "notes": "泽当镇 Zédāng Zhèn, Nêdong, Lhoka; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Sman gling\nསྨན་གླིང",
+      "kind": "town",
+      "lat": 29.215833,
+      "lon": 94.210833,
+      "notes": "米林镇 Mǐlín Zhèn, Nyingchi; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Dge sdings\nདགེ་སྡིངས",
+      "kind": "town",
+      "lat": 29.211944,
+      "lon": 88.358333,
+      "notes": "吉定镇 Jídìng Zhèn, Sa'gya, Xigazê; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Lha rtse\nལྷ་རྩེ",
+      "kind": "town",
+      "lat": 29.157778,
+      "lon": 87.691389,
+      "notes": "拉孜镇 Lāzī Zhèn, Xigazê; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Ngar rab\nངར་རབ",
+      "kind": "town",
+      "lat": 29.144722,
+      "lon": 92.590556,
+      "notes": "安绕镇 Ānrào Zhèn, Gyaca, Lhoka; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rgya tsha\nརྒྱ་ཚ",
+      "kind": "town",
+      "lat": 29.139167,
+      "lon": 92.661389,
+      "notes": "加查镇 Jiāchá Zhèn, Gyaca, Lhoka; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Chu shar\nཆུ་ཤར",
+      "kind": "town",
+      "lat": 29.088611,
+      "lon": 87.635278,
+      "notes": "曲下镇 Qūxià Zhèn, Lhazê, Xigazê; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Snang\nསྣང",
+      "kind": "town",
+      "lat": 29.0475,
+      "lon": 93.073056,
+      "notes": "朗镇 Lǎng Zhèn, Nang, Nyingchi; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Sna dkar rtse\nསྣ་དཀར་རྩེ",
+      "kind": "town",
+      "lat": 28.969444,
+      "lon": 90.396944,
+      "notes": "浪卡子镇 Làngkǎzǐ Zhèn, Lhoka; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rgyal rtse\nརྒྱལ་རྩེ",
+      "kind": "town",
+      "lat": 28.915,
+      "lon": 89.601389,
+      "notes": "江孜镇 Jiāngzī Zhèn, Xigazê; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Sa skya\nས་སྐྱ",
+      "kind": "town",
+      "lat": 28.902222,
+      "lon": 88.02,
+      "notes": "萨迦镇 Sàjiā Zhèn, Xigazê; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rdzong dga'\nརྫོང་དགའ",
+      "kind": "town",
+      "lat": 28.853889,
+      "lon": 85.296111,
+      "notes": "宗嘎镇 Zōnggā Zhèn, Gyirong, Xigazê; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "'gro ba dgon\nའགྲོ་བ་དགོན",
+      "kind": "town",
+      "lat": 28.663333,
+      "lon": 97.465,
+      "notes": "竹瓦根镇 Zhúwǎgēn Zhèn, Zayü, Nyingchi; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Shel dkar\nཤེལ་དཀར",
+      "kind": "town",
+      "lat": 28.661389,
+      "lon": 87.121944,
+      "notes": "协格尔镇 Xiégé'ěr Zhèn, Tingri, Xigazê; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rdza yul rong smad\nརྫ་ཡུལ་རོང་སྨད",
+      "kind": "town",
+      "lat": 28.503333,
+      "lon": 97.017778,
+      "notes": "下察隅镇 Xiàcháyú Zhèn, Zayü, Nyingchi; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Skyid rong\nསྐྱིད་རོང",
+      "kind": "town",
+      "lat": 28.395,
+      "lon": 85.326667,
+      "notes": "吉隆镇 Jílóng Zhèn, Gyirong, Xigazê; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Gam pa\nགམ་པ",
+      "kind": "town",
+      "lat": 28.276667,
+      "lon": 88.516944,
+      "notes": "岗巴镇 Gǎngbā Zhèn, Xigazê; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Gnya' lam\nགཉའ་ལམ",
+      "kind": "town",
+      "lat": 28.159167,
+      "lon": 85.978611,
+      "notes": "聂拉木镇 Nièlāmù Zhèn, Xigazê; ; Sources: https://arhiiv.eki.ee/knab/valik/cn54.htm",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "'gram\nའགྲམ",
+      "kind": "town",
+      "lat": 27.9873,
+      "lon": 85.9832,
+      "notes": "樟木镇 Zhāngmù Zhèn, Nyalam, Xigazê; ; Sources: https://en.wikipedia.org/wiki/Zhangmu",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Shar gsing ma\nཤར་གསིང་མ",
+      "kind": "town",
+      "lat": 27.4819,
+      "lon": 88.9073,
+      "notes": "下司马镇 Xiàsīmǎ Zhèn, Yadong, Xigazê; ; Sources: https://en.wikipedia.org/wiki/Yadong_County",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Chab cha\nཆབ་ཆ",
+      "kind": "city",
+      "lat": 36.29054,
+      "lon": 100.61709,
+      "notes": "恰卜恰镇 Qiàbǔqià Zhèn, Gonghe, Hainan, Qīnghǎi; Attested alternative to modern Tibetan name gser chen.; Sources: https://mapcarta.com/15942484; https://www.namsebangdzo.com/Mapping-the-Tibetan-World-p/12636.htm; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rong bo\nརོང་བོ",
+      "kind": "town",
+      "lat": 35.5148,
+      "lon": 102.016,
+      "notes": "隆务镇 Lóngwù Zhèn, Tongren, Huangnan, Qīnghǎi; ; Sources: https://places.kmaps.virginia.edu/features/17755; https://mapcarta.com/15939860; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rma phra li\nརྨ་ཕྲ་ལི",
+      "kind": "town",
+      "lat": 34.91692,
+      "lon": 98.21202,
+      "notes": "玛查理镇 Mǎchálǐ Zhèn, Madoi, Golog, Qīnghǎi; ; Sources: https://mapcarta.com/N8759257195; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rta bo\nརྟ་བོ",
+      "kind": "town",
+      "lat": 34.47553,
+      "lon": 100.24504,
+      "notes": "大武镇 Dàwǔ Zhèn, Maqen, Golog, Qīnghǎi; ; Sources: https://mapcarta.com/15972384; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "'bri chu\nའབྲི་ཆུ",
+      "kind": "town",
+      "lat": 34.30564,
+      "lon": 95.49952,
+      "notes": "治渠乡 Zhìqú Xiāng, Yushu, Qīnghǎi; ; Sources: https://mapcarta.com/N3316671851; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Kho chu\nཁོ་ཆུ",
+      "kind": "town",
+      "lat": 33.97355,
+      "lon": 99.90207,
+      "notes": "柯曲镇 Kēqǔ Zhèn, Gande, Golog, Qīnghǎi; ; Sources: https://mapcarta.com/14906388; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rgyu smad\nརྒྱུ་སྨད",
+      "kind": "town",
+      "lat": 33.756,
+      "lon": 99.65,
+      "notes": "吉迈镇 Jímài Zhèn, Darlag, Golog, Qīnghǎi; ; Sources: https://en.wikipedia.org/wiki/Gy%C3%BCmai",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Sog ru\nསོག་རུ",
+      "kind": "town",
+      "lat": 33.53166,
+      "lon": 100.93388,
+      "notes": "索乎日麻乡 Suǒhūrìmá Xiāng, Golog, Qīnghǎi; ; Sources: https://mapcarta.com/N3296528968; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Khri dbang\nཁྲི་དབང",
+      "kind": "town",
+      "lat": 33.37148,
+      "lon": 97.10461,
+      "notes": "称文镇 Chēngwén Zhèn, Chindu, Yushu, Qīnghǎi; ; Sources: https://en.wikipedia.org/wiki/Chindu_County; https://mapcarta.com/25436488; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Skye dgu mdo\nསྐྱེ་དགུ་མདོ",
+      "kind": "city",
+      "lat": 33.003,
+      "lon": 97.01,
+      "notes": "结古 Jiégǔ, Yushu, Qīnghǎi; ; Sources: https://en.wikipedia.org/wiki/Gy%C3%AAgu",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Bya phug thang\nབྱ་ཕུག་ཐང",
+      "kind": "town",
+      "lat": 32.9,
+      "lon": 95.3,
+      "notes": "萨呼腾镇 Sàhūténg Zhèn, Zadoi, Yushu, Qīnghǎi; ; Sources: https://en.wikipedia.org/wiki/Qapugtang",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Shar mda'\nཤར་མདའ",
+      "kind": "town",
+      "lat": 32.2057,
+      "lon": 96.47316,
+      "notes": "香达镇 Xiāngdá Zhèn, Nangqen, Yushu, Qīnghǎi; ; Sources: https://mapcarta.com/N11533154689; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Bla brang\nབླ་བྲང",
+      "kind": "town",
+      "lat": 35.2,
+      "lon": 102.5175,
+      "notes": "拉卜楞镇 Lābǔléng Zhèn, Xiahe, Gannan, Gānsù; ; Sources: https://en.wikipedia.org/wiki/Labrang_Town",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Bsang khog\nབསང་ཁོག",
+      "kind": "town",
+      "lat": 35.12525,
+      "lon": 102.4236,
+      "notes": "桑科镇 Sāngkē Zhèn, Gannan, Gānsù; ; Sources: https://mapcarta.com/15939444; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Mdzod dge stod ma\nམཛོད་དགེ་སྟོད་མ",
+      "kind": "town",
+      "lat": 35.05506,
+      "lon": 103.13131,
+      "notes": "佐盖多玛乡 Zuǒgàiduōmǎ Xiāng, Gannan, Gānsù; ; Sources: https://mapcarta.com/27238638; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Gtsos\nགཙོས",
+      "kind": "city",
+      "lat": 35.0002,
+      "lon": 102.9103,
+      "notes": "合作市 Hézuò Shì, Gannan, Gānsù; ; Sources: https://en.wikipedia.org/wiki/Hezuo",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Stag tshang lha mo\nསྟག་ཚང་ལྷ་མོ",
+      "kind": "town",
+      "lat": 34.09139,
+      "lon": 102.63639,
+      "notes": "郎木寺镇 Lángmùsì Zhèn, Luqu, Gannan, Gānsù / Zoigê, Sìchuān; ; Sources: https://en.wikipedia.org/wiki/Langmusi",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Gtsang pa\nགཙང་པ",
+      "kind": "town",
+      "lat": 34.04049,
+      "lon": 103.79082,
+      "notes": "桑坝乡 Sāngbà Xiāng, Gannan, Gānsù; ; Sources: https://mapcarta.com/N2105587284; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Nyin ngo\nཉིན་ངོ",
+      "kind": "town",
+      "lat": 33.96083,
+      "lon": 103.55052,
+      "notes": "尼傲乡 Ní'ào Xiāng, Gannan, Gānsù; ; Sources: https://mapcarta.com/N2105587135; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rta ra\nརྟ་ར",
+      "kind": "town",
+      "lat": 33.86673,
+      "lon": 103.3392,
+      "notes": "达拉乡 Dálā Xiāng, Gannan, Gānsù; ; Sources: https://mapcarta.com/N2105586899; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rdo ra\nརྡོ་ར",
+      "kind": "town",
+      "lat": 33.8147,
+      "lon": 103.87472,
+      "notes": "多儿乡 Duō'ér Xiāng, Gannan, Gānsù; ; Sources: https://mapcarta.com/N6018806819; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Gling ba\nགླིང་བ",
+      "kind": "town",
+      "lat": 33.84934,
+      "lon": 102.62465,
+      "notes": "Nenwa, Ngawa, Sìchuān; ; Sources: https://mapcarta.com/26262312; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Thang skor\nཐང་སྐོར",
+      "kind": "town",
+      "lat": 33.41123,
+      "lon": 102.46754,
+      "notes": "唐克镇 Tángkè Zhèn, Ngawa, Sìchuān; ; Sources: https://mapcarta.com/15932532; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "'ju sgar\nའཇུ་སྒར",
+      "kind": "town",
+      "lat": 32.9765,
+      "lon": 98.09773,
+      "notes": "尼呷镇 Nígā Zhèn, Sêrxü, Garzê, Sìchuān; ; Sources: https://mapcarta.com/N2355670581; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rnga ba\nརྔ་བ",
+      "kind": "town",
+      "lat": 32.9,
+      "lon": 101.7,
+      "notes": "阿坝镇 Ābà Zhèn, Ngawa, Sìchuān; ; Sources: https://en.wikipedia.org/wiki/Ngawa_Town; https://en.wikipedia.org/wiki/Ngawa_County",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Khyung mchu\nཁྱུང་མཆུ",
+      "kind": "town",
+      "lat": 32.79797,
+      "lon": 102.54421,
+      "notes": "邛溪镇 Qióngxī Zhèn, Hongyuan, Ngawa, Sìchuān; ; Sources: https://places.kmaps.virginia.edu/features/15766; https://mapcarta.com/N811085620; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Lo phyug\nལོ་ཕྱུག",
+      "kind": "town",
+      "lat": 32.46863,
+      "lon": 97.9947,
+      "notes": "洛须镇 Luòxū Zhèn, Sêrxü, Garzê, Sìchuān; ; Sources: https://mapcarta.com/N1755952414; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Zla stod\nཟླ་སྟོད",
+      "kind": "town",
+      "lat": 32.37446,
+      "lon": 99.58455,
+      "notes": "大德乡 Dàdé Xiāng, Garzê, Sìchuān; ; Sources: https://mapcarta.com/N4143345865; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "'dzi stod\nའཛི་སྟོད",
+      "kind": "town",
+      "lat": 32.30629,
+      "lon": 101.26978,
+      "notes": "上壤塘乡 Shàngrǎngtáng Xiāng, Ngawa, Sìchuān; ; Sources: https://mapcarta.com/N3329529393; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rdzogs chen\nརྫོགས་ཆེན",
+      "kind": "town",
+      "lat": 32.13011,
+      "lon": 98.86523,
+      "notes": "Dzogchen, Dêgê, Garzê, Sìchuān; ; Sources: https://mapcarta.com/N768265995; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Mkhar sum mdo\nམཁར་སུམ་མདོ",
+      "kind": "town",
+      "lat": 32.05573,
+      "lon": 98.39741,
+      "notes": "卡松渡乡 Kǎsōngdù Xiāng, Garzê, Sìchuān; ; Sources: https://mapcarta.com/N1755861659; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Tsha rtswa\nཚ་རྩྭ",
+      "kind": "town",
+      "lat": 32.0322,
+      "lon": 99.72822,
+      "notes": "茶扎乡 Cházhā Xiāng, Garzê, Sìchuān; ; Sources: https://mapcarta.com/N4143345864; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Lta rgyal gling\nལྟ་རྒྱལ་གླིང",
+      "kind": "town",
+      "lat": 32.01737,
+      "lon": 102.61452,
+      "notes": "刷经寺镇 Shuājīngsì Zhèn, Ngawa, Sìchuān; ; Sources: https://mapcarta.com/15935216; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "'bar khams\nའབར་ཁམས",
+      "kind": "city",
+      "lat": 31.9022,
+      "lon": 102.2202,
+      "notes": "马尔康 Mǎ'ěrkāng, Ngawa, Sìchuān; ; Sources: https://places.kmaps.virginia.edu/features/15684; https://mapcarta.com/15979414; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Sde dge\nསྡེ་དགེ",
+      "kind": "town",
+      "lat": 31.80806,
+      "lon": 98.57861,
+      "notes": "更庆镇 Gēngqìng Zhèn, Dêgê, Garzê, Sìchuān; ; Sources: https://en.wikipedia.org/wiki/Derge",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Thugs chen\nཐུགས་ཆེན",
+      "kind": "town",
+      "lat": 31.80191,
+      "lon": 101.65528,
+      "notes": "观音桥镇 Guānyīnqiáo Zhèn, Ngawa, Sìchuān; ; Sources: https://mapcarta.com/N4176917556; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Pho shul\nཕོ་ཤུལ",
+      "kind": "town",
+      "lat": 31.77777,
+      "lon": 101.31153,
+      "notes": "蒲西乡 Púxī Xiāng, Ngawa, Sìchuān; ; Sources: https://mapcarta.com/N3330051075; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Dkar mdzes\nདཀར་མཛེས",
+      "kind": "town",
+      "lat": 31.6273,
+      "lon": 99.9887,
+      "notes": "甘孜镇 Gānzī Zhèn, Garzê, Sìchuān; ; Sources: https://en.wikipedia.org/wiki/Garz%C3%AA_Town",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Gter lung\nགཏེར་ལུང",
+      "kind": "town",
+      "lat": 31.55047,
+      "lon": 99.13773,
+      "notes": "登龙乡 Dēnglóng Xiāng, Baiyü, Garzê, Sìchuān; ; Sources: https://mapcarta.com/N1755809439; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Ma ne\nམ་ནེ",
+      "kind": "town",
+      "lat": 31.17428,
+      "lon": 101.93689,
+      "notes": "马奈镇 Mǎnài Zhèn, Ngawa, Sìchuān; ; Sources: https://mapcarta.com/26315312; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Gtsang mdo\nགཙང་མདོ",
+      "kind": "town",
+      "lat": 31.12265,
+      "lon": 99.01587,
+      "notes": "章都乡 Zhāngdū Xiāng, Garzê, Sìchuān; ; Sources: https://mapcarta.com/N1755809590; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Che lung\nཆེ་ལུང",
+      "kind": "town",
+      "lat": 31.03255,
+      "lon": 102.18615,
+      "notes": "宅垄镇 Zháilǒng Zhèn, Ngawa, Sìchuān; ; Sources: https://mapcarta.com/N1703112654; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rta 'u\nརྟ་འུ",
+      "kind": "town",
+      "lat": 30.983333,
+      "lon": 101.116667,
+      "notes": "鲜水镇 Xiānshuǐ Zhèn, Daofu, Garzê, Sìchuān; ; Sources: https://places.kmaps.virginia.edu/features/1085/descriptions/1578",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Shang long gshis\nཤང་ལོང་གཤིས",
+      "kind": "town",
+      "lat": 30.95455,
+      "lon": 100.19749,
+      "notes": "雄龙西乡 Xiónglóngxī Xiāng, Garzê, Sìchuān; ; Sources: https://mapcarta.com/N4127568390; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Sga rje\nསྒ་རྗེ",
+      "kind": "town",
+      "lat": 30.77524,
+      "lon": 99.03764,
+      "notes": "盖玉镇 Gàiyù Zhèn, Garzê, Sìchuān; ; Sources: https://mapcarta.com/N1755809447; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Lha sgang\nལྷ་སྒང",
+      "kind": "town",
+      "lat": 30.32167,
+      "lon": 101.51972,
+      "notes": "塔公镇 Tǎgōng Zhèn, Kangding, Garzê, Sìchuān; ; Sources: https://en.wikipedia.org/wiki/Tagong",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "'ba' thang\nའབའ་ཐང",
+      "kind": "town",
+      "lat": 30.02,
+      "lon": 99.25,
+      "notes": "夏邛镇 Xiàqióng Zhèn, Batang, Garzê, Sìchuān; ; Sources: https://en.wikipedia.org/wiki/Batang_County; https://en.wikipedia.org/wiki/Batang,_Sichuan",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Dar rtse mdo\nདར་རྩེ་མདོ",
+      "kind": "city",
+      "lat": 29.9985,
+      "lon": 101.9569,
+      "notes": "康定 Kāngdìng, Garzê, Sìchuān; ; Sources: https://en.wikipedia.org/wiki/Kangding",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Mkhar mthon po\nམཁར་མཐོན་པོ",
+      "kind": "town",
+      "lat": 29.983333,
+      "lon": 100.266667,
+      "notes": "高城镇 Gāochéng Zhèn, Litang, Garzê, Sìchuān; ; Sources: https://places.kmaps.virginia.edu/features/1094/descriptions/1580",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Sa bde\nས་བདེ",
+      "kind": "town",
+      "lat": 29.62295,
+      "lon": 101.36809,
+      "notes": "沙德镇 Shādé Zhèn, Garzê, Sìchuān; ; Sources: https://mapcarta.com/N3794847651; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Sked shod\nསྐེད་ཤོད",
+      "kind": "town",
+      "lat": 28.42684,
+      "lon": 99.25805,
+      "notes": "古学乡 Gǔxué Xiāng, Garzê, Sìchuān; ; Sources: https://mapcarta.com/N1754957059; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Bde chen\nབདེ་ཆེན",
+      "kind": "town",
+      "lat": 28.48313,
+      "lon": 98.9162,
+      "notes": "升平镇 Shēngpíng Zhèn, Deqin, Diqing, Yúnnán; ; Sources: https://mapcarta.com/14905704; © OpenStreetMap contributors (ODbL), via Mapcarta; see source for other data attribution.",
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Rgyal thang\nརྒྱལ་ཐང",
+      "kind": "city",
+      "lat": 27.833,
+      "lon": 99.7,
+      "notes": "建塘镇 Jiàntáng Zhèn, Shangri-La, Diqing, Yúnnán; ; Sources: https://en.wikipedia.org/wiki/Jiantang",
+      "anchor": "manual-geographic"
+    }
+  ],
+  "controlPoints": [],
+  "source": "bo-gazetteer"
+}

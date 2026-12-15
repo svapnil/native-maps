@@ -1,0 +1,229 @@
+{
+  "psd": "sources/Constantinople (3) (1) (1).psd",
+  "added": "2026-12-14T03:32:56Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 22,
+      "examples": [
+        "Athyras Αθύρας @1158,959",
+        "Agios Stefanos Άγιος Στέφανος @1497,1070",
+        "Metrai Μέτραι @971,731",
+        "Xenos Ξένος @1313,927",
+        "Silymbria Σηλυμβρία @658,858"
+      ],
+      "suggestedFrom": "afro-eurasia"
+    },
+    {
+      "kind": "neighborhood",
+      "font": "Roboto-Medium",
+      "color": [
+        64,
+        64,
+        64
+      ],
+      "minSize": 9,
+      "maxSize": 11,
+      "count": 7,
+      "examples": [
+        "DIPLOKIONIO ΔΙΠΛΟΚΙΌΝΙΟ @1768,922",
+        "MAKROKHORI ΜΑΚΡΟΧΏΡΙ @1490,1043",
+        "PIKRIDIO ΠΙΚΡΊΔΙΟ @1683,922",
+        "TATAVLA ΤΑΤΑΎΛΑ @1722,900",
+        "KOSMIDIO ΚΟΣΜΊΔΙΟ @1676,873"
+      ],
+      "suggestedFrom": "tikesromi"
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        16,
+        77,
+        170
+      ],
+      "minSize": 10,
+      "maxSize": 12,
+      "count": 5,
+      "examples": [
+        "Βόσπορος @1861,792",
+        "Προποντίδα @1612,1138",
+        "Αθύρας @1122,898"
+      ],
+      "suggestedFrom": "afro-eurasia"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 14,
+      "maxSize": 16,
+      "count": 4,
+      "examples": [
+        "Tsorlou Τσόρλου @30,707",
+        "Livyssa Λίβυσσα @2399,1384",
+        "Diolkidis Διολκίδης @2951,1552",
+        "Pylai Πύλαι @2172,1669"
+      ],
+      "suggestedFrom": "romi-anadolu-balkanlar"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 25,
+      "maxSize": 27,
+      "count": 2,
+      "examples": [
+        "Κωνσταντινούπολη @1715,1001",
+        "Constantinople @1715,975"
+      ],
+      "suggestedFrom": "constantinople-zoomed-in"
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Italic",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 1,
+      "examples": [
+        "Πρίγκηπος @1931,1285"
+      ],
+      "suggestedFrom": "afro-eurasia"
+    },
+    {
+      "kind": "neighborhood",
+      "font": "Roboto-Medium",
+      "color": [
+        64,
+        64,
+        64
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 1,
+      "examples": [
+        "FINOUPOLI ΦΙΝΟΎΠΟΛΗ @1824,691"
+      ],
+      "suggestedFrom": "constantinople-zoomed-in"
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [
+    {
+      "name": "Constantinople\nΚωνσταντινούπολη",
+      "variants": [
+        "Constantinople",
+        "Κωνσταντινούπολη"
+      ],
+      "kind": "city",
+      "px": 1715,
+      "py": 987.75,
+      "notes": "Consolidated bilingual city label."
+    }
+  ],
+  "controlPoints": [
+    {
+      "px": 1908,
+      "py": 610,
+      "lat": 41.2031,
+      "lon": 29.1117,
+      "note": "Third Bosporus Bridge; provisional pixel midpoint"
+    },
+    {
+      "px": 1864,
+      "py": 829,
+      "lat": 41.0913,
+      "lon": 29.062,
+      "note": "Second Bosporus Bridge; provisional pixel midpoint"
+    },
+    {
+      "px": 1822,
+      "py": 921,
+      "lat": 41.04555,
+      "lon": 29.03425,
+      "note": "First Bosporus Bridge; reused geographic anchor"
+    },
+    {
+      "px": 2508,
+      "py": 1480,
+      "lat": 40.7552,
+      "lon": 29.5157,
+      "note": "Osmangazi Bridge; provisional pixel midpoint"
+    },
+    {
+      "px": 29.5,
+      "py": 707,
+      "lat": 41.16069,
+      "lon": 27.80093,
+      "note": "GeoNames: Tsorlou Τσόρλου; approximate text-centre anchor"
+    },
+    {
+      "px": 658,
+      "py": 858,
+      "lat": 41.07393,
+      "lon": 28.24644,
+      "note": "GeoNames: Silymbria Σηλυμβρία; approximate text-centre anchor"
+    },
+    {
+      "px": 971,
+      "py": 731,
+      "lat": 41.14073,
+      "lon": 28.45967,
+      "note": "GeoNames: Metrai Μέτραι; approximate text-centre anchor"
+    },
+    {
+      "px": 1157.5,
+      "py": 959,
+      "lat": 41.02072,
+      "lon": 28.58502,
+      "note": "GeoNames: Athyras Αθύρας; approximate text-centre anchor"
+    },
+    {
+      "px": 2644.5,
+      "py": 671,
+      "lat": 41.17891,
+      "lon": 29.61085,
+      "note": "GeoNames: Khili Χηλή; approximate text-centre anchor"
+    },
+    {
+      "px": 2399,
+      "py": 1384,
+      "lat": 40.80276,
+      "lon": 29.43068,
+      "note": "GeoNames: Livyssa Λίβυσσα; approximate text-centre anchor"
+    },
+    {
+      "px": 2654.5,
+      "py": 1601,
+      "lat": 40.69129,
+      "lon": 29.61649,
+      "note": "GeoNames: Prainetos Πραινετός; approximate text-centre anchor"
+    }
+  ],
+  "exclude": [
+    "Constantinople",
+    "Κωνσταντινούπολη"
+  ]
+}

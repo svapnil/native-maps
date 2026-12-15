@@ -15,6 +15,8 @@ import { readPsdText, styleOf, cleanText, classify, colorDist, eachLayer, round 
 import { sha256File } from './lib/hash.mjs';
 import { buildContinentalLabels } from './lib/continental.mjs';
 
+import { buildHybridLabels } from './lib/hybrid.mjs';
+
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 // Bump whenever a change here would produce different labels from the same
@@ -78,6 +80,13 @@ export async function extractPsd(configPath, { log = console.log } = {}) {
     };
     (kind ? labels : unclassified).push(label);
   });
+
+  if (config.hybrid && !config.continental) {
+    const result = buildHybridLabels(labels, config, root);
+    labels.splice(0, labels.length, ...result.labels);
+    log('Hybrid extraction report:');
+    log(JSON.stringify(result.report, null, 2));
+  }
 
   // ---- merge stacked duplicates (same text + kind, a few px apart) -----------
   const STACK_PX = config.stackedDuplicatePx ?? 40;

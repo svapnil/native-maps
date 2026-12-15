@@ -1,427 +1,427 @@
 {
- "source": "constantinople-zoomed-in",
- "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/constantinople-zoomed-in.json and re-run",
- "added": "2026-12-09T05:00:13Z",
- "image": {
-  "file": "sources/indigenous-place-names-2026-12-08/Constantinople Zoomed In (2) (1).psd",
-  "sha256": "8d46df4affec85a5b6ca5fc90306b820a482d58972ce401f3a1865bfe732560b",
-  "width": 1488,
-  "height": 821
- },
- "controlPoints": [
-  {
-   "label": "Haliç Bridge: midpoint of the Golden Horn crossing (OSM coastline ∩ bridge way)",
-   "px": 518.5,
-   "py": 274.5,
-   "lat": 41.04337,
-   "lon": 28.94184,
-   "note": "Haliç Bridge: midpoint of the Golden Horn crossing (OSM coastline ∩ bridge way)"
+  "source": "constantinople-zoomed-in",
+  "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/constantinople-zoomed-in.json and re-run",
+  "added": "2026-12-09T05:00:13Z",
+  "image": {
+    "file": "sources/indigenous-place-names-2026-12-08/Constantinople Zoomed In (2) (1).psd",
+    "sha256": "8d46df4affec85a5b6ca5fc90306b820a482d58972ce401f3a1865bfe732560b",
+    "width": 1488,
+    "height": 821
   },
-  {
-   "label": "Galata Bridge, south (Eminönü) end at the shore (OSM)",
-   "px": 694,
-   "py": 471.5,
-   "lat": 41.0182,
-   "lon": 28.97198,
-   "note": "Galata Bridge, south (Eminönü) end at the shore (OSM)"
-  },
-  {
-   "label": "Seraglio Point (Sarayburnu), NE corner of the tip (OSM coastline)",
-   "px": 782.5,
-   "py": 484,
-   "lat": 41.01736,
-   "lon": 28.98669,
-   "note": "Seraglio Point (Sarayburnu), NE corner of the tip (OSM coastline)"
-  },
-  {
-   "label": "15 July Martyrs (Bosphorus) Bridge: midpoint of the strait crossing (OSM)",
-   "px": 1060.5,
-   "py": 263.5,
-   "lat": 41.04555,
-   "lon": 29.03425,
-   "note": "15 July Martyrs (Bosphorus) Bridge: midpoint of the strait crossing (OSM)"
-  },
-  {
-   "label": "Yenikapı reclamation: east tip of the outer mole (OSM coastline)",
-   "px": 629.5,
-   "py": 625.3,
-   "lat": 40.99832,
-   "lon": 28.96107,
-   "note": "Yenikapı reclamation: east tip of the outer mole (OSM coastline)"
-  },
-  {
-   "label": "Zeytinburnu shore: tip of the western long pier of the small harbour (OSM coastline)",
-   "px": 223,
-   "py": 781.5,
-   "lat": 40.97809,
-   "lon": 28.89064,
-   "note": "Zeytinburnu shore: tip of the western long pier of the small harbour (OSM coastline)"
-  },
-  {
-   "label": "Asian Bosphorus shore: corner where the coast turns east, north of Çengelköy (OSM coastline)",
-   "px": 1184,
-   "py": 39,
-   "lat": 41.07428,
-   "lon": 29.05584,
-   "note": "Asian Bosphorus shore: corner where the coast turns east, north of Çengelköy (OSM coastline)"
-  }
- ],
- "labels": [
-  {
-   "name": "Constantinople Κωνσταντινούπολη",
-   "kind": "city",
-   "px": 723.5,
-   "py": 541.5,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 26,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Constantinople Κωνσταντινούπολη"
-  },
-  {
-   "name": "FANARI ΦΑΝΆΡΙ",
-   "kind": "neighborhood",
-   "px": 560,
-   "py": 371.5,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 12,
-    "color": [
-     64,
-     64,
-     64
-    ]
-   },
-   "layer": "FANARI ΦΑΝΆΡΙ"
-  },
-  {
-   "name": "BLAKHERNAI ΒΛΑΧΈΡΝΑΙ",
-   "kind": "neighborhood",
-   "px": 522.5,
-   "py": 316.5,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 12,
-    "color": [
-     64,
-     64,
-     64
-    ]
-   },
-   "layer": "BLAKHERNAI ΒΛΑΧΈΡΝΑΙ"
-  },
-  {
-   "name": "KOSMIDIO ΚΟΣΜΊΔΙΟ",
-   "kind": "neighborhood",
-   "px": 544,
-   "py": 101,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 12,
-    "color": [
-     64,
-     64,
-     64
-    ]
-   },
-   "layer": "KOSMIDIO ΚΟΣΜΊΔΙΟ"
-  },
-  {
-   "name": "EPTA PYRGOI ΕΠΤΆ ΠΎΡΓΟΙ",
-   "kind": "neighborhood",
-   "px": 419.5,
-   "py": 680,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 12,
-    "color": [
-     64,
-     64,
-     64
-    ]
-   },
-   "layer": "EPTA PYRGOI ΕΠΤΆ ΠΎΡΓΟΙ"
-  },
-  {
-   "name": "KONTOSKALIO ΚΟΝΤΟΣΚΆΛΙΟ",
-   "kind": "neighborhood",
-   "px": 653.5,
-   "py": 584,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 12,
-    "color": [
-     64,
-     64,
-     64
-    ]
-   },
-   "layer": "KONTOSKALIO ΚΟΝΤΟΣΚΆΛΙΟ"
-  },
-  {
-   "name": "PERA ΠΈΡΑ",
-   "kind": "neighborhood",
-   "px": 717,
-   "py": 381.5,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 12,
-    "color": [
-     64,
-     64,
-     64
-    ]
-   },
-   "layer": "PERA ΠΈΡΑ"
-  },
-  {
-   "name": "GALATAS ΓΑΛΑΤΆΣ",
-   "kind": "neighborhood",
-   "px": 719,
-   "py": 434.5,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 12,
-    "color": [
-     64,
-     64,
-     64
-    ]
-   },
-   "layer": "GALATAS ΓΑΛΑΤΆΣ"
-  },
-  {
-   "name": "PERAMA ΠΈΡΑΜΑ",
-   "kind": "neighborhood",
-   "px": 651,
-   "py": 457.5,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 12,
-    "color": [
-     64,
-     64,
-     64
-    ]
-   },
-   "layer": "PERAMA ΠΈΡΑΜΑ"
-  },
-  {
-   "name": "Βόσπορος",
-   "kind": "water",
-   "px": 959,
-   "py": 323,
-   "angle": -29,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 13,
-    "color": [
-     41,
-     139,
-     185
-    ]
-   },
-   "layer": "Βόσπορος"
-  },
-  {
-   "name": "Κεράτιος Κόλπος",
-   "kind": "water",
-   "px": 578,
-   "py": 347,
-   "angle": 48.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 13,
-    "color": [
-     41,
-     139,
-     185
-    ]
-   },
-   "layer": "Κεράτιος copy",
-   "notes": "joined descriptor \"Κόλπος\""
-  },
-  {
-   "name": "Βόσπορος",
-   "kind": "water",
-   "px": 1135,
-   "py": 133.5,
-   "angle": -69.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 13,
-    "color": [
-     41,
-     139,
-     185
-    ]
-   },
-   "layer": "Βόσπορος copy"
-  },
-  {
-   "name": "PIKRIDIO ΠΙΚΡΊΔΙΟ",
-   "kind": "neighborhood",
-   "px": 556,
-   "py": 270,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 12,
-    "color": [
-     64,
-     64,
-     64
-    ]
-   },
-   "layer": "PIKRIDIO ΠΙΚΡΊΔΙΟ"
-  },
-  {
-   "name": "DIPLOKIONIO ΔΙΠΛΟΚΙΌΝΙΟ",
-   "kind": "neighborhood",
-   "px": 897.5,
-   "py": 283,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 12,
-    "color": [
-     64,
-     64,
-     64
-    ]
-   },
-   "layer": "DIPLOKIONIO ΔΙΠΛΟΚΙΌΝΙΟ"
-  },
-  {
-   "name": "MESAKHORI ΜΕΣΑΧΏΡΙ",
-   "kind": "neighborhood",
-   "px": 1024.5,
-   "py": 224.5,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 12,
-    "color": [
-     64,
-     64,
-     64
-    ]
-   },
-   "layer": "MESAKHORI ΜΕΣΑΧΏΡΙ"
-  },
-  {
-   "name": "TATAVLA ΤΑΤΑΎΛΑ",
-   "kind": "neighborhood",
-   "px": 731,
-   "py": 209.5,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 12,
-    "color": [
-     64,
-     64,
-     64
-    ]
-   },
-   "layer": "TATAVLA ΤΑΤΑΎΛΑ"
-  },
-  {
-   "name": "Mega Reuma Μέγα Ρεύμα",
-   "kind": "town",
-   "px": 1111,
-   "py": 86.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 15,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Mega Reuma  Μέγα Ρεύμα"
-  },
-  {
-   "name": "Surp Hagop Armenian Cemetery Սուրբ Հակոբ հայկական գերեզմանատուն",
-   "kind": "park",
-   "px": 786.5,
-   "py": 273.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 7,
-    "color": [
-     0,
-     64,
-     0
-    ]
-   },
-   "layer": "Surp Hagop  Armenian Cemetery Սո"
-  },
-  {
-   "name": "Skoutario Σκουτάριο",
-   "kind": "town",
-   "px": 1039.5,
-   "py": 357,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 15,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Skoutario Σκουτάριο"
-  },
-  {
-   "name": "Angyrokhorio Αγκυροχώριο",
-   "kind": "town",
-   "px": 1178.5,
-   "py": 229,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 15,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Angyrokhorio Αγκυροχώριο"
-  },
-  {
-   "name": "Chalcedon Χαλκηδών",
-   "kind": "town",
-   "px": 1339.5,
-   "py": 764,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 15,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Chalcedon Χαλκηδών"
-  },
-  {
-   "name": "Elaiona Akra Ελαιώνα Άκρα",
-   "kind": "town",
-   "px": 248.5,
-   "py": 689,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 15,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Elaiona Akra Ελαιώνα Άκρα"
-  }
- ]
+  "controlPoints": [
+    {
+      "label": "Haliç Bridge: midpoint of the Golden Horn crossing (OSM coastline ∩ bridge way)",
+      "px": 518.5,
+      "py": 274.5,
+      "lat": 41.04337,
+      "lon": 28.94184,
+      "note": "Haliç Bridge: midpoint of the Golden Horn crossing (OSM coastline ∩ bridge way)"
+    },
+    {
+      "label": "Galata Bridge, south (Eminönü) end at the shore (OSM)",
+      "px": 694,
+      "py": 471.5,
+      "lat": 41.0182,
+      "lon": 28.97198,
+      "note": "Galata Bridge, south (Eminönü) end at the shore (OSM)"
+    },
+    {
+      "label": "Seraglio Point (Sarayburnu), NE corner of the tip (OSM coastline)",
+      "px": 782.5,
+      "py": 484,
+      "lat": 41.01736,
+      "lon": 28.98669,
+      "note": "Seraglio Point (Sarayburnu), NE corner of the tip (OSM coastline)"
+    },
+    {
+      "label": "15 July Martyrs (Bosphorus) Bridge: midpoint of the strait crossing (OSM)",
+      "px": 1060.5,
+      "py": 263.5,
+      "lat": 41.04555,
+      "lon": 29.03425,
+      "note": "15 July Martyrs (Bosphorus) Bridge: midpoint of the strait crossing (OSM)"
+    },
+    {
+      "label": "Yenikapı reclamation: east tip of the outer mole (OSM coastline)",
+      "px": 629.5,
+      "py": 625.3,
+      "lat": 40.99832,
+      "lon": 28.96107,
+      "note": "Yenikapı reclamation: east tip of the outer mole (OSM coastline)"
+    },
+    {
+      "label": "Zeytinburnu shore: tip of the western long pier of the small harbour (OSM coastline)",
+      "px": 223,
+      "py": 781.5,
+      "lat": 40.97809,
+      "lon": 28.89064,
+      "note": "Zeytinburnu shore: tip of the western long pier of the small harbour (OSM coastline)"
+    },
+    {
+      "label": "Asian Bosphorus shore: corner where the coast turns east, north of Çengelköy (OSM coastline)",
+      "px": 1184,
+      "py": 39,
+      "lat": 41.07428,
+      "lon": 29.05584,
+      "note": "Asian Bosphorus shore: corner where the coast turns east, north of Çengelköy (OSM coastline)"
+    }
+  ],
+  "labels": [
+    {
+      "name": "Constantinople\nΚωνσταντινούπολη",
+      "kind": "city",
+      "px": 723.5,
+      "py": 541.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 26,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Constantinople Κωνσταντινούπολη"
+    },
+    {
+      "name": "FANARI\nΦΑΝΆΡΙ",
+      "kind": "neighborhood",
+      "px": 560,
+      "py": 371.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 12,
+        "color": [
+          64,
+          64,
+          64
+        ]
+      },
+      "layer": "FANARI ΦΑΝΆΡΙ"
+    },
+    {
+      "name": "BLAKHERNAI\nΒΛΑΧΈΡΝΑΙ",
+      "kind": "neighborhood",
+      "px": 522.5,
+      "py": 316.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 12,
+        "color": [
+          64,
+          64,
+          64
+        ]
+      },
+      "layer": "BLAKHERNAI ΒΛΑΧΈΡΝΑΙ"
+    },
+    {
+      "name": "KOSMIDIO\nΚΟΣΜΊΔΙΟ",
+      "kind": "neighborhood",
+      "px": 544,
+      "py": 101,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 12,
+        "color": [
+          64,
+          64,
+          64
+        ]
+      },
+      "layer": "KOSMIDIO ΚΟΣΜΊΔΙΟ"
+    },
+    {
+      "name": "EPTA PYRGOI\nΕΠΤΆ ΠΎΡΓΟΙ",
+      "kind": "neighborhood",
+      "px": 419.5,
+      "py": 680,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 12,
+        "color": [
+          64,
+          64,
+          64
+        ]
+      },
+      "layer": "EPTA PYRGOI ΕΠΤΆ ΠΎΡΓΟΙ"
+    },
+    {
+      "name": "KONTOSKALIO\nΚΟΝΤΟΣΚΆΛΙΟ",
+      "kind": "neighborhood",
+      "px": 653.5,
+      "py": 584,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 12,
+        "color": [
+          64,
+          64,
+          64
+        ]
+      },
+      "layer": "KONTOSKALIO ΚΟΝΤΟΣΚΆΛΙΟ"
+    },
+    {
+      "name": "PERA\nΠΈΡΑ",
+      "kind": "neighborhood",
+      "px": 717,
+      "py": 381.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 12,
+        "color": [
+          64,
+          64,
+          64
+        ]
+      },
+      "layer": "PERA ΠΈΡΑ"
+    },
+    {
+      "name": "GALATAS\nΓΑΛΑΤΆΣ",
+      "kind": "neighborhood",
+      "px": 719,
+      "py": 434.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 12,
+        "color": [
+          64,
+          64,
+          64
+        ]
+      },
+      "layer": "GALATAS ΓΑΛΑΤΆΣ"
+    },
+    {
+      "name": "PERAMA\nΠΈΡΑΜΑ",
+      "kind": "neighborhood",
+      "px": 651,
+      "py": 457.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 12,
+        "color": [
+          64,
+          64,
+          64
+        ]
+      },
+      "layer": "PERAMA ΠΈΡΑΜΑ"
+    },
+    {
+      "name": "Βόσπορος",
+      "kind": "water",
+      "px": 959,
+      "py": 323,
+      "angle": -29,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 13,
+        "color": [
+          41,
+          139,
+          185
+        ]
+      },
+      "layer": "Βόσπορος"
+    },
+    {
+      "name": "Κεράτιος Κόλπος",
+      "kind": "water",
+      "px": 578,
+      "py": 347,
+      "angle": 48.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 13,
+        "color": [
+          41,
+          139,
+          185
+        ]
+      },
+      "layer": "Κεράτιος copy",
+      "notes": "joined descriptor \"Κόλπος\""
+    },
+    {
+      "name": "Βόσπορος",
+      "kind": "water",
+      "px": 1135,
+      "py": 133.5,
+      "angle": -69.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 13,
+        "color": [
+          41,
+          139,
+          185
+        ]
+      },
+      "layer": "Βόσπορος copy"
+    },
+    {
+      "name": "PIKRIDIO\nΠΙΚΡΊΔΙΟ",
+      "kind": "neighborhood",
+      "px": 556,
+      "py": 270,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 12,
+        "color": [
+          64,
+          64,
+          64
+        ]
+      },
+      "layer": "PIKRIDIO ΠΙΚΡΊΔΙΟ"
+    },
+    {
+      "name": "DIPLOKIONIO\nΔΙΠΛΟΚΙΌΝΙΟ",
+      "kind": "neighborhood",
+      "px": 897.5,
+      "py": 283,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 12,
+        "color": [
+          64,
+          64,
+          64
+        ]
+      },
+      "layer": "DIPLOKIONIO ΔΙΠΛΟΚΙΌΝΙΟ"
+    },
+    {
+      "name": "MESAKHORI\nΜΕΣΑΧΏΡΙ",
+      "kind": "neighborhood",
+      "px": 1024.5,
+      "py": 224.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 12,
+        "color": [
+          64,
+          64,
+          64
+        ]
+      },
+      "layer": "MESAKHORI ΜΕΣΑΧΏΡΙ"
+    },
+    {
+      "name": "TATAVLA\nΤΑΤΑΎΛΑ",
+      "kind": "neighborhood",
+      "px": 731,
+      "py": 209.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 12,
+        "color": [
+          64,
+          64,
+          64
+        ]
+      },
+      "layer": "TATAVLA ΤΑΤΑΎΛΑ"
+    },
+    {
+      "name": "Mega Reuma\nΜέγα Ρεύμα",
+      "kind": "town",
+      "px": 1111,
+      "py": 86.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Mega Reuma  Μέγα Ρεύμα"
+    },
+    {
+      "name": "Surp Hagop Armenian Cemetery\nՍուրբ Հակոբ հայկական գերեզմանատուն",
+      "kind": "park",
+      "px": 786.5,
+      "py": 273.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 7,
+        "color": [
+          0,
+          64,
+          0
+        ]
+      },
+      "layer": "Surp Hagop  Armenian Cemetery Սո"
+    },
+    {
+      "name": "Skoutario\nΣκουτάριο",
+      "kind": "town",
+      "px": 1039.5,
+      "py": 357,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Skoutario Σκουτάριο"
+    },
+    {
+      "name": "Angyrokhorio\nΑγκυροχώριο",
+      "kind": "town",
+      "px": 1178.5,
+      "py": 229,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Angyrokhorio Αγκυροχώριο"
+    },
+    {
+      "name": "Chalcedon\nΧαλκηδών",
+      "kind": "town",
+      "px": 1339.5,
+      "py": 764,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Chalcedon Χαλκηδών"
+    },
+    {
+      "name": "Elaiona Akra\nΕλαιώνα Άκρα",
+      "kind": "town",
+      "px": 248.5,
+      "py": 689,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Elaiona Akra Ελαιώνα Άκρα"
+    }
+  ]
 }

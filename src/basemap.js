@@ -28,5 +28,36 @@ export async function loadBasemapStyle() {
     // abbreviate road names (GCP = Grand Central Pkwy, JR, CI, …).
     if (/shield/.test(l.id)) l.filter = ['all', l.filter ?? true, HAS_DIGIT];
   }
+  // Supplemental Unicode coverage for Indigenous labels.
+  const noto = 'https://cdn.jsdelivr.net/gh/notofonts/notofonts.github.io/fonts';
+
+  const supplementalFonts = [
+    ['NotoSansTifinagh', ['U+2D30-2D7F']],
+    ['NotoSansCoptic', ['U+2C80-2CFF', 'U+03E2-03EF']],
+    ['NotoSansNKo', ['U+07C0-07FF']],
+    ['NotoSansEthiopic', [
+      'U+1200-139F', 'U+2D80-2DDF',
+      'U+AB00-AB2F'
+    ]],
+    ['NotoSansSyriac', ['U+0700-074F', 'U+0860-086F']],
+    ['NotoSansArmenian', ['U+0530-058F']],
+    ['NotoSansGeorgian', [
+      'U+10A0-10FF', 'U+1C90-1CBF',
+      'U+2D00-2D2F'
+    ]],
+    ['NotoSansCanadianAboriginal', ['U+1400-167F', 'U+18B0-18FF']],
+    ['NotoSansCherokee', ['U+13A0-13FF', 'U+AB70-ABBF']]
+  ].map(([font, ranges]) => ({
+    url: `${noto}/${font}/hinted/ttf/${font}-Regular.ttf`,
+    'unicode-range': ranges
+  }));
+
+  style['font-faces'] = {
+    ...style['font-faces'],
+    'Noto Sans Regular': supplementalFonts,
+    'Noto Sans Italic': supplementalFonts,
+    'Noto Sans Bold': supplementalFonts
+  };
+
   return style;
 }

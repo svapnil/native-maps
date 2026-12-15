@@ -75,8 +75,8 @@
       "firstIngestedAt": "2026-12-09T05:17:33Z",
       "lastExtractedAt": "2026-12-13T06:13:57.059Z",
       "extractor": 3,
-      "configSha": "b72c784efaf4313aef26ab9174f99375a060e84f96b3380e5e06bc8d14b3044e",
-      "labels": 916
+      "configSha": "84dff3882c655e9c84825fb89e70b74e32f16b17947030680e18634fb8b3be21",
+      "labels": 912
     },
     "dbe368bf94a9f3cf2813f6ce17f6bbef5d4898e091bf37cc51e66e148724aba5": {
       "slug": "oahu",
@@ -252,8 +252,30 @@
       "firstIngestedAt": "2026-12-13T06:35:59Z",
       "lastExtractedAt": "2026-12-13T08:12:51.386Z",
       "extractor": 3,
-      "configSha": "245294887c5736bdfa206ad5dc0fe47f57494bf3c58a5edd449d54126bf8802a",
-      "labels": 2248
+      "configSha": "30ac2a9b9df44ae73c21dd294fca4ecb929f8fb7b0cf83ab02474e5417cbaa59",
+      "labels": 2242
+    },
+    "772913ab6a6bfb46b715ed4ad9cc27bc22e65f591970827b7f1d077fa6179cf9": {
+      "slug": "afro-eurasia",
+      "file": "sources/Romi(Ρώμη)-Caucasus-Ukraina-Tatarstan-Africa (10) (6) (5).psd",
+      "bytes": 285239474,
+      "status": "active",
+      "firstIngestedAt": "2026-12-13T21:48:39Z",
+      "lastExtractedAt": "2026-12-14T04:00:33.788Z",
+      "extractor": 3,
+      "configSha": "c56feab930732bf6b12f980561d07dae350b90ab755c0b47acd7c50e78ae6394",
+      "labels": 2935
+    },
+    "952e50fb17b066436fd84b5ddbd704aa403c9283559c3f402e4c1e813a748d69": {
+      "slug": "constantinople-regional",
+      "file": "sources/Constantinople (3) (1) (1).psd",
+      "bytes": 9881693,
+      "status": "active",
+      "firstIngestedAt": "2026-12-14T03:32:56Z",
+      "lastExtractedAt": "2026-12-14T04:00:33.788Z",
+      "extractor": 3,
+      "configSha": "ba77024f82661924022aa8a7d3a28270e6afd2b75b84c262dc8f925325a5fad1",
+      "labels": 41
     }
   }
 }

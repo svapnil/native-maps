@@ -1,0 +1,1415 @@
+{
+ "source": "aotearoa",
+ "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/aotearoa.json and re-run",
+ "added": "2026-12-15T00:29:16Z",
+ "image": {
+  "file": "sources/Aotearoa (2) (2) (1).psd",
+  "sha256": "38963bb8d767a561e0f1b4c522b0e7984c0cd1b92fdd6098108beabe3bcf0b18",
+  "width": 2600,
+  "height": 4000
+ },
+ "controlPoints": [
+  {
+   "label": "Te Rerenga Wairua / Cape Reinga — provisional label centre",
+   "px": 1023.5,
+   "py": 89.5,
+   "lat": -34.433,
+   "lon": 172.683
+  },
+  {
+   "label": "Kaitāia — provisional label centre",
+   "px": 1102.5,
+   "py": 204,
+   "lat": -35.12,
+   "lon": 173.27
+  },
+  {
+   "label": "Tāmaki Makaurau / Auckland — provisional label centre",
+   "px": 1305.5,
+   "py": 487.5,
+   "lat": -36.8485,
+   "lon": 174.7635
+  },
+  {
+   "label": "Kirikiriroa / Hamilton — provisional label centre",
+   "px": 1376.5,
+   "py": 651,
+   "lat": -37.7833,
+   "lon": 175.2833
+  },
+  {
+   "label": "Tauranga — provisional label centre",
+   "px": 1496.5,
+   "py": 635,
+   "lat": -37.6861,
+   "lon": 176.1667
+  },
+  {
+   "label": "Taupō — provisional label centre",
+   "px": 1482,
+   "py": 812.5,
+   "lat": -38.6833,
+   "lon": 176.0833
+  },
+  {
+   "label": "Ngāmotu / New Plymouth — provisional label centre",
+   "px": 1211.5,
+   "py": 877.5,
+   "lat": -39.0578,
+   "lon": 174.0742
+  },
+  {
+   "label": "Te Whanganui-a-Tara / Wellington — provisional label centre",
+   "px": 1308,
+   "py": 1270.5,
+   "lat": -41.2866,
+   "lon": 174.7756
+  },
+  {
+   "label": "Whakatū / Nelson — provisional label centre",
+   "px": 1102.5,
+   "py": 1271.5,
+   "lat": -41.2708,
+   "lon": 173.284
+  },
+  {
+   "label": "Māwhera / Greymouth — provisional label centre",
+   "px": 821.5,
+   "py": 1488.5,
+   "lat": -42.46,
+   "lon": 171.2
+  },
+  {
+   "label": "Ōtautahi / Christchurch — provisional label centre",
+   "px": 1009,
+   "py": 1683.5,
+   "lat": -43.532,
+   "lon": 172.6366
+  },
+  {
+   "label": "Ōtepoti / Dunedin — provisional label centre",
+   "px": 723,
+   "py": 2136.5,
+   "lat": -45.8742,
+   "lon": 170.5036
+  },
+  {
+   "label": "Waihōpai / Invercargill — provisional label centre",
+   "px": 429.5,
+   "py": 2245,
+   "lat": -46.413,
+   "lon": 168.353
+  }
+ ],
+ "labels": [
+  {
+   "name": "Waihōpai",
+   "kind": "city",
+   "px": 429.5,
+   "py": 2245,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Waihōpai"
+  },
+  {
+   "name": "Waiharakeke",
+   "kind": "city",
+   "px": 1196,
+   "py": 1314.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Waiharakeke"
+  },
+  {
+   "name": "Orongomai",
+   "kind": "city",
+   "px": 1351,
+   "py": 1242.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Orongomai"
+  },
+  {
+   "name": "Te Papa-i-Oea",
+   "kind": "city",
+   "px": 1422,
+   "py": 1105.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Te Papa-i-Oea"
+  },
+  {
+   "name": "Whanganui",
+   "kind": "city",
+   "px": 1343.5,
+   "py": 1056,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Whanganui"
+  },
+  {
+   "name": "Heretaunga",
+   "kind": "city",
+   "px": 1589,
+   "py": 1005.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Heretaunga"
+  },
+  {
+   "name": "Ahuriri",
+   "kind": "city",
+   "px": 1598.5,
+   "py": 952.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ahuriri"
+  },
+  {
+   "name": "Taupō",
+   "kind": "city",
+   "px": 1482,
+   "py": 812.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Taupō"
+  },
+  {
+   "name": "Ngāmotu",
+   "kind": "city",
+   "px": 1211.5,
+   "py": 877.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ngāmotu"
+  },
+  {
+   "name": "Māwhera",
+   "kind": "city",
+   "px": 821.5,
+   "py": 1488.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Māwhera"
+  },
+  {
+   "name": "Whakatū",
+   "kind": "city",
+   "px": 1102.5,
+   "py": 1271.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Whakatū"
+  },
+  {
+   "name": "Te Tihi-o-Maru",
+   "kind": "city",
+   "px": 826,
+   "py": 1853.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Te Tihi-o-Maru"
+  },
+  {
+   "name": "Moeraki",
+   "kind": "town",
+   "px": 772,
+   "py": 2040.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Moeraki"
+  },
+  {
+   "name": "Kaikōura",
+   "kind": "town",
+   "px": 1158,
+   "py": 1483.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kaikōura"
+  },
+  {
+   "name": "Whakaoriori",
+   "kind": "town",
+   "px": 1429,
+   "py": 1214.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Whakaoriori"
+  },
+  {
+   "name": "Porangahau",
+   "kind": "town",
+   "px": 1559.5,
+   "py": 1097,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Porangahau"
+  },
+  {
+   "name": "Taniwaka",
+   "kind": "town",
+   "px": 1491.5,
+   "py": 1076.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Taniwaka"
+  },
+  {
+   "name": "Ōhakune",
+   "kind": "town",
+   "px": 1394,
+   "py": 941,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ōhakune"
+  },
+  {
+   "name": "Waimarino",
+   "kind": "town",
+   "px": 1393,
+   "py": 899,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Waimarino"
+  },
+  {
+   "name": "Whakatāne",
+   "kind": "town",
+   "px": 1611,
+   "py": 684.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Whakatāne"
+  },
+  {
+   "name": "Pukekohe",
+   "kind": "town",
+   "px": 1326.5,
+   "py": 556.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pukekohe"
+  },
+  {
+   "name": "Mōkau",
+   "kind": "town",
+   "px": 1287,
+   "py": 836.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mōkau"
+  },
+  {
+   "name": "Te Kuititanga",
+   "kind": "town",
+   "px": 1360.5,
+   "py": 775.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Te Kuititanga"
+  },
+  {
+   "name": "Mahurangi",
+   "kind": "town",
+   "px": 1292,
+   "py": 420,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mahurangi"
+  },
+  {
+   "name": "Ōpononi",
+   "kind": "town",
+   "px": 1118.5,
+   "py": 267.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ōpononi"
+  },
+  {
+   "name": "Kerikeri",
+   "kind": "town",
+   "px": 1195,
+   "py": 221.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kerikeri"
+  },
+  {
+   "name": "Mātauri",
+   "kind": "town",
+   "px": 1189,
+   "py": 193,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mātauri"
+  },
+  {
+   "name": "Takiwira",
+   "kind": "town",
+   "px": 1184.5,
+   "py": 363.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Takiwira"
+  },
+  {
+   "name": "Kaihū",
+   "kind": "town",
+   "px": 1158,
+   "py": 335.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kaihū"
+  },
+  {
+   "name": "Mangawhai",
+   "kind": "town",
+   "px": 1324,
+   "py": 383,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mangawhai"
+  },
+  {
+   "name": "Kaitāia",
+   "kind": "town",
+   "px": 1102.5,
+   "py": 204,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kaitāia"
+  },
+  {
+   "name": "Te Rerenga Wairua",
+   "kind": "town",
+   "px": 1023.5,
+   "py": 89.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Te Rerenga Wairua"
+  },
+  {
+   "name": "Papakura",
+   "kind": "town",
+   "px": 1331,
+   "py": 532,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Papakura"
+  },
+  {
+   "name": "Hauraki",
+   "kind": "town",
+   "px": 1412,
+   "py": 544.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Hauraki"
+  },
+  {
+   "name": "Kemureti",
+   "kind": "town",
+   "px": 1394,
+   "py": 690,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kemureti"
+  },
+  {
+   "name": "Whāingaroa",
+   "kind": "town",
+   "px": 1317,
+   "py": 681,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Whāingaroa"
+  },
+  {
+   "name": "Tūrangi",
+   "kind": "town",
+   "px": 1449.5,
+   "py": 887.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tūrangi"
+  },
+  {
+   "name": "Hāwera",
+   "kind": "town",
+   "px": 1241,
+   "py": 973,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Hāwera"
+  },
+  {
+   "name": "Whakaahurangi",
+   "kind": "town",
+   "px": 1240.5,
+   "py": 928,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Whakaahurangi"
+  },
+  {
+   "name": "Waiōuru",
+   "kind": "town",
+   "px": 1430.5,
+   "py": 978,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Waiōuru"
+  },
+  {
+   "name": "Punakaiki",
+   "kind": "town",
+   "px": 838,
+   "py": 1452.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Punakaiki"
+  },
+  {
+   "name": "Hokitika",
+   "kind": "town",
+   "px": 790,
+   "py": 1536.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Hokitika"
+  },
+  {
+   "name": "Kā Roimata",
+   "kind": "town",
+   "px": 681,
+   "py": 1664,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kā Roimata"
+  },
+  {
+   "name": "Weheka",
+   "kind": "town",
+   "px": 658.5,
+   "py": 1701.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Weheka"
+  },
+  {
+   "name": "Okahu",
+   "kind": "town",
+   "px": 465,
+   "py": 1775.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Okahu"
+  },
+  {
+   "name": "Mahitahi",
+   "kind": "town",
+   "px": 602.5,
+   "py": 1710.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mahitahi"
+  },
+  {
+   "name": "Kawatiri",
+   "kind": "town",
+   "px": 874.5,
+   "py": 1361,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kawatiri"
+  },
+  {
+   "name": "Ō-hine-puhiawe",
+   "kind": "town",
+   "px": 1335,
+   "py": 1086.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ō-hine-puhiawe"
+  },
+  {
+   "name": "Waipukurau",
+   "kind": "town",
+   "px": 1552,
+   "py": 1044,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Waipukurau"
+  },
+  {
+   "name": "Ōtaki",
+   "kind": "town",
+   "px": 1361,
+   "py": 1178,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ōtaki"
+  },
+  {
+   "name": "Paraparaumu",
+   "kind": "town",
+   "px": 1340,
+   "py": 1209.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Paraparaumu"
+  },
+  {
+   "name": "Waitohi",
+   "kind": "town",
+   "px": 1232,
+   "py": 1289.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Waitohi"
+  },
+  {
+   "name": "Takaka",
+   "kind": "town",
+   "px": 1040,
+   "py": 1197.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Takaka"
+  },
+  {
+   "name": "Motueka",
+   "kind": "town",
+   "px": 1065,
+   "py": 1245.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Motueka"
+  },
+  {
+   "name": "Taitoko",
+   "kind": "town",
+   "px": 1379,
+   "py": 1153.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Taitoko"
+  },
+  {
+   "name": "Rangiwhakaoma",
+   "kind": "town",
+   "px": 1567,
+   "py": 1218,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Rangiwhakaoma"
+  },
+  {
+   "name": "Maruawai",
+   "kind": "town",
+   "px": 512,
+   "py": 2185,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Maruawai"
+  },
+  {
+   "name": "Wānaka",
+   "kind": "town",
+   "px": 537.5,
+   "py": 1914.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Wānaka"
+  },
+  {
+   "name": "Tāhuna",
+   "kind": "town",
+   "px": 470.5,
+   "py": 1977.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tāhuna"
+  },
+  {
+   "name": "Ōtautahi",
+   "kind": "city",
+   "px": 1009,
+   "py": 1683.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 23,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ōtautahi"
+  },
+  {
+   "name": "Te Whanganui-a-Tara",
+   "kind": "city",
+   "px": 1308,
+   "py": 1270.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 23,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Te Whanganui-a-Tara"
+  },
+  {
+   "name": "Ōtepoti",
+   "kind": "city",
+   "px": 723,
+   "py": 2136.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ōtepoti"
+  },
+  {
+   "name": "Tauranga",
+   "kind": "city",
+   "px": 1496.5,
+   "py": 635,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tauranga"
+  },
+  {
+   "name": "Kirikiriroa",
+   "kind": "city",
+   "px": 1376.5,
+   "py": 651,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kirikiriroa"
+  },
+  {
+   "name": "Te Oha-a-Maru",
+   "kind": "town",
+   "px": 788.5,
+   "py": 1988.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Te Oha-a-Maru"
+  },
+  {
+   "name": "Hakatere",
+   "kind": "town",
+   "px": 895.5,
+   "py": 1782.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Hakatere"
+  },
+  {
+   "name": "Te Ika-a-Māui",
+   "kind": "region",
+   "px": 1478.5,
+   "py": 916,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Te Waipounamu",
+   "kind": "region",
+   "px": 753,
+   "py": 1768.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Motu Maha",
+   "kind": "region",
+   "px": 119.5,
+   "py": 3146,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Motu Ihupuku",
+   "kind": "region",
+   "px": 541,
+   "py": 3550.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Rakiura",
+   "kind": "region",
+   "px": 374.5,
+   "py": 2375,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Tūranga-nui-a-Kiwa",
+   "kind": "city",
+   "px": 1749.5,
+   "py": 832.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "lat": -38.6533,
+   "lon": 178.0042,
+   "anchor": "manual-geographic",
+   "notes": "Manual approximate city-centre correction",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Te Rotorua-nui-a-Kahumatamomoe",
+   "kind": "city",
+   "px": 1509,
+   "py": 746.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "lat": -38.1351,
+   "lon": 176.2545,
+   "anchor": "manual-geographic",
+   "notes": "Manual geographic correction after visual review",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Tāmaki Makaurau",
+   "kind": "city",
+   "px": 1305.5,
+   "py": 487.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 23,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "lat": -36.8485,
+   "lon": 174.7635,
+   "anchor": "manual-geographic",
+   "notes": "Manual geographic correction after visual review",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Rēkohu",
+   "kind": "region",
+   "px": 2365.5,
+   "py": 1792,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "manual": true,
+   "lat": -43.9,
+   "lon": -176.4833,
+   "anchor": "manual-geographic",
+   "notes": "Manual geographic correction after visual review",
+   "layer": null
+  },
+  {
+   "name": "Rangiaotea",
+   "kind": "region",
+   "px": 2402,
+   "py": 1867.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "manual": true,
+   "lat": -44.2875,
+   "lon": -176.22,
+   "anchor": "manual-geographic",
+   "notes": "Manual geographic correction after visual review",
+   "layer": null
+  },
+  {
+   "name": "Whangārei-Terenga-Parāoa",
+   "kind": "city",
+   "px": 1359,
+   "py": 317,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "lat": -35.725,
+   "lon": 174.3236,
+   "anchor": "manual-geographic",
+   "notes": "Manual geographic correction after visual review",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Te Rae o Papamoa",
+   "kind": "town",
+   "px": 1516,
+   "py": 683.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "lat": -37.733,
+   "lon": 176.3,
+   "anchor": "manual-geographic",
+   "notes": "Manual geographic correction after visual review",
+   "layer": null,
+   "manual": true
+  },
+  {
+   "name": "Ōpōtiki",
+   "kind": "town",
+   "px": 1651,
+   "py": 719.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "lat": -38.0042,
+   "lon": 177.2872,
+   "anchor": "manual-geographic",
+   "notes": "Manual geographic correction after visual review",
+   "layer": null,
+   "manual": true
+  }
+ ]
+}

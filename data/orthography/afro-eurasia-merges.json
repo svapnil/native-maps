@@ -1,0 +1,6424 @@
+{
+  "source": "afro-eurasia",
+  "groups": [
+    {
+      "name": "Senicë Sjenica",
+      "parts": [
+        {
+          "name": "Senicë",
+          "px": 7075.0,
+          "py": 4174.0
+        },
+        {
+          "name": "Sjenica",
+          "px": 7075.0,
+          "py": 4187.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Stanimaka Станимака",
+      "parts": [
+        {
+          "name": "Stanimaka",
+          "px": 7962.0,
+          "py": 4516.0
+        },
+        {
+          "name": "Станимака",
+          "px": 7962.0,
+          "py": 4528.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Follorinë Лерин",
+      "parts": [
+        {
+          "name": "Follorinë",
+          "px": 7332.5,
+          "py": 4761.0
+        },
+        {
+          "name": "Лерин",
+          "px": 7331.5,
+          "py": 4773.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ohãrda Ohër",
+      "parts": [
+        {
+          "name": "Ohãrda",
+          "px": 7220.0,
+          "py": 4675.0
+        },
+        {
+          "name": "Ohër",
+          "px": 7220.5,
+          "py": 4688.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Pãrleap Përlep",
+      "parts": [
+        {
+          "name": "Pãrleap",
+          "px": 7356.0,
+          "py": 4624.0
+        },
+        {
+          "name": "Përlep",
+          "px": 7356.5,
+          "py": 4637.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Bitule Manastir",
+      "parts": [
+        {
+          "name": "Bitule",
+          "px": 7316.5,
+          "py": 4696.5
+        },
+        {
+          "name": "Manastir",
+          "px": 7316.5,
+          "py": 4709.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "קראפיווניצקי Kropyvnytskyi Кропивницький",
+      "parts": [
+        {
+          "name": "קראפיווניצקי",
+          "px": 9306.0,
+          "py": 2786.0
+        },
+        {
+          "name": "Kropyvnytskyi Кропивницький",
+          "px": 9306.0,
+          "py": 2806.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Aqyar Акъяр",
+      "parts": [
+        {
+          "name": "Aqyar",
+          "px": 9539.0,
+          "py": 3825.5
+        },
+        {
+          "name": "Акъяр",
+          "px": 9537.5,
+          "py": 3844.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Bźadəğʷəqaala Бжъэдыгъукъалэ",
+      "parts": [
+        {
+          "name": "Bźadəğʷəqaala",
+          "px": 10530.5,
+          "py": 3716.0
+        },
+        {
+          "name": "Бжъэдыгъукъалэ",
+          "px": 10530.5,
+          "py": 3734.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sarısu Сарысу",
+      "parts": [
+        {
+          "name": "Sarısu",
+          "px": 11535.0,
+          "py": 2783.0
+        },
+        {
+          "name": "Сарысу",
+          "px": 11534.5,
+          "py": 2803.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Voronizh Вороніж",
+      "parts": [
+        {
+          "name": "Voronizh",
+          "px": 10566.5,
+          "py": 1895.5
+        },
+        {
+          "name": "Вороніж",
+          "px": 10566.5,
+          "py": 1915.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Bilhorod Білгород",
+      "parts": [
+        {
+          "name": "Bilhorod",
+          "px": 10095.0,
+          "py": 2210.5
+        },
+        {
+          "name": "Білгород",
+          "px": 10095.0,
+          "py": 2227.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Suždal Суждал",
+      "parts": [
+        {
+          "name": "Suždal",
+          "px": 10794.5,
+          "py": 430.0
+        },
+        {
+          "name": "Суждал",
+          "px": 10795.0,
+          "py": 443.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Obran-Oš Обран Ош",
+      "parts": [
+        {
+          "name": "Obran-Oš",
+          "px": 11399.0,
+          "py": 473.5
+        },
+        {
+          "name": "Обран Ош",
+          "px": 11394.5,
+          "py": 493.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sarıtau Сарытау",
+      "parts": [
+        {
+          "name": "Sarıtau",
+          "px": 11808.5,
+          "py": 1932.0
+        },
+        {
+          "name": "Сарытау",
+          "px": 11808.5,
+          "py": 1951.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Istarapul Ыстарапул",
+      "parts": [
+        {
+          "name": "Istarapul",
+          "px": 12428.5,
+          "py": 1346.0
+        },
+        {
+          "name": "Ыстарапул",
+          "px": 12428.5,
+          "py": 1363.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Samar Самар",
+      "parts": [
+        {
+          "name": "Samar",
+          "px": 12563.0,
+          "py": 1437.0
+        },
+        {
+          "name": "Самар",
+          "px": 12563.0,
+          "py": 1456.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Çömpör Чĕмпĕр",
+      "parts": [
+        {
+          "name": "Çömpör",
+          "px": 12243.0,
+          "py": 1095.0
+        },
+        {
+          "name": "Чĕмпĕр",
+          "px": 12242.5,
+          "py": 1113.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kazan Казан",
+      "parts": [
+        {
+          "name": "Kazan",
+          "px": 12374.0,
+          "py": 627.0
+        },
+        {
+          "name": "Казан",
+          "px": 12374.5,
+          "py": 645.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Qazvin قزوین",
+      "parts": [
+        {
+          "name": "Qazvin",
+          "px": 12535.5,
+          "py": 5829.0
+        },
+        {
+          "name": "قزوین",
+          "px": 12536.0,
+          "py": 5844.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Amol آمل",
+      "parts": [
+        {
+          "name": "Amol",
+          "px": 12961.5,
+          "py": 5784.5
+        },
+        {
+          "name": "آمل",
+          "px": 12961.5,
+          "py": 5800.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Zangān زنگان",
+      "parts": [
+        {
+          "name": "Zangān",
+          "px": 12264.0,
+          "py": 5737.5
+        },
+        {
+          "name": "زنگان",
+          "px": 12264.0,
+          "py": 5752.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Step'anavan Ստեփանավան",
+      "parts": [
+        {
+          "name": "Step'anavan",
+          "px": 11512.0,
+          "py": 4732.0
+        },
+        {
+          "name": "Ստեփանավան",
+          "px": 11512.0,
+          "py": 4743.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kiāšar کياشأر",
+      "parts": [
+        {
+          "name": "Kiāšar",
+          "px": 12526.5,
+          "py": 5573.0
+        },
+        {
+          "name": "کياشأر",
+          "px": 12526.0,
+          "py": 5584.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Langəru لنگٚرۊ",
+      "parts": [
+        {
+          "name": "Langəru",
+          "px": 12563.0,
+          "py": 5657.0
+        },
+        {
+          "name": "لنگٚرۊ",
+          "px": 12563.0,
+          "py": 5668.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Rubār رۊبار",
+      "parts": [
+        {
+          "name": "Rubār",
+          "px": 12429.5,
+          "py": 5713.0
+        },
+        {
+          "name": "رۊبار",
+          "px": 12428.5,
+          "py": 5725.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Šīt شیت",
+      "parts": [
+        {
+          "name": "Šīt",
+          "px": 12299.0,
+          "py": 5676.0
+        },
+        {
+          "name": "شیت",
+          "px": 12297.5,
+          "py": 5688.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Rāmsar رامسر",
+      "parts": [
+        {
+          "name": "Rāmsar",
+          "px": 12651.5,
+          "py": 5686.0
+        },
+        {
+          "name": "رامسر",
+          "px": 12650.5,
+          "py": 5699.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Čālos چالس",
+      "parts": [
+        {
+          "name": "Čālos",
+          "px": 12772.0,
+          "py": 5762.5
+        },
+        {
+          "name": "چالس",
+          "px": 12771.5,
+          "py": 5776.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Nowšahr نوشهر",
+      "parts": [
+        {
+          "name": "Nowšahr",
+          "px": 12835.5,
+          "py": 5764.0
+        },
+        {
+          "name": "نوشهر",
+          "px": 12825.5,
+          "py": 5777.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Siākal سياکل",
+      "parts": [
+        {
+          "name": "Siākal",
+          "px": 12512.0,
+          "py": 5664.0
+        },
+        {
+          "name": "سياکل",
+          "px": 12512.0,
+          "py": 5677.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Siādohon سیادهن",
+      "parts": [
+        {
+          "name": "Siādohon",
+          "px": 12480.0,
+          "py": 5880.0
+        },
+        {
+          "name": "سیادهن",
+          "px": 12480.0,
+          "py": 5892.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Avhar اوهر",
+      "parts": [
+        {
+          "name": "Avhar",
+          "px": 12394.0,
+          "py": 5863.0
+        },
+        {
+          "name": "اوهر",
+          "px": 12394.5,
+          "py": 5875.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Eyvān-e-Ki ایوان‌کی",
+      "parts": [
+        {
+          "name": "Eyvān-e-Ki",
+          "px": 12913.0,
+          "py": 6073.0
+        },
+        {
+          "name": "ایوان‌کی",
+          "px": 12912.5,
+          "py": 6086.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Eštrārda اشترارده",
+      "parts": [
+        {
+          "name": "Eštrārda",
+          "px": 12602.0,
+          "py": 5989.0
+        },
+        {
+          "name": "اشترارده",
+          "px": 12602.0,
+          "py": 6002.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Fomən فؤمن",
+      "parts": [
+        {
+          "name": "Fomən",
+          "px": 12410.0,
+          "py": 5620.0
+        },
+        {
+          "name": "فؤمن",
+          "px": 12410.0,
+          "py": 5630.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sulyn Сулин",
+      "parts": [
+        {
+          "name": "Sulyn",
+          "px": 10706.5,
+          "py": 2986.0
+        },
+        {
+          "name": "Сулин",
+          "px": 10704.0,
+          "py": 2997.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Hukove Гукове",
+      "parts": [
+        {
+          "name": "Hukove",
+          "px": 10726.0,
+          "py": 2943.0
+        },
+        {
+          "name": "Гукове",
+          "px": 10725.5,
+          "py": 2957.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Pokrovske Покровське",
+      "parts": [
+        {
+          "name": "Pokrovske",
+          "px": 10515.5,
+          "py": 3103.0
+        },
+        {
+          "name": "Покровське",
+          "px": 10514.5,
+          "py": 3116.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Horshechne Горшечне",
+      "parts": [
+        {
+          "name": "Horshechne",
+          "px": 10354.0,
+          "py": 1949.0
+        },
+        {
+          "name": "Горшечне",
+          "px": 10354.5,
+          "py": 1962.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Novovoronizh Нововороніж",
+      "parts": [
+        {
+          "name": "Novovoronizh",
+          "px": 10572.0,
+          "py": 2012.0
+        },
+        {
+          "name": "Нововороніж",
+          "px": 10572.5,
+          "py": 2025.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Korotoyak Коротояк",
+      "parts": [
+        {
+          "name": "Korotoyak",
+          "px": 10562.5,
+          "py": 2105.0
+        },
+        {
+          "name": "Коротояк",
+          "px": 10562.5,
+          "py": 2117.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Repyevka Реп'євка",
+      "parts": [
+        {
+          "name": "Repyevka",
+          "px": 10466.0,
+          "py": 2077.0
+        },
+        {
+          "name": "Реп'євка",
+          "px": 10466.0,
+          "py": 2089.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Hubkin Губкін",
+      "parts": [
+        {
+          "name": "Hubkin",
+          "px": 10265.0,
+          "py": 2050.0
+        },
+        {
+          "name": "Губкін",
+          "px": 10265.0,
+          "py": 2062.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ryl's'k Рильськ",
+      "parts": [
+        {
+          "name": "Ryl's'k",
+          "px": 9745.5,
+          "py": 1937.0
+        },
+        {
+          "name": "Рильськ",
+          "px": 9745.5,
+          "py": 1948.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Koreneve Кореневе",
+      "parts": [
+        {
+          "name": "Koreneve",
+          "px": 9785.5,
+          "py": 1982.0
+        },
+        {
+          "name": "Кореневе",
+          "px": 9785.5,
+          "py": 1995.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sudzha Суджа",
+      "parts": [
+        {
+          "name": "Sudzha",
+          "px": 9853.0,
+          "py": 2046.0
+        },
+        {
+          "name": "Суджа",
+          "px": 9853.0,
+          "py": 2059.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Oboyan' Обоянь",
+      "parts": [
+        {
+          "name": "Oboyan'",
+          "px": 10036.0,
+          "py": 2040.0
+        },
+        {
+          "name": "Обоянь",
+          "px": 10036.0,
+          "py": 2050.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ivnya Івня",
+      "parts": [
+        {
+          "name": "Ivnya",
+          "px": 10010.5,
+          "py": 2086.0
+        },
+        {
+          "name": "Івня",
+          "px": 10010.0,
+          "py": 2096.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Medvenka Медвенка",
+      "parts": [
+        {
+          "name": "Medvenka",
+          "px": 10006.0,
+          "py": 1980.0
+        },
+        {
+          "name": "Медвенка",
+          "px": 10006.0,
+          "py": 1991.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kurchativ Курчатів",
+      "parts": [
+        {
+          "name": "Kurchativ",
+          "px": 9923.0,
+          "py": 1909.0
+        },
+        {
+          "name": "Курчатів",
+          "px": 9923.0,
+          "py": 1922.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kanysheŭka Канышэўка",
+      "parts": [
+        {
+          "name": "Kanysheŭka",
+          "px": 9857.0,
+          "py": 1856.0
+        },
+        {
+          "name": "Канышэўка",
+          "px": 9857.0,
+          "py": 1868.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Khamutoŭka Хамутоўка",
+      "parts": [
+        {
+          "name": "Khamutoŭka",
+          "px": 9761.5,
+          "py": 1847.0
+        },
+        {
+          "name": "Хамутоўка",
+          "px": 9757.0,
+          "py": 1860.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Dzmitryeŭ-L'hoŭski Дзмітрыеў-Льгоўскі",
+      "parts": [
+        {
+          "name": "Dzmitryeŭ-L'hoŭski",
+          "px": 9818.0,
+          "py": 1772.0
+        },
+        {
+          "name": "Дзмітрыеў-Льгоўскі",
+          "px": 9818.0,
+          "py": 1785.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Seŭsk Сеўск",
+      "parts": [
+        {
+          "name": "Seŭsk",
+          "px": 9712.5,
+          "py": 1762.0
+        },
+        {
+          "name": "Сеўск",
+          "px": 9712.5,
+          "py": 1775.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Suzemka Суземка",
+      "parts": [
+        {
+          "name": "Suzemka",
+          "px": 9634.5,
+          "py": 1715.0
+        },
+        {
+          "name": "Суземка",
+          "px": 9635.0,
+          "py": 1727.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Žaleznahorsk Жалезнагорск",
+      "parts": [
+        {
+          "name": "Žaleznahorsk",
+          "px": 9868.0,
+          "py": 1706.0
+        },
+        {
+          "name": "Жалезнагорск",
+          "px": 9868.0,
+          "py": 1720.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kamaryčy Камарычы",
+      "parts": [
+        {
+          "name": "Kamaryčy",
+          "px": 9764.5,
+          "py": 1686.0
+        },
+        {
+          "name": "Камарычы",
+          "px": 9764.0,
+          "py": 1697.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Dzmitroŭsk Дзмітроўск",
+      "parts": [
+        {
+          "name": "Dzmitroŭsk",
+          "px": 9830.5,
+          "py": 1657.0
+        },
+        {
+          "name": "Дзмітроўск",
+          "px": 9830.5,
+          "py": 1670.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Lokać Локаць",
+      "parts": [
+        {
+          "name": "Lokać",
+          "px": 9726.0,
+          "py": 1638.0
+        },
+        {
+          "name": "Локаць",
+          "px": 9726.0,
+          "py": 1650.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Šablykina Шаблыкіна",
+      "parts": [
+        {
+          "name": "Šablykina",
+          "px": 9837.5,
+          "py": 1553.0
+        },
+        {
+          "name": "Шаблыкіна",
+          "px": 9838.5,
+          "py": 1564.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Naulia Наўля",
+      "parts": [
+        {
+          "name": "Naulia",
+          "px": 9712.0,
+          "py": 1562.0
+        },
+        {
+          "name": "Наўля",
+          "px": 9712.5,
+          "py": 1576.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Chatynec Хатынец",
+      "parts": [
+        {
+          "name": "Chatynec",
+          "px": 9876.0,
+          "py": 1472.0
+        },
+        {
+          "name": "Хатынец",
+          "px": 9876.0,
+          "py": 1483.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Karačaŭ Карачаў",
+      "parts": [
+        {
+          "name": "Karačaŭ",
+          "px": 9800.5,
+          "py": 1472.0
+        },
+        {
+          "name": "Карачаў",
+          "px": 9800.0,
+          "py": 1485.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sial'co Сяльцо",
+      "parts": [
+        {
+          "name": "Sial'co",
+          "px": 9641.0,
+          "py": 1396.0
+        },
+        {
+          "name": "Сяльцо",
+          "px": 9641.0,
+          "py": 1408.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Fokina Фокіна",
+      "parts": [
+        {
+          "name": "Fokina",
+          "px": 9720.5,
+          "py": 1384.0
+        },
+        {
+          "name": "Фокіна",
+          "px": 9720.0,
+          "py": 1396.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Vyalikaye Poŭpina Вялікае Поўпіна",
+      "parts": [
+        {
+          "name": "Vyalikaye",
+          "px": 9713.0,
+          "py": 1468.0
+        },
+        {
+          "name": "Poŭpina",
+          "px": 9713.5,
+          "py": 1480.0
+        },
+        {
+          "name": "Вялікае",
+          "px": 9713.5,
+          "py": 1491.0
+        },
+        {
+          "name": "Поўпіна",
+          "px": 9713.0,
+          "py": 1504.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Lyubachna Любахна",
+      "parts": [
+        {
+          "name": "Lyubachna",
+          "px": 9660.0,
+          "py": 1371.0
+        },
+        {
+          "name": "Любахна",
+          "px": 9662.5,
+          "py": 1381.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Dzyaćkava Дзяцькава",
+      "parts": [
+        {
+          "name": "Dzyaćkava",
+          "px": 9683.0,
+          "py": 1330.0
+        },
+        {
+          "name": "Дзяцькава",
+          "px": 9683.0,
+          "py": 1342.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Žyzdra Жыздра",
+      "parts": [
+        {
+          "name": "Žyzdra",
+          "px": 9756.0,
+          "py": 1282.0
+        },
+        {
+          "name": "Жыздра",
+          "px": 9755.5,
+          "py": 1295.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Lyudzinava Людзінава",
+      "parts": [
+        {
+          "name": "Lyudzinava",
+          "px": 9703.0,
+          "py": 1247.0
+        },
+        {
+          "name": "Людзінава",
+          "px": 9702.5,
+          "py": 1258.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Bytaš Быташ",
+      "parts": [
+        {
+          "name": "Bytaš",
+          "px": 9639.5,
+          "py": 1261.0
+        },
+        {
+          "name": "Быташ",
+          "px": 9639.0,
+          "py": 1271.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kiraŭ Кіраў",
+      "parts": [
+        {
+          "name": "Kiraŭ",
+          "px": 9677.0,
+          "py": 1179.0
+        },
+        {
+          "name": "Кіраў",
+          "px": 9677.5,
+          "py": 1192.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Spas-Dzemensk Спас-Дземенск",
+      "parts": [
+        {
+          "name": "Spas-Dzemensk",
+          "px": 9626.0,
+          "py": 1077.0
+        },
+        {
+          "name": "Спас-Дземенск",
+          "px": 9626.5,
+          "py": 1089.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Betlica Бетліца",
+      "parts": [
+        {
+          "name": "Betlica",
+          "px": 9612.0,
+          "py": 1199.0
+        },
+        {
+          "name": "Бетліца",
+          "px": 9612.0,
+          "py": 1211.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Vyganičy Выганічы",
+      "parts": [
+        {
+          "name": "Vyganičy",
+          "px": 9633.0,
+          "py": 1481.0
+        },
+        {
+          "name": "Выганічы",
+          "px": 9632.5,
+          "py": 1491.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ivanyno Іванино",
+      "parts": [
+        {
+          "name": "Ivanyno",
+          "px": 9910.5,
+          "py": 1943.0
+        },
+        {
+          "name": "Іванино",
+          "px": 9910.0,
+          "py": 1954.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Pryamytsyno Прямицино",
+      "parts": [
+        {
+          "name": "Pryamytsyno",
+          "px": 9977.5,
+          "py": 1941.0
+        },
+        {
+          "name": "Прямицино",
+          "px": 9977.5,
+          "py": 1953.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Rakytne Ракитне",
+      "parts": [
+        {
+          "name": "Rakytne",
+          "px": 9956.0,
+          "py": 2148.0
+        },
+        {
+          "name": "Ракитне",
+          "px": 9956.0,
+          "py": 2159.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Prokhorivka Прохорівка",
+      "parts": [
+        {
+          "name": "Prokhorivka",
+          "px": 10118.0,
+          "py": 2092.0
+        },
+        {
+          "name": "Прохорівка",
+          "px": 10118.0,
+          "py": 2105.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Prysten' Пристень",
+      "parts": [
+        {
+          "name": "Prysten'",
+          "px": 10112.0,
+          "py": 2034.0
+        },
+        {
+          "name": "Пристень",
+          "px": 10112.5,
+          "py": 2046.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sontseve Сонцеве",
+      "parts": [
+        {
+          "name": "Sontseve",
+          "px": 10123.0,
+          "py": 1979.0
+        },
+        {
+          "name": "Сонцеве",
+          "px": 10123.0,
+          "py": 1991.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Manturovo Мантурово",
+      "parts": [
+        {
+          "name": "Manturovo",
+          "px": 10191.5,
+          "py": 1969.0
+        },
+        {
+          "name": "Мантурово",
+          "px": 10191.0,
+          "py": 1982.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tym Тим",
+      "parts": [
+        {
+          "name": "Tym",
+          "px": 10189.5,
+          "py": 1921.0
+        },
+        {
+          "name": "Тим",
+          "px": 10190.0,
+          "py": 1931.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Stroyitel' Строїтель",
+      "parts": [
+        {
+          "name": "Stroyitel'",
+          "px": 10073.0,
+          "py": 2163.0
+        },
+        {
+          "name": "Строїтель",
+          "px": 10073.5,
+          "py": 2175.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Shebekino Шебекіно",
+      "parts": [
+        {
+          "name": "Shebekino",
+          "px": 10149.0,
+          "py": 2270.0
+        },
+        {
+          "name": "Шебекіно",
+          "px": 10149.5,
+          "py": 2281.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Razumne Разумне",
+      "parts": [
+        {
+          "name": "Razumne",
+          "px": 10141.0,
+          "py": 2244.0
+        },
+        {
+          "name": "Разумне",
+          "px": 10140.0,
+          "py": 2257.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Borysivka Борисівка",
+      "parts": [
+        {
+          "name": "Borysivka",
+          "px": 9987.5,
+          "py": 2218.0
+        },
+        {
+          "name": "Борисівка",
+          "px": 9987.0,
+          "py": 2229.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Hrayvoron Грайворон",
+      "parts": [
+        {
+          "name": "Hrayvoron",
+          "px": 9925.0,
+          "py": 2249.0
+        },
+        {
+          "name": "Грайворон",
+          "px": 9925.5,
+          "py": 2262.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Krasna Yaruha Красна Яруга",
+      "parts": [
+        {
+          "name": "Krasna",
+          "px": 9923.5,
+          "py": 2188.0
+        },
+        {
+          "name": "Yaruha",
+          "px": 9923.5,
+          "py": 2201.0
+        },
+        {
+          "name": "Красна",
+          "px": 9924.0,
+          "py": 2213.0
+        },
+        {
+          "name": "Яруга",
+          "px": 9924.5,
+          "py": 2224.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Hlushkove Глушкове",
+      "parts": [
+        {
+          "name": "Hlushkove",
+          "px": 9736.5,
+          "py": 2032.0
+        },
+        {
+          "name": "Глушкове",
+          "px": 9736.5,
+          "py": 2045.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "L'hiv Льгів",
+      "parts": [
+        {
+          "name": "L'hiv",
+          "px": 9850.5,
+          "py": 1909.5
+        },
+        {
+          "name": "Льгів",
+          "px": 9850.0,
+          "py": 1921.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Biryuch Бірюч",
+      "parts": [
+        {
+          "name": "Biryuch",
+          "px": 10423.5,
+          "py": 2203.0
+        },
+        {
+          "name": "Бірюч",
+          "px": 10423.0,
+          "py": 2215.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Aleksjeyevka Алексєєвка",
+      "parts": [
+        {
+          "name": "Aleksjeyevka",
+          "px": 10477.5,
+          "py": 2210.0
+        },
+        {
+          "name": "Алексєєвка",
+          "px": 10477.5,
+          "py": 2221.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Vil'khuvatka Вільхуватка",
+      "parts": [
+        {
+          "name": "Vil'khuvatka",
+          "px": 10553.0,
+          "py": 2323.0
+        },
+        {
+          "name": "Вільхуватка",
+          "px": 10551.5,
+          "py": 2336.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Livenka Лівенка",
+      "parts": [
+        {
+          "name": "Livenka",
+          "px": 10401.0,
+          "py": 2258.0
+        },
+        {
+          "name": "Лівенка",
+          "px": 10401.0,
+          "py": 2270.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Volonokivka Волоконівка",
+      "parts": [
+        {
+          "name": "Volonokivka",
+          "px": 10324.5,
+          "py": 2250.0
+        },
+        {
+          "name": "Волоконівка",
+          "px": 10324.0,
+          "py": 2262.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Rozsosh Розсош",
+      "parts": [
+        {
+          "name": "Rozsosh",
+          "px": 10637.5,
+          "py": 2330.0
+        },
+        {
+          "name": "Розсош",
+          "px": 10637.0,
+          "py": 2343.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Mytrofanivka Митрофанівка",
+      "parts": [
+        {
+          "name": "Mytrofanivka",
+          "px": 10658.5,
+          "py": 2395.5
+        },
+        {
+          "name": "Митрофанівка",
+          "px": 10657.5,
+          "py": 2408.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kantemyrivka Кантемирівка",
+      "parts": [
+        {
+          "name": "Kantemyrivka",
+          "px": 10688.0,
+          "py": 2473.0
+        },
+        {
+          "name": "Кантемирівка",
+          "px": 10688.0,
+          "py": 2485.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Boğuçar Богучар",
+      "parts": [
+        {
+          "name": "Boğuçar",
+          "px": 10815.5,
+          "py": 2406.0
+        },
+        {
+          "name": "Богучар",
+          "px": 10816.0,
+          "py": 2418.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Lysky Лиски",
+      "parts": [
+        {
+          "name": "Lysky",
+          "px": 10622.5,
+          "py": 2104.0
+        },
+        {
+          "name": "Лиски",
+          "px": 10621.5,
+          "py": 2116.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Davydivka Давидівка",
+      "parts": [
+        {
+          "name": "Davydivka",
+          "px": 10609.5,
+          "py": 2056.0
+        },
+        {
+          "name": "Давидівка",
+          "px": 10609.0,
+          "py": 2068.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kamenka Каменка",
+      "parts": [
+        {
+          "name": "Kamenka",
+          "px": 10609.0,
+          "py": 2184.0
+        },
+        {
+          "name": "Каменка",
+          "px": 10609.5,
+          "py": 2196.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Pidhorens'kyy Підгоренський",
+      "parts": [
+        {
+          "name": "Pidhorens'kyy",
+          "px": 10649.5,
+          "py": 2271.0
+        },
+        {
+          "name": "Підгоренський",
+          "px": 10649.0,
+          "py": 2284.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Melekkes Мелеккес",
+      "parts": [
+        {
+          "name": "Melekkes",
+          "px": 12465.0,
+          "py": 1134.0
+        },
+        {
+          "name": "Мелеккес",
+          "px": 12465.5,
+          "py": 1146.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sɤr Сăр",
+      "parts": [
+        {
+          "name": "Sɤr",
+          "px": 11936.0,
+          "py": 1055.0
+        },
+        {
+          "name": "Сăр",
+          "px": 11936.0,
+          "py": 1069.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tagay Тагай",
+      "parts": [
+        {
+          "name": "Tagay",
+          "px": 12110.0,
+          "py": 1110.0
+        },
+        {
+          "name": "Тагай",
+          "px": 12109.5,
+          "py": 1121.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Mayna Майна",
+      "parts": [
+        {
+          "name": "Mayna",
+          "px": 12101.5,
+          "py": 1169.0
+        },
+        {
+          "name": "Майна",
+          "px": 12101.5,
+          "py": 1180.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Köśön Çɤnlɤ Кĕçĕн Чăнлă",
+      "parts": [
+        {
+          "name": "Köśön Çɤnlɤ",
+          "px": 12162.0,
+          "py": 1033.0
+        },
+        {
+          "name": "Кĕçĕн Чăнлă",
+          "px": 12160.5,
+          "py": 1046.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Şɤmɤrşɤ Шăмăршă",
+      "parts": [
+        {
+          "name": "Şɤmɤrşɤ",
+          "px": 12082.0,
+          "py": 927.0
+        },
+        {
+          "name": "Шăмăршă",
+          "px": 12082.0,
+          "py": 940.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Bua Буа",
+      "parts": [
+        {
+          "name": "Bua",
+          "px": 12224.0,
+          "py": 896.0
+        },
+        {
+          "name": "Буа",
+          "px": 12224.5,
+          "py": 909.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Apas Апас",
+      "parts": [
+        {
+          "name": "Apas",
+          "px": 12265.0,
+          "py": 827.0
+        },
+        {
+          "name": "Апас",
+          "px": 12265.0,
+          "py": 838.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Elök Элӗк",
+      "parts": [
+        {
+          "name": "Elök",
+          "px": 11942.5,
+          "py": 683.0
+        },
+        {
+          "name": "Элӗк",
+          "px": 11942.0,
+          "py": 696.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Vɤrnar Вăрнар",
+      "parts": [
+        {
+          "name": "Vɤrnar",
+          "px": 11979.0,
+          "py": 730.0
+        },
+        {
+          "name": "Вăрнар",
+          "px": 11979.0,
+          "py": 744.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Murkaş Муркаш",
+      "parts": [
+        {
+          "name": "Murkaş",
+          "px": 11944.5,
+          "py": 609.0
+        },
+        {
+          "name": "Муркаш",
+          "px": 11944.0,
+          "py": 621.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "İşley Ишлей",
+      "parts": [
+        {
+          "name": "İşley",
+          "px": 11997.5,
+          "py": 561.0
+        },
+        {
+          "name": "Ишлей",
+          "px": 11997.0,
+          "py": 573.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Śönö Şupaşkar Ҫӗнӗ Шупашкар",
+      "parts": [
+        {
+          "name": "Śönö Şupaşkar",
+          "px": 12080.0,
+          "py": 567.0
+        },
+        {
+          "name": "Ҫӗнӗ Шупашкар",
+          "px": 12080.0,
+          "py": 580.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Yöpreś Йĕпреç",
+      "parts": [
+        {
+          "name": "Yöpreś",
+          "px": 11994.5,
+          "py": 793.0
+        },
+        {
+          "name": "Йĕпреç",
+          "px": 11995.5,
+          "py": 806.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Yelçök Елчĕк",
+      "parts": [
+        {
+          "name": "Yelçök",
+          "px": 12172.0,
+          "py": 840.0
+        },
+        {
+          "name": "Елчĕк",
+          "px": 12172.5,
+          "py": 852.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Patɤryel Патăрьел",
+      "parts": [
+        {
+          "name": "Patɤryel",
+          "px": 12098.0,
+          "py": 870.0
+        },
+        {
+          "name": "Патăрьел",
+          "px": 12098.0,
+          "py": 882.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Vɤrmar Вăрмар",
+      "parts": [
+        {
+          "name": "Vɤrmar",
+          "px": 12161.0,
+          "py": 673.0
+        },
+        {
+          "name": "Вăрмар",
+          "px": 12161.0,
+          "py": 687.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tɤvay Тăвай",
+      "parts": [
+        {
+          "name": "Tɤvay",
+          "px": 12130.0,
+          "py": 724.0
+        },
+        {
+          "name": "Тăвай",
+          "px": 12129.5,
+          "py": 735.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kanaş Канаш",
+      "parts": [
+        {
+          "name": "Kanaş",
+          "px": 12079.5,
+          "py": 729.0
+        },
+        {
+          "name": "Канаш",
+          "px": 12079.0,
+          "py": 739.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Śörpü Çӗрпӳ",
+      "parts": [
+        {
+          "name": "Śörpü",
+          "px": 12072.5,
+          "py": 613.0
+        },
+        {
+          "name": "Çӗрпӳ",
+          "px": 12073.0,
+          "py": 627.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Šundyr-Ola Шундыр-Ола",
+      "parts": [
+        {
+          "name": "Šundyr-Ola",
+          "px": 12118.0,
+          "py": 532.0
+        },
+        {
+          "name": "Шундыр-Ола",
+          "px": 12118.0,
+          "py": 545.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Morko Морко",
+      "parts": [
+        {
+          "name": "Morko",
+          "px": 12352.0,
+          "py": 428.0
+        },
+        {
+          "name": "Морко",
+          "px": 12352.5,
+          "py": 441.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Olı Ätnä Олы Әтнә",
+      "parts": [
+        {
+          "name": "Olı Ätnä",
+          "px": 12434.0,
+          "py": 486.0
+        },
+        {
+          "name": "Олы Әтнә",
+          "px": 12434.0,
+          "py": 499.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Poranča Поранча",
+      "parts": [
+        {
+          "name": "Poranča",
+          "px": 12427.0,
+          "py": 366.0
+        },
+        {
+          "name": "Поранча",
+          "px": 12426.0,
+          "py": 379.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kugu Pomarij Кугу Помарий",
+      "parts": [
+        {
+          "name": "Kugu Pomarij",
+          "px": 12469.0,
+          "py": 304.0
+        },
+        {
+          "name": "Кугу Помарий",
+          "px": 12472.0,
+          "py": 316.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kosolap Косолап",
+      "parts": [
+        {
+          "name": "Kosolap",
+          "px": 12462.5,
+          "py": 263.0
+        },
+        {
+          "name": "Косолап",
+          "px": 12462.0,
+          "py": 275.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Vürzym Вӱрзым",
+      "parts": [
+        {
+          "name": "Vürzym",
+          "px": 12534.0,
+          "py": 203.0
+        },
+        {
+          "name": "Вӱрзым",
+          "px": 12533.5,
+          "py": 215.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Küľmüž Кӱльмӱж",
+      "parts": [
+        {
+          "name": "Küľmüž",
+          "px": 12727.5,
+          "py": 255.5
+        },
+        {
+          "name": "Кӱльмӱж",
+          "px": 12727.0,
+          "py": 270.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Marij Türek Марий Тӱрек",
+      "parts": [
+        {
+          "name": "Marij Türek",
+          "px": 12466.5,
+          "py": 340.0
+        },
+        {
+          "name": "Марий Тӱрек",
+          "px": 12466.5,
+          "py": 352.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kužeŋer Кужэҥер",
+      "parts": [
+        {
+          "name": "Kužeŋer",
+          "px": 12337.5,
+          "py": 302.0
+        },
+        {
+          "name": "Кужэҥер",
+          "px": 12336.0,
+          "py": 314.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Roŋgo Роҥго",
+      "parts": [
+        {
+          "name": "Roŋgo",
+          "px": 12264.0,
+          "py": 367.0
+        },
+        {
+          "name": "Роҥго",
+          "px": 12264.0,
+          "py": 379.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "U Roŋgo У Роҥго",
+      "parts": [
+        {
+          "name": "U Roŋgo",
+          "px": 12256.5,
+          "py": 319.0
+        },
+        {
+          "name": "У Роҥго",
+          "px": 12256.0,
+          "py": 330.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Biyektau Биектау",
+      "parts": [
+        {
+          "name": "Biyektau",
+          "px": 12408.0,
+          "py": 599.0
+        },
+        {
+          "name": "Биектау",
+          "px": 12408.5,
+          "py": 610.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Örša Ӧрша",
+      "parts": [
+        {
+          "name": "Örša",
+          "px": 12151.0,
+          "py": 265.0
+        },
+        {
+          "name": "Ӧрша",
+          "px": 12151.0,
+          "py": 278.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Šernur Шернур",
+      "parts": [
+        {
+          "name": "Šernur",
+          "px": 12379.5,
+          "py": 259.0
+        },
+        {
+          "name": "Шернур",
+          "px": 12379.5,
+          "py": 273.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "U Torjal У Торъял",
+      "parts": [
+        {
+          "name": "U Torjal",
+          "px": 12305.0,
+          "py": 237.0
+        },
+        {
+          "name": "У Торъял",
+          "px": 12304.5,
+          "py": 249.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kÿlemar Кӹлемар",
+      "parts": [
+        {
+          "name": "Kÿlemar",
+          "px": 11962.5,
+          "py": 314.0
+        },
+        {
+          "name": "Кӹлемар",
+          "px": 11962.0,
+          "py": 326.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Cikmä Цикмӓ",
+      "parts": [
+        {
+          "name": "Cikmä",
+          "px": 11908.0,
+          "py": 462.0
+        },
+        {
+          "name": "Цикмӓ",
+          "px": 11908.5,
+          "py": 474.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Jürnÿ Йӱрнӹ",
+      "parts": [
+        {
+          "name": "Jürnÿ",
+          "px": 11840.0,
+          "py": 489.0
+        },
+        {
+          "name": "Йӱрнӹ",
+          "px": 11838.0,
+          "py": 501.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Šancara Шанцара",
+      "parts": [
+        {
+          "name": "Šancara",
+          "px": 12033.0,
+          "py": 258.0
+        },
+        {
+          "name": "Шанцара",
+          "px": 12033.5,
+          "py": 272.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Šäräŋ Шӓрӓҥ",
+      "parts": [
+        {
+          "name": "Šäräŋ",
+          "px": 11905.0,
+          "py": 209.0
+        },
+        {
+          "name": "Шӓрӓҥ",
+          "px": 11905.5,
+          "py": 222.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Jaraŋ Яраҥ",
+      "parts": [
+        {
+          "name": "Jaraŋ",
+          "px": 12148.5,
+          "py": 137.0
+        },
+        {
+          "name": "Яраҥ",
+          "px": 12149.0,
+          "py": 149.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Arvaž Арваж",
+      "parts": [
+        {
+          "name": "Arvaž",
+          "px": 12245.0,
+          "py": 24.0
+        },
+        {
+          "name": "Арваж",
+          "px": 12249.0,
+          "py": 37.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Pyžanju Пыжанъю",
+      "parts": [
+        {
+          "name": "Pyžanju",
+          "px": 12269.5,
+          "py": 85.0
+        },
+        {
+          "name": "Пыжанъю",
+          "px": 12270.5,
+          "py": 96.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kiknur Кикнур",
+      "parts": [
+        {
+          "name": "Kiknur",
+          "px": 12026.0,
+          "py": 136.0
+        },
+        {
+          "name": "Кикнур",
+          "px": 12026.5,
+          "py": 149.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Provoj Провой",
+      "parts": [
+        {
+          "name": "Provoj",
+          "px": 12172.5,
+          "py": 578.0
+        },
+        {
+          "name": "Провой",
+          "px": 12172.0,
+          "py": 590.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kuslavkka Куславкка",
+      "parts": [
+        {
+          "name": "Kuslavkka",
+          "px": 12184.0,
+          "py": 635.0
+        },
+        {
+          "name": "Куславкка",
+          "px": 12182.0,
+          "py": 648.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Julser-Ola Юлсер-Ола",
+      "parts": [
+        {
+          "name": "Julser-Ola",
+          "px": 12235.0,
+          "py": 609.0
+        },
+        {
+          "name": "Юлсер-Ола",
+          "px": 12235.5,
+          "py": 622.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Yaşel Uzän Яшел Үзән",
+      "parts": [
+        {
+          "name": "Yaşel Uzän",
+          "px": 12260.5,
+          "py": 649.0
+        },
+        {
+          "name": "Яшел Үзән",
+          "px": 12261.0,
+          "py": 660.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Pɤraçkav Пăрачкав",
+      "parts": [
+        {
+          "name": "Pɤraçkav",
+          "px": 11863.5,
+          "py": 828.0
+        },
+        {
+          "name": "Пăрачкав",
+          "px": 11863.0,
+          "py": 840.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Śömörle Çĕмĕрле",
+      "parts": [
+        {
+          "name": "Śömörle",
+          "px": 11875.0,
+          "py": 722.0
+        },
+        {
+          "name": "Çĕмĕрле",
+          "px": 11875.5,
+          "py": 736.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kire Кире",
+      "parts": [
+        {
+          "name": "Kire",
+          "px": 11964.0,
+          "py": 865.0
+        },
+        {
+          "name": "Кире",
+          "px": 11964.5,
+          "py": 878.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "İnza Инза",
+      "parts": [
+        {
+          "name": "İnza",
+          "px": 11870.0,
+          "py": 1247.0
+        },
+        {
+          "name": "Инза",
+          "px": 11870.0,
+          "py": 1260.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Karsun Карсун",
+      "parts": [
+        {
+          "name": "Karsun",
+          "px": 11983.0,
+          "py": 1143.0
+        },
+        {
+          "name": "Карсун",
+          "px": 11983.5,
+          "py": 1156.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Veşkayma Вешкайма",
+      "parts": [
+        {
+          "name": "Veşkayma",
+          "px": 12011.5,
+          "py": 1189.0
+        },
+        {
+          "name": "Вешкайма",
+          "px": 12012.0,
+          "py": 1200.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Bolğar Болгар",
+      "parts": [
+        {
+          "name": "Bolğar",
+          "px": 12359.5,
+          "py": 895.0
+        },
+        {
+          "name": "Болгар",
+          "px": 12359.5,
+          "py": 908.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Täteş Тәтеш",
+      "parts": [
+        {
+          "name": "Täteş",
+          "px": 12323.0,
+          "py": 941.0
+        },
+        {
+          "name": "Тәтеш",
+          "px": 12323.0,
+          "py": 952.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "ɤntɤr Ăнтăр",
+      "parts": [
+        {
+          "name": "ɤntɤr",
+          "px": 12241.5,
+          "py": 1014.5
+        },
+        {
+          "name": "Ăнтăр",
+          "px": 12241.0,
+          "py": 1026.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Aslɤ Śöprel Аслă Çĕпрел",
+      "parts": [
+        {
+          "name": "Aslɤ Śöprel",
+          "px": 12089.5,
+          "py": 1007.0
+        },
+        {
+          "name": "Аслă Çĕпрел",
+          "px": 12089.5,
+          "py": 1021.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kivö Mayna Кивĕ Майна",
+      "parts": [
+        {
+          "name": "Kivö Mayna",
+          "px": 12338.5,
+          "py": 1015.0
+        },
+        {
+          "name": "Кивĕ Майна",
+          "px": 12338.5,
+          "py": 1026.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Çartaklɤ Чартаклӑ",
+      "parts": [
+        {
+          "name": "Çartaklɤ",
+          "px": 12324.5,
+          "py": 1094.0
+        },
+        {
+          "name": "Чартаклӑ",
+          "px": 12324.0,
+          "py": 1106.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kama Tamagı Кама Тамагы",
+      "parts": [
+        {
+          "name": "Kama Tamagı",
+          "px": 12402.0,
+          "py": 827.0
+        },
+        {
+          "name": "Кама Тамагы",
+          "px": 12402.0,
+          "py": 839.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Layeş Лаеш",
+      "parts": [
+        {
+          "name": "Layeş",
+          "px": 12452.0,
+          "py": 763.0
+        },
+        {
+          "name": "Лаеш",
+          "px": 12451.5,
+          "py": 774.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Stalbişçı Сталбишчы",
+      "parts": [
+        {
+          "name": "Stalbişçı",
+          "px": 12391.5,
+          "py": 684.0
+        },
+        {
+          "name": "Сталбишчы",
+          "px": 12391.5,
+          "py": 694.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "İnnopolis Иннополис",
+      "parts": [
+        {
+          "name": "İnnopolis",
+          "px": 12306.0,
+          "py": 679.0
+        },
+        {
+          "name": "Иннополис",
+          "px": 12306.5,
+          "py": 691.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Piträç Питрәч",
+      "parts": [
+        {
+          "name": "Piträç",
+          "px": 12470.5,
+          "py": 648.0
+        },
+        {
+          "name": "Питрәч",
+          "px": 12470.0,
+          "py": 660.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kotlı Bökäş Котлы Бөкәш",
+      "parts": [
+        {
+          "name": "Kotlı Bökäş",
+          "px": 12650.0,
+          "py": 686.0
+        },
+        {
+          "name": "Котлы Бөкәш",
+          "px": 12650.0,
+          "py": 698.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Balık Bistäse Балык Бистәсе",
+      "parts": [
+        {
+          "name": "Balık Bistäse",
+          "px": 12561.0,
+          "py": 741.0
+        },
+        {
+          "name": "Балык Бистәсе",
+          "px": 12561.0,
+          "py": 753.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Äläski Әләски",
+      "parts": [
+        {
+          "name": "Äläski",
+          "px": 12555.5,
+          "py": 791.0
+        },
+        {
+          "name": "Әләски",
+          "px": 12555.5,
+          "py": 804.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Аrça Арча",
+      "parts": [
+        {
+          "name": "Аrça",
+          "px": 12511.5,
+          "py": 539.0
+        },
+        {
+          "name": "Арча",
+          "px": 12512.0,
+          "py": 551.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Bazarlı Matak Базарлы Матак",
+      "parts": [
+        {
+          "name": "Bazarlı Matak",
+          "px": 12522.5,
+          "py": 920.0
+        },
+        {
+          "name": "Базарлы Матак",
+          "px": 12522.0,
+          "py": 933.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Yuxmaçı Юхмачы",
+      "parts": [
+        {
+          "name": "Yuxmaçı",
+          "px": 12527.5,
+          "py": 1009.0
+        },
+        {
+          "name": "Юхмачы",
+          "px": 12528.0,
+          "py": 1020.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Yaña Çirmeşän Яңа Чирмешән",
+      "parts": [
+        {
+          "name": "Yaña Çirmeşän",
+          "px": 12563.5,
+          "py": 1094.0
+        },
+        {
+          "name": "Яңа Чирмешән",
+          "px": 12564.0,
+          "py": 1106.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Əlmət Әлмәт",
+      "parts": [
+        {
+          "name": "Əlmət",
+          "px": 12952.0,
+          "py": 921.0
+        },
+        {
+          "name": "Әлмәт",
+          "px": 12952.0,
+          "py": 933.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Yaña Pismän Яңа Писмән",
+      "parts": [
+        {
+          "name": "Yaña Pismän",
+          "px": 12979.5,
+          "py": 1016.0
+        },
+        {
+          "name": "Яңа Писмән",
+          "px": 12980.0,
+          "py": 1029.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tübän Maktama Түбән Мактама",
+      "parts": [
+        {
+          "name": "Tübän Maktama",
+          "px": 12976.0,
+          "py": 964.0
+        },
+        {
+          "name": "Түбән Мактама",
+          "px": 12976.0,
+          "py": 976.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Urıs Aktaşı Урыс Акташы",
+      "parts": [
+        {
+          "name": "Urıs Aktaşı",
+          "px": 12918.5,
+          "py": 879.0
+        },
+        {
+          "name": "Урыс Акташы",
+          "px": 12919.0,
+          "py": 891.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Yaña Çişmä Яңа Чишмә",
+      "parts": [
+        {
+          "name": "Yaña Çişmä",
+          "px": 12757.5,
+          "py": 870.0
+        },
+        {
+          "name": "Яңа Чишмә",
+          "px": 12758.0,
+          "py": 882.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kama Alanı Кама Аланы",
+      "parts": [
+        {
+          "name": "Kama Alanı",
+          "px": 12792.0,
+          "py": 753.0
+        },
+        {
+          "name": "Кама Аланы",
+          "px": 12792.5,
+          "py": 765.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Mendeleyevsk Менделеевск",
+      "parts": [
+        {
+          "name": "Mendeleyevsk",
+          "px": 12954.5,
+          "py": 605.0
+        },
+        {
+          "name": "Менделеевск",
+          "px": 12954.5,
+          "py": 616.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "İske Bargaj Иске Баграж",
+      "parts": [
+        {
+          "name": "İske Bargaj",
+          "px": 12830.5,
+          "py": 925.0
+        },
+        {
+          "name": "Иске Баграж",
+          "px": 12831.0,
+          "py": 938.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Çirmeşän Чирмешән",
+      "parts": [
+        {
+          "name": "Çirmeşän",
+          "px": 12806.5,
+          "py": 998.0
+        },
+        {
+          "name": "Чирмешән",
+          "px": 12807.0,
+          "py": 1010.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Norlat Норлат",
+      "parts": [
+        {
+          "name": "Norlat",
+          "px": 12681.0,
+          "py": 1070.0
+        },
+        {
+          "name": "Норлат",
+          "px": 12681.0,
+          "py": 1083.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Şöger Шөгер",
+      "parts": [
+        {
+          "name": "Şöger",
+          "px": 12902.0,
+          "py": 1061.0
+        },
+        {
+          "name": "Шөгер",
+          "px": 12901.5,
+          "py": 1074.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kerkäle Керкәле",
+      "parts": [
+        {
+          "name": "Kerkäle",
+          "px": 12956.5,
+          "py": 1061.0
+        },
+        {
+          "name": "Керкәле",
+          "px": 12960.5,
+          "py": 1075.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Alabuga Алабуга",
+      "parts": [
+        {
+          "name": "Alabuga",
+          "px": 12927.5,
+          "py": 662.0
+        },
+        {
+          "name": "Алабуга",
+          "px": 12928.5,
+          "py": 673.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Pižymbal Пижымбал",
+      "parts": [
+        {
+          "name": "Pižymbal",
+          "px": 12019.0,
+          "py": 7.0
+        },
+        {
+          "name": "Пижымбал",
+          "px": 12027.0,
+          "py": 17.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Grah Грах",
+      "parts": [
+        {
+          "name": "Grah",
+          "px": 12907.5,
+          "py": 570.0
+        },
+        {
+          "name": "Грах",
+          "px": 12908.5,
+          "py": 583.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Alnaš Алнаш",
+      "parts": [
+        {
+          "name": "Alnaš",
+          "px": 13003.0,
+          "py": 523.0
+        },
+        {
+          "name": "Алнаш",
+          "px": 13006.5,
+          "py": 535.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Možga Можга",
+      "parts": [
+        {
+          "name": "Možga",
+          "px": 12960.0,
+          "py": 440.0
+        },
+        {
+          "name": "Можга",
+          "px": 12960.5,
+          "py": 451.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Vavož Вавож",
+      "parts": [
+        {
+          "name": "Vavož",
+          "px": 12904.0,
+          "py": 328.0
+        },
+        {
+          "name": "Вавож",
+          "px": 12906.5,
+          "py": 340.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Nylga Нылга",
+      "parts": [
+        {
+          "name": "Nylga",
+          "px": 12982.0,
+          "py": 336.0
+        },
+        {
+          "name": "Нылга",
+          "px": 12985.0,
+          "py": 347.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Uva Ува",
+      "parts": [
+        {
+          "name": "Uva",
+          "px": 12940.5,
+          "py": 259.0
+        },
+        {
+          "name": "Ува",
+          "px": 12941.0,
+          "py": 271.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sjumsi Сюмси",
+      "parts": [
+        {
+          "name": "Sjumsi",
+          "px": 12848.0,
+          "py": 220.0
+        },
+        {
+          "name": "Сюмси",
+          "px": 12840.0,
+          "py": 231.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kizner Кизнер",
+      "parts": [
+        {
+          "name": "Kizner",
+          "px": 12830.0,
+          "py": 492.0
+        },
+        {
+          "name": "Кизнер",
+          "px": 12834.0,
+          "py": 505.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kukarka Кукарка",
+      "parts": [
+        {
+          "name": "Kukarka",
+          "px": 12371.5,
+          "py": 54.0
+        },
+        {
+          "name": "Кукарка",
+          "px": 12373.0,
+          "py": 67.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Noĺo Нольо",
+      "parts": [
+        {
+          "name": "Noĺo",
+          "px": 12540.0,
+          "py": 64.5
+        },
+        {
+          "name": "Нольо",
+          "px": 12545.0,
+          "py": 78.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "İske İbray Иске Ибрай",
+      "parts": [
+        {
+          "name": "İske İbray",
+          "px": 12721.5,
+          "py": 966.0
+        },
+        {
+          "name": "Иске Ибрай",
+          "px": 12721.5,
+          "py": 978.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Aksubay Аксубай",
+      "parts": [
+        {
+          "name": "Aksubay",
+          "px": 12679.0,
+          "py": 939.0
+        },
+        {
+          "name": "Аксубай",
+          "px": 12679.0,
+          "py": 950.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Bilär Биләр",
+      "parts": [
+        {
+          "name": "Bilär",
+          "px": 12604.0,
+          "py": 896.0
+        },
+        {
+          "name": "Биләр",
+          "px": 12604.5,
+          "py": 909.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Mamık Мамык",
+      "parts": [
+        {
+          "name": "Mamık",
+          "px": 12644.5,
+          "py": 1004.0
+        },
+        {
+          "name": "Мамык",
+          "px": 12644.0,
+          "py": 1016.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Yamaşi Ямаши",
+      "parts": [
+        {
+          "name": "Yamaşi",
+          "px": 12828.0,
+          "py": 857.0
+        },
+        {
+          "name": "Ямаши",
+          "px": 12828.0,
+          "py": 868.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Teläçe Теләче",
+      "parts": [
+        {
+          "name": "Teläçe",
+          "px": 12576.0,
+          "py": 605.0
+        },
+        {
+          "name": "Теләче",
+          "px": 12576.0,
+          "py": 616.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Baylar Sabası Байлар Сабасы",
+      "parts": [
+        {
+          "name": "Baylar Sabası",
+          "px": 12615.0,
+          "py": 565.0
+        },
+        {
+          "name": "Байлар Сабасы",
+          "px": 12615.0,
+          "py": 577.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Şämärdän Шәмәрдән",
+      "parts": [
+        {
+          "name": "Şämärdän",
+          "px": 12607.0,
+          "py": 508.0
+        },
+        {
+          "name": "Шәмәрдән",
+          "px": 12607.5,
+          "py": 520.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kukmara Кукмара",
+      "parts": [
+        {
+          "name": "Kukmara",
+          "px": 12697.5,
+          "py": 538.0
+        },
+        {
+          "name": "Кукмара",
+          "px": 12697.0,
+          "py": 552.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Baltaç Балтач",
+      "parts": [
+        {
+          "name": "Baltaç",
+          "px": 12572.5,
+          "py": 456.0
+        },
+        {
+          "name": "Балтач",
+          "px": 12572.0,
+          "py": 467.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Çepyä Чепья",
+      "parts": [
+        {
+          "name": "Çepyä",
+          "px": 12588.0,
+          "py": 397.0
+        },
+        {
+          "name": "Чепья",
+          "px": 12588.0,
+          "py": 409.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Malmyž Малмыж",
+      "parts": [
+        {
+          "name": "Malmyž",
+          "px": 12658.0,
+          "py": 397.0
+        },
+        {
+          "name": "Малмыж",
+          "px": 12658.0,
+          "py": 409.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Biče Alan Виче Алан",
+      "parts": [
+        {
+          "name": "Biče Alan",
+          "px": 12729.5,
+          "py": 491.0
+        },
+        {
+          "name": "Виче Алан",
+          "px": 12729.5,
+          "py": 504.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Çistay Чистай",
+      "parts": [
+        {
+          "name": "Çistay",
+          "px": 12651.5,
+          "py": 772.0
+        },
+        {
+          "name": "Чистай",
+          "px": 12651.0,
+          "py": 783.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kargalı Каргалы",
+      "parts": [
+        {
+          "name": "Kargalı",
+          "px": 12697.0,
+          "py": 821.0
+        },
+        {
+          "name": "Каргалы",
+          "px": 12697.0,
+          "py": 833.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Zəy Зәй",
+      "parts": [
+        {
+          "name": "Zəy",
+          "px": 12899.0,
+          "py": 799.0
+        },
+        {
+          "name": "Зәй",
+          "px": 12899.0,
+          "py": 810.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Rybne Рибне",
+      "parts": [
+        {
+          "name": "Rybne",
+          "px": 10543.0,
+          "py": 2144.0
+        },
+        {
+          "name": "Рибне",
+          "px": 10543.0,
+          "py": 2154.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Nyzhnyodivyts'k Нижньодівицьк",
+      "parts": [
+        {
+          "name": "Nyzhnyodivyts'k",
+          "px": 10414.5,
+          "py": 1974.0
+        },
+        {
+          "name": "Нижньодівицьк",
+          "px": 10414.5,
+          "py": 1985.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Staryy Oskol Старий Оскол",
+      "parts": [
+        {
+          "name": "Staryy Oskol",
+          "px": 10318.0,
+          "py": 2018.0
+        },
+        {
+          "name": "Старий Оскол",
+          "px": 10318.0,
+          "py": 2031.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Novyy Oskol Новий Оскол",
+      "parts": [
+        {
+          "name": "Novyy Oskol",
+          "px": 10325.0,
+          "py": 2170.0
+        },
+        {
+          "name": "Новий Оскол",
+          "px": 10325.0,
+          "py": 2181.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Chernyanka Чернянка",
+      "parts": [
+        {
+          "name": "Chernyanka",
+          "px": 10317.0,
+          "py": 2121.0
+        },
+        {
+          "name": "Чернянка",
+          "px": 10317.0,
+          "py": 2133.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Korocha Короча",
+      "parts": [
+        {
+          "name": "Korocha",
+          "px": 10203.0,
+          "py": 2156.0
+        },
+        {
+          "name": "Короча",
+          "px": 10203.0,
+          "py": 2169.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kachanivka Качанівка",
+      "parts": [
+        {
+          "name": "Kachanivka",
+          "px": 10376.5,
+          "py": 1859.0
+        },
+        {
+          "name": "Качанівка",
+          "px": 10376.0,
+          "py": 1871.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Terbuny Тербуни",
+      "parts": [
+        {
+          "name": "Terbuny",
+          "px": 10401.0,
+          "py": 1766.0
+        },
+        {
+          "name": "Тербуни",
+          "px": 10400.5,
+          "py": 1777.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Khlevne Хлевне",
+      "parts": [
+        {
+          "name": "Khlevne",
+          "px": 10550.0,
+          "py": 1781.0
+        },
+        {
+          "name": "Хлевне",
+          "px": 10550.0,
+          "py": 1793.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Usman' Усмань",
+      "parts": [
+        {
+          "name": "Usman'",
+          "px": 10664.0,
+          "py": 1796.0
+        },
+        {
+          "name": "Усмань",
+          "px": 10664.0,
+          "py": 1808.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Verkhnya Khava Верхня Хава",
+      "parts": [
+        {
+          "name": "Verkhnya",
+          "px": 10701.5,
+          "py": 1845.0
+        },
+        {
+          "name": "Khava",
+          "px": 10702.0,
+          "py": 1856.0
+        },
+        {
+          "name": "Верхня Хава",
+          "px": 10701.0,
+          "py": 1869.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Orlovo Орлово",
+      "parts": [
+        {
+          "name": "Orlovo",
+          "px": 10638.0,
+          "py": 1882.0
+        },
+        {
+          "name": "Орлово",
+          "px": 10638.0,
+          "py": 1895.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kashyrs'ke Каширське",
+      "parts": [
+        {
+          "name": "Kashyrs'ke",
+          "px": 10639.5,
+          "py": 1982.0
+        },
+        {
+          "name": "Каширське",
+          "px": 10639.5,
+          "py": 1994.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Balashau Балашау",
+      "parts": [
+        {
+          "name": "Balashau",
+          "px": 11292.0,
+          "py": 1942.0
+        },
+        {
+          "name": "Балашау",
+          "px": 11292.5,
+          "py": 1955.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kshens'kyy Кшенський",
+      "parts": [
+        {
+          "name": "Kshens'kyy",
+          "px": 10297.5,
+          "py": 1856.0
+        },
+        {
+          "name": "Кшенський",
+          "px": 10297.0,
+          "py": 1867.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Volovo Волово",
+      "parts": [
+        {
+          "name": "Volovo",
+          "px": 10328.5,
+          "py": 1801.0
+        },
+        {
+          "name": "Волово",
+          "px": 10328.5,
+          "py": 1813.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Dovhe Довге",
+      "parts": [
+        {
+          "name": "Dovhe",
+          "px": 10264.5,
+          "py": 1793.0
+        },
+        {
+          "name": "Довге",
+          "px": 10264.0,
+          "py": 1806.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Cheremysynovo Черемисиново",
+      "parts": [
+        {
+          "name": "Cheremysynovo",
+          "px": 10215.5,
+          "py": 1873.0
+        },
+        {
+          "name": "Черемисиново",
+          "px": 10216.0,
+          "py": 1885.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Shchyhry Щигри",
+      "parts": [
+        {
+          "name": "Shchyhry",
+          "px": 10152.5,
+          "py": 1847.0
+        },
+        {
+          "name": "Щигри",
+          "px": 10152.0,
+          "py": 1859.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Azaq Азакъ",
+      "parts": [
+        {
+          "name": "Azaq",
+          "px": 10606.5,
+          "py": 3186.0
+        },
+        {
+          "name": "Азакъ",
+          "px": 10607.5,
+          "py": 3198.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Eŕźamas Эрзямас",
+      "parts": [
+        {
+          "name": "Eŕźamas",
+          "px": 11411.0,
+          "py": 762.0
+        },
+        {
+          "name": "Эрзямас",
+          "px": 11411.5,
+          "py": 775.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Pečtemań Печтемань",
+      "parts": [
+        {
+          "name": "Pečtemań",
+          "px": 11541.0,
+          "py": 699.0
+        },
+        {
+          "name": "Печтемань",
+          "px": 11541.5,
+          "py": 711.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sergach-Oš Сергач ош",
+      "parts": [
+        {
+          "name": "Sergach-Oš",
+          "px": 11709.0,
+          "py": 721.0
+        },
+        {
+          "name": "Сергач ош",
+          "px": 11709.0,
+          "py": 733.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Vjoksa Вёкса",
+      "parts": [
+        {
+          "name": "Vjoksa",
+          "px": 11108.0,
+          "py": 786.0
+        },
+        {
+          "name": "Вёкса",
+          "px": 11108.0,
+          "py": 797.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kemlä Кемля",
+      "parts": [
+        {
+          "name": "Kemlä",
+          "px": 11667.5,
+          "py": 987.0
+        },
+        {
+          "name": "Кемля",
+          "px": 11667.0,
+          "py": 998.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Lugajan-oš Лугаян ош",
+      "parts": [
+        {
+          "name": "Lugajan-oš",
+          "px": 11532.0,
+          "py": 881.0
+        },
+        {
+          "name": "Лугаян ош",
+          "px": 11531.5,
+          "py": 893.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Počinki Починки",
+      "parts": [
+        {
+          "name": "Počinki",
+          "px": 11597.0,
+          "py": 984.0
+        },
+        {
+          "name": "Починки",
+          "px": 11597.0,
+          "py": 997.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ramadanbuje Рамаданбуе",
+      "parts": [
+        {
+          "name": "Ramadanbuje",
+          "px": 11687.5,
+          "py": 1073.0
+        },
+        {
+          "name": "Рамаданбуе",
+          "px": 11687.0,
+          "py": 1084.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Čaunza Чаунза",
+      "parts": [
+        {
+          "name": "Čaunza",
+          "px": 11766.0,
+          "py": 1076.5
+        },
+        {
+          "name": "Чаунза",
+          "px": 11766.0,
+          "py": 1091.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ordańbuje Орданьбуе",
+      "parts": [
+        {
+          "name": "Ordańbuje",
+          "px": 11278.0,
+          "py": 814.0
+        },
+        {
+          "name": "Орданьбуе",
+          "px": 11278.0,
+          "py": 825.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Otäžele Отяжеле",
+      "parts": [
+        {
+          "name": "Otäžele",
+          "px": 11822.0,
+          "py": 1020.0
+        },
+        {
+          "name": "Отяжеле",
+          "px": 11821.5,
+          "py": 1031.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Dubińka Дубинька",
+      "parts": [
+        {
+          "name": "Dubińka",
+          "px": 11863.5,
+          "py": 1069.0
+        },
+        {
+          "name": "Дубинька",
+          "px": 11862.5,
+          "py": 1081.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kulebaki-oš Кулебаки-Ош",
+      "parts": [
+        {
+          "name": "Kulebaki-oš",
+          "px": 11171.5,
+          "py": 782.0
+        },
+        {
+          "name": "Кулебаки-Ош",
+          "px": 11171.5,
+          "py": 795.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ordańbuje Орданьбуе",
+      "parts": [
+        {
+          "name": "Ordańbuje",
+          "px": 11850.0,
+          "py": 939.0
+        },
+        {
+          "name": "Орданьбуе",
+          "px": 11850.0,
+          "py": 950.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Orozaj Орозай",
+      "parts": [
+        {
+          "name": "Orozaj",
+          "px": 11615.0,
+          "py": 1186.0
+        },
+        {
+          "name": "Орозай",
+          "px": 11615.0,
+          "py": 1198.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sernä Серня",
+      "parts": [
+        {
+          "name": "Sernä",
+          "px": 11678.0,
+          "py": 1514.0
+        },
+        {
+          "name": "Серня",
+          "px": 11678.0,
+          "py": 1527.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Mokšan Мокшан",
+      "parts": [
+        {
+          "name": "Mokšan",
+          "px": 11553.0,
+          "py": 1375.0
+        },
+        {
+          "name": "Мокшан",
+          "px": 11553.0,
+          "py": 1387.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ertiĺ Эртиль",
+      "parts": [
+        {
+          "name": "Ertiĺ",
+          "px": 10860.0,
+          "py": 1855.5
+        },
+        {
+          "name": "Эртиль",
+          "px": 10860.0,
+          "py": 1869.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Inzara Инзара",
+      "parts": [
+        {
+          "name": "Inzara",
+          "px": 11509.0,
+          "py": 1245.0
+        },
+        {
+          "name": "Инзара",
+          "px": 11509.5,
+          "py": 1257.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Noŕźad Норзяд",
+      "parts": [
+        {
+          "name": "Noŕźad",
+          "px": 11387.0,
+          "py": 1241.0
+        },
+        {
+          "name": "Норзяд",
+          "px": 11387.0,
+          "py": 1253.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kadaž Кадаж",
+      "parts": [
+        {
+          "name": "Kadaž",
+          "px": 11519.5,
+          "py": 1196.0
+        },
+        {
+          "name": "Кадаж",
+          "px": 11519.5,
+          "py": 1207.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kadom Кадом",
+      "parts": [
+        {
+          "name": "Kadom",
+          "px": 11162.0,
+          "py": 1027.0
+        },
+        {
+          "name": "Кадом",
+          "px": 11161.0,
+          "py": 1039.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tarbej Тарбей",
+      "parts": [
+        {
+          "name": "Tarbej",
+          "px": 11304.5,
+          "py": 1182.0
+        },
+        {
+          "name": "Тарбей",
+          "px": 11304.5,
+          "py": 1193.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Širenguža Ширенгужа",
+      "parts": [
+        {
+          "name": "Širenguža",
+          "px": 11218.0,
+          "py": 1251.0
+        },
+        {
+          "name": "Ширенгужа",
+          "px": 11218.0,
+          "py": 1264.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Zubu Зубу",
+      "parts": [
+        {
+          "name": "Zubu",
+          "px": 11225.5,
+          "py": 1175.0
+        },
+        {
+          "name": "Зубу",
+          "px": 11226.0,
+          "py": 1187.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Oš Ош",
+      "parts": [
+        {
+          "name": "Oš",
+          "px": 11402.0,
+          "py": 1069.0
+        },
+        {
+          "name": "Ош",
+          "px": 11402.0,
+          "py": 1081.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ateŕ Атерь",
+      "parts": [
+        {
+          "name": "Ateŕ",
+          "px": 11321.5,
+          "py": 1105.0
+        },
+        {
+          "name": "Атерь",
+          "px": 11320.5,
+          "py": 1118.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Boraž Бораж",
+      "parts": [
+        {
+          "name": "Boraž",
+          "px": 11237.0,
+          "py": 1036.0
+        },
+        {
+          "name": "Бораж",
+          "px": 11237.5,
+          "py": 1049.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Javaz Яваз",
+      "parts": [
+        {
+          "name": "Javaz",
+          "px": 11233.0,
+          "py": 1073.0
+        },
+        {
+          "name": "Яваз",
+          "px": 11232.5,
+          "py": 1085.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Eĺnik Ельник",
+      "parts": [
+        {
+          "name": "Eĺnik",
+          "px": 11418.5,
+          "py": 1007.0
+        },
+        {
+          "name": "Ельник",
+          "px": 11418.5,
+          "py": 1020.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Čopolt Чополт",
+      "parts": [
+        {
+          "name": "Čopolt",
+          "px": 11297.5,
+          "py": 1006.5
+        },
+        {
+          "name": "Чополт",
+          "px": 11297.5,
+          "py": 1019.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sarov-oš Саров ош",
+      "parts": [
+        {
+          "name": "Sarov-oš",
+          "px": 11319.0,
+          "py": 910.0
+        },
+        {
+          "name": "Саров ош",
+          "px": 11319.0,
+          "py": 922.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Divej-vele Дивей веле",
+      "parts": [
+        {
+          "name": "Divej-vele",
+          "px": 11305.0,
+          "py": 879.0
+        },
+        {
+          "name": "Дивей веле",
+          "px": 11305.0,
+          "py": 892.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Нороньшашть Norońšašt’",
+      "parts": [
+        {
+          "name": "Нороньшашть",
+          "px": 11395.0,
+          "py": 1280.0
+        },
+        {
+          "name": "Norońšašt’",
+          "px": 11395.0,
+          "py": 1293.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Pokš Kilejbuje vele Покш Килейбуе веле",
+      "parts": [
+        {
+          "name": "Pokš",
+          "px": 11799.0,
+          "py": 1125.0
+        },
+        {
+          "name": "Kilejbuje vele",
+          "px": 11799.5,
+          "py": 1138.0
+        },
+        {
+          "name": "Покш",
+          "px": 11799.0,
+          "py": 1150.0
+        },
+        {
+          "name": "Килейбуе веле",
+          "px": 11799.0,
+          "py": 1161.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ignadvele Игнадвеле",
+      "parts": [
+        {
+          "name": "Ignadvele",
+          "px": 11728.5,
+          "py": 915.0
+        },
+        {
+          "name": "Игнадвеле",
+          "px": 11729.0,
+          "py": 926.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Pokš Boldino Покш Болдино",
+      "parts": [
+        {
+          "name": "Pokš",
+          "px": 11681.0,
+          "py": 864.0
+        },
+        {
+          "name": "Boldino",
+          "px": 11681.0,
+          "py": 876.0
+        },
+        {
+          "name": "Покш",
+          "px": 11681.0,
+          "py": 888.0
+        },
+        {
+          "name": "Болдино",
+          "px": 11681.5,
+          "py": 899.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sečeń Сечень",
+      "parts": [
+        {
+          "name": "Sečeń",
+          "px": 11787.0,
+          "py": 816.0
+        },
+        {
+          "name": "Сечень",
+          "px": 11787.0,
+          "py": 828.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kstyj-Oš Кстый ош",
+      "parts": [
+        {
+          "name": "Kstyj-Oš",
+          "px": 11480.5,
+          "py": 519.0
+        },
+        {
+          "name": "Кстый ош",
+          "px": 11480.0,
+          "py": 531.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Omla Омла",
+      "parts": [
+        {
+          "name": "Omla",
+          "px": 11203.0,
+          "py": 504.0
+        },
+        {
+          "name": "Омла",
+          "px": 11203.0,
+          "py": 516.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Iži Kitež Изи Китеж",
+      "parts": [
+        {
+          "name": "Iži Kitež",
+          "px": 11370.5,
+          "py": 372.0
+        },
+        {
+          "name": "Изи Китеж",
+          "px": 11380.0,
+          "py": 384.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kinušma Кинушма",
+      "parts": [
+        {
+          "name": "Kinušma",
+          "px": 11126.0,
+          "py": 105.0
+        },
+        {
+          "name": "Кинушма",
+          "px": 11129.5,
+          "py": 118.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "שווארצע טומאה Bila Tserkva Біла Церква",
+      "parts": [
+        {
+          "name": "שווארצע טומאה",
+          "px": 8916.5,
+          "py": 2425.5
+        },
+        {
+          "name": "Bila Tserkva Біла Церква",
+          "px": 8917.0,
+          "py": 2447.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "טשערניגאָב Chernihiv Чернігів",
+      "parts": [
+        {
+          "name": "טשערניגאָב",
+          "px": 9128.0,
+          "py": 1938.5
+        },
+        {
+          "name": "Chernihiv Чернігів",
+          "px": 9127.5,
+          "py": 1959.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "אומאן Uman' Умань",
+      "parts": [
+        {
+          "name": "אומאן",
+          "px": 8933.5,
+          "py": 2719.0
+        },
+        {
+          "name": "Uman' Умань",
+          "px": 8934.0,
+          "py": 2738.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Küznäy Күзнәй",
+      "parts": [
+        {
+          "name": "Küznäy",
+          "px": 11914.5,
+          "py": 1474.0
+        },
+        {
+          "name": "Күзнәй",
+          "px": 11914.0,
+          "py": 1486.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kamışlı Камышлы",
+      "parts": [
+        {
+          "name": "Kamışlı",
+          "px": 11696.0,
+          "py": 2366.0
+        },
+        {
+          "name": "Камышлы",
+          "px": 11696.5,
+          "py": 2377.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Jänıbek Жәнібек",
+      "parts": [
+        {
+          "name": "Jänıbek",
+          "px": 11986.5,
+          "py": 2566.0
+        },
+        {
+          "name": "Жәнібек",
+          "px": 11988.5,
+          "py": 2577.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Aqoba Ақоба",
+      "parts": [
+        {
+          "name": "Aqoba",
+          "px": 12061.0,
+          "py": 2540.0
+        },
+        {
+          "name": "Ақоба",
+          "px": 12061.0,
+          "py": 2551.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ūzynköl Ұзынкөл",
+      "parts": [
+        {
+          "name": "Ūzynköl",
+          "px": 12003.0,
+          "py": 2605.0
+        },
+        {
+          "name": "Ұзынкөл",
+          "px": 12003.0,
+          "py": 2617.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Mūratsay Мұратсай",
+      "parts": [
+        {
+          "name": "Mūratsay",
+          "px": 12036.0,
+          "py": 2651.0
+        },
+        {
+          "name": "Мұратсай",
+          "px": 12036.0,
+          "py": 2663.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sayqın Сайқын",
+      "parts": [
+        {
+          "name": "Sayqın",
+          "px": 11966.5,
+          "py": 2734.0
+        },
+        {
+          "name": "Сайқын",
+          "px": 11971.0,
+          "py": 2746.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Önege Өнеге",
+      "parts": [
+        {
+          "name": "Önege",
+          "px": 12061.0,
+          "py": 2597.0
+        },
+        {
+          "name": "Өнеге",
+          "px": 12061.0,
+          "py": 2609.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Orda Орда",
+      "parts": [
+        {
+          "name": "Orda",
+          "px": 12065.5,
+          "py": 2732.0
+        },
+        {
+          "name": "Орда",
+          "px": 12066.0,
+          "py": 2745.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Źilüge Җигүле",
+      "parts": [
+        {
+          "name": "Źilüge",
+          "px": 12443.5,
+          "py": 1387.0
+        },
+        {
+          "name": "Җигүле",
+          "px": 12442.5,
+          "py": 1400.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Axtar-Baxtar Ахтар-Бахтар",
+      "parts": [
+        {
+          "name": "Axtar-Baxtar",
+          "px": 10381.0,
+          "py": 3465.0
+        },
+        {
+          "name": "Ахтар-Бахтар",
+          "px": 10380.5,
+          "py": 3478.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Matviiv Kurhan Матвіїв Курган",
+      "parts": [
+        {
+          "name": "Matviiv",
+          "px": 10508.0,
+          "py": 3035.0
+        },
+        {
+          "name": "Kurhan",
+          "px": 10509.5,
+          "py": 3047.0
+        },
+        {
+          "name": "Матвіїв",
+          "px": 10508.0,
+          "py": 3059.0
+        },
+        {
+          "name": "Курган",
+          "px": 10509.0,
+          "py": 3072.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Hundorivs'ka Гундорівська",
+      "parts": [
+        {
+          "name": "Hundorivs'ka",
+          "px": 10706.5,
+          "py": 2851.0
+        },
+        {
+          "name": "Гундорівська",
+          "px": 10707.0,
+          "py": 2864.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kamensk-Shakhtins'kyy Каменськ-Шахтинський",
+      "parts": [
+        {
+          "name": "Kamensk-Shakhtins'kyy",
+          "px": 10763.0,
+          "py": 2889.0
+        },
+        {
+          "name": "Каменськ-Шахтинський",
+          "px": 10763.0,
+          "py": 2899.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Millerovo Міллерово",
+      "parts": [
+        {
+          "name": "Millerovo",
+          "px": 10787.0,
+          "py": 2687.0
+        },
+        {
+          "name": "Міллерово",
+          "px": 10787.0,
+          "py": 2701.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Koshary Кошари",
+      "parts": [
+        {
+          "name": "Koshary",
+          "px": 10897.5,
+          "py": 2657.0
+        },
+        {
+          "name": "Кошари",
+          "px": 10897.0,
+          "py": 2669.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Karğın Каргын",
+      "parts": [
+        {
+          "name": "Karğın",
+          "px": 10992.0,
+          "py": 2586.0
+        },
+        {
+          "name": "Каргын",
+          "px": 10988.0,
+          "py": 2599.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Mal'chevs'ka Мальчевська",
+      "parts": [
+        {
+          "name": "Mal'chevs'ka",
+          "px": 10783.5,
+          "py": 2651.0
+        },
+        {
+          "name": "Мальчевська",
+          "px": 10782.5,
+          "py": 2663.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tarasovs'kyy Тарасовський",
+      "parts": [
+        {
+          "name": "Tarasovs'kyy",
+          "px": 10782.0,
+          "py": 2773.0
+        },
+        {
+          "name": "Тарасовський",
+          "px": 10781.5,
+          "py": 2785.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Hlybokyy Глибокий",
+      "parts": [
+        {
+          "name": "Hlybokyy",
+          "px": 10772.0,
+          "py": 2801.0
+        },
+        {
+          "name": "Глибокий",
+          "px": 10771.0,
+          "py": 2810.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Lykhovs'kyy Лиховський",
+      "parts": [
+        {
+          "name": "Lykhovs'kyy",
+          "px": 10782.5,
+          "py": 2917.0
+        },
+        {
+          "name": "Лиховський",
+          "px": 10784.0,
+          "py": 2928.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Roven'ky Ровеньки",
+      "parts": [
+        {
+          "name": "Roven'ky",
+          "px": 10514.0,
+          "py": 2412.0
+        },
+        {
+          "name": "Ровеньки",
+          "px": 10514.0,
+          "py": 2423.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Veydeljevka Вейделєвка",
+      "parts": [
+        {
+          "name": "Veydeljevka",
+          "px": 10430.5,
+          "py": 2346.0
+        },
+        {
+          "name": "Вейделєвка",
+          "px": 10431.5,
+          "py": 2357.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Valuyky Валуйки",
+      "parts": [
+        {
+          "name": "Valuyky",
+          "px": 10368.0,
+          "py": 2328.0
+        },
+        {
+          "name": "Валуйки",
+          "px": 10367.0,
+          "py": 2340.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Urazovo Уразово",
+      "parts": [
+        {
+          "name": "Urazovo",
+          "px": 10357.5,
+          "py": 2363.0
+        },
+        {
+          "name": "Уразово",
+          "px": 10356.5,
+          "py": 2376.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "İçki Ички",
+      "parts": [
+        {
+          "name": "İçki",
+          "px": 9780.0,
+          "py": 3663.0
+        },
+        {
+          "name": "Ички",
+          "px": 9775.0,
+          "py": 3674.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Agia Napa Άγια Νάπα",
+      "parts": [
+        {
+          "name": "Agia Napa",
+          "px": 9621.5,
+          "py": 6123.0
+        },
+        {
+          "name": "Άγια Νάπα",
+          "px": 9622.0,
+          "py": 6134.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Morphou Μόρφου",
+      "parts": [
+        {
+          "name": "Morphou",
+          "px": 9438.0,
+          "py": 6073.0
+        },
+        {
+          "name": "Μόρφου",
+          "px": 9438.5,
+          "py": 6084.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Aigialousa Αιγιαλούσα",
+      "parts": [
+        {
+          "name": "Aigialousa",
+          "px": 9656.0,
+          "py": 6001.0
+        },
+        {
+          "name": "Αιγιαλούσα",
+          "px": 9656.0,
+          "py": 6013.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Hrinokoroura Ϩⲣⲓⲛⲟⲕⲟⲣⲟⲩⲣⲁ",
+      "parts": [
+        {
+          "name": "Hrinokoroura",
+          "px": 9587.5,
+          "py": 6959.0
+        },
+        {
+          "name": "Ϩⲣⲓⲛⲟⲕⲟⲣⲟⲩⲣⲁ",
+          "px": 9587.0,
+          "py": 6973.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Noueivvē Ⲛⲟⲩⲉⲓⲃⲃⲏ",
+      "parts": [
+        {
+          "name": "Noueivvē",
+          "px": 9741.5,
+          "py": 7414.0
+        },
+        {
+          "name": "Ⲛⲟⲩⲉⲓⲃⲃⲏ",
+          "px": 9741.0,
+          "py": 7427.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tahap Ⲧⲁⲏⲁⲡ",
+      "parts": [
+        {
+          "name": "Tahap",
+          "px": 9715.5,
+          "py": 7511.0
+        },
+        {
+          "name": "Ⲧⲁⲏⲁⲡ",
+          "px": 9716.0,
+          "py": 7522.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Raitho Ⲣⲁⲓⲑⲟ",
+      "parts": [
+        {
+          "name": "Raitho",
+          "px": 9554.0,
+          "py": 7566.0
+        },
+        {
+          "name": "Ⲣⲁⲓⲑⲟ",
+          "px": 9554.5,
+          "py": 7578.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Agio Katrēn Ⲁⲅⲓⲟ Ⲕⲁⲧⲣⲏⲛ",
+      "parts": [
+        {
+          "name": "Agio Katrēn",
+          "px": 9613.0,
+          "py": 7501.0
+        },
+        {
+          "name": "Ⲁⲅⲓⲟ Ⲕⲁⲧⲣⲏⲛ",
+          "px": 9613.5,
+          "py": 7513.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Šarm Ϣⲁⲣⲙ",
+      "parts": [
+        {
+          "name": "Šarm",
+          "px": 9688.0,
+          "py": 7621.0
+        },
+        {
+          "name": "Ϣⲁⲣⲙ",
+          "px": 9688.0,
+          "py": 7635.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Taba طابا",
+      "parts": [
+        {
+          "name": "Taba",
+          "px": 9770.0,
+          "py": 7321.0
+        },
+        {
+          "name": "طابا",
+          "px": 9773.5,
+          "py": 7333.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Jekjik Ϫⲉⲕϫⲓⲕ",
+      "parts": [
+        {
+          "name": "Jekjik",
+          "px": 9168.0,
+          "py": 7080.0
+        },
+        {
+          "name": "Ϫⲉⲕϫⲓⲕ",
+          "px": 9168.0,
+          "py": 7091.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Panaho Ⲡⲁⲛⲁϩⲟ",
+      "parts": [
+        {
+          "name": "Panaho",
+          "px": 9110.0,
+          "py": 7100.0
+        },
+        {
+          "name": "Ⲡⲁⲛⲁϩⲟ",
+          "px": 9110.5,
+          "py": 7111.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Memfi Ⲙⲉⲙϥⲓ",
+      "parts": [
+        {
+          "name": "Memfi",
+          "px": 9122.0,
+          "py": 7263.5
+        },
+        {
+          "name": "Ⲙⲉⲙϥⲓ",
+          "px": 9122.0,
+          "py": 7277.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kos Vervir Ⲕⲱⲥ Ⲃⲉⲣⲃⲓⲣ",
+      "parts": [
+        {
+          "name": "Kos Vervir",
+          "px": 9397.0,
+          "py": 8041.0
+        },
+        {
+          "name": "Ⲕⲱⲥ Ⲃⲉⲣⲃⲓⲣ",
+          "px": 9397.0,
+          "py": 8054.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Esnē Ⲉⲥⲛⲏ",
+      "parts": [
+        {
+          "name": "Esnē",
+          "px": 9358.0,
+          "py": 8167.0
+        },
+        {
+          "name": "Ⲉⲥⲛⲏ",
+          "px": 9358.0,
+          "py": 8179.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tvō Ⲧⲃⲱ",
+      "parts": [
+        {
+          "name": "Tvō",
+          "px": 9418.0,
+          "py": 8229.0
+        },
+        {
+          "name": "Ⲧⲃⲱ",
+          "px": 9418.0,
+          "py": 8241.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Əmvō Ⲙ̄ⲃⲱ",
+      "parts": [
+        {
+          "name": "Əmvō",
+          "px": 9431.0,
+          "py": 8331.0
+        },
+        {
+          "name": "Ⲙ̄ⲃⲱ",
+          "px": 9431.5,
+          "py": 8343.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tarau Ⲧⲁⲣⲁⲩ",
+      "parts": [
+        {
+          "name": "Tarau",
+          "px": 9405.5,
+          "py": 8359.0
+        },
+        {
+          "name": "Ⲧⲁⲣⲁⲩ",
+          "px": 9404.5,
+          "py": 8372.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Rmont ⲣ̄ⲙⲟⲛⲧ",
+      "parts": [
+        {
+          "name": "Rmont",
+          "px": 9336.5,
+          "py": 8116.0
+        },
+        {
+          "name": "ⲣ̄ⲙⲟⲛⲧ",
+          "px": 9336.5,
+          "py": 8129.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Pvēšn Ⲡⲃⲏϣⲛ",
+      "parts": [
+        {
+          "name": "Pvēšn",
+          "px": 9058.0,
+          "py": 7445.0
+        },
+        {
+          "name": "Ⲡⲃⲏϣⲛ",
+          "px": 9058.0,
+          "py": 7459.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Nimoui Ⲛⲓⲙⲟⲩⲓ",
+      "parts": [
+        {
+          "name": "Nimoui",
+          "px": 9047.0,
+          "py": 7483.0
+        },
+        {
+          "name": "Ⲛⲓⲙⲟⲩⲓ",
+          "px": 9047.0,
+          "py": 7496.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Chinowoote Ϭⲓⲛⲟⲩⲟⲟⲧⲉ",
+      "parts": [
+        {
+          "name": "Chinowoote",
+          "px": 9040.0,
+          "py": 7544.0
+        },
+        {
+          "name": "Ϭⲓⲛⲟⲩⲟⲟⲧⲉ",
+          "px": 9040.0,
+          "py": 7556.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tmoone Ⲧⲙⲟⲟⲛⲉ",
+      "parts": [
+        {
+          "name": "Tmoone",
+          "px": 9033.0,
+          "py": 7597.0
+        },
+        {
+          "name": "Ⲧⲙⲟⲟⲛⲉ",
+          "px": 9032.5,
+          "py": 7609.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Apokorkas Ⲁⲡⲟⲕⲟⲣⲕⲁⲥ",
+      "parts": [
+        {
+          "name": "Apokorkas",
+          "px": 9047.0,
+          "py": 7632.0
+        },
+        {
+          "name": "Ⲁⲡⲟⲕⲟⲣⲕⲁⲥ",
+          "px": 9047.0,
+          "py": 7643.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kosei Ⲕⲱⲥⲉⲓ",
+      "parts": [
+        {
+          "name": "Kosei",
+          "px": 9043.5,
+          "py": 7731.0
+        },
+        {
+          "name": "Ⲕⲱⲥⲉⲓ",
+          "px": 9043.0,
+          "py": 7743.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tamma Ⲧⲁⲙⲙⲁ",
+      "parts": [
+        {
+          "name": "Tamma",
+          "px": 9130.5,
+          "py": 7854.0
+        },
+        {
+          "name": "Ⲧⲁⲙⲙⲁ",
+          "px": 9132.0,
+          "py": 7866.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Təhotē Ⲧϩⲟⲧⲏ",
+      "parts": [
+        {
+          "name": "Təhotē",
+          "px": 9144.0,
+          "py": 7884.0
+        },
+        {
+          "name": "Ⲧϩⲟⲧⲏ",
+          "px": 9144.5,
+          "py": 7895.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Manlau Ⲙⲁⲛⲗⲁⲩ",
+      "parts": [
+        {
+          "name": "Manlau",
+          "px": 9048.5,
+          "py": 7669.0
+        },
+        {
+          "name": "Ⲙⲁⲛⲗⲁⲩ",
+          "px": 9047.5,
+          "py": 7683.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tapothēkē Ⲧⲁⲡⲟⲑⲏⲕⲏ",
+      "parts": [
+        {
+          "name": "Tapothēkē",
+          "px": 9102.0,
+          "py": 7828.0
+        },
+        {
+          "name": "Ⲧⲁⲡⲟⲑⲏⲕⲏ",
+          "px": 9101.5,
+          "py": 7839.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Manvalot Ⲙⲁⲛⲃⲁⲗⲟⲧ",
+      "parts": [
+        {
+          "name": "Manvalot",
+          "px": 9042.5,
+          "py": 7772.0
+        },
+        {
+          "name": "Ⲙⲁⲛⲃⲁⲗⲟⲧ",
+          "px": 9039.5,
+          "py": 7783.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tharje Ⲑⲁⲣϫⲉ",
+      "parts": [
+        {
+          "name": "Tharje",
+          "px": 9238.0,
+          "py": 7955.0
+        },
+        {
+          "name": "Ⲑⲁⲣϫⲉ",
+          "px": 9238.0,
+          "py": 7966.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tpolubianē Ⲧⲡⲟⲗⲩⲃⲓⲁⲛⲏ",
+      "parts": [
+        {
+          "name": "Tpolubianē",
+          "px": 9225.5,
+          "py": 7993.0
+        },
+        {
+          "name": "Ⲧⲡⲟⲗⲩⲃⲓⲁⲛⲏ",
+          "px": 9222.5,
+          "py": 8005.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tiwah Empsoi Ϯⲟⲩⲁϩ Ⲙ̀ⲯⲟⲓ",
+      "parts": [
+        {
+          "name": "Tiwah Empsoi",
+          "px": 8995.5,
+          "py": 8137.0
+        },
+        {
+          "name": "Ϯⲟⲩⲁϩ Ⲙ̀ⲯⲟⲓ",
+          "px": 8996.5,
+          "py": 8148.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Parēs Ⲡⲁⲣⲏⲥ",
+      "parts": [
+        {
+          "name": "Parēs",
+          "px": 9023.0,
+          "py": 8306.0
+        },
+        {
+          "name": "Ⲡⲁⲣⲏⲥ",
+          "px": 9025.5,
+          "py": 8319.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Šenesēt Ϣⲉⲛⲉⲥⲏⲧ",
+      "parts": [
+        {
+          "name": "Šenesēt",
+          "px": 9313.5,
+          "py": 8010.0
+        },
+        {
+          "name": "Ϣⲉⲛⲉⲥⲏⲧ",
+          "px": 9313.0,
+          "py": 8024.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Pawēt Ⲡⲁⲩⲏⲧ",
+      "parts": [
+        {
+          "name": "Pawēt",
+          "px": 8686.5,
+          "py": 7544.0
+        },
+        {
+          "name": "Ⲡⲁⲩⲏⲧ",
+          "px": 8686.5,
+          "py": 7557.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "ti-Rašit ϯⲣⲁϣⲓⲧ",
+      "parts": [
+        {
+          "name": "ti-Rašit",
+          "px": 8970.0,
+          "py": 6904.0
+        },
+        {
+          "name": "ϯⲣⲁϣⲓⲧ",
+          "px": 8970.0,
+          "py": 6917.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Pineptimi Ⲡⲓⲛⲉⲡϯⲙⲓ",
+      "parts": [
+        {
+          "name": "Pineptimi",
+          "px": 9094.0,
+          "py": 6871.0
+        },
+        {
+          "name": "Ⲡⲓⲛⲉⲡϯⲙⲓ",
+          "px": 9094.0,
+          "py": 6882.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Thmouinikōn Ⲑⲙⲟⲩⲓⲛⲓⲕⲱⲛ",
+      "parts": [
+        {
+          "name": "Thmouinikōn",
+          "px": 9065.0,
+          "py": 6964.0
+        },
+        {
+          "name": "Ⲑⲙⲟⲩⲓⲛⲓⲕⲱⲛ",
+          "px": 9065.0,
+          "py": 6978.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Vaitiloua Ⲃⲁⲓⲧⲩⲗⲟⲩⲁ",
+      "parts": [
+        {
+          "name": "Vaitiloua",
+          "px": 9666.5,
+          "py": 6973.0
+        },
+        {
+          "name": "Ⲃⲁⲓⲧⲩⲗⲟⲩⲁ",
+          "px": 9671.5,
+          "py": 6987.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Yotfata يوتفاتا",
+      "parts": [
+        {
+          "name": "Yotfata",
+          "px": 9791.5,
+          "py": 7234.5
+        },
+        {
+          "name": "يوتفاتا",
+          "px": 9796.5,
+          "py": 7247.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Eudoxipolis Ευδοξίπολη",
+      "parts": [
+        {
+          "name": "Eudoxipolis",
+          "px": 8914.5,
+          "py": 5468.0
+        },
+        {
+          "name": "Ευδοξίπολη",
+          "px": 8913.0,
+          "py": 5479.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Attouda Αττούδα",
+      "parts": [
+        {
+          "name": "Attouda",
+          "px": 8730.0,
+          "py": 5487.5
+        },
+        {
+          "name": "Αττούδα",
+          "px": 8730.0,
+          "py": 5500.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kaunos Καύνος",
+      "parts": [
+        {
+          "name": "Kaunos",
+          "px": 8624.0,
+          "py": 5722.0
+        },
+        {
+          "name": "Καύνος",
+          "px": 8624.5,
+          "py": 5733.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Καλαμαριά Каламарија",
+      "parts": [
+        {
+          "name": "Καλαμαριά",
+          "px": 7611.5,
+          "py": 4876.5
+        },
+        {
+          "name": "Каламарија",
+          "px": 7612.0,
+          "py": 4889.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sarandë Agioi Saranta 'Αγιοι Σαράντα",
+      "parts": [
+        {
+          "name": "Sarandë",
+          "px": 7079.0,
+          "py": 4992.0
+        },
+        {
+          "name": "Agioi Saranta",
+          "px": 7078.5,
+          "py": 5004.0
+        },
+        {
+          "name": "'Αγιοι Σαράντα",
+          "px": 7079.5,
+          "py": 5015.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Gjirokastër Argyrokastro Αργυρόκαστρο",
+      "parts": [
+        {
+          "name": "Gjirokastër",
+          "px": 7094.0,
+          "py": 4945.0
+        },
+        {
+          "name": "Argyrokastro",
+          "px": 7093.5,
+          "py": 4956.0
+        },
+        {
+          "name": "Αργυρόκαστρο",
+          "px": 7093.5,
+          "py": 4967.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Himarë Kheimarra Χειμάρρα",
+      "parts": [
+        {
+          "name": "Himarë",
+          "px": 7028.0,
+          "py": 4935.0
+        },
+        {
+          "name": "Kheimarra",
+          "px": 7028.0,
+          "py": 4946.0
+        },
+        {
+          "name": "Χειμάρρα",
+          "px": 7028.0,
+          "py": 4958.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tepelenë Tepelenio Τεπελένιο",
+      "parts": [
+        {
+          "name": "Tepelenë",
+          "px": 7077.0,
+          "py": 4891.0
+        },
+        {
+          "name": "Tepelenio",
+          "px": 7077.0,
+          "py": 4902.0
+        },
+        {
+          "name": "Τεπελένιο",
+          "px": 7077.0,
+          "py": 4912.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Pãrmeti Përmet Premeti Πρεμετή",
+      "parts": [
+        {
+          "name": "Pãrmeti",
+          "px": 7138.5,
+          "py": 4893.0
+        },
+        {
+          "name": "Përmet",
+          "px": 7138.0,
+          "py": 4904.0
+        },
+        {
+          "name": "Premeti",
+          "px": 7138.0,
+          "py": 4915.0
+        },
+        {
+          "name": "Πρεμετή",
+          "px": 7138.0,
+          "py": 4926.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Curceaua Korçë Korytsa Κορυτσά",
+      "parts": [
+        {
+          "name": "Curceaua",
+          "px": 7215.0,
+          "py": 4802.0
+        },
+        {
+          "name": "Korçë",
+          "px": 7215.0,
+          "py": 4815.0
+        },
+        {
+          "name": "Korytsa",
+          "px": 7215.0,
+          "py": 4826.0
+        },
+        {
+          "name": "Κορυτσά",
+          "px": 7215.5,
+          "py": 4836.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ksamil Eksamili Εξαμίλι",
+      "parts": [
+        {
+          "name": "Ksamil",
+          "px": 7096.0,
+          "py": 5038.0
+        },
+        {
+          "name": "Eksamili",
+          "px": 7099.0,
+          "py": 5049.0
+        },
+        {
+          "name": "Εξαμίλι",
+          "px": 7097.0,
+          "py": 5061.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Κέρκυρα Corfu Korfuz",
+      "parts": [
+        {
+          "name": "Κέρκυρα",
+          "px": 7060.5,
+          "py": 5089.5
+        },
+        {
+          "name": "Corfu",
+          "px": 7059.5,
+          "py": 5102.5
+        },
+        {
+          "name": "Korfuz",
+          "px": 7060.5,
+          "py": 5114.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Siar Сер",
+      "parts": [
+        {
+          "name": "Siar",
+          "px": 7720.5,
+          "py": 4687.0
+        },
+        {
+          "name": "Сер",
+          "px": 7720.0,
+          "py": 4700.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Sãruna Солун",
+      "parts": [
+        {
+          "name": "Sãruna",
+          "px": 7610.0,
+          "py": 4772.5
+        },
+        {
+          "name": "Солун",
+          "px": 7610.0,
+          "py": 4791.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "As Suwaydiya السويدية",
+      "parts": [
+        {
+          "name": "As Suwaydiya",
+          "px": 9972.0,
+          "py": 5874.0
+        },
+        {
+          "name": "السويدية",
+          "px": 9974.5,
+          "py": 5887.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ordu اوردو",
+      "parts": [
+        {
+          "name": "Ordu",
+          "px": 9996.5,
+          "py": 5916.0
+        },
+        {
+          "name": "اوردو",
+          "px": 9997.5,
+          "py": 5929.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Rakoti Ⲣⲁⲕⲟϯ",
+      "parts": [
+        {
+          "name": "Rakoti",
+          "px": 8879.5,
+          "py": 6934.5
+        },
+        {
+          "name": "Ⲣⲁⲕⲟϯ",
+          "px": 8879.5,
+          "py": 6955.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ṭrables ⵟⵔⴰⴱⵍⵙ",
+      "parts": [
+        {
+          "name": "Ṭrables",
+          "px": 5833.0,
+          "py": 6572.0
+        },
+        {
+          "name": "ⵟⵔⴰⴱⵍⵙ",
+          "px": 5833.5,
+          "py": 6589.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Benɣazi ⴱⴻⵏⵖⴰⵣⵉ",
+      "parts": [
+        {
+          "name": "Benɣazi",
+          "px": 7089.0,
+          "py": 6742.0
+        },
+        {
+          "name": "ⴱⴻⵏⵖⴰⵣⵉ",
+          "px": 7089.5,
+          "py": 6759.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tunes ⵜⵓⵏⵙ",
+      "parts": [
+        {
+          "name": "Tunes",
+          "px": 5286.5,
+          "py": 5704.0
+        },
+        {
+          "name": "ⵜⵓⵏⵙ",
+          "px": 5285.5,
+          "py": 5721.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "S-Fa-Ekez ⵙ ⴼⴰ ⴻⵠⴻⵣ",
+      "parts": [
+        {
+          "name": "S-Fa-Ekez",
+          "px": 5391.0,
+          "py": 6166.5
+        },
+        {
+          "name": "ⵙ ⴼⴰ ⴻⵠⴻⵣ",
+          "px": 5391.0,
+          "py": 6184.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Lezzayer ⴷⵣⴰⵢⵔ",
+      "parts": [
+        {
+          "name": "Lezzayer",
+          "px": 4037.0,
+          "py": 5742.5
+        },
+        {
+          "name": "ⴷⵣⴰⵢⵔ",
+          "px": 4027.0,
+          "py": 5759.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Wehran ⵡⴻⵀⵔⴰⵏ",
+      "parts": [
+        {
+          "name": "Wehran",
+          "px": 3353.5,
+          "py": 5975.5
+        },
+        {
+          "name": "ⵡⴻⵀⵔⴰⵏ",
+          "px": 3357.0,
+          "py": 5994.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Aṛbaṭ ⴰⵕⴱⴰⵟ",
+      "parts": [
+        {
+          "name": "Aṛbaṭ",
+          "px": 2214.0,
+          "py": 6352.0
+        },
+        {
+          "name": "ⴰⵕⴱⴰⵟ",
+          "px": 2219.0,
+          "py": 6370.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Ṭanja ⵟⴰⵏⵊⴰ",
+      "parts": [
+        {
+          "name": "Ṭanja",
+          "px": 2398.5,
+          "py": 5964.0
+        },
+        {
+          "name": "ⵟⴰⵏⵊⴰ",
+          "px": 2398.5,
+          "py": 5983.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Fas ⴼⴰⵙ",
+      "parts": [
+        {
+          "name": "Fas",
+          "px": 2542.5,
+          "py": 6351.0
+        },
+        {
+          "name": "ⴼⴰⵙ",
+          "px": 2545.5,
+          "py": 6369.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Mṛṛakc ⵎⵕⵕⴰⴽⵛ",
+      "parts": [
+        {
+          "name": "Mṛṛakc",
+          "px": 2012.5,
+          "py": 6869.0
+        },
+        {
+          "name": "ⵎⵕⵕⴰⴽⵛ",
+          "px": 2024.5,
+          "py": 6887.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Bàmakɔ ߓߡߊ߬ߞߐ߬",
+      "parts": [
+        {
+          "name": "Bàmakɔ",
+          "px": 2014.0,
+          "py": 10623.5
+        },
+        {
+          "name": "ߓߡߊ߬ߞߐ߬",
+          "px": 2003.0,
+          "py": 10641.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Kɔnakiri ߞߐߣߊߞߙߌ߫",
+      "parts": [
+        {
+          "name": "Kɔnakiri",
+          "px": 975.0,
+          "py": 11202.5
+        },
+        {
+          "name": "ߞߐߣߊߞߙߌ߫",
+          "px": 973.0,
+          "py": 11221.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Anfa ⴰⵏⴼⴰ",
+      "parts": [
+        {
+          "name": "Anfa",
+          "px": 2074.5,
+          "py": 6445.5
+        },
+        {
+          "name": "ⴰⵏⴼⴰ",
+          "px": 2073.5,
+          "py": 6464.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tikešrōmi Ϯⲕⲉϣⲣⲱⲙⲓ",
+      "parts": [
+        {
+          "name": "Tikešrōmi",
+          "px": 9118.5,
+          "py": 7179.5
+        },
+        {
+          "name": "Ϯⲕⲉϣⲣⲱⲙⲓ",
+          "px": 9118.0,
+          "py": 7198.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "'Asmära ኣስመራ",
+      "parts": [
+        {
+          "name": "'Asmära",
+          "px": 10557.5,
+          "py": 10113.5
+        },
+        {
+          "name": "ኣስመራ",
+          "px": 10551.5,
+          "py": 10130.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Imvros Ίμβρος",
+      "parts": [
+        {
+          "name": "Imvros",
+          "px": 8134.0,
+          "py": 4956.0
+        },
+        {
+          "name": "Ίμβρος",
+          "px": 8133.0,
+          "py": 4968.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Chios Χίος",
+      "parts": [
+        {
+          "name": "Chios",
+          "px": 8175.0,
+          "py": 5368.0
+        },
+        {
+          "name": "Χίος",
+          "px": 8175.5,
+          "py": 5379.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Naṣibīn ܢܨܒܝܢ",
+      "parts": [
+        {
+          "name": "Naṣibīn",
+          "px": 10911.0,
+          "py": 5669.0
+        },
+        {
+          "name": "ܢܨܒܝܢ",
+          "px": 10918.0,
+          "py": 5683.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Constantinople Κωνσταντινούπολη",
+      "parts": [
+        {
+          "name": "Constantinople",
+          "px": 8709.0,
+          "py": 4720.0
+        },
+        {
+          "name": "Κωνσταντινούπολη",
+          "px": 8708.0,
+          "py": 4737.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Mecovë Aminciu",
+      "parts": [
+        {
+          "name": "Mecovë",
+          "px": 7289.5,
+          "py": 5001.0
+        },
+        {
+          "name": "Aminciu",
+          "px": 7289.0,
+          "py": 5014.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Rozhajë Rožaje",
+      "parts": [
+        {
+          "name": "Rozhajë",
+          "px": 7104.0,
+          "py": 4283.0
+        },
+        {
+          "name": "Rožaje",
+          "px": 7104.5,
+          "py": 4296.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Treg i Ri Novi Pazar",
+      "parts": [
+        {
+          "name": "Treg i Ri",
+          "px": 7166.5,
+          "py": 4207.0
+        },
+        {
+          "name": "Novi Pazar",
+          "px": 7167.5,
+          "py": 4218.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Beranë Berane",
+      "parts": [
+        {
+          "name": "Beranë",
+          "px": 7048.5,
+          "py": 4283.0
+        },
+        {
+          "name": "Berane",
+          "px": 7048.5,
+          "py": 4295.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Akovë Bijelo Polje",
+      "parts": [
+        {
+          "name": "Akovë",
+          "px": 7029.5,
+          "py": 4232.0
+        },
+        {
+          "name": "Bijelo Polje",
+          "px": 7030.0,
+          "py": 4246.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Rafah رفح",
+      "parts": [
+        {
+          "name": "Rafah",
+          "px": 9689.0,
+          "py": 6937.5
+        },
+        {
+          "name": "رفح",
+          "px": 9681.5,
+          "py": 6953.0
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "T'avrezh Թաւրէժ Tavriz توریز",
+      "parts": [
+        {
+          "name": "T'avrezh",
+          "px": 11858.5,
+          "py": 5376.5
+        },
+        {
+          "name": "Թաւրէժ",
+          "px": 11858.5,
+          "py": 5394.5
+        },
+        {
+          "name": "Tavriz",
+          "px": 11859.0,
+          "py": 5410.5
+        },
+        {
+          "name": "توریز",
+          "px": 11859.5,
+          "py": 5431.5
+        }
+      ],
+      "status": "proposed"
+    },
+    {
+      "name": "Tehrun تهرون",
+      "parts": [
+        {
+          "name": "Tehrun",
+          "px": 12777.5,
+          "py": 5947.5
+        },
+        {
+          "name": "تهرون",
+          "px": 12778.0,
+          "py": 5964.5
+        }
+      ],
+      "status": "proposed"
+    }
+  ]
+}
