@@ -160,7 +160,7 @@
   "joinToNearest": [],
   "extraLabels": [
     {
-      "name": "Altay ئالتاي",
+      "name": "Altay\nئالتاي",
       "kind": "city",
       "px": 1487,
       "py": 111,
@@ -179,7 +179,7 @@
       "notes": "Manual approximate urban-centre correction"
     },
     {
-      "name": "Aqsu ئاقسۇ",
+      "name": "Aqsu\nئاقسۇ",
       "kind": "city",
       "px": 769,
       "py": 962.5,
@@ -198,7 +198,7 @@
       "notes": "Manual approximate urban-centre correction"
     },
     {
-      "name": "Chöchek چۆچەك",
+      "name": "Chöchek\nچۆچەك",
       "kind": "city",
       "px": 1017.5,
       "py": 255.5,
@@ -217,7 +217,7 @@
       "notes": "Manual approximate urban-centre correction"
     },
     {
-      "name": "Ghulja غۇلجا",
+      "name": "Ghulja\nغۇلجا",
       "kind": "city",
       "px": 866,
       "py": 623.5,
@@ -236,7 +236,7 @@
       "notes": "Manual approximate urban-centre correction"
     },
     {
-      "name": "Korla كورلا",
+      "name": "Korla\nكورلا",
       "kind": "city",
       "px": 1305,
       "py": 888.5,
@@ -255,7 +255,7 @@
       "notes": "Manual approximate urban-centre correction"
     },
     {
-      "name": "Qaramay قاراماي",
+      "name": "Qaramay\nقاراماي",
       "kind": "city",
       "px": 1191,
       "py": 412,
@@ -274,7 +274,7 @@
       "notes": "Manual approximate urban-centre correction"
     },
     {
-      "name": "Qeshqer قەشقەر",
+      "name": "Qeshqer\nقەشقەر",
       "kind": "city",
       "px": 380,
       "py": 1207.5,
@@ -293,7 +293,7 @@
       "notes": "Manual approximate urban-centre correction"
     },
     {
-      "name": "Qumul قۇمۇل",
+      "name": "Qumul\nقۇمۇل",
       "kind": "city",
       "px": 1976,
       "py": 761,
@@ -312,7 +312,7 @@
       "notes": "Manual approximate urban-centre correction"
     },
     {
-      "name": "Xoten خوتەن",
+      "name": "Xoten\nخوتەن",
       "kind": "city",
       "px": 740,
       "py": 1436.5,
@@ -331,7 +331,7 @@
       "notes": "Manual approximate urban-centre correction"
     },
     {
-      "name": "Ürümchi ئۈرۈمچى",
+      "name": "Ürümchi\nئۈرۈمچى",
       "kind": "city",
       "px": 1439,
       "py": 633.5,
@@ -350,7 +350,7 @@
       "notes": "Manual approximate urban-centre correction"
     },
     {
-      "name": "Bortal بۆرتال",
+      "name": "Bortal\nبۆرتال",
       "kind": "town",
       "px": 934,
       "py": 499,
@@ -369,7 +369,7 @@
       "notes": "Approximate settlement-centre geographic correction"
     },
     {
-      "name": "Küytun كۈيتۇن",
+      "name": "Küytun\nكۈيتۇن",
       "kind": "town",
       "px": 1192,
       "py": 560,
@@ -388,7 +388,7 @@
       "notes": "Approximate settlement-centre geographic correction"
     },
     {
-      "name": "Shixu شىخۇ",
+      "name": "Shixu\nشىخۇ",
       "kind": "town",
       "px": 1151.5,
       "py": 575,
@@ -407,7 +407,7 @@
       "notes": "Approximate settlement-centre geographic correction"
     },
     {
-      "name": "Artush ئاتۇش",
+      "name": "Artush\nئاتۇش",
       "kind": "town",
       "px": 396.5,
       "py": 1135,
@@ -426,7 +426,7 @@
       "notes": "Settlement anchor: https://www.openstreetmap.org/node/244076063"
     },
     {
-      "name": "Turpan تۇرپان",
+      "name": "Turpan\nتۇرپان",
       "kind": "town",
       "px": 1581.5,
       "py": 745.5,
@@ -445,7 +445,7 @@
       "notes": "Settlement anchor: https://www.openstreetmap.org/node/244082008"
     },
     {
-      "name": "Qughushlugh قۇغۇشلۇغ",
+      "name": "Qughushlugh\nقۇغۇشلۇغ",
       "kind": "town",
       "px": 395,
       "py": 1374,
@@ -464,7 +464,7 @@
       "notes": "Original PSD settlement dot: town dot copy 100 (361.5, 1372.5); 16-point Mercator calibration"
     },
     {
-      "name": "Üch Qarasu ئۈچ قاراسۇ",
+      "name": "Üch Qarasu\nئۈچ قاراسۇ",
       "kind": "town",
       "px": 1152,
       "py": 281,
@@ -483,7 +483,7 @@
       "notes": "Original PSD settlement dot: town dot copy 89 (1116.5, 281.5); 16-point Mercator calibration"
     },
     {
-      "name": "Sheydulla شەيدۇللا",
+      "name": "Sheydulla\nشەيدۇللا",
       "kind": "town",
       "px": 563,
       "py": 1521,
@@ -502,7 +502,7 @@
       "notes": "Original PSD settlement dot: town dot copy 103 (563.5, 1537.5); 16-point Mercator calibration"
     },
     {
-      "name": "Qatw قاتۋ",
+      "name": "Qatw\nقاتۋ",
       "kind": "town",
       "px": 1136,
       "py": 393,
@@ -521,7 +521,7 @@
       "notes": "Original PSD settlement dot: town dot copy 86 (1136.5, 374.5); 16-point Mercator calibration"
     },
     {
-      "name": "Duwa دۇۋا",
+      "name": "Duwa\nدۇۋا",
       "kind": "town",
       "px": 645,
       "py": 1455,
@@ -540,7 +540,7 @@
       "notes": "Original PSD settlement dot: town dot copy 102 (645.5, 1471.5); 16-point Mercator calibration"
     },
     {
-      "name": "Shixshu شىخشۇ",
+      "name": "Shixshu\nشىخشۇ",
       "kind": "town",
       "px": 448,
       "py": 1458,
@@ -559,7 +559,7 @@
       "notes": "Original PSD settlement dot: town dot copy 97 (447.5, 1473.5); 16-point Mercator calibration"
     },
     {
-      "name": "Lopköl لوپكۆل",
+      "name": "Lopköl\nلوپكۆل",
       "kind": "town",
       "px": 1735.5,
       "py": 1049.5,
@@ -578,7 +578,7 @@
       "notes": "Original PSD settlement dot: town dot copy 43 (1735.5, 1065.5); 16-point Mercator calibration"
     },
     {
-      "name": "Qash Qowuq / Yùménguān قاش قوۋۇق / 玉門關",
+      "name": "Qash Qowuq / Yùménguān\nقاش قوۋۇق /\n玉門關",
       "kind": "town",
       "px": 2008,
       "py": 1064,
@@ -597,7 +597,7 @@
       "notes": "Original PSD settlement dot: town dot copy 117 (2008.5, 1079.5); 16-point Mercator calibration"
     },
     {
-      "name": "Bayqurut بايقۇرۇت",
+      "name": "Bayqurut\nبايقۇرۇت",
       "kind": "town",
       "px": 336.5,
       "py": 1102,
@@ -616,7 +616,7 @@
       "notes": "Original PSD settlement dot: town dot copy 23 (336.5, 1119.5); 16-point Mercator calibration"
     },
     {
-      "name": "Kümüsh كۈمۈش",
+      "name": "Kümüsh\nكۈمۈش",
       "kind": "town",
       "px": 1497.5,
       "py": 868,
@@ -635,7 +635,7 @@
       "notes": "Original PSD settlement dot: town dot copy 39 (1497.5, 850.5); 16-point Mercator calibration"
     },
     {
-      "name": "Toqquztara توققۇزتارا",
+      "name": "Toqquztara\nتوققۇزتارا",
       "kind": "town",
       "px": 948,
       "py": 713,
@@ -654,7 +654,7 @@
       "notes": "Original PSD settlement dot: town dot copy 32 (948.5, 695.5); 16-point Mercator calibration"
     },
     {
-      "name": "Pichan پىچان",
+      "name": "Pichan\nپىچان",
       "kind": "town",
       "px": 1680,
       "py": 753.5,
@@ -673,7 +673,7 @@
       "notes": "Original PSD settlement dot: town dot copy 40 (1680.5, 769.5); 16-point Mercator calibration"
     },
     {
-      "name": "Sentey سەنتەي",
+      "name": "Sentey\nسەنتەي",
       "kind": "town",
       "px": 1556,
       "py": 607.5,
@@ -692,7 +692,7 @@
       "notes": "Original PSD settlement dot: town dot copy 64 (1556.5, 624.5); 16-point Mercator calibration"
     },
     {
-      "name": "Tatirang تاتىراڭ",
+      "name": "Tatirang\nتاتىراڭ",
       "kind": "town",
       "px": 1263.5,
       "py": 1284,
@@ -711,7 +711,7 @@
       "notes": "Original PSD settlement dot: town dot copy 112 (1264.5, 1300.5); 16-point Mercator calibration"
     },
     {
-      "name": "Yarkent ياركەنت",
+      "name": "Yarkent\nياركەنت",
       "kind": "town",
       "px": 495.5,
       "py": 1289,
@@ -730,7 +730,7 @@
       "notes": "Original PSD settlement dot: town dot copy 8 (496.5, 1305.5); 16-point Mercator calibration"
     },
     {
-      "name": "Yamansu يامانسۇ",
+      "name": "Yamansu\nيامانسۇ",
       "kind": "town",
       "px": 2009,
       "py": 879,
@@ -749,7 +749,7 @@
       "notes": "Original PSD settlement dot: town dot copy 49 (2009.5, 895.5); 16-point Mercator calibration"
     },
     {
-      "name": "Mughalla مۇغاللا",
+      "name": "Mughalla\nمۇغاللا",
       "kind": "town",
       "px": 902,
       "py": 1469,
@@ -768,7 +768,7 @@
       "notes": "Original PSD settlement dot: town dot copy 109 (902.5, 1485.5); 16-point Mercator calibration"
     },
     {
-      "name": "Qaradöwe قارادۆۋە",
+      "name": "Qaradöwe\nقارادۆۋە",
       "kind": "town",
       "px": 1919,
       "py": 787,
@@ -787,7 +787,7 @@
       "notes": "Original PSD settlement dot: town dot copy 48 (1919.5, 768.5); 16-point Mercator calibration"
     },
     {
-      "name": "Köjey كۆجەي",
+      "name": "Köjey\nكۆجەي",
       "kind": "town",
       "px": 1492.5,
       "py": 733.5,
@@ -806,7 +806,7 @@
       "notes": "Original PSD settlement dot: town dot copy 38 (1492.5, 748.5); 16-point Mercator calibration"
     },
     {
-      "name": "Aqchi ئاقچى",
+      "name": "Aqchi\nئاقچى",
       "kind": "town",
       "px": 603.5,
       "py": 991.5,
@@ -825,7 +825,7 @@
       "notes": "Original PSD settlement dot: town dot copy 18 (604.5, 1008.5); 16-point Mercator calibration"
     },
     {
-      "name": "Guma گۇما",
+      "name": "Guma\nگۇما",
       "kind": "town",
       "px": 590,
       "py": 1381,
@@ -844,7 +844,7 @@
       "notes": "Original PSD settlement dot: town dot copy 101 (590.5, 1397.5); 16-point Mercator calibration"
     },
     {
-      "name": "Achchan ئاچچان",
+      "name": "Achchan\nئاچچان",
       "kind": "town",
       "px": 1243.5,
       "py": 1422.5,
@@ -863,7 +863,7 @@
       "notes": "Original PSD settlement dot: town dot copy 114 (1244.5, 1438.5); 16-point Mercator calibration"
     },
     {
-      "name": "Chira چىرا",
+      "name": "Chira\nچىرا",
       "kind": "town",
       "px": 821,
       "py": 1453.5,
@@ -882,7 +882,7 @@
       "notes": "Original PSD settlement dot: town dot copy 108 (821.5, 1469.5); 16-point Mercator calibration"
     },
     {
-      "name": "Nom نوم",
+      "name": "Nom\nنوم",
       "kind": "town",
       "px": 2108.5,
       "py": 649,
@@ -901,7 +901,7 @@
       "notes": "Original PSD settlement dot: town dot copy 52 (2108.5, 664.5); 16-point Mercator calibration"
     },
     {
-      "name": "Maytagh مايتاغ",
+      "name": "Maytagh\nمايتاغ",
       "kind": "town",
       "px": 1191,
       "py": 610,
@@ -920,7 +920,7 @@
       "notes": "Original PSD settlement dot: town dot copy 91 (1191.5, 590.5); 16-point Mercator calibration"
     },
     {
-      "name": "Qarasheher قاراشەھەر",
+      "name": "Qarasheher\nقاراشەھەر",
       "kind": "town",
       "px": 1343,
       "py": 853,
@@ -939,7 +939,7 @@
       "notes": "Original PSD settlement dot: town dot copy 5 (1343.5, 869.5); 16-point Mercator calibration"
     },
     {
-      "name": "Yopurgha يوپۇرغا",
+      "name": "Yopurgha\nيوپۇرغا",
       "kind": "town",
       "px": 448.5,
       "py": 1227.5,
@@ -958,7 +958,7 @@
       "notes": "Original PSD settlement dot: town dot copy 9 (449.5, 1210.5); 16-point Mercator calibration"
     },
     {
-      "name": "Qaramghay قارامغاي",
+      "name": "Qaramghay\nقارامغاي",
       "kind": "town",
       "px": 1455.5,
       "py": 268.5,
@@ -977,7 +977,7 @@
       "notes": "Original PSD settlement dot: town dot copy 66 (1455.5, 285.5); 16-point Mercator calibration"
     },
     {
-      "name": "Tashqin تاشقىن",
+      "name": "Tashqin\nتاشقىن",
       "kind": "town",
       "px": 1726,
       "py": 367,
@@ -996,7 +996,7 @@
       "notes": "Original PSD settlement dot: town dot copy 72 (1726.5, 347.5); 16-point Mercator calibration"
     },
     {
-      "name": "Qashtëshi قاشتېشى",
+      "name": "Qashtëshi\nقاشتېشى",
       "kind": "town",
       "px": 739.5,
       "py": 1566.5,
@@ -1015,7 +1015,7 @@
       "notes": "Original PSD settlement dot: town dot copy 106 (740.5, 1547.5); 16-point Mercator calibration"
     },
     {
-      "name": "Zzevzzar ذەۋذار",
+      "name": "Zzevzzar\nذەۋذار",
       "kind": "town",
       "px": 328,
       "py": 1415,
@@ -1034,7 +1034,7 @@
       "notes": "Original PSD settlement dot: town dot copy 99 (328.5, 1433.5); 16-point Mercator calibration"
     },
     {
-      "name": "Tömürtam تۆمۈرتام",
+      "name": "Tömürtam\nتۆمۈرتام",
       "kind": "town",
       "px": 1151,
       "py": 335,
@@ -1053,7 +1053,7 @@
       "notes": "Original PSD settlement dot: town dot copy 88 (1151.5, 352.5); 16-point Mercator calibration"
     },
     {
-      "name": "Künes كۈنەس",
+      "name": "Künes\nكۈنەس",
       "kind": "town",
       "px": 1043.5,
       "py": 685,
@@ -1072,7 +1072,7 @@
       "notes": "Original PSD settlement dot: town dot copy 30 (1043.5, 701.5); 16-point Mercator calibration"
     },
     {
-      "name": "Tumshuq تۇمشۇق",
+      "name": "Tumshuq\nتۇمشۇق",
       "kind": "town",
       "px": 658,
       "py": 1118,
@@ -1091,7 +1091,7 @@
       "notes": "Original PSD settlement dot: town dot copy 14 (658.5, 1135.5); 16-point Mercator calibration"
     },
     {
-      "name": "Gurtu گۇرتۇ",
+      "name": "Gurtu\nگۇرتۇ",
       "kind": "town",
       "px": 1101,
       "py": 546,
@@ -1110,7 +1110,7 @@
       "notes": "Original PSD settlement dot: town dot copy 93 (1101.5, 562.5); 16-point Mercator calibration"
     },
     {
-      "name": "Chëpeyze چېپەيزە",
+      "name": "Chëpeyze\nچېپەيزە",
       "kind": "town",
       "px": 1155,
       "py": 499.5,
@@ -1129,7 +1129,7 @@
       "notes": "Original PSD settlement dot: town dot copy 92 (1155.5, 515.5); 16-point Mercator calibration"
     },
     {
-      "name": "Chongqun چوڭقۇر",
+      "name": "Chongqun\nچوڭقۇر",
       "kind": "town",
       "px": 1396,
       "py": 74.5,
@@ -1148,7 +1148,7 @@
       "notes": "Original PSD settlement dot: town dot copy 76 (1396.5, 89.5); 16-point Mercator calibration"
     },
     {
-      "name": "Barin بارىن",
+      "name": "Barin\nبارىن",
       "kind": "town",
       "px": 446,
       "py": 1163,
@@ -1167,7 +1167,7 @@
       "notes": "Original PSD settlement dot: town dot copy 11 (446.5, 1181.5); 16-point Mercator calibration"
     },
     {
-      "name": "Maralbëshi مارالبېشى",
+      "name": "Maralbëshi\nمارالبېشى",
       "kind": "town",
       "px": 613,
       "py": 1166.5,
@@ -1186,7 +1186,7 @@
       "notes": "Original PSD settlement dot: town dot copy 13 (613.5, 1147.5); 16-point Mercator calibration"
     },
     {
-      "name": "Bayinbulaq بايىنبۇلاق",
+      "name": "Bayinbulaq\nبايىنبۇلاق",
       "kind": "town",
       "px": 1123,
       "py": 774,
@@ -1205,7 +1205,7 @@
       "notes": "Original PSD settlement dot: town dot copy 36 (1123.5, 754.5); 16-point Mercator calibration"
     },
     {
-      "name": "Jimsar جىمسار",
+      "name": "Jimsar\nجىمسار",
       "kind": "town",
       "px": 1583,
       "py": 652,
@@ -1224,7 +1224,7 @@
       "notes": "Original PSD settlement dot: town dot copy 63 (1583.5, 632.5); 16-point Mercator calibration"
     },
     {
-      "name": "Sarbulaq ساربۇلاق",
+      "name": "Sarbulaq\nساربۇلاق",
       "kind": "town",
       "px": 1265.5,
       "py": 83,
@@ -1243,7 +1243,7 @@
       "notes": "Original PSD settlement dot: town dot copy 78 (1294.5, 82.5); 16-point Mercator calibration"
     },
     {
-      "name": "Qobuqsar قوبۇقسار",
+      "name": "Qobuqsar\nقوبۇقسار",
       "kind": "town",
       "px": 1268,
       "py": 289,
@@ -1262,7 +1262,7 @@
       "notes": "Original PSD settlement dot: town dot copy 81 (1268.5, 270.5); 16-point Mercator calibration"
     },
     {
-      "name": "Taranchi تارانچى",
+      "name": "Taranchi\nتارانچى",
       "kind": "town",
       "px": 1899,
       "py": 723.5,
@@ -1281,7 +1281,7 @@
       "notes": "Original PSD settlement dot: town dot copy 47 (1899.5, 739.5); 16-point Mercator calibration"
     },
     {
-      "name": "Oyyaylaq ئوييايلاق",
+      "name": "Oyyaylaq\nئوييايلاق",
       "kind": "town",
       "px": 1129,
       "py": 1458,
@@ -1300,7 +1300,7 @@
       "notes": "Original PSD settlement dot: town dot copy 113 (1129.5, 1474.5); 16-point Mercator calibration"
     },
     {
-      "name": "Qostiq قوستىق",
+      "name": "Qostiq\nقوستىق",
       "kind": "town",
       "px": 1414.5,
       "py": 154.5,
@@ -1319,7 +1319,7 @@
       "notes": "Original PSD settlement dot: town dot copy 77 (1415.5, 135.5); 16-point Mercator calibration"
     },
     {
-      "name": "Mori موري",
+      "name": "Mori\nموري",
       "kind": "town",
       "px": 1682,
       "py": 635.5,
@@ -1338,7 +1338,7 @@
       "notes": "Original PSD settlement dot: town dot copy 60 (1682.5, 650.5); 16-point Mercator calibration"
     },
     {
-      "name": "Tuzköl تۇزكۆل",
+      "name": "Tuzköl\nتۇزكۆل",
       "kind": "town",
       "px": 2047.5,
       "py": 700,
@@ -1357,7 +1357,7 @@
       "notes": "Original PSD settlement dot: town dot copy 53 (2048.5, 716.5); 16-point Mercator calibration"
     },
     {
-      "name": "Awat ئاۋات",
+      "name": "Awat\nئاۋات",
       "kind": "town",
       "px": 781,
       "py": 1027,
@@ -1376,7 +1376,7 @@
       "notes": "Original PSD settlement dot: town dot copy 16 (781.5, 1044.5); 16-point Mercator calibration"
     },
     {
-      "name": "Manas ماناس",
+      "name": "Manas\nماناس",
       "kind": "town",
       "px": 1313,
       "py": 576,
@@ -1395,7 +1395,7 @@
       "notes": "Original PSD settlement dot: town dot copy (1313.5, 592.5); 16-point Mercator calibration"
     },
     {
-      "name": "Aqdala ئاقدالا",
+      "name": "Aqdala\nئاقدالا",
       "kind": "town",
       "px": 1660,
       "py": 353,
@@ -1414,7 +1414,7 @@
       "notes": "Original PSD settlement dot: town dot copy 71 (1660.5, 334.5); 16-point Mercator calibration"
     },
     {
-      "name": "Chimentagh چىمەنتاغ",
+      "name": "Chimentagh\nچىمەنتاغ",
       "kind": "town",
       "px": 1686,
       "py": 1421,
@@ -1433,7 +1433,7 @@
       "notes": "Original PSD settlement dot: town dot copy 115 (1686.5, 1436.5); 16-point Mercator calibration"
     },
     {
-      "name": "Topterek توپتېرەك",
+      "name": "Topterek\nتوپتېرەك",
       "kind": "town",
       "px": 1281,
       "py": 200.5,
@@ -1452,7 +1452,7 @@
       "notes": "Original PSD settlement dot: town dot copy 79 (1281.5, 181.5); 16-point Mercator calibration"
     },
     {
-      "name": "Nilqa نىلقا",
+      "name": "Nilqa\nنىلقا",
       "kind": "town",
       "px": 972.5,
       "py": 637,
@@ -1471,7 +1471,7 @@
       "notes": "Original PSD settlement dot: town dot copy 31 (972.5, 654.5); 16-point Mercator calibration"
     },
     {
-      "name": "Qizil Tash قىزىل تاش",
+      "name": "Qizil Tash\nقىزىل تاش",
       "kind": "town",
       "px": 1493.5,
       "py": 164,
@@ -1490,7 +1490,7 @@
       "notes": "Original PSD settlement dot: town dot copy 74 (1494.5, 144.5); 16-point Mercator calibration"
     },
     {
-      "name": "Saven ساۋەن",
+      "name": "Saven\nساۋەن",
       "kind": "town",
       "px": 1259,
       "py": 572,
@@ -1509,7 +1509,7 @@
       "notes": "Original PSD settlement dot: town dot copy 2 (1259.5, 588.5); 16-point Mercator calibration"
     },
     {
-      "name": "Sentangxu سەنتاڭخۇ",
+      "name": "Sentangxu\nسەنتاڭخۇ",
       "kind": "town",
       "px": 1960,
       "py": 585,
@@ -1528,7 +1528,7 @@
       "notes": "Original PSD settlement dot: town dot copy 55 (1960.5, 601.5); 16-point Mercator calibration"
     },
     {
-      "name": "Achal ئاچال",
+      "name": "Achal\nئاچال",
       "kind": "town",
       "px": 604,
       "py": 1106.5,
@@ -1547,7 +1547,7 @@
       "notes": "Original PSD settlement dot: town dot copy 21 (604.5, 1124.5); 16-point Mercator calibration"
     },
     {
-      "name": "Tashqürghan تاشقۈرغان",
+      "name": "Tashqürghan\nتاشقۈرغان",
       "kind": "town",
       "px": 311,
       "py": 1361,
@@ -1566,7 +1566,7 @@
       "notes": "Original PSD settlement dot: town dot copy 98 (311.5, 1379.5); 16-point Mercator calibration"
     },
     {
-      "name": "Chakurti چاكۇرتى",
+      "name": "Chakurti\nچاكۇرتى",
       "kind": "town",
       "px": 1614,
       "py": 312.5,
@@ -1585,7 +1585,7 @@
       "notes": "Original PSD settlement dot: town dot copy 68 (1614.5, 330.5); 16-point Mercator calibration"
     },
     {
-      "name": "Yëngisar يېڭىسار",
+      "name": "Yëngisar\nيېڭىسار",
       "kind": "town",
       "px": 396.5,
       "py": 1264.5,
@@ -1604,7 +1604,7 @@
       "notes": "Original PSD settlement dot: town dot copy 10 (397.5, 1245.5); 16-point Mercator calibration"
     },
     {
-      "name": "Bügür بۈگۈر",
+      "name": "Bügür\nبۈگۈر",
       "kind": "town",
       "px": 1133.5,
       "py": 889,
@@ -1623,7 +1623,7 @@
       "notes": "Original PSD settlement dot: town dot copy 29 (1133.5, 905.5); 16-point Mercator calibration"
     },
     {
-      "name": "Bay باي",
+      "name": "Bay\nباي",
       "kind": "town",
       "px": 917.5,
       "py": 888.5,
@@ -1642,7 +1642,7 @@
       "notes": "Original PSD settlement dot: town dot copy 25 (917.5, 904.5); 16-point Mercator calibration"
     },
     {
-      "name": "Qutubi قۇتۇبى",
+      "name": "Qutubi\nقۇتۇبى",
       "kind": "town",
       "px": 1374,
       "py": 591,
@@ -1661,7 +1661,7 @@
       "notes": "Original PSD settlement dot: town dot copy 3 (1374.5, 607.5); 16-point Mercator calibration"
     },
     {
-      "name": "Benjegu بەنجەگۇ",
+      "name": "Benjegu\nبەنجەگۇ",
       "kind": "town",
       "px": 1634,
       "py": 692,
@@ -1680,7 +1680,7 @@
       "notes": "Original PSD settlement dot: town dot copy 62 (1634.5, 672.5); 16-point Mercator calibration"
     },
     {
-      "name": "Dörbiljin دۆربىلجىن",
+      "name": "Dörbiljin\nدۆربىلجىن",
       "kind": "town",
       "px": 1075.5,
       "py": 286,
@@ -1699,7 +1699,7 @@
       "notes": "Original PSD settlement dot: town dot copy 83 (1076.5, 304.5); 16-point Mercator calibration"
     },
     {
-      "name": "Qu'ërtish قۇئېرتىش",
+      "name": "Qu'ërtish\nقۇئېرتىش",
       "kind": "town",
       "px": 1615,
       "py": 225.5,
@@ -1718,7 +1718,7 @@
       "notes": "Original PSD settlement dot: town dot copy 67 (1615.5, 243.5); 16-point Mercator calibration"
     },
     {
-      "name": "Tewekkül تەۋەككۈل",
+      "name": "Tewekkül\nتەۋەككۈل",
       "kind": "town",
       "px": 777,
       "py": 1381,
@@ -1737,7 +1737,7 @@
       "notes": "Original PSD settlement dot: town dot copy 105 (777.5, 1397.5); 16-point Mercator calibration"
     },
     {
-      "name": "Arayultuz ئارايۇلتۇز",
+      "name": "Arayultuz\nئارايۇلتۇز",
       "kind": "town",
       "px": 2123,
       "py": 889,
@@ -1756,7 +1756,7 @@
       "notes": "Original PSD settlement dot: town dot copy 46 (2123.5, 905.5); 16-point Mercator calibration"
     },
     {
-      "name": "Kuysu كۇيسۇ",
+      "name": "Kuysu\nكۇيسۇ",
       "kind": "town",
       "px": 1967,
       "py": 706,
@@ -1775,7 +1775,7 @@
       "notes": "Original PSD settlement dot: town dot copy 56 (1967.5, 689.5); 16-point Mercator calibration"
     },
     {
-      "name": "Qarjaw قارجاۋ",
+      "name": "Qarjaw\nقارجاۋ",
       "kind": "town",
       "px": 1329.5,
       "py": 234,
@@ -1794,7 +1794,7 @@
       "notes": "Original PSD settlement dot: town dot copy 80 (1329.5, 215.5); 16-point Mercator calibration"
     },
     {
-      "name": "Lopnur لوپنۇر",
+      "name": "Lopnur\nلوپنۇر",
       "kind": "town",
       "px": 1316.5,
       "py": 944.5,
@@ -1813,7 +1813,7 @@
       "notes": "Original PSD settlement dot: town dot copy 6 (1316.5, 960.5); 16-point Mercator calibration"
     },
     {
-      "name": "Qarabura قارابۇرا",
+      "name": "Qarabura\nقارابۇرا",
       "kind": "town",
       "px": 1018,
       "py": 328,
@@ -1832,7 +1832,7 @@
       "notes": "Original PSD settlement dot: town dot copy 84 (1018.5, 346.5); 16-point Mercator calibration"
     },
     {
-      "name": "Poskam پوسكام",
+      "name": "Poskam\nپوسكام",
       "kind": "town",
       "px": 471.5,
       "py": 1332,
@@ -1851,7 +1851,7 @@
       "notes": "Original PSD settlement dot: town dot copy 94 (498.5, 1331.5); 16-point Mercator calibration"
     },
     {
-      "name": "Burchin بۇرچىن",
+      "name": "Burchin\nبۇرچىن",
       "kind": "town",
       "px": 1371,
       "py": 128.5,
@@ -1870,7 +1870,7 @@
       "notes": "Original PSD settlement dot: town dot copy 73 (1371.5, 146.5); 16-point Mercator calibration"
     },
     {
-      "name": "Kelpin كەلپىن",
+      "name": "Kelpin\nكەلپىن",
       "kind": "town",
       "px": 658,
       "py": 1042.5,
@@ -1889,7 +1889,7 @@
       "notes": "Original PSD settlement dot: town dot copy 15 (658.5, 1059.5); 16-point Mercator calibration"
     },
     {
-      "name": "Yëtimbulaq يېتىمبۇلاق",
+      "name": "Yëtimbulaq\nيېتىمبۇلاق",
       "kind": "town",
       "px": 1671,
       "py": 1294.5,
@@ -1908,7 +1908,7 @@
       "notes": "Original PSD settlement dot: town dot copy 42 (1671.5, 1310.5); 16-point Mercator calibration"
     },
     {
-      "name": "Qaghiliq قاغىلىق",
+      "name": "Qaghiliq\nقاغىلىق",
       "kind": "town",
       "px": 511.5,
       "py": 1386.5,
@@ -1927,7 +1927,7 @@
       "notes": "Original PSD settlement dot: town dot copy 95 (511.5, 1368.5); 16-point Mercator calibration"
     },
     {
-      "name": "Lop لوپ",
+      "name": "Lop\nلوپ",
       "kind": "town",
       "px": 761,
       "py": 1480.5,
@@ -1946,7 +1946,7 @@
       "notes": "Original PSD settlement dot: town dot copy 107 (761.5, 1461.5); 16-point Mercator calibration"
     },
     {
-      "name": "Kökyar كۆكيار",
+      "name": "Kökyar\nكۆكيار",
       "kind": "town",
       "px": 490.5,
       "py": 1443,
@@ -1965,7 +1965,7 @@
       "notes": "Original PSD settlement dot: town dot copy 96 (489.5, 1424.5); 16-point Mercator calibration"
     },
     {
-      "name": "Alghuy ئالغۇي",
+      "name": "Alghuy\nئالغۇي",
       "kind": "town",
       "px": 1464,
       "py": 797.5,
@@ -1984,7 +1984,7 @@
       "notes": "Original PSD settlement dot: town dot copy 37 (1464.5, 777.5); 16-point Mercator calibration"
     },
     {
-      "name": "Könggösinghol كۆڭگۆسىنغول",
+      "name": "Könggösinghol\nكۆڭگۆسىنغول",
       "kind": "town",
       "px": 1158.5,
       "py": 706,
@@ -2003,7 +2003,7 @@
       "notes": "Original PSD settlement dot: town dot copy 34 (1158.5, 722.5); 16-point Mercator calibration"
     },
     {
-      "name": "Aral ئارال‎",
+      "name": "Aral\nئارال‎",
       "kind": "town",
       "px": 863,
       "py": 1038,
@@ -2022,7 +2022,7 @@
       "notes": "Original PSD settlement dot: town dot copy 24 (863.5, 1055.5); 16-point Mercator calibration"
     },
     {
-      "name": "Ara Türük ئارا تۈرۈك",
+      "name": "Ara Türük\nئارا تۈرۈك",
       "kind": "town",
       "px": 2084,
       "py": 743,
@@ -2041,7 +2041,7 @@
       "notes": "Original PSD settlement dot: town dot copy 51 (2084.5, 723.5); 16-point Mercator calibration"
     },
     {
-      "name": "Guchung گۇچۇڭ",
+      "name": "Guchung\nگۇچۇڭ",
       "kind": "town",
       "px": 1619,
       "py": 613.5,
@@ -2060,7 +2060,7 @@
       "notes": "Original PSD settlement dot: town dot copy 61 (1619.5, 629.5); 16-point Mercator calibration"
     },
     {
-      "name": "Kuchar كۇچار",
+      "name": "Kuchar\nكۇچار",
       "kind": "town",
       "px": 1014.5,
       "py": 896.5,
@@ -2079,7 +2079,7 @@
       "notes": "Original PSD settlement dot: town dot copy 27 (1014.5, 913.5); 16-point Mercator calibration"
     },
     {
-      "name": "Dure دۇرە",
+      "name": "Dure\nدۇرە",
       "kind": "town",
       "px": 1523,
       "py": 287,
@@ -2098,7 +2098,7 @@
       "notes": "Original PSD settlement dot: town dot copy 69 (1523.5, 305.5); 16-point Mercator calibration"
     },
     {
-      "name": "Aqchi ئاقچى",
+      "name": "Aqchi\nئاقچى",
       "kind": "town",
       "px": 1328.5,
       "py": 79.5,
@@ -2117,7 +2117,7 @@
       "notes": "Original PSD settlement dot: town dot copy 75 (1329.5, 97.5); 16-point Mercator calibration"
     },
     {
-      "name": "Ulughchat ئۇلۇغچات",
+      "name": "Ulughchat\nئۇلۇغچات",
       "kind": "town",
       "px": 312,
       "py": 1173.5,
@@ -2136,7 +2136,7 @@
       "notes": "Original PSD settlement dot: town dot copy 19 (312.5, 1153.5); 16-point Mercator calibration"
     },
     {
-      "name": "Toqsu توقسۇ",
+      "name": "Toqsu\nتوقسۇ",
       "kind": "town",
       "px": 961.5,
       "py": 934,
@@ -2155,7 +2155,7 @@
       "notes": "Original PSD settlement dot: town dot copy 26 (983.5, 933.5); 16-point Mercator calibration"
     },
     {
-      "name": "Chaqiliq چاقىلىق",
+      "name": "Chaqiliq\nچاقىلىق",
       "kind": "town",
       "px": 1489,
       "py": 1219.5,
@@ -2174,7 +2174,7 @@
       "notes": "Original PSD settlement dot: town dot copy 7 (1489.5, 1235.5); 16-point Mercator calibration"
     },
     {
-      "name": "Mongghulküre موڭغۇلكۈرە",
+      "name": "Mongghulküre\nموڭغۇلكۈرە",
       "kind": "town",
       "px": 848,
       "py": 720,
@@ -2193,7 +2193,7 @@
       "notes": "Original PSD settlement dot: town dot copy 33 (848.5, 736.5); 16-point Mercator calibration"
     },
     {
-      "name": "Lükchün لۈكچۈن",
+      "name": "Lükchün\nلۈكچۈن",
       "kind": "town",
       "px": 1635,
       "py": 806.5,
@@ -2212,7 +2212,7 @@
       "notes": "Original PSD settlement dot: town dot copy 41 (1635.5, 787.5); 16-point Mercator calibration"
     },
     {
-      "name": "Niye نىيە",
+      "name": "Niye\nنىيە",
       "kind": "town",
       "px": 991.5,
       "py": 1446,
@@ -2231,7 +2231,7 @@
       "notes": "Original PSD settlement dot: town dot copy 110 (991.5, 1462.5); 16-point Mercator calibration"
     },
     {
-      "name": "Toqsun توقسۇن",
+      "name": "Toqsun\nتوقسۇن",
       "kind": "town",
       "px": 1533,
       "py": 798,
@@ -2250,7 +2250,7 @@
       "notes": "Original PSD settlement dot: town dot copy 4 (1533.5, 780.5); 16-point Mercator calibration"
     },
     {
-      "name": "Uchturpan ئۇچتۇرپان",
+      "name": "Uchturpan\nئۇچتۇرپان",
       "kind": "town",
       "px": 676,
       "py": 958.5,
@@ -2269,7 +2269,7 @@
       "notes": "Original PSD settlement dot: town dot copy 17 (676.5, 975.5); 16-point Mercator calibration"
     },
     {
-      "name": "Chinggil چىڭگىل",
+      "name": "Chinggil\nچىڭگىل",
       "kind": "town",
       "px": 1690,
       "py": 265.5,
@@ -2288,7 +2288,7 @@
       "notes": "Original PSD settlement dot: town dot copy 70 (1690.5, 283.5); 16-point Mercator calibration"
     },
     {
-      "name": "Shayar شايار",
+      "name": "Shayar\nشايار",
       "kind": "town",
       "px": 998,
       "py": 991,
@@ -2307,7 +2307,7 @@
       "notes": "Original PSD settlement dot: town dot copy 28 (998.5, 973.5); 16-point Mercator calibration"
     },
     {
-      "name": "Barköl باركۆل",
+      "name": "Barköl\nباركۆل",
       "kind": "town",
       "px": 1932.5,
       "py": 664,
@@ -2326,7 +2326,7 @@
       "notes": "Original PSD settlement dot: town dot copy 54 (1932.5, 680.5); 16-point Mercator calibration"
     },
     {
-      "name": "Yettequduq يەتتەقۇدۇق",
+      "name": "Yettequduq\nيەتتەقۇدۇق",
       "kind": "town",
       "px": 1790.5,
       "py": 678,
@@ -2345,7 +2345,7 @@
       "notes": "Original PSD settlement dot: town dot copy 45 (1791.5, 694.5); 16-point Mercator calibration"
     },
     {
-      "name": "Mekit مەكىت",
+      "name": "Mekit\nمەكىت",
       "kind": "town",
       "px": 531,
       "py": 1231,
@@ -2364,7 +2364,7 @@
       "notes": "Original PSD settlement dot: town dot copy 12 (531.5, 1250.5); 16-point Mercator calibration"
     },
     {
-      "name": "Balghuntay بالغۇنتاي",
+      "name": "Balghuntay\nبالغۇنتاي",
       "kind": "town",
       "px": 1321.5,
       "py": 770.5,
@@ -2383,7 +2383,7 @@
       "notes": "Original PSD settlement dot: town dot copy 35 (1321.5, 785.5); 16-point Mercator calibration"
     },
     {
-      "name": "Muji مۇجى",
+      "name": "Muji\nمۇجى",
       "kind": "town",
       "px": 616,
       "py": 1404,
@@ -2402,7 +2402,7 @@
       "notes": "Original PSD settlement dot: town dot copy 104 (616.5, 1420.5); 16-point Mercator calibration"
     },
     {
-      "name": "Burultoqay بۇرۇلتوقاي",
+      "name": "Burultoqay\nبۇرۇلتوقاي",
       "kind": "town",
       "px": 1427.5,
       "py": 208.5,
@@ -2421,7 +2421,7 @@
       "notes": "Original PSD settlement dot: town dot copy 65 (1427.5, 225.5); 16-point Mercator calibration"
     },
     {
-      "name": "Ut ئۇت",
+      "name": "Ut\nئۇت",
       "kind": "town",
       "px": 1096.5,
       "py": 417,
@@ -2440,7 +2440,7 @@
       "notes": "Original PSD settlement dot: town dot copy 87 (1097.5, 435.5); 16-point Mercator calibration"
     },
     {
-      "name": "Washsheri ۋاششەرى",
+      "name": "Washsheri\nۋاششەرى",
       "kind": "town",
       "px": 1417,
       "py": 1259,
@@ -2459,7 +2459,7 @@
       "notes": "Original PSD settlement dot: town dot copy 44 (1417.5, 1275.5); 16-point Mercator calibration"
     },
     {
-      "name": "Sëriqbuya سېرىقبۇيا",
+      "name": "Sëriqbuya\nسېرىقبۇيا",
       "kind": "town",
       "px": 547,
       "py": 1185.5,
@@ -2478,7 +2478,7 @@
       "notes": "Original PSD settlement dot: town dot copy 20 (547.5, 1203.5); 16-point Mercator calibration"
     },
     {
-      "name": "Cherchen چەرچەن",
+      "name": "Cherchen\nچەرچەن",
       "kind": "town",
       "px": 1249,
       "py": 1323.5,
@@ -2497,7 +2497,7 @@
       "notes": "Original PSD settlement dot: town dot copy 111 (1249.5, 1339.5); 16-point Mercator calibration"
     },
     {
-      "name": "Toli تولى",
+      "name": "Toli\nتولى",
       "kind": "town",
       "px": 1073,
       "py": 361,
@@ -2516,7 +2516,7 @@
       "notes": "Original PSD settlement dot: town dot copy 85 (1073.5, 379.5); 16-point Mercator calibration"
     },
     {
-      "name": "Orqu ئورقۇ",
+      "name": "Orqu\nئورقۇ",
       "kind": "town",
       "px": 1263.5,
       "py": 379,
@@ -2535,7 +2535,7 @@
       "notes": "Original PSD settlement dot: town dot copy 82 (1264.5, 360.5); 16-point Mercator calibration"
     },
     {
-      "name": "Len hu'u ལེན་ཧུའུ",
+      "name": "Len hu'u\nལེན་ཧུའུ",
       "kind": "town",
       "px": 1959,
       "py": 1253.5,
@@ -2554,7 +2554,7 @@
       "notes": "Original PSD settlement dot (1959.5, 1270.5); 16-point Mercator calibration"
     },
     {
-      "name": "Dūnhuáng 敦煌",
+      "name": "Dūnhuáng\n敦煌",
       "kind": "town",
       "px": 2080,
       "py": 1121.5,
@@ -2573,7 +2573,7 @@
       "notes": "Original PSD settlement dot (2080.5, 1103.5); 16-point Mercator calibration"
     },
     {
-      "name": "Daan Tsan Van Balgas Даан Цан Ван Балгас",
+      "name": "Daan Tsan Van Balgas\nДаан Цан Ван Балгас",
       "kind": "town",
       "px": 2097,
       "py": 1195,
@@ -2592,7 +2592,7 @@
       "notes": "Original PSD settlement dot (2097.5, 1175.5); 16-point Mercator calibration"
     },
     {
-      "name": "Yuānquán 渊泉镇",
+      "name": "Yuānquán\n渊泉镇",
       "kind": "town",
       "px": 2182.5,
       "py": 1040.5,
@@ -2611,7 +2611,7 @@
       "notes": "Original PSD settlement dot (2183.5, 1057.5); 16-point Mercator calibration"
     },
     {
-      "name": "Maznshin Balgas Мазншин Балгас",
+      "name": "Maznshin Balgas\nМазншин Балгас",
       "kind": "town",
       "px": 2295.5,
       "py": 887,
@@ -2630,7 +2630,7 @@
       "notes": "Original PSD settlement dot (2295.5, 904.5); 16-point Mercator calibration"
     },
     {
-      "name": "Yùmén 玉门市",
+      "name": "Yùmén\n玉门市",
       "kind": "town",
       "px": 2295.5,
       "py": 1069.5,
@@ -2649,7 +2649,7 @@
       "notes": "Original PSD settlement dot (2296.5, 1086.5); 16-point Mercator calibration"
     },
     {
-      "name": "Hwa thu'u ku'u ཧྭ་ཐུའུ་ཀུའུ",
+      "name": "Hwa thu'u ku'u\nཧྭ་ཐུའུ་ཀུའུ",
       "kind": "town",
       "px": 1734.5,
       "py": 1343.5,
@@ -2668,7 +2668,7 @@
       "notes": "Original PSD town dot copy 116 (1735.5, 1323.5); 16-point Mercator calibration"
     },
     {
-      "name": "Tshwa 'dam ཚྭ་འདམ",
+      "name": "Tshwa 'dam\nཚྭ་འདམ",
       "kind": "town",
       "px": 2141.5,
       "py": 1355.5,
@@ -2687,7 +2687,7 @@
       "notes": "Original PSD town dot copy 120 (2142.5, 1372.5); 16-point Mercator calibration"
     },
     {
-      "name": "Zhi tho'i ri ཞི་ཐོའི་རི",
+      "name": "Zhi tho'i ri\nཞི་ཐོའི་རི",
       "kind": "town",
       "px": 2161,
       "py": 1415.5,
@@ -2706,7 +2706,7 @@
       "notes": "Original PSD town dot copy 121 (2161.5, 1432.5); 16-point Mercator calibration"
     },
     {
-      "name": "Kol mo ཀོལ་མོ",
+      "name": "Kol mo\nཀོལ་མོ",
       "kind": "town",
       "px": 2101,
       "py": 1521.5,
@@ -2725,7 +2725,7 @@
       "notes": "Original PSD town dot copy 122 (2101.5, 1538.5); 16-point Mercator calibration"
     },
     {
-      "name": "Chu dmar ཆུ་དམར་ཞང",
+      "name": "Chu dmar\nཆུ་དམར་ཞང",
       "kind": "town",
       "px": 2106.5,
       "py": 1695.5,
@@ -2744,7 +2744,7 @@
       "notes": "Original PSD town dot copy 123 (2106.5, 1712.5); 16-point Mercator calibration"
     },
     {
-      "name": "G.yu ske གཡུ་སྐེ་ཞང",
+      "name": "G.yu ske\nགཡུ་སྐེ་ཞང",
       "kind": "town",
       "px": 2142.5,
       "py": 1765.5,
@@ -2761,6 +2761,576 @@
       "lon": 95.33371440429156,
       "anchor": "manual-geographic",
       "notes": "Original PSD town dot copy 129 (2142.5, 1745.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Jammu",
+      "kind": "town",
+      "px": 302,
+      "py": 1945,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 32.71503696144841,
+      "lon": 74.86356619543653,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (278, 1946); shared multilingual geographic anchor; 16-point Mercator calibration"
+    },
+    {
+      "name": "Spu hreng\nསྤུ་ཧྲེང",
+      "kind": "city",
+      "px": 884.5,
+      "py": 2192.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 30.292778,
+      "lon": 81.176111,
+      "anchor": "manual-geographic",
+      "notes": "Settlement coordinates from EKI KNAB; supersedes inaccurate PSD dot position. https://arhiiv.eki.ee/knab/valik/cn54.htm"
+    },
+    {
+      "name": "Kɔpwōr\nکۄپوور",
+      "kind": "town",
+      "px": 223,
+      "py": 1728,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 34.52874945227132,
+      "lon": 74.26521646232706,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (223.5, 1747.5); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Kašṭɨwār\nکَشٹٕوار",
+      "kind": "town",
+      "px": 386.5,
+      "py": 1874.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 33.30856045246629,
+      "lon": 75.78030385992534,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (361.5, 1881.5); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Ḍōḍa\nڈوڈہ",
+      "kind": "town",
+      "px": 339.5,
+      "py": 1909,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 33.143328097345155,
+      "lon": 75.53876818784445,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (339.5, 1899.5); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Gilíit\nگلیٗت",
+      "kind": "town",
+      "px": 228,
+      "py": 1572,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 35.918166120611396,
+      "lon": 74.31462148616178,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (228, 1592.5); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Islāmābād\nاِسلام آباد",
+      "kind": "town",
+      "px": 335,
+      "py": 1829,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 33.73852518579397,
+      "lon": 75.14901744425939,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (304, 1834.5); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Skərdū\nསྐར་མདོ",
+      "kind": "town",
+      "px": 341,
+      "py": 1667,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 35.32497663721046,
+      "lon": 75.5552365291227,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (341, 1659); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Shigar\nཤི༌གར།",
+      "kind": "town",
+      "px": 373,
+      "py": 1635,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 35.47703748628159,
+      "lon": 75.69796215353414,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (354, 1642); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Kargyil\nདཀར་འཁྱིལ།",
+      "kind": "town",
+      "px": 372.5,
+      "py": 1736,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 34.55134762882283,
+      "lon": 76.13711792095393,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (394, 1745); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Leh\nསླེལ",
+      "kind": "town",
+      "px": 537.5,
+      "py": 1783,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 34.16180572432108,
+      "lon": 77.57535305925374,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (525, 1788); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Sōpōr\nسوپور",
+      "kind": "town",
+      "px": 261,
+      "py": 1767,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 34.29336513928649,
+      "lon": 74.46832600475872,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (242, 1773.5); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Gujrat\nگُجرات\nਗੁਜਰਾਤ",
+      "kind": "town",
+      "px": 189,
+      "py": 1948,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 32.56718940647134,
+      "lon": 74.1060224966374,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (209, 1962); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Sargodha\nسرگودھا\nਸਰਗੋਧਾ",
+      "kind": "town",
+      "px": 111.5,
+      "py": 2002,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 32.08035336962395,
+      "lon": 72.68974514670856,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (80, 2014.5); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Jhang\nجھنگ\nਝੰਗ",
+      "kind": "town",
+      "px": 70,
+      "py": 2090,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 31.27255762195716,
+      "lon": 72.33842053277273,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (48, 2101); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Burewala\nبُورےوالا\nਬੁਰੇਵਾਲਾ",
+      "kind": "town",
+      "px": 110.5,
+      "py": 2207,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 30.14987518321463,
+      "lon": 72.70072404089406,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (81, 2220); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Sheikhupura\nشیخوپورہ\nਸ਼ੇਖ਼ੂਪੁਰਾ",
+      "kind": "town",
+      "px": 161.5,
+      "py": 2041,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 31.703011895900687,
+      "lon": 73.99623355478244,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (199, 2055); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Jalandhar\nجلندھر\nਜਲੰਧਰ",
+      "kind": "town",
+      "px": 374.5,
+      "py": 2084,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 31.319441985795507,
+      "lon": 75.57719431749369,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (343, 2096); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Chandigarh\nچنڈی گڑھ\nਚੰਡੀਗੜ੍ਹ",
+      "kind": "town",
+      "px": 488.5,
+      "py": 2148,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 30.72700048967931,
+      "lon": 76.78487267789811,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (453, 2159); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Patiala\nپٹیالا\nਪਟਿਆਲਾ",
+      "kind": "town",
+      "px": 440,
+      "py": 2187,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 30.339472733735004,
+      "lon": 76.3896324872203,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (417, 2200); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Bathinda\nبٹھنڈا\nਬਠਿੰਡਾ",
+      "kind": "town",
+      "px": 314.5,
+      "py": 2201,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 30.20679284879902,
+      "lon": 74.95139734892048,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (286, 2214); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Sahiwal\nساہيوال\nਸਾਹੀਵਾਲ",
+      "kind": "town",
+      "px": 143.5,
+      "py": 2153,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 30.660946747174965,
+      "lon": 73.11792201994285,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (119, 2166); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Sialkot\nسيالكوٹ\nਸਿਆਲਕੋਟ",
+      "kind": "town",
+      "px": 248,
+      "py": 1934,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 32.483917857517014,
+      "lon": 74.53419936987169,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (248, 1971); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Pulwōm\nپُلووم",
+      "kind": "town",
+      "px": 255.5,
+      "py": 1815,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 33.875297238403725,
+      "lon": 74.90199232508576,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (281.5, 1819.5); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Sirīnagar\nسِریٖنَگَر",
+      "kind": "city",
+      "px": 301.5,
+      "py": 1790.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 34.08004486286702,
+      "lon": 74.79769283032356,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (272, 1797); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Rawalpindi\nراولپنڈی\nਰਾਵਲਪਿੰਡੀ",
+      "kind": "city",
+      "px": 159.5,
+      "py": 1835,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 16,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 33.583252851474775,
+      "lon": 73.08498533738637,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (116, 1851.5); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Gujranwala\nگوجرانوالہ\nਗੁਜਰਾਂਵਾਲਾ",
+      "kind": "city",
+      "px": 262.5,
+      "py": 1992,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 16,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 32.13612411231786,
+      "lon": 74.1993430972141,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (217.5, 2008.5); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Lahore\nلہور\nਲਹੌਰ",
+      "kind": "city",
+      "px": 263.5,
+      "py": 2056.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 16,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 31.511423724601528,
+      "lon": 74.36402650999652,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (232.5, 2075.5); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Faisalabad\nفیصل آباد\nਫ਼ੈਸਲਾਬਾਦ",
+      "kind": "city",
+      "px": 164.5,
+      "py": 2067.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 16,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 31.417823179342264,
+      "lon": 73.12341146703561,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (119.5, 2085.5); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Ludhiana\nلدھیاݨا\nਲੁਧਿਆਣਾ",
+      "kind": "city",
+      "px": 406,
+      "py": 2122.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 16,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 30.891936830713412,
+      "lon": 75.8571561192238,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (368.5, 2141.5); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
     }
   ],
   "controlPoints": [
@@ -3013,6 +3583,80 @@
     "Zhi tho'i ri ཞི་ཐོའི་རི",
     "Kol mo ཀོལ་མོ",
     "Chu dmar ཆུ་དམར་ཞང",
-    "G.yu ske གཡུ་སྐེ་ཞང"
+    "G.yu ske གཡུ་སྐེ་ཞང",
+    "Gilíit",
+    "گلیٗت",
+    "Shigar",
+    "ཤི༌གར།",
+    "Skərdū",
+    "སྐར་མདོ",
+    "Kɔpwōr",
+    "کۄپوور",
+    "Kargyil",
+    "དཀར་འཁྱིལ།",
+    "Sōpōr",
+    "سوپور",
+    "Leh",
+    "སླེལ",
+    "Sirīnagar",
+    "سِریٖنَگَر",
+    "Pulwōm",
+    "پُلووم",
+    "Islāmābād",
+    "اِسلام آباد",
+    "Rawalpindi",
+    "راولپنڈی",
+    "ਰਾਵਲਪਿੰਡੀ",
+    "Kašṭɨwār",
+    "کَشٹٕوار",
+    "Ḍōḍa",
+    "ڈوڈہ",
+    "Sialkot",
+    "سيالكوٹ",
+    "ਸਿਆਲਕੋਟ",
+    "Jammu",
+    "Gujrat",
+    "گُجرات",
+    "ਗੁਜਰਾਤ",
+    "Gujranwala",
+    "گوجرانوالہ",
+    "ਗੁਜਰਾਂਵਾਲਾ",
+    "Sargodha",
+    "سرگودھا",
+    "ਸਰਗੋਧਾ",
+    "Sheikhupura",
+    "ਸ਼ੇਖ਼ੂਪੁਰਾ",
+    "شیخوپورہ",
+    "Lahore",
+    "لہور",
+    "ਲਹੌਰ",
+    "Faisalabad",
+    "فیصل آباد",
+    "ਫ਼ੈਸਲਾਬਾਦ",
+    "Jalandhar",
+    "جلندھر",
+    "ਜਲੰਧਰ",
+    "Jhang",
+    "جھنگ",
+    "ਝੰਗ",
+    "Ludhiana",
+    "لدھیاݨا",
+    "ਲੁਧਿਆਣਾ",
+    "Chandigarh",
+    "چنڈی گڑھ",
+    "ਚੰਡੀਗੜ੍ਹ",
+    "Sahiwal",
+    "ساہيوال",
+    "ਸਾਹੀਵਾਲ",
+    "Patiala",
+    "پٹیالا",
+    "ਪਟਿਆਲਾ",
+    "Bathinda",
+    "بٹھنڈا",
+    "ਬਠਿੰਡਾ",
+    "Burewala",
+    "بُورےوالا",
+    "ਬੁਰੇਵਾਲਾ",
+    "Spu hreng སྤུ་ཧྲེང"
   ]
 }
