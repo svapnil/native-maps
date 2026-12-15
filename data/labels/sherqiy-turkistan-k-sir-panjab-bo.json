@@ -3421,7 +3421,11 @@
           36
         ]
       },
-      "layer": "Hwa thu'u ku'u ཧྭ་ཐུའུ་ཀུའུ"
+      "layer": "Hwa thu'u ku'u ཧྭ་ཐུའུ་ཀུའུ",
+      "lat": 38.27234169228633,
+      "lon": 90.86530447079517,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD town dot copy 116 (1735.5, 1323.5); 16-point Mercator calibration"
     },
     {
       "name": "Len hu'u ལེན་ཧུའུ",
@@ -3457,7 +3461,11 @@
           36
         ]
       },
-      "layer": "Tshwa 'dam ཚྭ་འདམ"
+      "layer": "Tshwa 'dam ཚྭ་འདམ",
+      "lat": 37.848976767854865,
+      "lon": 95.33371440429156,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD town dot copy 120 (2142.5, 1372.5); 16-point Mercator calibration"
     },
     {
       "name": "Zhi tho'i ri ཞི་ཐོའི་རི",
@@ -3473,7 +3481,11 @@
           36
         ]
       },
-      "layer": "Zhi tho'i ri ཞི་ཐོའི་རི"
+      "layer": "Zhi tho'i ri ཞི་ཐོའི་རི",
+      "lat": 37.327241958865734,
+      "lon": 95.54231339381596,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD town dot copy 121 (2161.5, 1432.5); 16-point Mercator calibration"
     },
     {
       "name": "Kol mo ཀོལ་མོ",
@@ -3489,7 +3501,11 @@
           36
         ]
       },
-      "layer": "Kol mo ཀོལ་མོ"
+      "layer": "Kol mo ཀོལ་མོ",
+      "lat": 36.396606707201464,
+      "lon": 94.88357974268627,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD town dot copy 122 (2101.5, 1538.5); 16-point Mercator calibration"
     },
     {
       "name": "Chu dmar ཆུ་དམར་ཞང",
@@ -3505,7 +3521,11 @@
           36
         ]
       },
-      "layer": "Chu dmar ཆུ་དམར་ཞང"
+      "layer": "Chu dmar ཆུ་དམར་ཞང",
+      "lat": 34.84456489505412,
+      "lon": 94.93847421361374,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD town dot copy 123 (2106.5, 1712.5); 16-point Mercator calibration"
     },
     {
       "name": "G.yu ske གཡུ་སྐེ་ཞང",
@@ -3521,7 +3541,11 @@
           36
         ]
       },
-      "layer": "G.yu ske གཡུ་སྐེ་ཞང"
+      "layer": "G.yu ske གཡུ་སྐེ་ཞང",
+      "lat": 34.546828484320606,
+      "lon": 95.33371440429156,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD town dot copy 129 (2142.5, 1745.5); 16-point Mercator calibration"
     },
     {
       "name": "Chimentagh چىمەنتاغ",

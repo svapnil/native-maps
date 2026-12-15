@@ -2647,6 +2647,120 @@
       "lon": 97.02446410885776,
       "anchor": "manual-geographic",
       "notes": "Original PSD settlement dot (2296.5, 1086.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Hwa thu'u ku'u ཧྭ་ཐུའུ་ཀུའུ",
+      "kind": "town",
+      "px": 1734.5,
+      "py": 1343.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 38.27234169228633,
+      "lon": 90.86530447079517,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD town dot copy 116 (1735.5, 1323.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Tshwa 'dam ཚྭ་འདམ",
+      "kind": "town",
+      "px": 2141.5,
+      "py": 1355.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.848976767854865,
+      "lon": 95.33371440429156,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD town dot copy 120 (2142.5, 1372.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Zhi tho'i ri ཞི་ཐོའི་རི",
+      "kind": "town",
+      "px": 2161,
+      "py": 1415.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.327241958865734,
+      "lon": 95.54231339381596,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD town dot copy 121 (2161.5, 1432.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Kol mo ཀོལ་མོ",
+      "kind": "town",
+      "px": 2101,
+      "py": 1521.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 36.396606707201464,
+      "lon": 94.88357974268627,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD town dot copy 122 (2101.5, 1538.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Chu dmar ཆུ་དམར་ཞང",
+      "kind": "town",
+      "px": 2106.5,
+      "py": 1695.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 34.84456489505412,
+      "lon": 94.93847421361374,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD town dot copy 123 (2106.5, 1712.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "G.yu ske གཡུ་སྐེ་ཞང",
+      "kind": "town",
+      "px": 2142.5,
+      "py": 1765.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 34.546828484320606,
+      "lon": 95.33371440429156,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD town dot copy 129 (2142.5, 1745.5); 16-point Mercator calibration"
     }
   ],
   "controlPoints": [
@@ -2893,6 +3007,12 @@
     "Daan Tsan Van Balgas Даан Цан Ван Балгас",
     "Yuānquán 渊泉镇",
     "Maznshin Balgas Мазншин Балгас",
-    "Yùmén 玉门市"
+    "Yùmén 玉门市",
+    "Hwa thu'u ku'u ཧྭ་ཐུའུ་ཀུའུ",
+    "Tshwa 'dam ཚྭ་འདམ",
+    "Zhi tho'i ri ཞི་ཐོའི་རི",
+    "Kol mo ཀོལ་མོ",
+    "Chu dmar ཆུ་དམར་ཞང",
+    "G.yu ske གཡུ་སྐེ་ཞང"
   ]
 }
