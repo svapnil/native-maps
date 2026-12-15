@@ -2611,25 +2611,6 @@
       "notes": "Original PSD settlement dot (2183.5, 1057.5); 16-point Mercator calibration"
     },
     {
-      "name": "Maznshin Balgas\nМазншин Балгас",
-      "kind": "town",
-      "px": 2295.5,
-      "py": 887,
-      "style": {
-        "font": "Roboto-Regular",
-        "size": 12,
-        "color": [
-          32,
-          33,
-          36
-        ]
-      },
-      "lat": 41.79157745113181,
-      "lon": 97.01348521467226,
-      "anchor": "manual-geographic",
-      "notes": "Original PSD settlement dot (2295.5, 904.5); 16-point Mercator calibration"
-    },
-    {
       "name": "Yùmén\n玉门市",
       "kind": "town",
       "px": 2295.5,
@@ -3331,6 +3312,44 @@
       "lon": 75.8571561192238,
       "anchor": "manual-geographic",
       "notes": "Original PSD settlement dot (368.5, 2141.5); shared multilingual geographic anchor; 16-point Mercator calibration; consolidated multilingual label"
+    },
+    {
+      "name": "Maznshin Balgas\nМазншин Балгас",
+      "kind": "town",
+      "px": 2295.5,
+      "py": 887,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 41.80869,
+      "lon": 97.02791,
+      "anchor": "manual-geographic",
+      "notes": "Settlement centre: https://www.openstreetmap.org/node/4017828150; © OpenStreetMap contributors."
+    },
+    {
+      "name": "Teliikhev\nТэлийхэв",
+      "kind": "town",
+      "px": 2661.5,
+      "py": 867,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 41.96981,
+      "lon": 101.05969,
+      "anchor": "manual-geographic",
+      "notes": "Settlement centre: https://www.openstreetmap.org/node/1957359433; © OpenStreetMap contributors."
     }
   ],
   "controlPoints": [
@@ -3657,6 +3676,8 @@
     "Burewala",
     "بُورےوالا",
     "ਬੁਰੇਵਾਲਾ",
-    "Spu hreng སྤུ་ཧྲེང"
+    "Spu hreng སྤུ་ཧྲེང",
+    "Maznshin Balgas\nМазншин Балгас",
+    "Teliikhev\nТэлийхэв"
   ]
 }

@@ -1,0 +1,1444 @@
+{
+  "title": "Bö — Tibetan settlement expansion",
+  "created": "2026-12-15",
+  "records": [
+    {
+      "wylie": "ru thong",
+      "tibetan": "རུ་ཐོང",
+      "identification": "日土镇 Rìtǔ Zhèn, Rutog, Ngari",
+      "lat": 33.384167,
+      "lon": 79.73,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "yong chu",
+      "tibetan": "ཡོང་ཆུ",
+      "identification": "永曲乡 Yǒngqū Xiāng, Nyainrong, Nagqu",
+      "lat": 32.92864,
+      "lon": 93.14801,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N3318450277"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "seng ge kha 'bab",
+      "tibetan": "སེང་གེ་ཁ་འབབ",
+      "identification": "狮泉河镇 Shīquánhé Zhèn, Gar, Ngari",
+      "lat": 32.502222,
+      "lon": 80.0975,
+      "kind": "city",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "spang mer",
+      "tibetan": "སྤང་མེར",
+      "identification": "Bangmer, Amdo, Nagqu",
+      "lat": 32.47186,
+      "lon": 92.03822,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N2706003969"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "dge rgyas",
+      "tibetan": "དགེ་རྒྱས",
+      "identification": "革吉镇 Géjí Zhèn, Ngari",
+      "lat": 32.393056,
+      "lon": 81.139722,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "sger rtse",
+      "tibetan": "སྒེར་རྩེ",
+      "identification": "改则镇 Gǎizé Zhèn, Ngari",
+      "lat": 32.305,
+      "lon": 84.059444,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "mtsho dmar",
+      "tibetan": "མཚོ་དམར",
+      "identification": "措玛乡 Cuòmǎ Xiāng, Amdo, Nagqu",
+      "lat": 32.16075,
+      "lon": 91.45153,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N2708807453"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "nyi ma",
+      "tibetan": "ཉི་མ",
+      "identification": "尼玛镇 Nímǎ Zhèn, Nagqu",
+      "lat": 31.789444,
+      "lon": 87.233611,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "'jo mda'",
+      "tibetan": "འཇོ་མདའ",
+      "identification": "江达镇 Jiāngdá Zhèn, Qamdo",
+      "lat": 31.498889,
+      "lon": 98.213333,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "mtho ling",
+      "tibetan": "མཐོ་ལིང",
+      "identification": "托林镇 Tuōlín Zhèn, Zanda, Ngari",
+      "lat": 31.480833,
+      "lon": 79.801667,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "nag chu",
+      "tibetan": "ནག་ཆུ",
+      "identification": "那曲 Nàqū, Nagqu",
+      "lat": 31.4775,
+      "lon": 92.053056,
+      "kind": "city",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "steng chen",
+      "tibetan": "སྟེང་ཆེན",
+      "identification": "丁青镇 Dīngqīng Zhèn, Qamdo",
+      "lat": 31.414444,
+      "lon": 95.595556,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "ri bo che",
+      "tibetan": "རི་བོ་ཆེ",
+      "identification": "类乌齐镇 Lèiwūqí Zhèn, Riwoqê, Qamdo",
+      "lat": 31.370833,
+      "lon": 96.503889,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "sa mdo",
+      "tibetan": "ས་མདོ",
+      "identification": "桑多镇 Sāngduō Zhèn, Riwoqê, Qamdo",
+      "lat": 31.218611,
+      "lon": 96.601111,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "chab mdo",
+      "tibetan": "ཆབ་མདོ",
+      "identification": "昌都 Chāngdū, Qamdo",
+      "lat": 31.144444,
+      "lon": 97.1775,
+      "kind": "city",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "mtsho chen",
+      "tibetan": "མཚོ་ཆེན",
+      "identification": "措勤镇 Cuòqín Zhèn, Ngari",
+      "lat": 31.020833,
+      "lon": 85.1575,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "shan rtsa",
+      "tibetan": "ཤན་རྩ",
+      "identification": "申扎镇 Shēnzhā Zhèn, Nagqu",
+      "lat": 30.931389,
+      "lon": 88.707222,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rdzi tho",
+      "tibetan": "རྫི་ཐོ",
+      "identification": "孜托镇 Zītuō Zhèn, Lhorong, Qamdo",
+      "lat": 30.743611,
+      "lon": 95.824167,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "dkyil thang",
+      "tibetan": "དཀྱིལ་ཐང",
+      "identification": "吉塘镇 Jítáng Zhèn, Chagyab, Qamdo",
+      "lat": 30.732222,
+      "lon": 97.346389,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "yos chags",
+      "tibetan": "ཡོས་ཆགས",
+      "identification": "油恰乡 Yóuqià Xiāng, Seni, Nagqu",
+      "lat": 30.59324,
+      "lon": 91.88104,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/28503354"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "byams mdun",
+      "tibetan": "བྱམས་མདུན",
+      "identification": "Qamdün, Chagyab, Qamdo",
+      "lat": 30.573611,
+      "lon": 97.975,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "'dam chu kha",
+      "tibetan": "འདམ་ཆུ་ཁ",
+      "identification": "当曲卡镇 Dāngqǔkǎ Zhèn, Damxung, Lhasa",
+      "lat": 30.477778,
+      "lon": 91.105278,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "yangs pa can",
+      "tibetan": "ཡངས་པ་ཅན",
+      "identification": "Yangpachen, Damxung, Lhasa",
+      "lat": 30.083,
+      "lon": 90.533,
+      "kind": "town",
+      "sources": [
+        "https://places.kmaps.virginia.edu/"
+      ],
+      "status": "review",
+      "notes": "township reference point; review"
+    },
+    {
+      "wylie": "pad ma",
+      "tibetan": "པད་མ",
+      "identification": "白玛镇 Báimǎ Zhèn, Baxoi, Qamdo",
+      "lat": 30.056111,
+      "lon": 96.918056,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "klu nang",
+      "tibetan": "ཀླུ་ནང",
+      "identification": "鲁朗镇 Lǔlǎng Zhèn, Nyingchi",
+      "lat": 29.948889,
+      "lon": 94.798056,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "dga' ldan chos 'khor",
+      "tibetan": "དགའ་ལྡན་ཆོས་འཁོར",
+      "identification": "甘丹曲果镇 Gāndānqūguǒ Zhèn, Lhünzhub, Lhasa",
+      "lat": 29.899167,
+      "lon": 91.257222,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "khrab rmog",
+      "tibetan": "ཁྲབ་རྨོག",
+      "identification": "扎木镇 Zhāmù Zhèn, Bomê, Nyingchi",
+      "lat": 29.859167,
+      "lon": 95.770556,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rnam gling",
+      "tibetan": "རྣམ་གླིང",
+      "identification": "南木林镇 Nánmùlín Zhèn, Xigazê",
+      "lat": 29.685278,
+      "lon": 89.095556,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "lha sa",
+      "tibetan": "ལྷ་ས",
+      "identification": "拉萨 Lāsà, Lhasa",
+      "lat": 29.65,
+      "lon": 91.1,
+      "kind": "city",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "nying khri",
+      "tibetan": "ཉིང་ཁྲི",
+      "identification": "林芝镇 Línzhī Zhèn, Nyingchi (old town)",
+      "lat": 29.577222,
+      "lon": 94.483611,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "dar rong",
+      "tibetan": "དར་རོང",
+      "identification": "塔荣镇 Tǎróng Zhèn, Nyêmo, Lhasa",
+      "lat": 29.434444,
+      "lon": 90.163056,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "me tog",
+      "tibetan": "མེ་ཏོག",
+      "identification": "墨脱镇 Mòtuō Zhèn, Nyingchi",
+      "lat": 29.3275,
+      "lon": 95.330278,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "'phrang sgo",
+      "tibetan": "འཕྲང་སྒོ",
+      "identification": "昌果乡 Chāngguǒ Xiāng, Saga, Xigazê",
+      "lat": 29.298056,
+      "lon": 84.435278,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "skyid gshongs",
+      "tibetan": "སྐྱིད་གཤོངས",
+      "identification": "吉雄镇 Jíxióng Zhèn, Konggar, Lhoka",
+      "lat": 29.292778,
+      "lon": 90.981667,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "gzhis ka rtse",
+      "tibetan": "གཞིས་ཀ་རྩེ",
+      "identification": "日喀则 Rìkāzé, Xigazê",
+      "lat": 29.2725,
+      "lon": 88.881111,
+      "kind": "city",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rtsed thang",
+      "tibetan": "རྩེད་ཐང",
+      "identification": "泽当镇 Zédāng Zhèn, Nêdong, Lhoka",
+      "lat": 29.243611,
+      "lon": 91.7725,
+      "kind": "city",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "sman gling",
+      "tibetan": "སྨན་གླིང",
+      "identification": "米林镇 Mǐlín Zhèn, Nyingchi",
+      "lat": 29.215833,
+      "lon": 94.210833,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "dge sdings",
+      "tibetan": "དགེ་སྡིངས",
+      "identification": "吉定镇 Jídìng Zhèn, Sa'gya, Xigazê",
+      "lat": 29.211944,
+      "lon": 88.358333,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "lha rtse",
+      "tibetan": "ལྷ་རྩེ",
+      "identification": "拉孜镇 Lāzī Zhèn, Xigazê",
+      "lat": 29.157778,
+      "lon": 87.691389,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "ngar rab",
+      "tibetan": "ངར་རབ",
+      "identification": "安绕镇 Ānrào Zhèn, Gyaca, Lhoka",
+      "lat": 29.144722,
+      "lon": 92.590556,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rgya tsha",
+      "tibetan": "རྒྱ་ཚ",
+      "identification": "加查镇 Jiāchá Zhèn, Gyaca, Lhoka",
+      "lat": 29.139167,
+      "lon": 92.661389,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "chu shar",
+      "tibetan": "ཆུ་ཤར",
+      "identification": "曲下镇 Qūxià Zhèn, Lhazê, Xigazê",
+      "lat": 29.088611,
+      "lon": 87.635278,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "snang",
+      "tibetan": "སྣང",
+      "identification": "朗镇 Lǎng Zhèn, Nang, Nyingchi",
+      "lat": 29.0475,
+      "lon": 93.073056,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "sna dkar rtse",
+      "tibetan": "སྣ་དཀར་རྩེ",
+      "identification": "浪卡子镇 Làngkǎzǐ Zhèn, Lhoka",
+      "lat": 28.969444,
+      "lon": 90.396944,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rgyal rtse",
+      "tibetan": "རྒྱལ་རྩེ",
+      "identification": "江孜镇 Jiāngzī Zhèn, Xigazê",
+      "lat": 28.915,
+      "lon": 89.601389,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "sa skya",
+      "tibetan": "ས་སྐྱ",
+      "identification": "萨迦镇 Sàjiā Zhèn, Xigazê",
+      "lat": 28.902222,
+      "lon": 88.02,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rdzong dga'",
+      "tibetan": "རྫོང་དགའ",
+      "identification": "宗嘎镇 Zōnggā Zhèn, Gyirong, Xigazê",
+      "lat": 28.853889,
+      "lon": 85.296111,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "'gro ba dgon",
+      "tibetan": "འགྲོ་བ་དགོན",
+      "identification": "竹瓦根镇 Zhúwǎgēn Zhèn, Zayü, Nyingchi",
+      "lat": 28.663333,
+      "lon": 97.465,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "shel dkar",
+      "tibetan": "ཤེལ་དཀར",
+      "identification": "协格尔镇 Xiégé'ěr Zhèn, Tingri, Xigazê",
+      "lat": 28.661389,
+      "lon": 87.121944,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rdza yul rong smad",
+      "tibetan": "རྫ་ཡུལ་རོང་སྨད",
+      "identification": "下察隅镇 Xiàcháyú Zhèn, Zayü, Nyingchi",
+      "lat": 28.503333,
+      "lon": 97.017778,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "skyid rong",
+      "tibetan": "སྐྱིད་རོང",
+      "identification": "吉隆镇 Jílóng Zhèn, Gyirong, Xigazê",
+      "lat": 28.395,
+      "lon": 85.326667,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "gam pa",
+      "tibetan": "གམ་པ",
+      "identification": "岗巴镇 Gǎngbā Zhèn, Xigazê",
+      "lat": 28.276667,
+      "lon": 88.516944,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "gnya' lam",
+      "tibetan": "གཉའ་ལམ",
+      "identification": "聂拉木镇 Nièlāmù Zhèn, Xigazê",
+      "lat": 28.159167,
+      "lon": 85.978611,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "mtsho sna",
+      "tibetan": "མཚོ་སྣ",
+      "identification": "错那镇 Cuònà Zhèn, Lhoka (historical town site)",
+      "lat": 27.995278,
+      "lon": 91.958889,
+      "kind": "town",
+      "sources": [
+        "https://arhiiv.eki.ee/knab/valik/cn54.htm"
+      ],
+      "status": "review",
+      "notes": "Historical town location; modern seat relocation needs checking."
+    },
+    {
+      "wylie": "'gram",
+      "tibetan": "འགྲམ",
+      "identification": "樟木镇 Zhāngmù Zhèn, Nyalam, Xigazê",
+      "lat": 27.9873,
+      "lon": 85.9832,
+      "kind": "town",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zhangmu"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "shar gsing ma",
+      "tibetan": "ཤར་གསིང་མ",
+      "identification": "下司马镇 Xiàsīmǎ Zhèn, Yadong, Xigazê",
+      "lat": 27.4819,
+      "lon": 88.9073,
+      "kind": "town",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yadong_County"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "chab cha",
+      "tibetan": "ཆབ་ཆ",
+      "identification": "恰卜恰镇 Qiàbǔqià Zhèn, Gonghe, Hainan, Qīnghǎi",
+      "lat": 36.29054,
+      "lon": 100.61709,
+      "kind": "city",
+      "sources": [
+        "https://mapcarta.com/15942484",
+        "https://www.namsebangdzo.com/Mapping-the-Tibetan-World-p/12636.htm"
+      ],
+      "status": "candidate",
+      "notes": "Attested alternative to modern Tibetan name gser chen."
+    },
+    {
+      "wylie": "rong bo",
+      "tibetan": "རོང་བོ",
+      "identification": "隆务镇 Lóngwù Zhèn, Tongren, Huangnan, Qīnghǎi",
+      "lat": 35.5148,
+      "lon": 102.016,
+      "kind": "town",
+      "sources": [
+        "https://places.kmaps.virginia.edu/features/17755",
+        "https://mapcarta.com/15939860"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rma phra li",
+      "tibetan": "རྨ་ཕྲ་ལི",
+      "identification": "玛查理镇 Mǎchálǐ Zhèn, Madoi, Golog, Qīnghǎi",
+      "lat": 34.91692,
+      "lon": 98.21202,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N8759257195"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rta bo",
+      "tibetan": "རྟ་བོ",
+      "identification": "大武镇 Dàwǔ Zhèn, Maqen, Golog, Qīnghǎi",
+      "lat": 34.47553,
+      "lon": 100.24504,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/15972384"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "'bri chu",
+      "tibetan": "འབྲི་ཆུ",
+      "identification": "治渠乡 Zhìqú Xiāng, Yushu, Qīnghǎi",
+      "lat": 34.30564,
+      "lon": 95.49952,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N3316671851"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "kho chu",
+      "tibetan": "ཁོ་ཆུ",
+      "identification": "柯曲镇 Kēqǔ Zhèn, Gande, Golog, Qīnghǎi",
+      "lat": 33.97355,
+      "lon": 99.90207,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/14906388"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rgyu smad",
+      "tibetan": "རྒྱུ་སྨད",
+      "identification": "吉迈镇 Jímài Zhèn, Darlag, Golog, Qīnghǎi",
+      "lat": 33.756,
+      "lon": 99.65,
+      "kind": "town",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gy%C3%BCmai"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "sog ru",
+      "tibetan": "སོག་རུ",
+      "identification": "索乎日麻乡 Suǒhūrìmá Xiāng, Golog, Qīnghǎi",
+      "lat": 33.53166,
+      "lon": 100.93388,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N3296528968"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "khri dbang",
+      "tibetan": "ཁྲི་དབང",
+      "identification": "称文镇 Chēngwén Zhèn, Chindu, Yushu, Qīnghǎi",
+      "lat": 33.37148,
+      "lon": 97.10461,
+      "kind": "town",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chindu_County",
+        "https://mapcarta.com/25436488"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "skye dgu mdo",
+      "tibetan": "སྐྱེ་དགུ་མདོ",
+      "identification": "结古 Jiégǔ, Yushu, Qīnghǎi",
+      "lat": 33.003,
+      "lon": 97.01,
+      "kind": "city",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gy%C3%AAgu"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "bya phug thang",
+      "tibetan": "བྱ་ཕུག་ཐང",
+      "identification": "萨呼腾镇 Sàhūténg Zhèn, Zadoi, Yushu, Qīnghǎi",
+      "lat": 32.9,
+      "lon": 95.3,
+      "kind": "town",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qapugtang"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "shar mda'",
+      "tibetan": "ཤར་མདའ",
+      "identification": "香达镇 Xiāngdá Zhèn, Nangqen, Yushu, Qīnghǎi",
+      "lat": 32.2057,
+      "lon": 96.47316,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N11533154689"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "bla brang",
+      "tibetan": "བླ་བྲང",
+      "identification": "拉卜楞镇 Lābǔléng Zhèn, Xiahe, Gannan, Gānsù",
+      "lat": 35.2,
+      "lon": 102.5175,
+      "kind": "town",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labrang_Town"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "bsang khog",
+      "tibetan": "བསང་ཁོག",
+      "identification": "桑科镇 Sāngkē Zhèn, Gannan, Gānsù",
+      "lat": 35.12525,
+      "lon": 102.4236,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/15939444"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "mdzod dge stod ma",
+      "tibetan": "མཛོད་དགེ་སྟོད་མ",
+      "identification": "佐盖多玛乡 Zuǒgàiduōmǎ Xiāng, Gannan, Gānsù",
+      "lat": 35.05506,
+      "lon": 103.13131,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/27238638"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "gtsos",
+      "tibetan": "གཙོས",
+      "identification": "合作市 Hézuò Shì, Gannan, Gānsù",
+      "lat": 35.0002,
+      "lon": 102.9103,
+      "kind": "city",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezuo"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "co ne",
+      "tibetan": "ཅོ་ནེ",
+      "identification": "Choné, Jonê, Gannan, Gānsù",
+      "lat": 34.59,
+      "lon": 103.51,
+      "kind": "town",
+      "sources": [
+        "https://lineageproject.ca/buddhism/en/tree/places/geo_ti9_chone/"
+      ],
+      "status": "review",
+      "notes": "locality point approximate"
+    },
+    {
+      "wylie": "stag tshang lha mo",
+      "tibetan": "སྟག་ཚང་ལྷ་མོ",
+      "identification": "郎木寺镇 Lángmùsì Zhèn, Luqu, Gannan, Gānsù / Zoigê, Sìchuān",
+      "lat": 34.09139,
+      "lon": 102.63639,
+      "kind": "town",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Langmusi"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "gtsang pa",
+      "tibetan": "གཙང་པ",
+      "identification": "桑坝乡 Sāngbà Xiāng, Gannan, Gānsù",
+      "lat": 34.04049,
+      "lon": 103.79082,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N2105587284"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "nyin ngo",
+      "tibetan": "ཉིན་ངོ",
+      "identification": "尼傲乡 Ní'ào Xiāng, Gannan, Gānsù",
+      "lat": 33.96083,
+      "lon": 103.55052,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N2105587135"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rta ra",
+      "tibetan": "རྟ་ར",
+      "identification": "达拉乡 Dálā Xiāng, Gannan, Gānsù",
+      "lat": 33.86673,
+      "lon": 103.3392,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N2105586899"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rdo ra",
+      "tibetan": "རྡོ་ར",
+      "identification": "多儿乡 Duō'ér Xiāng, Gannan, Gānsù",
+      "lat": 33.8147,
+      "lon": 103.87472,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N6018806819"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "gling ba",
+      "tibetan": "གླིང་བ",
+      "identification": "Nenwa, Ngawa, Sìchuān",
+      "lat": 33.84934,
+      "lon": 102.62465,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/26262312"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "thang skor",
+      "tibetan": "ཐང་སྐོར",
+      "identification": "唐克镇 Tángkè Zhèn, Ngawa, Sìchuān",
+      "lat": 33.41123,
+      "lon": 102.46754,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/15932532"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "'ju sgar",
+      "tibetan": "འཇུ་སྒར",
+      "identification": "尼呷镇 Nígā Zhèn, Sêrxü, Garzê, Sìchuān",
+      "lat": 32.9765,
+      "lon": 98.09773,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N2355670581"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rnga ba",
+      "tibetan": "རྔ་བ",
+      "identification": "阿坝镇 Ābà Zhèn, Ngawa, Sìchuān",
+      "lat": 32.9,
+      "lon": 101.7,
+      "kind": "town",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ngawa_Town",
+        "https://en.wikipedia.org/wiki/Ngawa_County"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "khyung mchu",
+      "tibetan": "ཁྱུང་མཆུ",
+      "identification": "邛溪镇 Qióngxī Zhèn, Hongyuan, Ngawa, Sìchuān",
+      "lat": 32.79797,
+      "lon": 102.54421,
+      "kind": "town",
+      "sources": [
+        "https://places.kmaps.virginia.edu/features/15766",
+        "https://mapcarta.com/N811085620"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "lo phyug",
+      "tibetan": "ལོ་ཕྱུག",
+      "identification": "洛须镇 Luòxū Zhèn, Sêrxü, Garzê, Sìchuān",
+      "lat": 32.46863,
+      "lon": 97.9947,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N1755952414"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "zla stod",
+      "tibetan": "ཟླ་སྟོད",
+      "identification": "大德乡 Dàdé Xiāng, Garzê, Sìchuān",
+      "lat": 32.37446,
+      "lon": 99.58455,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N4143345865"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "'dzi stod",
+      "tibetan": "འཛི་སྟོད",
+      "identification": "上壤塘乡 Shàngrǎngtáng Xiāng, Ngawa, Sìchuān",
+      "lat": 32.30629,
+      "lon": 101.26978,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N3329529393"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rdzogs chen",
+      "tibetan": "རྫོགས་ཆེན",
+      "identification": "Dzogchen, Dêgê, Garzê, Sìchuān",
+      "lat": 32.13011,
+      "lon": 98.86523,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N768265995"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "mkhar sum mdo",
+      "tibetan": "མཁར་སུམ་མདོ",
+      "identification": "卡松渡乡 Kǎsōngdù Xiāng, Garzê, Sìchuān",
+      "lat": 32.05573,
+      "lon": 98.39741,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N1755861659"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "tsha rtswa",
+      "tibetan": "ཚ་རྩྭ",
+      "identification": "茶扎乡 Cházhā Xiāng, Garzê, Sìchuān",
+      "lat": 32.0322,
+      "lon": 99.72822,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N4143345864"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "lta rgyal gling",
+      "tibetan": "ལྟ་རྒྱལ་གླིང",
+      "identification": "刷经寺镇 Shuājīngsì Zhèn, Ngawa, Sìchuān",
+      "lat": 32.01737,
+      "lon": 102.61452,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/15935216"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "'bar khams",
+      "tibetan": "འབར་ཁམས",
+      "identification": "马尔康 Mǎ'ěrkāng, Ngawa, Sìchuān",
+      "lat": 31.9022,
+      "lon": 102.2202,
+      "kind": "city",
+      "sources": [
+        "https://places.kmaps.virginia.edu/features/15684",
+        "https://mapcarta.com/15979414"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "sde dge",
+      "tibetan": "སྡེ་དགེ",
+      "identification": "更庆镇 Gēngqìng Zhèn, Dêgê, Garzê, Sìchuān",
+      "lat": 31.80806,
+      "lon": 98.57861,
+      "kind": "town",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Derge"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "thugs chen",
+      "tibetan": "ཐུགས་ཆེན",
+      "identification": "观音桥镇 Guānyīnqiáo Zhèn, Ngawa, Sìchuān",
+      "lat": 31.80191,
+      "lon": 101.65528,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N4176917556"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "pho shul",
+      "tibetan": "ཕོ་ཤུལ",
+      "identification": "蒲西乡 Púxī Xiāng, Ngawa, Sìchuān",
+      "lat": 31.77777,
+      "lon": 101.31153,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N3330051075"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "dkar mdzes",
+      "tibetan": "དཀར་མཛེས",
+      "identification": "甘孜镇 Gānzī Zhèn, Garzê, Sìchuān",
+      "lat": 31.6273,
+      "lon": 99.9887,
+      "kind": "town",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Garz%C3%AA_Town"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "gter lung",
+      "tibetan": "གཏེར་ལུང",
+      "identification": "登龙乡 Dēnglóng Xiāng, Baiyü, Garzê, Sìchuān",
+      "lat": 31.55047,
+      "lon": 99.13773,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N1755809439"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "ma ne",
+      "tibetan": "མ་ནེ",
+      "identification": "马奈镇 Mǎnài Zhèn, Ngawa, Sìchuān",
+      "lat": 31.17428,
+      "lon": 101.93689,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/26315312"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "gtsang mdo",
+      "tibetan": "གཙང་མདོ",
+      "identification": "章都乡 Zhāngdū Xiāng, Garzê, Sìchuān",
+      "lat": 31.12265,
+      "lon": 99.01587,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N1755809590"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "che lung",
+      "tibetan": "ཆེ་ལུང",
+      "identification": "宅垄镇 Zháilǒng Zhèn, Ngawa, Sìchuān",
+      "lat": 31.03255,
+      "lon": 102.18615,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N1703112654"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rta 'u",
+      "tibetan": "རྟ་འུ",
+      "identification": "鲜水镇 Xiānshuǐ Zhèn, Daofu, Garzê, Sìchuān",
+      "lat": 30.983333,
+      "lon": 101.116667,
+      "kind": "town",
+      "sources": [
+        "https://places.kmaps.virginia.edu/features/1085/descriptions/1578"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "shang long gshis",
+      "tibetan": "ཤང་ལོང་གཤིས",
+      "identification": "雄龙西乡 Xiónglóngxī Xiāng, Garzê, Sìchuān",
+      "lat": 30.95455,
+      "lon": 100.19749,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N4127568390"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "sga rje",
+      "tibetan": "སྒ་རྗེ",
+      "identification": "盖玉镇 Gàiyù Zhèn, Garzê, Sìchuān",
+      "lat": 30.77524,
+      "lon": 99.03764,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N1755809447"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "lha sgang",
+      "tibetan": "ལྷ་སྒང",
+      "identification": "塔公镇 Tǎgōng Zhèn, Kangding, Garzê, Sìchuān",
+      "lat": 30.32167,
+      "lon": 101.51972,
+      "kind": "town",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tagong"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "'ba' thang",
+      "tibetan": "འབའ་ཐང",
+      "identification": "夏邛镇 Xiàqióng Zhèn, Batang, Garzê, Sìchuān",
+      "lat": 30.02,
+      "lon": 99.25,
+      "kind": "town",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Batang_County",
+        "https://en.wikipedia.org/wiki/Batang,_Sichuan"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "dar rtse mdo",
+      "tibetan": "དར་རྩེ་མདོ",
+      "identification": "康定 Kāngdìng, Garzê, Sìchuān",
+      "lat": 29.9985,
+      "lon": 101.9569,
+      "kind": "city",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kangding"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "mkhar mthon po",
+      "tibetan": "མཁར་མཐོན་པོ",
+      "identification": "高城镇 Gāochéng Zhèn, Litang, Garzê, Sìchuān",
+      "lat": 29.983333,
+      "lon": 100.266667,
+      "kind": "town",
+      "sources": [
+        "https://places.kmaps.virginia.edu/features/1094/descriptions/1580"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "sa bde",
+      "tibetan": "ས་བདེ",
+      "identification": "沙德镇 Shādé Zhèn, Garzê, Sìchuān",
+      "lat": 29.62295,
+      "lon": 101.36809,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N3794847651"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "sked shod",
+      "tibetan": "སྐེད་ཤོད",
+      "identification": "古学乡 Gǔxué Xiāng, Garzê, Sìchuān",
+      "lat": 28.42684,
+      "lon": 99.25805,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/N1754957059"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "bde chen",
+      "tibetan": "བདེ་ཆེན",
+      "identification": "升平镇 Shēngpíng Zhèn, Deqin, Diqing, Yúnnán",
+      "lat": 28.48313,
+      "lon": 98.9162,
+      "kind": "town",
+      "sources": [
+        "https://mapcarta.com/14905704"
+      ],
+      "status": "candidate",
+      "notes": ""
+    },
+    {
+      "wylie": "rgyal thang",
+      "tibetan": "རྒྱལ་ཐང",
+      "identification": "建塘镇 Jiàntáng Zhèn, Shangri-La, Diqing, Yúnnán",
+      "lat": 27.833,
+      "lon": 99.7,
+      "kind": "city",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jiantang"
+      ],
+      "status": "candidate",
+      "notes": ""
+    }
+  ],
+  "attribution": "Sources individually linked. Mapcarta-derived points include OpenStreetMap contributors (ODbL), Wikidata and/or GeoNames. See source pages; retain attribution. KNAB: Institute of the Estonian Language."
+}
