@@ -633,7 +633,7 @@
   "joinToNearest": [],
   "extraLabels": [
     {
-      "name": "Sighnaghi სიღნაღი",
+      "name": "Sighnaghi\nსიღნაღი",
       "kind": "town",
       "px": 11795,
       "py": 4606,
@@ -641,7 +641,7 @@
       "anchor": "manual-provisional"
     },
     {
-      "name": "Chonhar Чонгар",
+      "name": "Chonhar\nЧонгар",
       "kind": "town",
       "px": 9723,
       "py": 3490,
@@ -657,7 +657,7 @@
       "anchor": "manual-provisional"
     },
     {
-      "name": "Kardzali Кърджали",
+      "name": "Kardzali\nКърджали",
       "kind": "town",
       "px": 8035.5,
       "py": 4577.5,
@@ -680,7 +680,7 @@
       "anchor": "manual-provisional"
     },
     {
-      "name": "Nikšić Никшић",
+      "name": "Nikšić\nНикшић",
       "kind": "town",
       "px": 6893,
       "py": 4305,
@@ -695,7 +695,7 @@
       }
     },
     {
-      "name": "Beirut بيروت",
+      "name": "Beirut\nبيروت",
       "kind": "city",
       "px": 9958.5,
       "py": 6337,
@@ -703,7 +703,7 @@
       "anchor": "manual-provisional"
     },
     {
-      "name": "Al-Mudawwara المدورة",
+      "name": "Al-Mudawwara\nالمدورة",
       "kind": "town",
       "px": 9936,
       "py": 7345.5,
@@ -711,7 +711,7 @@
       "anchor": "manual-provisional"
     },
     {
-      "name": "Mariupol Маріуполь Μαριούπολη מאריופאל",
+      "name": "Mariupol\nМаріуполь\nΜαριούπολη\nמאריופאל",
       "kind": "city",
       "px": 10265,
       "py": 3207,
@@ -719,7 +719,7 @@
       "anchor": "manual-visual"
     },
     {
-      "name": "Odesa Одеса אדעס",
+      "name": "Odesa\nОдеса\nאדעס",
       "kind": "city",
       "px": 9027,
       "py": 3373,
@@ -727,7 +727,7 @@
       "notes": "Recovered rasterized Ukrainian names; preserved original Yiddish spelling"
     },
     {
-      "name": "Kryvyi Rih Кривий Ріг קריוואראג",
+      "name": "Kryvyi Rih\nКривий Ріг\nקריוואראג",
       "kind": "city",
       "px": 9510,
       "py": 2987,
@@ -735,7 +735,7 @@
       "notes": "Recovered rasterized Ukrainian names; preserved original Yiddish spelling"
     },
     {
-      "name": "Zaporizhzhia Запоріжжя זאַפאריזשזשיאַ",
+      "name": "Zaporizhzhia\nЗапоріжжя\nזאַפאריזשזשיאַ",
       "kind": "city",
       "px": 9829,
       "py": 3006,
@@ -743,7 +743,7 @@
       "notes": "Recovered rasterized Ukrainian names; preserved original Yiddish spelling"
     },
     {
-      "name": "Poltava Полтава פאלטאווע",
+      "name": "Poltava\nПолтава\nפאלטאווע",
       "kind": "city",
       "px": 9722,
       "py": 2525,
@@ -751,7 +751,7 @@
       "notes": "Recovered rasterized Ukrainian names; preserved original Yiddish spelling"
     },
     {
-      "name": "Kharkiv Харків כאַרקיוו",
+      "name": "Kharkiv\nХарків\nכאַרקיוו",
       "kind": "city",
       "px": 10041,
       "py": 2407,
@@ -759,7 +759,7 @@
       "notes": "Recovered rasterized Ukrainian names; preserved original Yiddish spelling"
     },
     {
-      "name": "Mykolaiv Миколаїв מיקאלייעוו",
+      "name": "Mykolaiv\nМиколаїв\nמיקאלייעוו",
       "kind": "city",
       "px": 9260,
       "py": 3241,
@@ -767,7 +767,7 @@
       "notes": "Recovered rasterized Ukrainian names; preserved original Yiddish spelling"
     },
     {
-      "name": "Kyiv Київ קיעוו",
+      "name": "Kyiv\nКиїв\nקיעוו",
       "kind": "city",
       "px": 8989,
       "py": 2280,
@@ -775,7 +775,7 @@
       "notes": "Recovered rasterized Ukrainian names; preserved original Yiddish spelling"
     },
     {
-      "name": "Donetsk Донецьк דאנעצק",
+      "name": "Donetsk\nДонецьк\nדאנעצק",
       "kind": "city",
       "px": 10313,
       "py": 2959,
@@ -838,7 +838,7 @@
       }
     },
     {
-      "name": "Yerznga Երզնկա",
+      "name": "Yerznga\nԵրզնկա",
       "kind": "city",
       "px": 10622,
       "py": 5053,
@@ -846,7 +846,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Sampsounta Σαμψούντα",
+      "name": "Sampsounta\nΣαμψούντα",
       "kind": "city",
       "px": 10048,
       "py": 4686,
@@ -854,7 +854,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Nikomidia Νικομήδεια",
+      "name": "Nikomidia\nΝικομήδεια",
       "kind": "city",
       "px": 8884,
       "py": 4810,
@@ -862,7 +862,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Tsorlou Τσόρλου",
+      "name": "Tsorlou\nΤσόρλου",
       "kind": "city",
       "px": 8496,
       "py": 4716,
@@ -870,7 +870,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Kremenchuk Кременчук",
+      "name": "Kremenchuk\nКременчук",
       "kind": "city",
       "px": 9514,
       "py": 2670,
@@ -878,7 +878,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Pavlohrad Павлоград",
+      "name": "Pavlohrad\nПавлоград",
       "kind": "city",
       "px": 9968,
       "py": 2818,
@@ -886,7 +886,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Penza Пенза",
+      "name": "Penza\nПенза",
       "kind": "city",
       "px": 11624,
       "py": 1462,
@@ -894,7 +894,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Yar Çallı Яр Чаллы",
+      "name": "Yar Çallı\nЯр Чаллы",
       "kind": "city",
       "px": 12973,
       "py": 678,
@@ -902,7 +902,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "İdeltın Иделтын",
+      "name": "İdeltın\nИделтын",
       "kind": "city",
       "px": 11115,
       "py": 3099,
@@ -910,7 +910,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Keriç Керич",
+      "name": "Keriç\nКерич",
       "kind": "city",
       "px": 10072,
       "py": 3665,
@@ -918,7 +918,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Psəxʷaaba Псыхуабэ",
+      "name": "Psəxʷaaba\nПсыхуабэ",
       "kind": "city",
       "px": 11268,
       "py": 4000,
@@ -926,7 +926,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Sölƶa-Ġala Соьлжа-Гъала",
+      "name": "Sölƶa-Ġala\nСоьлжа-Гъала",
       "kind": "city",
       "px": 11750,
       "py": 4184,
@@ -934,7 +934,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Gars Կարս",
+      "name": "Gars\nԿարս",
       "kind": "city",
       "px": 11279,
       "py": 4849,
@@ -942,7 +942,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Dikranagerd Տիգրանակերտ",
+      "name": "Dikranagerd\nՏիգրանակերտ",
       "kind": "city",
       "px": 10753,
       "py": 5478,
@@ -958,7 +958,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Merîwan مەریوان‎",
+      "name": "Merîwan\nمەریوان‎",
       "kind": "city",
       "px": 11839,
       "py": 6024,
@@ -966,7 +966,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Sumy Суми",
+      "name": "Sumy\nСуми",
       "kind": "city",
       "px": 9767,
       "py": 2149,
@@ -974,7 +974,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Claudiopolis Κλαυδιούπολη",
+      "name": "Claudiopolis\nΚλαυδιούπολη",
       "kind": "city",
       "px": 9187,
       "py": 4818,
@@ -982,7 +982,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Alexandretta Αλεξανδρέττα",
+      "name": "Alexandretta\nΑλεξανδρέττα",
       "kind": "city",
       "px": 10019,
       "py": 5785,
@@ -998,7 +998,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Baku Բաքուն",
+      "name": "Baku\nԲաքուն",
       "kind": "city",
       "px": 12511,
       "py": 4895,
@@ -1006,7 +1006,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Haifa حيفا",
+      "name": "Haifa\nحيفا",
       "kind": "city",
       "px": 9803,
       "py": 6625,
@@ -1058,22 +1058,6 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Rizini რიზინი Rizounta Ριζούντα",
-      "kind": "city",
-      "px": 10809,
-      "py": 4747,
-      "anchor": "manual-visual",
-      "notes": "Visually recovered multilingual label and marker"
-    },
-    {
-      "name": "T’amt’ra ტამტრა Trebizond Τραπεζούντα",
-      "kind": "city",
-      "px": 10663,
-      "py": 4752,
-      "anchor": "manual-visual",
-      "notes": "Visually recovered multilingual label and marker"
-    },
-    {
       "name": "Bitule\nManastir\nBitola\nБитола",
       "kind": "city",
       "px": 7316,
@@ -1088,7 +1072,7 @@
       ]
     },
     {
-      "name": "Qazvin قزوین",
+      "name": "Qazvin\nقزوین",
       "kind": "city",
       "px": 12536,
       "py": 5854,
@@ -1096,7 +1080,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Tikešrōmi Ϯⲕⲉϣⲣⲱⲙⲓ",
+      "name": "Tikešrōmi\nϮⲕⲉϣⲣⲱⲙⲓ",
       "kind": "city",
       "px": 9119,
       "py": 7211,
@@ -1104,7 +1088,7 @@
       "notes": "Settlement marker visually identified in PSD composite"
     },
     {
-      "name": "Tbilisi თბილისი",
+      "name": "Tbilisi\nთბილისი",
       "kind": "city",
       "px": 11589,
       "py": 4585,
@@ -1112,7 +1096,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Zugdidi ზუგდიდი",
+      "name": "Zugdidi\nზუგდიდი",
       "kind": "town",
       "px": 11055,
       "py": 4385,
@@ -1120,7 +1104,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Jvari ჯვარი",
+      "name": "Jvari\nჯვარი",
       "kind": "town",
       "px": 11088,
       "py": 4339,
@@ -1128,7 +1112,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Tsalenjikha წალენჯიხა",
+      "name": "Tsalenjikha\nწალენჯიხა",
       "kind": "town",
       "px": 11125,
       "py": 4375,
@@ -1136,7 +1120,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Senaki სენაკი",
+      "name": "Senaki\nსენაკი",
       "kind": "town",
       "px": 11090,
       "py": 4442,
@@ -1144,7 +1128,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Khoni ხონი",
+      "name": "Khoni\nხონი",
       "kind": "town",
       "px": 11154,
       "py": 4435,
@@ -1152,7 +1136,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Samtredia სამტრედია",
+      "name": "Samtredia\nსამტრედია",
       "kind": "town",
       "px": 11140,
       "py": 4472,
@@ -1160,7 +1144,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Poti ფოთი",
+      "name": "Poti\nფოთი",
       "kind": "town",
       "px": 11019,
       "py": 4475,
@@ -1168,7 +1152,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Ozurgeti ოზურგეთი",
+      "name": "Ozurgeti\nოზურგეთი",
       "kind": "town",
       "px": 11077,
       "py": 4529,
@@ -1176,7 +1160,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Kobuleti ქობულეთი",
+      "name": "Kobuleti\nქობულეთი",
       "kind": "town",
       "px": 11040,
       "py": 4557,
@@ -1184,7 +1168,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Gonio გონიო",
+      "name": "Gonio\nგონიო",
       "kind": "town",
       "px": 11019,
       "py": 4632,
@@ -1192,7 +1176,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Sachkhere საჩხერე",
+      "name": "Sachkhere\nსაჩხერე",
       "kind": "town",
       "px": 11336,
       "py": 4427,
@@ -1200,7 +1184,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Chiatura ჭიათურა",
+      "name": "Chiatura\nჭიათურა",
       "kind": "town",
       "px": 11282,
       "py": 4456,
@@ -1208,7 +1192,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Zestafoni ზესტაფონი",
+      "name": "Zestafoni\nზესტაფონი",
       "kind": "town",
       "px": 11268,
       "py": 4483,
@@ -1216,7 +1200,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Khashuri ხაშური",
+      "name": "Khashuri\nხაშური",
       "kind": "town",
       "px": 11365,
       "py": 4514,
@@ -1224,7 +1208,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Kareli ქარელი",
+      "name": "Kareli\nქარელი",
       "kind": "town",
       "px": 11421,
       "py": 4506,
@@ -1232,7 +1216,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Gori გორი",
+      "name": "Gori\nგორი",
       "kind": "town",
       "px": 11463,
       "py": 4513,
@@ -1240,7 +1224,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Kaspi კასპი",
+      "name": "Kaspi\nკასპი",
       "kind": "town",
       "px": 11520,
       "py": 4529,
@@ -1248,7 +1232,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Borjomi ბორჯომი",
+      "name": "Borjomi\nბორჯომი",
       "kind": "town",
       "px": 11332,
       "py": 4547,
@@ -1256,7 +1240,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Akhaltsikhe ახალციხე",
+      "name": "Akhaltsikhe\nახალციხე",
       "kind": "town",
       "px": 11260,
       "py": 4596,
@@ -1264,7 +1248,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Bakuriani ბაკურიანი",
+      "name": "Bakuriani\nბაკურიანი",
       "kind": "town",
       "px": 11357,
       "py": 4601,
@@ -1272,7 +1256,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Akhalkalaki ახალქალაქი",
+      "name": "Akhalkalaki\nახალქალაქი",
       "kind": "town",
       "px": 11349,
       "py": 4657,
@@ -1280,7 +1264,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Ninotsminda ნინოწმინდა",
+      "name": "Ninotsminda\nნინოწმინდა",
       "kind": "town",
       "px": 11368,
       "py": 4720,
@@ -1288,7 +1272,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Tsalka წალკა",
+      "name": "Tsalka\nწალკა",
       "kind": "town",
       "px": 11459,
       "py": 4608,
@@ -1296,7 +1280,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Bolnisi ბოლნისი",
+      "name": "Bolnisi\nბოლნისი",
       "kind": "town",
       "px": 11542,
       "py": 4675,
@@ -1304,7 +1288,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Marneuli მარნეული",
+      "name": "Marneuli\nმარნეული",
       "kind": "town",
       "px": 11585,
       "py": 4640,
@@ -1312,7 +1296,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Dusheti დუშეთი",
+      "name": "Dusheti\nდუშეთი",
       "kind": "town",
       "px": 11569,
       "py": 4491,
@@ -1320,7 +1304,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Saguramo საგურამო",
+      "name": "Saguramo\nსაგურამო",
       "kind": "town",
       "px": 11583,
       "py": 4533,
@@ -1328,7 +1312,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Stepantsminda სტეფანწმინდა",
+      "name": "Stepantsminda\nსტეფანწმინდა",
       "kind": "town",
       "px": 11559,
       "py": 4350,
@@ -1336,7 +1320,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Akhmeta ახმეტა",
+      "name": "Akhmeta\nახმეტა",
       "kind": "town",
       "px": 11664,
       "py": 4502,
@@ -1344,7 +1328,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Telavi თელავი",
+      "name": "Telavi\nთელავი",
       "kind": "town",
       "px": 11712,
       "py": 4530,
@@ -1352,7 +1336,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Sagarejo საგარეჯო",
+      "name": "Sagarejo\nსაგარეჯო",
       "kind": "town",
       "px": 11687,
       "py": 4579,
@@ -1360,7 +1344,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Gurjaani გურჯაანი",
+      "name": "Gurjaani\nგურჯაანი",
       "kind": "town",
       "px": 11770,
       "py": 4575,
@@ -1368,7 +1352,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Lagodekhi ლაგოდეხი",
+      "name": "Lagodekhi\nლაგოდეხი",
       "kind": "town",
       "px": 11858,
       "py": 4554,
@@ -1376,7 +1360,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Tskhinvali ცხინვალი",
+      "name": "Tskhinvali\nცხინვალი",
       "kind": "town",
       "px": 11437,
       "py": 4454,
@@ -1384,7 +1368,7 @@
       "notes": "Recovered authored rasterized label from Georgian PSD section"
     },
     {
-      "name": "Meghri Մեղրի",
+      "name": "Meghri\nՄեղրի",
       "kind": "town",
       "px": 11852.1,
       "py": 5252.5,
@@ -1392,7 +1376,7 @@
       "notes": "Recovered rasterized Armenian label from PSD composite"
     },
     {
-      "name": "Mtsensk Мценск",
+      "name": "Mtsensk\nМценск",
       "kind": "town",
       "px": 10091.4,
       "py": 1445,
@@ -1400,7 +1384,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Naryshkino Нарышкино",
+      "name": "Naryshkino\nНарышкино",
       "kind": "town",
       "px": 9935.2,
       "py": 1548,
@@ -1408,7 +1392,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Znamenskoe Знаменское",
+      "name": "Znamenskoe\nЗнаменское",
       "kind": "town",
       "px": 9964.8,
       "py": 1468.7,
@@ -1416,7 +1400,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Znamenka Знаменка",
+      "name": "Znamenka\nЗнаменка",
       "kind": "town",
       "px": 9982.5,
       "py": 1598.9,
@@ -1424,7 +1408,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Kromy Кромы",
+      "name": "Kromy\nКромы",
       "kind": "town",
       "px": 9942.3,
       "py": 1628.5,
@@ -1432,7 +1416,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Zmiyevka Змиевка",
+      "name": "Zmiyevka\nЗмиевка",
       "kind": "town",
       "px": 10053.6,
       "py": 1632.1,
@@ -1440,7 +1424,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Novosil Новосиль",
+      "name": "Novosil\nНовосиль",
       "kind": "town",
       "px": 10174.3,
       "py": 1540.9,
@@ -1448,7 +1432,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Zalegoshch' Залегощь",
+      "name": "Zalegoshch'\nЗалегощь",
       "kind": "town",
       "px": 10147.1,
       "py": 1594.2,
@@ -1456,7 +1440,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Khomutovo Хомутово",
+      "name": "Khomutovo\nХомутово",
       "kind": "town",
       "px": 10247.7,
       "py": 1576.4,
@@ -1464,7 +1448,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Pokrovskoe Покровское",
+      "name": "Pokrovskoe\nПокровское",
       "kind": "town",
       "px": 10143.5,
       "py": 1651,
@@ -1472,7 +1456,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Russkii Brod Русский Брод",
+      "name": "Russkii Brod\nРусский Брод",
       "kind": "town",
       "px": 10231.1,
       "py": 1653.4,
@@ -1480,7 +1464,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Krasnaya Zarya Красная Заря",
+      "name": "Krasnaya Zarya\nКрасная Заря",
       "kind": "town",
       "px": 10247.7,
       "py": 1620.2,
@@ -1488,7 +1472,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Maloarkhangelsk Малоархангельск",
+      "name": "Maloarkhangelsk\nМалоархангельск",
       "kind": "town",
       "px": 10077.2,
       "py": 1712.5,
@@ -1496,7 +1480,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Livny Ливны",
+      "name": "Livny\nЛивны",
       "kind": "town",
       "px": 10278.5,
       "py": 1701.9,
@@ -1504,7 +1488,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Kolpna Колпны",
+      "name": "Kolpna\nКолпны",
       "kind": "town",
       "px": 10174.3,
       "py": 1762.3,
@@ -1512,7 +1496,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Yefremov Ефремов",
+      "name": "Yefremov\nЕфремов",
       "kind": "town",
       "px": 10369.6,
       "py": 1485.3,
@@ -1520,7 +1504,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Izmalkovo Измалково",
+      "name": "Izmalkovo\nИзмалково",
       "kind": "town",
       "px": 10342.4,
       "py": 1626.1,
@@ -1528,7 +1512,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Stanovoe Становое",
+      "name": "Stanovoe\nСтановое",
       "kind": "town",
       "px": 10407.5,
       "py": 1602.5,
@@ -1536,7 +1520,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Yelets Елец",
+      "name": "Yelets\nЕлец",
       "kind": "town",
       "px": 10440.7,
       "py": 1648.6,
@@ -1544,7 +1528,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Kazaki Казаки",
+      "name": "Kazaki\nКазаки",
       "kind": "town",
       "px": 10398.1,
       "py": 1642.7,
@@ -1552,7 +1536,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Chernava Чернава",
+      "name": "Chernava\nЧернава",
       "kind": "town",
       "px": 10357.8,
       "py": 1686.5,
@@ -1560,7 +1544,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Dolgorukovo Долгоруково",
+      "name": "Dolgorukovo\nДолгоруково",
       "kind": "town",
       "px": 10412.3,
       "py": 1731.5,
@@ -1568,7 +1552,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Donskoe Донское",
+      "name": "Donskoe\nДонское",
       "kind": "town",
       "px": 10525.9,
       "py": 1649.8,
@@ -1576,7 +1560,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Zadonsk Задонск",
+      "name": "Zadonsk\nЗадонск",
       "kind": "town",
       "px": 10517.6,
       "py": 1711.4,
@@ -1584,7 +1568,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Borinskoe Боринское",
+      "name": "Borinskoe\nБоринское",
       "kind": "town",
       "px": 10601.7,
       "py": 1694.8,
@@ -1592,7 +1576,7 @@
       "notes": "Recovered Russian-language raster label from PSD overview; approximate visual marker"
     },
     {
-      "name": "Ripky Ріпки",
+      "name": "Ripky\nРіпки",
       "kind": "town",
       "px": 9092,
       "py": 1884.1,
@@ -1607,7 +1591,7 @@
       }
     },
     {
-      "name": "Horodnya Городня",
+      "name": "Horodnya\nГородня",
       "kind": "town",
       "px": 9184.1,
       "py": 1860.2,
@@ -1622,7 +1606,7 @@
       }
     },
     {
-      "name": "Snovs'k Сновськ",
+      "name": "Snovs'k\nСновськ",
       "kind": "town",
       "px": 9247.7,
       "py": 1886.4,
@@ -1637,7 +1621,7 @@
       }
     },
     {
-      "name": "Koryukivka Корюківка",
+      "name": "Koryukivka\nКорюківка",
       "kind": "town",
       "px": 9305.7,
       "py": 1900,
@@ -1652,7 +1636,7 @@
       }
     },
     {
-      "name": "Kholmy Холми",
+      "name": "Kholmy\nХолми",
       "kind": "town",
       "px": 9368.2,
       "py": 1870.5,
@@ -1667,7 +1651,7 @@
       }
     },
     {
-      "name": "Ponornytsya Понорниця",
+      "name": "Ponornytsya\nПонорниця",
       "kind": "town",
       "px": 9410.2,
       "py": 1910.2,
@@ -1682,7 +1666,7 @@
       }
     },
     {
-      "name": "Novhorod-Sivers'kyi Новгород-Сіверський",
+      "name": "Novhorod-Sivers'kyi\nНовгород-Сіверський",
       "kind": "town",
       "px": 9488.6,
       "py": 1828.4,
@@ -1697,7 +1681,7 @@
       }
     },
     {
-      "name": "Shostka Шостка",
+      "name": "Shostka\nШостка",
       "kind": "town",
       "px": 9529.5,
       "py": 1865.9,
@@ -1712,7 +1696,7 @@
       }
     },
     {
-      "name": "Yampil' Ямпіль",
+      "name": "Yampil'\nЯмпіль",
       "kind": "town",
       "px": 9583,
       "py": 1847.7,
@@ -1727,7 +1711,7 @@
       }
     },
     {
-      "name": "Svesa Свеса",
+      "name": "Svesa\nСвеса",
       "kind": "town",
       "px": 9611.4,
       "py": 1879.5,
@@ -1742,7 +1726,7 @@
       }
     },
     {
-      "name": "Voronizh Вороніж",
+      "name": "Voronizh\nВороніж",
       "kind": "town",
       "px": 9526.1,
       "py": 1928.4,
@@ -1757,7 +1741,7 @@
       }
     },
     {
-      "name": "Hlukhiv Глухів",
+      "name": "Hlukhiv\nГлухів",
       "kind": "town",
       "px": 9604.5,
       "py": 1927.3,
@@ -1772,7 +1756,7 @@
       }
     },
     {
-      "name": "Krolevets' Кролевець",
+      "name": "Krolevets'\nКролевець",
       "kind": "town",
       "px": 9510.2,
       "py": 1965.9,
@@ -1787,7 +1771,7 @@
       }
     },
     {
-      "name": "Putyvl' Путивль",
+      "name": "Putyvl'\nПутивль",
       "kind": "town",
       "px": 9597.7,
       "py": 2023.9,
@@ -1802,7 +1786,7 @@
       }
     },
     {
-      "name": "Buryn' Буринь",
+      "name": "Buryn'\nБуринь",
       "kind": "town",
       "px": 9589.8,
       "py": 2064.8,
@@ -1817,7 +1801,7 @@
       }
     },
     {
-      "name": "Vorozhba Ворожба",
+      "name": "Vorozhba\nВорожба",
       "kind": "town",
       "px": 9662.5,
       "py": 2073.9,
@@ -1832,7 +1816,7 @@
       }
     },
     {
-      "name": "Bilopillya Білопілля",
+      "name": "Bilopillya\nБілопілля",
       "kind": "town",
       "px": 9681.8,
       "py": 2109.1,
@@ -1847,7 +1831,7 @@
       }
     },
     {
-      "name": "Terny Терни",
+      "name": "Terny\nТерни",
       "kind": "town",
       "px": 9617,
       "py": 2125,
@@ -1862,7 +1846,7 @@
       }
     },
     {
-      "name": "Stepanivka Степанівка",
+      "name": "Stepanivka\nСтепанівка",
       "kind": "town",
       "px": 9703.4,
       "py": 2154.5,
@@ -1877,7 +1861,7 @@
       }
     },
     {
-      "name": "Romny Ромни",
+      "name": "Romny\nРомни",
       "kind": "town",
       "px": 9527.3,
       "py": 2196.6,
@@ -1892,7 +1876,7 @@
       }
     },
     {
-      "name": "Nedryhailiv Недригайлів",
+      "name": "Nedryhailiv\nНедригайлів",
       "kind": "town",
       "px": 9601.1,
       "py": 2175,
@@ -1907,7 +1891,7 @@
       }
     },
     {
-      "name": "Lebedyn Лебедин",
+      "name": "Lebedyn\nЛебедин",
       "kind": "town",
       "px": 9709.1,
       "py": 2244.3,
@@ -1922,7 +1906,7 @@
       }
     },
     {
-      "name": "Boromlya Боромля",
+      "name": "Boromlya\nБоромля",
       "kind": "town",
       "px": 9798.9,
       "py": 2235.2,
@@ -1937,7 +1921,7 @@
       }
     },
     {
-      "name": "Trostyanets' Тростянець",
+      "name": "Trostyanets'\nТростянець",
       "kind": "town",
       "px": 9795.5,
       "py": 2272.7,
@@ -1952,7 +1936,7 @@
       }
     },
     {
-      "name": "Okhtyrka Охтирка",
+      "name": "Okhtyrka\nОхтирка",
       "kind": "town",
       "px": 9785.2,
       "py": 2319.3,
@@ -1967,7 +1951,7 @@
       }
     },
     {
-      "name": "Borzna Борзна",
+      "name": "Borzna\nБорзна",
       "kind": "town",
       "px": 9334.1,
       "py": 2047.7,
@@ -1982,7 +1966,7 @@
       }
     },
     {
-      "name": "Baturyn Батурин",
+      "name": "Baturyn\nБатурин",
       "kind": "town",
       "px": 9417,
       "py": 2023.9,
@@ -1997,7 +1981,7 @@
       }
     },
     {
-      "name": "Bakhmach Бахмач",
+      "name": "Bakhmach\nБахмач",
       "kind": "town",
       "px": 9409.1,
       "py": 2069.3,
@@ -2012,7 +1996,7 @@
       }
     },
     {
-      "name": "Konotop Конотоп",
+      "name": "Konotop\nКонотоп",
       "kind": "town",
       "px": 9477.3,
       "py": 2052.3,
@@ -2027,7 +2011,7 @@
       }
     },
     {
-      "name": "Nizhyn Ніжин",
+      "name": "Nizhyn\nНіжин",
       "kind": "town",
       "px": 9236.4,
       "py": 2111.4,
@@ -2042,7 +2026,7 @@
       }
     },
     {
-      "name": "Ichnya Ічня",
+      "name": "Ichnya\nІчня",
       "kind": "town",
       "px": 9328.4,
       "py": 2162.5,
@@ -2057,7 +2041,7 @@
       }
     },
     {
-      "name": "Pryluky Прилуки",
+      "name": "Pryluky\nПрилуки",
       "kind": "town",
       "px": 9328.4,
       "py": 2238.6,
@@ -2072,7 +2056,7 @@
       }
     },
     {
-      "name": "Sribne Срібне",
+      "name": "Sribne\nСрібне",
       "kind": "town",
       "px": 9423.9,
       "py": 2219.3,
@@ -2087,7 +2071,7 @@
       }
     },
     {
-      "name": "Varva Варва",
+      "name": "Varva\nВарва",
       "kind": "town",
       "px": 9388.6,
       "py": 2268.2,
@@ -2102,7 +2086,7 @@
       }
     },
     {
-      "name": "Talalaivka Талалаївка",
+      "name": "Talalaivka\nТалалаївка",
       "kind": "town",
       "px": 9464.8,
       "py": 2169.3,
@@ -2117,7 +2101,7 @@
       }
     },
     {
-      "name": "Dmytrivka Дмитрівка",
+      "name": "Dmytrivka\nДмитрівка",
       "kind": "town",
       "px": 9428.4,
       "py": 2138.6,
@@ -2132,7 +2116,7 @@
       }
     },
     {
-      "name": "Zhurivka Згурівка",
+      "name": "Zhurivka\nЗгурівка",
       "kind": "town",
       "px": 9217,
       "py": 2268.2,
@@ -2147,7 +2131,7 @@
       }
     },
     {
-      "name": "Yahotyn Яготин",
+      "name": "Yahotyn\nЯготин",
       "kind": "town",
       "px": 9219.3,
       "py": 2333,
@@ -2162,7 +2146,7 @@
       }
     },
     {
-      "name": "Berezan' Березань",
+      "name": "Berezan'\nБерезань",
       "kind": "town",
       "px": 9159.1,
       "py": 2319.3,
@@ -2177,7 +2161,7 @@
       }
     },
     {
-      "name": "Boryspil' Бориспіль",
+      "name": "Boryspil'\nБориспіль",
       "kind": "town",
       "px": 9068.2,
       "py": 2310.2,
@@ -2192,7 +2176,7 @@
       }
     },
     {
-      "name": "Irpin' Ірпінь",
+      "name": "Irpin'\nІрпінь",
       "kind": "town",
       "px": 8936.4,
       "py": 2261.4,
@@ -2207,7 +2191,7 @@
       }
     },
     {
-      "name": "Borodyanka Бородянка",
+      "name": "Borodyanka\nБородянка",
       "kind": "town",
       "px": 8876.1,
       "py": 2223.9,
@@ -2222,7 +2206,7 @@
       }
     },
     {
-      "name": "Bilohorodka Білогородка",
+      "name": "Bilohorodka\nБілогородка",
       "kind": "town",
       "px": 8936.4,
       "py": 2320.5,
@@ -2237,7 +2221,7 @@
       }
     },
     {
-      "name": "Vasyl'kiv Васильків",
+      "name": "Vasyl'kiv\nВасильків",
       "kind": "town",
       "px": 8952.3,
       "py": 2356.8,
@@ -2252,7 +2236,7 @@
       }
     },
     {
-      "name": "Obukhiv Обухів",
+      "name": "Obukhiv\nОбухів",
       "kind": "town",
       "px": 9010.2,
       "py": 2377.3,
@@ -2267,7 +2251,7 @@
       }
     },
     {
-      "name": "Kozyn Козин",
+      "name": "Kozyn\nКозин",
       "kind": "town",
       "px": 9012.5,
       "py": 2345.5,
@@ -2282,7 +2266,7 @@
       }
     },
     {
-      "name": "Fastiv Фастів",
+      "name": "Fastiv\nФастів",
       "kind": "town",
       "px": 8877.3,
       "py": 2390.9,
@@ -2297,7 +2281,7 @@
       }
     },
     {
-      "name": "Rokytne Рокитне",
+      "name": "Rokytne\nРокитне",
       "kind": "town",
       "px": 8980.7,
       "py": 2496.6,
@@ -2312,7 +2296,7 @@
       }
     },
     {
-      "name": "Tarashcha Тараща",
+      "name": "Tarashcha\nТараща",
       "kind": "town",
       "px": 8984.1,
       "py": 2530.7,
@@ -2327,7 +2311,7 @@
       }
     },
     {
-      "name": "Myronivka Миронівка",
+      "name": "Myronivka\nМиронівка",
       "kind": "town",
       "px": 9072.7,
       "py": 2502.3,
@@ -2342,7 +2326,7 @@
       }
     },
     {
-      "name": "Bohuslav Богуслав",
+      "name": "Bohuslav\nБогуслав",
       "kind": "town",
       "px": 9054.5,
       "py": 2539.8,
@@ -2357,7 +2341,7 @@
       }
     },
     {
-      "name": "Pereiaslav Переяслав",
+      "name": "Pereiaslav\nПереяслав",
       "kind": "town",
       "px": 9159.1,
       "py": 2389.8,
@@ -2372,7 +2356,7 @@
       }
     },
     {
-      "name": "Kaniv Канів",
+      "name": "Kaniv\nКанів",
       "kind": "town",
       "px": 9162.5,
       "py": 2479.5,
@@ -2387,7 +2371,7 @@
       }
     },
     {
-      "name": "Zolotonosha Золотоноша",
+      "name": "Zolotonosha\nЗолотоноша",
       "kind": "town",
       "px": 9269.3,
       "py": 2504.5,
@@ -2402,7 +2386,7 @@
       }
     },
     {
-      "name": "Moshny Мошни",
+      "name": "Moshny\nМошни",
       "kind": "town",
       "px": 9206.8,
       "py": 2539.8,
@@ -2417,7 +2401,7 @@
       }
     },
     {
-      "name": "Smila Сміла",
+      "name": "Smila\nСміла",
       "kind": "town",
       "px": 9230.7,
       "py": 2625,
@@ -2432,7 +2416,7 @@
       }
     },
     {
-      "name": "Chervona Sloboda Червона Слобода",
+      "name": "Chervona Sloboda\nЧервона Слобода",
       "kind": "town",
       "px": 9284.1,
       "py": 2618.2,
@@ -2447,7 +2431,7 @@
       }
     },
     {
-      "name": "Horodyshche Городище",
+      "name": "Horodyshche\nГородище",
       "kind": "town",
       "px": 9156.8,
       "py": 2609.1,
@@ -2462,7 +2446,7 @@
       }
     },
     {
-      "name": "Lysyanka Лисянка",
+      "name": "Lysyanka\nЛисянка",
       "kind": "town",
       "px": 9044.3,
       "py": 2615.9,
@@ -2477,7 +2461,7 @@
       }
     },
     {
-      "name": "Zvenyhorodka Звенигородка",
+      "name": "Zvenyhorodka\nЗвенигородка",
       "kind": "town",
       "px": 9070.5,
       "py": 2665.9,
@@ -2492,7 +2476,7 @@
       }
     },
     {
-      "name": "Shpola Шпола",
+      "name": "Shpola\nШпола",
       "kind": "town",
       "px": 9148.9,
       "py": 2694.3,
@@ -2507,7 +2491,7 @@
       }
     },
     {
-      "name": "Tal'ne Тальне",
+      "name": "Tal'ne\nТальне",
       "kind": "town",
       "px": 9020.5,
       "py": 2719.3,
@@ -2522,7 +2506,7 @@
       }
     },
     {
-      "name": "Vatutyne Ватутіне",
+      "name": "Vatutyne\nВатутіне",
       "kind": "town",
       "px": 9085.2,
       "py": 2717,
@@ -2537,7 +2521,7 @@
       }
     },
     {
-      "name": "Mankivka Маньківка",
+      "name": "Mankivka\nМаньківка",
       "kind": "town",
       "px": 8955.7,
       "py": 2702.3,
@@ -2552,7 +2536,7 @@
       }
     },
     {
-      "name": "Kam'yanka Кам'янка",
+      "name": "Kam'yanka\nКам'янка",
       "kind": "town",
       "px": 9277.3,
       "py": 2677.3,
@@ -2567,7 +2551,7 @@
       }
     },
     {
-      "name": "Chyhyryn Чигирин",
+      "name": "Chyhyryn\nЧигирин",
       "kind": "town",
       "px": 9378.4,
       "py": 2665.9,
@@ -2582,7 +2566,7 @@
       }
     },
     {
-      "name": "Pyryatyn Пирятин",
+      "name": "Pyryatyn\nПирятин",
       "kind": "town",
       "px": 9351.1,
       "py": 2339.8,
@@ -2597,7 +2581,7 @@
       }
     },
     {
-      "name": "Hrebinka Гребінка",
+      "name": "Hrebinka\nГребінка",
       "kind": "town",
       "px": 9336.4,
       "py": 2373.9,
@@ -2612,7 +2596,7 @@
       }
     },
     {
-      "name": "Drabiv Драбів",
+      "name": "Drabiv\nДрабів",
       "kind": "town",
       "px": 9281.8,
       "py": 2421.6,
@@ -2627,7 +2611,7 @@
       }
     },
     {
-      "name": "Orzhytsya Оржиця",
+      "name": "Orzhytsya\nОржиця",
       "kind": "town",
       "px": 9383,
       "py": 2470.5,
@@ -2642,7 +2626,7 @@
       }
     },
     {
-      "name": "Lubny Лубни",
+      "name": "Lubny\nЛубни",
       "kind": "town",
       "px": 9438.6,
       "py": 2402.3,
@@ -2657,7 +2641,7 @@
       }
     },
     {
-      "name": "Khorol Хорол",
+      "name": "Khorol\nХорол",
       "kind": "town",
       "px": 9489.8,
       "py": 2468.2,
@@ -2672,7 +2656,7 @@
       }
     },
     {
-      "name": "Myrhorod Миргород",
+      "name": "Myrhorod\nМиргород",
       "kind": "town",
       "px": 9550,
       "py": 2420.5,
@@ -2687,7 +2671,7 @@
       }
     },
     {
-      "name": "Vyrishal'ne Вирішальне",
+      "name": "Vyrishal'ne\nВирішальне",
       "kind": "town",
       "px": 9525,
       "py": 2381.8,
@@ -2702,7 +2686,7 @@
       }
     },
     {
-      "name": "Lokhvytsya Лохвиця",
+      "name": "Lokhvytsya\nЛохвиця",
       "kind": "town",
       "px": 9486.4,
       "py": 2333,
@@ -2717,7 +2701,7 @@
       }
     },
     {
-      "name": "Zavods'ke Заводське",
+      "name": "Zavods'ke\nЗаводське",
       "kind": "town",
       "px": 9510.2,
       "py": 2293.2,
@@ -2732,7 +2716,7 @@
       }
     },
     {
-      "name": "Hadyach Гадяч",
+      "name": "Hadyach\nГадяч",
       "kind": "town",
       "px": 9617,
       "py": 2302.3,
@@ -2747,7 +2731,7 @@
       }
     },
     {
-      "name": "Velyki Sorochyntsi Великі Сорочинці",
+      "name": "Velyki Sorochyntsi\nВеликі Сорочинці",
       "kind": "town",
       "px": 9613.6,
       "py": 2379.5,
@@ -2762,7 +2746,7 @@
       }
     },
     {
-      "name": "Shyshaky Шишаки",
+      "name": "Shyshaky\nШишаки",
       "kind": "town",
       "px": 9620.5,
       "py": 2444.3,
@@ -2777,7 +2761,7 @@
       }
     },
     {
-      "name": "Opishnya Опішня",
+      "name": "Opishnya\nОпішня",
       "kind": "town",
       "px": 9730.7,
       "py": 2421.6,
@@ -2792,7 +2776,7 @@
       }
     },
     {
-      "name": "Dykanka Диканька",
+      "name": "Dykanka\nДиканька",
       "kind": "town",
       "px": 9717,
       "py": 2458,
@@ -2807,7 +2791,7 @@
       }
     },
     {
-      "name": "Reshetylivka Решетилівка",
+      "name": "Reshetylivka\nРешетилівка",
       "kind": "town",
       "px": 9636.4,
       "py": 2528.4,
@@ -2822,7 +2806,7 @@
       }
     },
     {
-      "name": "Semenivka Семенівка",
+      "name": "Semenivka\nСеменівка",
       "kind": "town",
       "px": 9473.9,
       "py": 2525,
@@ -2837,7 +2821,7 @@
       }
     },
     {
-      "name": "Hradyz'k Градизьк",
+      "name": "Hradyz'k\nГрадизьк",
       "kind": "town",
       "px": 9465.9,
       "py": 2623.9,
@@ -2852,7 +2836,7 @@
       }
     },
     {
-      "name": "Svitlovods'k Світловодськ",
+      "name": "Svitlovods'k\nСвітловодськ",
       "kind": "town",
       "px": 9479.5,
       "py": 2673.9,
@@ -2867,7 +2851,7 @@
       }
     },
     {
-      "name": "Horishni Plavni Горішні Плавні",
+      "name": "Horishni Plavni\nГорішні Плавні",
       "kind": "town",
       "px": 9552.3,
       "py": 2725,
@@ -2882,7 +2866,7 @@
       }
     },
     {
-      "name": "Kobelyaky Кобеляки",
+      "name": "Kobelyaky\nКобеляки",
       "kind": "town",
       "px": 9658,
       "py": 2648.9,
@@ -2897,7 +2881,7 @@
       }
     },
     {
-      "name": "Tsarychanka Царичанка",
+      "name": "Tsarychanka\nЦаричанка",
       "kind": "town",
       "px": 9704.5,
       "py": 2701.1,
@@ -2912,7 +2896,7 @@
       }
     },
     {
-      "name": "Mala Vyska Мала Виска",
+      "name": "Mala Vyska\nМала Виска",
       "kind": "town",
       "px": 9190.9,
       "py": 2785.2,
@@ -2927,7 +2911,7 @@
       }
     },
     {
-      "name": "Novomyrhorod Новомиргород",
+      "name": "Novomyrhorod\nНовомиргород",
       "kind": "town",
       "px": 9195.5,
       "py": 2746.6,
@@ -2942,7 +2926,7 @@
       }
     },
     {
-      "name": "Nova Praha Нова Прага",
+      "name": "Nova Praha\nНова Прага",
       "kind": "town",
       "px": 9421.6,
       "py": 2842,
@@ -2957,7 +2941,7 @@
       }
     },
     {
-      "name": "Novhorodka Новгородка",
+      "name": "Novhorodka\nНовгородка",
       "kind": "town",
       "px": 9377.3,
       "py": 2867,
@@ -2972,7 +2956,7 @@
       }
     },
     {
-      "name": "Pervomais'k Первомайськ",
+      "name": "Pervomais'k\nПервомайськ",
       "kind": "town",
       "px": 9054.5,
       "py": 2952.3,
@@ -2987,7 +2971,7 @@
       }
     },
     {
-      "name": "Kryve Ozero Криве Озеро",
+      "name": "Kryve Ozero\nКриве Озеро",
       "kind": "town",
       "px": 8958,
       "py": 2979.5,
@@ -3002,7 +2986,7 @@
       }
     },
     {
-      "name": "Savran' Саврань",
+      "name": "Savran'\nСаврань",
       "kind": "town",
       "px": 8929.5,
       "py": 2942,
@@ -3017,7 +3001,7 @@
       }
     },
     {
-      "name": "Balta Балта",
+      "name": "Balta\nБалта",
       "kind": "town",
       "px": 8826.1,
       "py": 2978.4,
@@ -3032,7 +3016,7 @@
       }
     },
     {
-      "name": "Podilsk Подільськ",
+      "name": "Podilsk\nПодільськ",
       "kind": "town",
       "px": 8806.8,
       "py": 3034.1,
@@ -3047,7 +3031,7 @@
       }
     },
     {
-      "name": "Anan'iv Ананьїв",
+      "name": "Anan'iv\nАнаньїв",
       "kind": "town",
       "px": 8892,
       "py": 3047.7,
@@ -3062,7 +3046,7 @@
       }
     },
     {
-      "name": "Lyubashivka Любашівка",
+      "name": "Lyubashivka\nЛюбашівка",
       "kind": "town",
       "px": 8938.6,
       "py": 3004.5,
@@ -3077,7 +3061,7 @@
       }
     },
     {
-      "name": "Vradiivka Врадіївка",
+      "name": "Vradiivka\nВрадіївка",
       "kind": "town",
       "px": 9000,
       "py": 3028.4,
@@ -3092,7 +3076,7 @@
       }
     },
     {
-      "name": "Yuzhnoukrains'k Южноукраїнськ",
+      "name": "Yuzhnoukrains'k\nЮжноукраїнськ",
       "kind": "town",
       "px": 9109.1,
       "py": 3009.1,
@@ -3107,7 +3091,7 @@
       }
     },
     {
-      "name": "Brats'ke Братське",
+      "name": "Brats'ke\nБратське",
       "kind": "town",
       "px": 9180.7,
       "py": 2996.6,
@@ -3122,7 +3106,7 @@
       }
     },
     {
-      "name": "Yelanets' Єланець",
+      "name": "Yelanets'\nЄланець",
       "kind": "town",
       "px": 9229.5,
       "py": 3048.9,
@@ -3137,7 +3121,7 @@
       }
     },
     {
-      "name": "Veselynove Веселинове",
+      "name": "Veselynove\nВеселинове",
       "kind": "town",
       "px": 9123.9,
       "py": 3139.8,
@@ -3152,7 +3136,7 @@
       }
     },
     {
-      "name": "Berezivka Березівка",
+      "name": "Berezivka\nБерезівка",
       "kind": "town",
       "px": 9061.4,
       "py": 3177.3,
@@ -3167,7 +3151,7 @@
       }
     },
     {
-      "name": "Nova Odesa Нова Одеса",
+      "name": "Nova Odesa\nНова Одеса",
       "kind": "town",
       "px": 9221.6,
       "py": 3150,
@@ -3182,7 +3166,7 @@
       }
     },
     {
-      "name": "Bashtanka Баштанка",
+      "name": "Bashtanka\nБаштанка",
       "kind": "town",
       "px": 9339.8,
       "py": 3123.9,
@@ -3197,7 +3181,7 @@
       }
     },
     {
-      "name": "Novyi Buh Новий Буг",
+      "name": "Novyi Buh\nНовий Буг",
       "kind": "town",
       "px": 9353.4,
       "py": 3046.6,
@@ -3212,7 +3196,7 @@
       }
     },
     {
-      "name": "Bereznehuvate Березнегувате",
+      "name": "Bereznehuvate\nБерезнегувате",
       "kind": "town",
       "px": 9413.6,
       "py": 3155.7,
@@ -3227,7 +3211,7 @@
       }
     },
     {
-      "name": "Snihurivka Снігурівка",
+      "name": "Snihurivka\nСнігурівка",
       "kind": "town",
       "px": 9404.5,
       "py": 3214.8,
@@ -3242,7 +3226,7 @@
       }
     },
     {
-      "name": "Ustynivka Устинівка",
+      "name": "Ustynivka\nУстинівка",
       "kind": "town",
       "px": 9355.7,
       "py": 2975,
@@ -3257,7 +3241,7 @@
       }
     },
     {
-      "name": "Kazanka Казанка",
+      "name": "Kazanka\nКазанка",
       "kind": "town",
       "px": 9409.1,
       "py": 3009.1,
@@ -3272,7 +3256,7 @@
       }
     },
     {
-      "name": "Bobrynets' Бобринець",
+      "name": "Bobrynets'\nБобринець",
       "kind": "town",
       "px": 9286.4,
       "py": 2950,
@@ -3287,7 +3271,7 @@
       }
     },
     {
-      "name": "Dolyns'ka Долинська",
+      "name": "Dolyns'ka\nДолинська",
       "kind": "town",
       "px": 9396.6,
       "py": 2930.7,
@@ -3302,7 +3286,7 @@
       }
     },
     {
-      "name": "Shyroke Широке",
+      "name": "Shyroke\nШироке",
       "kind": "town",
       "px": 9488.6,
       "py": 3046.6,
@@ -3317,7 +3301,7 @@
       }
     },
     {
-      "name": "Apostolove Апостолове",
+      "name": "Apostolove\nАпостолове",
       "kind": "town",
       "px": 9569.3,
       "py": 3055.7,
@@ -3332,7 +3316,7 @@
       }
     },
     {
-      "name": "Pokrov Покров",
+      "name": "Pokrov\nПокров",
       "kind": "town",
       "px": 9634.1,
       "py": 3059.1,
@@ -3347,7 +3331,7 @@
       }
     },
     {
-      "name": "Zelenodolsk Зеленодольськ",
+      "name": "Zelenodolsk\nЗеленодольськ",
       "kind": "town",
       "px": 9559.1,
       "py": 3111.4,
@@ -3362,7 +3346,7 @@
       }
     },
     {
-      "name": "Nikopol' Нікополь",
+      "name": "Nikopol'\nНікополь",
       "kind": "town",
       "px": 9694.3,
       "py": 3080.7,
@@ -3377,7 +3361,7 @@
       }
     },
     {
-      "name": "Enerhodar Енергодар",
+      "name": "Enerhodar\nЕнергодар",
       "kind": "town",
       "px": 9738.6,
       "py": 3095.5,
@@ -3392,7 +3376,7 @@
       }
     },
     {
-      "name": "Marhanets' Марганець",
+      "name": "Marhanets'\nМарганець",
       "kind": "town",
       "px": 9764.8,
       "py": 3072.7,
@@ -3407,7 +3391,7 @@
       }
     },
     {
-      "name": "Tomakivka Томаківка",
+      "name": "Tomakivka\nТомаківка",
       "kind": "town",
       "px": 9760.2,
       "py": 3044.3,
@@ -3422,7 +3406,7 @@
       }
     },
     {
-      "name": "Velyka Oleksandrivka Велика Олександрівка",
+      "name": "Velyka Oleksandrivka\nВелика Олександрівка",
       "kind": "town",
       "px": 9496.6,
       "py": 3198.9,
@@ -3437,7 +3421,7 @@
       }
     },
     {
-      "name": "Nova Kakhovka Нова Каховка",
+      "name": "Nova Kakhovka\nНова Каховка",
       "kind": "town",
       "px": 9509.1,
       "py": 3298.9,
@@ -3452,7 +3436,7 @@
       }
     },
     {
-      "name": "Oleshky Олешки",
+      "name": "Oleshky\nОлешки",
       "kind": "town",
       "px": 9387.5,
       "py": 3360.2,
@@ -3467,7 +3451,7 @@
       }
     },
     {
-      "name": "Hola Prystan' Гола Пристань",
+      "name": "Hola Prystan'\nГола Пристань",
       "kind": "town",
       "px": 9352.3,
       "py": 3396.6,
@@ -3482,7 +3466,7 @@
       }
     },
     {
-      "name": "Krynky Кринки",
+      "name": "Krynky\nКринки",
       "kind": "town",
       "px": 9458,
       "py": 3328.4,
@@ -3497,7 +3481,7 @@
       }
     },
     {
-      "name": "Velyki Kopani Великі Копані",
+      "name": "Velyki Kopani\nВеликі Копані",
       "kind": "town",
       "px": 9435.2,
       "py": 3401.1,
@@ -3512,7 +3496,7 @@
       }
     },
     {
-      "name": "Skadovs'k Скадовськ",
+      "name": "Skadovs'k\nСкадовськ",
       "kind": "town",
       "px": 9425,
       "py": 3470.5,
@@ -3527,7 +3511,7 @@
       }
     },
     {
-      "name": "Lazurne Лазурне",
+      "name": "Lazurne\nЛазурне",
       "kind": "town",
       "px": 9355.7,
       "py": 3478.4,
@@ -3542,7 +3526,7 @@
       }
     },
     {
-      "name": "Zaliznyi Port Залізний Порт",
+      "name": "Zaliznyi Port\nЗалізний Порт",
       "kind": "town",
       "px": 9267,
       "py": 3479.5,
@@ -3557,7 +3541,7 @@
       }
     },
     {
-      "name": "Kalanchak Каланчак",
+      "name": "Kalanchak\nКаланчак",
       "kind": "town",
       "px": 9495.5,
       "py": 3431.8,
@@ -3572,7 +3556,7 @@
       }
     },
     {
-      "name": "Chaplynka Чаплинка",
+      "name": "Chaplynka\nЧаплинка",
       "kind": "town",
       "px": 9536.4,
       "py": 3408,
@@ -3587,7 +3571,7 @@
       }
     },
     {
-      "name": "Askaniya-Nova Асканія-Нова",
+      "name": "Askaniya-Nova\nАсканія-Нова",
       "kind": "town",
       "px": 9597.7,
       "py": 3381.8,
@@ -3602,7 +3586,7 @@
       }
     },
     {
-      "name": "Novotroits'ke Новотроїцьке",
+      "name": "Novotroits'ke\nНовотроїцьке",
       "kind": "town",
       "px": 9685.2,
       "py": 3405.7,
@@ -3617,7 +3601,7 @@
       }
     },
     {
-      "name": "Rykove Рикове",
+      "name": "Rykove\nРикове",
       "kind": "town",
       "px": 9759.1,
       "py": 3410.2,
@@ -3632,7 +3616,7 @@
       }
     },
     {
-      "name": "Heniches'k Генічеськ",
+      "name": "Heniches'k\nГенічеськ",
       "kind": "town",
       "px": 9769.3,
       "py": 3453.4,
@@ -3647,7 +3631,7 @@
       }
     },
     {
-      "name": "Nyzhni Sirohozy Нижні Сірогози",
+      "name": "Nyzhni Sirohozy\nНижні Сірогози",
       "kind": "town",
       "px": 9692,
       "py": 3264.8,
@@ -3662,7 +3646,7 @@
       }
     },
     {
-      "name": "Ivanivka Іванівка",
+      "name": "Ivanivka\nІванівка",
       "kind": "town",
       "px": 9721.6,
       "py": 3338.6,
@@ -3677,7 +3661,7 @@
       }
     },
     {
-      "name": "Vesele Веселе",
+      "name": "Vesele\nВеселе",
       "kind": "town",
       "px": 9787.5,
       "py": 3226.1,
@@ -3692,7 +3676,7 @@
       }
     },
     {
-      "name": "Yakymivka Якимівка",
+      "name": "Yakymivka\nЯкимівка",
       "kind": "town",
       "px": 9834.1,
       "py": 3314.8,
@@ -3707,7 +3691,7 @@
       }
     },
     {
-      "name": "Pryazovs'ke Приазовське",
+      "name": "Pryazovs'ke\nПриазовське",
       "kind": "town",
       "px": 9918.2,
       "py": 3303.4,
@@ -3722,7 +3706,7 @@
       }
     },
     {
-      "name": "Kyrylivka Кирилівка",
+      "name": "Kyrylivka\nКирилівка",
       "kind": "town",
       "px": 9868.2,
       "py": 3401.1,
@@ -3737,7 +3721,7 @@
       }
     },
     {
-      "name": "Yuzhne Южне",
+      "name": "Yuzhne\nЮжне",
       "kind": "town",
       "px": 9094.3,
       "py": 3331.8,
@@ -3752,7 +3736,7 @@
       }
     },
     {
-      "name": "Ochakiv Очаків",
+      "name": "Ochakiv\nОчаків",
       "kind": "town",
       "px": 9175,
       "py": 3335.2,
@@ -3767,7 +3751,7 @@
       }
     },
     {
-      "name": "Chornomors'k Чорноморськ",
+      "name": "Chornomors'k\nЧорноморськ",
       "kind": "town",
       "px": 9011.4,
       "py": 3419.3,
@@ -3782,7 +3766,7 @@
       }
     },
     {
-      "name": "Ovidiopol' Овідіополь",
+      "name": "Ovidiopol'\nОвідіополь",
       "kind": "town",
       "px": 8942,
       "py": 3444.3,
@@ -3797,7 +3781,7 @@
       }
     },
     {
-      "name": "Bilyaivka Біляївка",
+      "name": "Bilyaivka\nБіляївка",
       "kind": "town",
       "px": 8958,
       "py": 3381.8,
@@ -3812,7 +3796,7 @@
       }
     },
     {
-      "name": "Bilhorod-Dnistrovs'kyi Білгород-Дністровський",
+      "name": "Bilhorod-Dnistrovs'kyi\nБілгород-Дністровський",
       "kind": "town",
       "px": 8962.5,
       "py": 3480.7,
@@ -3827,7 +3811,7 @@
       }
     },
     {
-      "name": "Serhiivka Сергіївка",
+      "name": "Serhiivka\nСергіївка",
       "kind": "town",
       "px": 8962.5,
       "py": 3521.6,
@@ -3842,7 +3826,7 @@
       }
     },
     {
-      "name": "Sarata Сарата",
+      "name": "Sarata\nСарата",
       "kind": "town",
       "px": 8835.2,
       "py": 3493.2,
@@ -3857,7 +3841,7 @@
       }
     },
     {
-      "name": "Artsyz Арциз",
+      "name": "Artsyz\nАрциз",
       "kind": "town",
       "px": 8787.5,
       "py": 3505.7,
@@ -3872,7 +3856,7 @@
       }
     },
     {
-      "name": "Tatarbunary Татарбунари",
+      "name": "Tatarbunary\nТатарбунари",
       "kind": "town",
       "px": 8823.9,
       "py": 3540.9,
@@ -3887,7 +3871,7 @@
       }
     },
     {
-      "name": "Kiliya Кілія",
+      "name": "Kiliya\nКілія",
       "kind": "town",
       "px": 8758,
       "py": 3638.6,
@@ -3902,7 +3886,7 @@
       }
     },
     {
-      "name": "Vylkove Вилкове",
+      "name": "Vylkove\nВилкове",
       "kind": "town",
       "px": 8844.3,
       "py": 3670.5,
@@ -3917,7 +3901,7 @@
       }
     },
     {
-      "name": "Prymors'ke Приморське",
+      "name": "Prymors'ke\nПриморське",
       "kind": "town",
       "px": 8823.9,
       "py": 3625,
@@ -3932,7 +3916,7 @@
       }
     },
     {
-      "name": "Vovchans'k Вовчанськ",
+      "name": "Vovchans'k\nВовчанськ",
       "kind": "town",
       "px": 10154,
       "py": 2327,
@@ -3947,7 +3931,7 @@
       }
     },
     {
-      "name": "Velykyi Burluk Великий Бурлук",
+      "name": "Velykyi Burluk\nВеликий Бурлук",
       "kind": "town",
       "px": 10236,
       "py": 2390,
@@ -3962,7 +3946,7 @@
       }
     },
     {
-      "name": "Dvorichna Дворічна",
+      "name": "Dvorichna\nДворічна",
       "kind": "town",
       "px": 10290,
       "py": 2448,
@@ -3977,7 +3961,7 @@
       }
     },
     {
-      "name": "Kup'yans'k Куп'янськ",
+      "name": "Kup'yans'k\nКуп'янськ",
       "kind": "town",
       "px": 10277,
       "py": 2494,
@@ -3992,7 +3976,7 @@
       }
     },
     {
-      "name": "Kup'yans'k-Vuzlovyi Куп'янськ-Вузловий",
+      "name": "Kup'yans'k-Vuzlovyi\nКуп'янськ-Вузловий",
       "kind": "town",
       "px": 10285,
       "py": 2535,
@@ -4007,7 +3991,7 @@
       }
     },
     {
-      "name": "Shevchenkove Шевченкове",
+      "name": "Shevchenkove\nШевченкове",
       "kind": "town",
       "px": 10201,
       "py": 2497,
@@ -4022,7 +4006,7 @@
       }
     },
     {
-      "name": "Chuhuiv Чугуїв",
+      "name": "Chuhuiv\nЧугуїв",
       "kind": "town",
       "px": 10108,
       "py": 2455,
@@ -4037,7 +4021,7 @@
       }
     },
     {
-      "name": "Zmiiv Зміїв",
+      "name": "Zmiiv\nЗміїв",
       "kind": "town",
       "px": 10050,
       "py": 2495,
@@ -4052,7 +4036,7 @@
       }
     },
     {
-      "name": "Balakliya Балаклія",
+      "name": "Balakliya\nБалаклія",
       "kind": "town",
       "px": 10141,
       "py": 2559,
@@ -4067,7 +4051,7 @@
       }
     },
     {
-      "name": "Izyum Ізюм",
+      "name": "Izyum\nІзюм",
       "kind": "town",
       "px": 10216,
       "py": 2630,
@@ -4082,7 +4066,7 @@
       }
     },
     {
-      "name": "Borova Борова",
+      "name": "Borova\nБорова",
       "kind": "town",
       "px": 10282,
       "py": 2585,
@@ -4097,7 +4081,7 @@
       }
     },
     {
-      "name": "Barvinkove Барвінкове",
+      "name": "Barvinkove\nБарвінкове",
       "kind": "town",
       "px": 10170,
       "py": 2717,
@@ -4112,7 +4096,7 @@
       }
     },
     {
-      "name": "Lozova Лозова",
+      "name": "Lozova\nЛозова",
       "kind": "town",
       "px": 10042,
       "py": 2719,
@@ -4127,7 +4111,7 @@
       }
     },
     {
-      "name": "Pervomais'kyi Первомайський",
+      "name": "Pervomais'kyi\nПервомайський",
       "kind": "town",
       "px": 10030,
       "py": 2577,
@@ -4142,7 +4126,7 @@
       }
     },
     {
-      "name": "Lyman Лиман",
+      "name": "Lyman\nЛиман",
       "kind": "town",
       "px": 10314,
       "py": 2693,
@@ -4157,7 +4141,7 @@
       }
     },
     {
-      "name": "Troits'ke Троїцьке",
+      "name": "Troits'ke\nТроїцьке",
       "kind": "town",
       "px": 10403,
       "py": 2432,
@@ -4172,7 +4156,7 @@
       }
     },
     {
-      "name": "Biloluts'k Білолуцьк",
+      "name": "Biloluts'k\nБілолуцьк",
       "kind": "town",
       "px": 10535,
       "py": 2493,
@@ -4187,7 +4171,7 @@
       }
     },
     {
-      "name": "Bilokurakyne Білокуракине",
+      "name": "Bilokurakyne\nБілокуракине",
       "kind": "town",
       "px": 10482,
       "py": 2541,
@@ -4202,7 +4186,7 @@
       }
     },
     {
-      "name": "Novopskov Новопсков",
+      "name": "Novopskov\nНовопсков",
       "kind": "town",
       "px": 10552,
       "py": 2542,
@@ -4217,7 +4201,7 @@
       }
     },
     {
-      "name": "Markivka Марківка",
+      "name": "Markivka\nМарківка",
       "kind": "town",
       "px": 10634,
       "py": 2545,
@@ -4232,7 +4216,7 @@
       }
     },
     {
-      "name": "Starobil's'k Старобільськ",
+      "name": "Starobil's'k\nСтаробільськ",
       "kind": "town",
       "px": 10519,
       "py": 2611,
@@ -4247,7 +4231,7 @@
       }
     },
     {
-      "name": "Bilovods'k Біловодськ",
+      "name": "Bilovods'k\nБіловодськ",
       "kind": "town",
       "px": 10640,
       "py": 2629,
@@ -4262,7 +4246,7 @@
       }
     },
     {
-      "name": "Svatove Сватове",
+      "name": "Svatove\nСватове",
       "kind": "town",
       "px": 10379,
       "py": 2573,
@@ -4277,7 +4261,7 @@
       }
     },
     {
-      "name": "Novoaidar Новоайдар",
+      "name": "Novoaidar\nНовоайдар",
       "kind": "town",
       "px": 10534,
       "py": 2698,
@@ -4292,7 +4276,7 @@
       }
     },
     {
-      "name": "Luhansk Луганськ",
+      "name": "Luhansk\nЛуганськ",
       "kind": "city",
       "px": 10589,
       "py": 2808,
@@ -4307,7 +4291,7 @@
       }
     },
     {
-      "name": "Bakhmut Бахмут",
+      "name": "Bakhmut\nБахмут",
       "kind": "town",
       "px": 10349,
       "py": 2799,
@@ -4322,7 +4306,7 @@
       }
     },
     {
-      "name": "Druzhkivka Дружківка",
+      "name": "Druzhkivka\nДружківка",
       "kind": "town",
       "px": 10264,
       "py": 2795,
@@ -4337,7 +4321,7 @@
       }
     },
     {
-      "name": "Dobropillya Добропілля",
+      "name": "Dobropillya\nДобропілля",
       "kind": "town",
       "px": 10183,
       "py": 2837,
@@ -4352,7 +4336,7 @@
       }
     },
     {
-      "name": "Pokrovs'k Покровськ",
+      "name": "Pokrovs'k\nПокровськ",
       "kind": "town",
       "px": 10202,
       "py": 2886,
@@ -4367,7 +4351,7 @@
       }
     },
     {
-      "name": "Pershotravens'k Першотравенськ",
+      "name": "Pershotravens'k\nПершотравенськ",
       "kind": "town",
       "px": 10058,
       "py": 2901,
@@ -4382,7 +4366,7 @@
       }
     },
     {
-      "name": "Vasyl'kivka Васильківка",
+      "name": "Vasyl'kivka\nВасильківка",
       "kind": "town",
       "px": 9988,
       "py": 2938,
@@ -4397,7 +4381,7 @@
       }
     },
     {
-      "name": "Pokrovs'ke Покровське",
+      "name": "Pokrovs'ke\nПокровське",
       "kind": "town",
       "px": 10027,
       "py": 2969,
@@ -4412,7 +4396,7 @@
       }
     },
     {
-      "name": "Kurakhove Курахове",
+      "name": "Kurakhove\nКурахове",
       "kind": "town",
       "px": 10222,
       "py": 2968,
@@ -4427,7 +4411,7 @@
       }
     },
     {
-      "name": "Mar'inka Мар'їнка",
+      "name": "Mar'inka\nМар'їнка",
       "kind": "town",
       "px": 10259,
       "py": 3012,
@@ -4442,7 +4426,7 @@
       }
     },
     {
-      "name": "Velyka Novosilka Велика Новосілка",
+      "name": "Velyka Novosilka\nВелика Новосілка",
       "kind": "town",
       "px": 10140,
       "py": 3011,
@@ -4457,7 +4441,7 @@
       }
     },
     {
-      "name": "Volnovakha Волноваха",
+      "name": "Volnovakha\nВолноваха",
       "kind": "town",
       "px": 10255,
       "py": 3076,
@@ -4472,7 +4456,7 @@
       }
     },
     {
-      "name": "Yenakijeve Єнакієве",
+      "name": "Yenakijeve\nЄнакієве",
       "kind": "town",
       "px": 10388,
       "py": 2929,
@@ -4487,7 +4471,7 @@
       }
     },
     {
-      "name": "Khartsyz'k Харцизьк",
+      "name": "Khartsyz'k\nХарцизьк",
       "kind": "town",
       "px": 10377,
       "py": 2986,
@@ -4502,7 +4486,7 @@
       }
     },
     {
-      "name": "Chystiakove Чистякове",
+      "name": "Chystiakove\nЧистякове",
       "kind": "town",
       "px": 10470,
       "py": 2988,
@@ -4517,7 +4501,7 @@
       }
     },
     {
-      "name": "Snizhne Сніжне",
+      "name": "Snizhne\nСніжне",
       "kind": "town",
       "px": 10490,
       "py": 2956,
@@ -4532,7 +4516,7 @@
       }
     },
     {
-      "name": "Khrustalnyi Хрустальний",
+      "name": "Khrustalnyi\nХрустальний",
       "kind": "town",
       "px": 10520,
       "py": 2923,
@@ -4547,7 +4531,7 @@
       }
     },
     {
-      "name": "Roven'ky Ровеньки",
+      "name": "Roven'ky\nРовеньки",
       "kind": "town",
       "px": 10599,
       "py": 2942,
@@ -4562,7 +4546,7 @@
       }
     },
     {
-      "name": "Sorokyne Сорокине",
+      "name": "Sorokyne\nСорокине",
       "kind": "town",
       "px": 10669,
       "py": 2914,
@@ -4577,7 +4561,7 @@
       }
     },
     {
-      "name": "Kadiivka Кадіївка",
+      "name": "Kadiivka\nКадіївка",
       "kind": "town",
       "px": 10468,
       "py": 2810,
@@ -4592,7 +4576,7 @@
       }
     },
     {
-      "name": "Hulyaipole Гуляйполе",
+      "name": "Hulyaipole\nГуляйполе",
       "kind": "town",
       "px": 10035,
       "py": 3055,
@@ -4607,7 +4591,7 @@
       }
     },
     {
-      "name": "Orikhiv Оріхів",
+      "name": "Orikhiv\nОріхів",
       "kind": "town",
       "px": 9946,
       "py": 3080,
@@ -4622,7 +4606,7 @@
       }
     },
     {
-      "name": "Polohy Пологи",
+      "name": "Polohy\nПологи",
       "kind": "town",
       "px": 10030,
       "py": 3086,
@@ -4637,7 +4621,7 @@
       }
     },
     {
-      "name": "Bilmak Більмак",
+      "name": "Bilmak\nБільмак",
       "kind": "town",
       "px": 10106,
       "py": 3137,
@@ -4652,7 +4636,7 @@
       }
     },
     {
-      "name": "Tokmak Токмак",
+      "name": "Tokmak\nТокмак",
       "kind": "town",
       "px": 9935,
       "py": 3169,
@@ -4667,7 +4651,7 @@
       }
     },
     {
-      "name": "Manhush Мангуш",
+      "name": "Manhush\nМангуш",
       "kind": "town",
       "px": 10223,
       "py": 3218,
@@ -4682,7 +4666,7 @@
       }
     },
     {
-      "name": "Novoazovs'k Новоазовськ",
+      "name": "Novoazovs'k\nНовоазовськ",
       "kind": "town",
       "px": 10362,
       "py": 3204,
@@ -4697,7 +4681,7 @@
       }
     },
     {
-      "name": "Prymors'k Приморськ",
+      "name": "Prymors'k\nПриморськ",
       "kind": "town",
       "px": 10051,
       "py": 3305,
@@ -4712,7 +4696,7 @@
       }
     },
     {
-      "name": "Aleppo حلب",
+      "name": "Aleppo\nحلب",
       "kind": "city",
       "px": 10194,
       "py": 5871,
@@ -4720,7 +4704,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Damascus دمشق",
+      "name": "Damascus\nدمشق",
       "kind": "city",
       "px": 10037,
       "py": 6468,
@@ -4728,7 +4712,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Homs حمص",
+      "name": "Homs\nحمص",
       "kind": "city",
       "px": 10117,
       "py": 6201,
@@ -4736,7 +4720,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Ar Raqqah الرقة",
+      "name": "Ar Raqqah\nالرقة",
       "kind": "city",
       "px": 10535,
       "py": 5927,
@@ -4744,7 +4728,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Idlib إدلب",
+      "name": "Idlib\nإدلب",
       "kind": "city",
       "px": 10103,
       "py": 5932,
@@ -4752,7 +4736,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Bab الباب",
+      "name": "Al Bab\nالباب",
       "kind": "town",
       "px": 10262,
       "py": 5833,
@@ -4760,7 +4744,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al-Safirah السفيرة",
+      "name": "Al-Safirah\nالسفيرة",
       "kind": "town",
       "px": 10235,
       "py": 5902,
@@ -4768,7 +4752,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Saraqib سراقب",
+      "name": "Saraqib\nسراقب",
       "kind": "town",
       "px": 10155,
       "py": 5966,
@@ -4776,7 +4760,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Ma'arat al-Nu'man معرة النعمان",
+      "name": "Ma'arat al-Nu'man\nمعرة النعمان",
       "kind": "town",
       "px": 10111,
       "py": 6035,
@@ -4784,7 +4768,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Maskanah مسكنة",
+      "name": "Maskanah\nمسكنة",
       "kind": "town",
       "px": 10356,
       "py": 5925,
@@ -4792,7 +4776,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Tabqah الطبقة",
+      "name": "Al Tabqah\nالطبقة",
       "kind": "town",
       "px": 10449,
       "py": 5955,
@@ -4800,7 +4784,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Resafa الرصافة",
+      "name": "Resafa\nالرصافة",
       "kind": "town",
       "px": 10491,
       "py": 6002,
@@ -4808,7 +4792,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Madan معدان",
+      "name": "Madan\nمعدان",
       "kind": "town",
       "px": 10644,
       "py": 5973,
@@ -4816,7 +4800,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Deir ez-Zur دير الزور",
+      "name": "Deir ez-Zur\nدير الزور",
       "kind": "city",
       "px": 10737,
       "py": 6066,
@@ -4824,7 +4808,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Mayadin الميادين",
+      "name": "Al Mayadin\nالميادين",
       "kind": "town",
       "px": 10798,
       "py": 6139,
@@ -4832,7 +4816,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Quriyah القورية",
+      "name": "Al Quriyah\nالقورية",
       "kind": "town",
       "px": 10809,
       "py": 6181,
@@ -4840,7 +4824,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Gharanij غرانيج",
+      "name": "Gharanij\nغرانيج",
       "kind": "town",
       "px": 10843,
       "py": 6201,
@@ -4848,7 +4832,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Hajin هجين",
+      "name": "Hajin\nهجين",
       "kind": "town",
       "px": 10866,
       "py": 6212,
@@ -4856,7 +4840,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Bukamal البوكمال",
+      "name": "Al Bukamal\nالبوكمال",
       "kind": "town",
       "px": 10880,
       "py": 6260,
@@ -4864,7 +4848,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Ash Shaddadi الشدادي",
+      "name": "Ash Shaddadi\nالشدادي",
       "kind": "town",
       "px": 10848,
       "py": 5905,
@@ -4872,7 +4856,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Markadah مركدة",
+      "name": "Markadah\nمركدة",
       "kind": "town",
       "px": 10855,
       "py": 5973,
@@ -4880,7 +4864,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Suwar الصور",
+      "name": "Al Suwar\nالصور",
       "kind": "town",
       "px": 10834,
       "py": 6027,
@@ -4888,7 +4872,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Jableh جبلة",
+      "name": "Jableh\nجبلة",
       "kind": "town",
       "px": 9974,
       "py": 6059,
@@ -4896,7 +4880,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Baniyas بانياس",
+      "name": "Baniyas\nبانياس",
       "kind": "town",
       "px": 9978,
       "py": 6100,
@@ -4904,7 +4888,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Masyaf مصياف",
+      "name": "Masyaf\nمصياف",
       "kind": "town",
       "px": 10048,
       "py": 6127,
@@ -4912,7 +4896,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Salamiyah سلمية",
+      "name": "Salamiyah\nسلمية",
       "kind": "town",
       "px": 10179,
       "py": 6141,
@@ -4920,7 +4904,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Palmyra تدمر",
+      "name": "Palmyra\nتدمر",
       "kind": "town",
       "px": 10404,
       "py": 6235,
@@ -4928,7 +4912,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Arak آراك",
+      "name": "Arak\nآراك",
       "kind": "town",
       "px": 10461,
       "py": 6215,
@@ -4936,7 +4920,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "As Sukhnah السخنة",
+      "name": "As Sukhnah\nالسخنة",
       "kind": "town",
       "px": 10510,
       "py": 6167,
@@ -4944,7 +4928,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al-Kawm الكوم",
+      "name": "Al-Kawm\nالكوم",
       "kind": "town",
       "px": 10508,
       "py": 6100,
@@ -4952,7 +4936,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Nabk النبك",
+      "name": "Al Nabk\nالنبك",
       "kind": "town",
       "px": 10119,
       "py": 6357,
@@ -4960,7 +4944,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Baalbek بعلبك",
+      "name": "Baalbek\nبعلبك",
       "kind": "town",
       "px": 10025,
       "py": 6361,
@@ -4968,7 +4952,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Sidon صيدا",
+      "name": "Sidon\nصيدا",
       "kind": "town",
       "px": 9872,
       "py": 6459,
@@ -4976,7 +4960,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Tyre صور",
+      "name": "Tyre\nصور",
       "kind": "town",
       "px": 9842,
       "py": 6520,
@@ -4984,7 +4968,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "As Suwayda السويداء",
+      "name": "As Suwayda\nالسويداء",
       "kind": "town",
       "px": 10087,
       "py": 6641,
@@ -4992,7 +4976,7 @@
       "notes": "Raster recovery from syria-lebanon composite; visual transcription and approximate marker"
     },
     {
-      "name": "Amman عمان",
+      "name": "Amman\nعمان",
       "kind": "city",
       "px": 9971,
       "py": 6805.5,
@@ -5000,7 +4984,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Irbid إربد",
+      "name": "Irbid\nإربد",
       "kind": "city",
       "px": 9960,
       "py": 6674.7,
@@ -5008,7 +4992,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Ar-Ramtha الرمثا",
+      "name": "Ar-Ramtha\nالرمثا",
       "kind": "town",
       "px": 10018.2,
       "py": 6691.2,
@@ -5016,7 +5000,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al-Mafraq المفرق",
+      "name": "Al-Mafraq\nالمفرق",
       "kind": "town",
       "px": 10022.6,
       "py": 6723.1,
@@ -5024,7 +5008,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Jerash جرش",
+      "name": "Jerash\nجرش",
       "kind": "town",
       "px": 9966.6,
       "py": 6736.3,
@@ -5032,7 +5016,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Madaba مادبا",
+      "name": "Madaba\nمادبا",
       "kind": "town",
       "px": 9949,
       "py": 6854.9,
@@ -5040,7 +5024,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Azraq الأزرق",
+      "name": "Azraq\nالأزرق",
       "kind": "town",
       "px": 10136.8,
       "py": 6833,
@@ -5048,7 +5032,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Kerak الكرك",
+      "name": "Kerak\nالكرك",
       "kind": "town",
       "px": 9933.6,
       "py": 6970.3,
@@ -5056,7 +5040,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Basira بصيرا",
+      "name": "Basira\nبصيرا",
       "kind": "town",
       "px": 9915,
       "py": 7067,
@@ -5064,7 +5048,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Shobak الشوبك",
+      "name": "Shobak\nالشوبك",
       "kind": "town",
       "px": 9907.3,
       "py": 7112.1,
@@ -5072,7 +5056,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Wadi Musa وادي موسى",
+      "name": "Wadi Musa\nوادي موسى",
       "kind": "town",
       "px": 9891.9,
       "py": 7153.8,
@@ -5080,7 +5064,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Ma'an معان",
+      "name": "Ma'an\nمعان",
       "kind": "town",
       "px": 9938,
       "py": 7180.2,
@@ -5088,7 +5072,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al-Jafr الجفر",
+      "name": "Al-Jafr\nالجفر",
       "kind": "town",
       "px": 10018.2,
       "py": 7153.8,
@@ -5096,7 +5080,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Ruwaished الرويشد",
+      "name": "Ruwaished\nالرويشد",
       "kind": "town",
       "px": 10388.2,
       "py": 6686.8,
@@ -5104,7 +5088,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Haql حقل",
+      "name": "Haql\nحقل",
       "kind": "town",
       "px": 9795.3,
       "py": 7365.9,
@@ -5112,7 +5096,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Magna مقنا",
+      "name": "Magna\nمقنا",
       "kind": "town",
       "px": 9759.1,
       "py": 7556,
@@ -5120,7 +5104,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Bad' البدع",
+      "name": "Al Bad'\nالبدع",
       "kind": "town",
       "px": 9807.4,
       "py": 7539.6,
@@ -5128,7 +5112,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Sharma شرما",
+      "name": "Sharma\nشرما",
       "kind": "town",
       "px": 9849.1,
       "py": 7630.8,
@@ -5136,7 +5120,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Tabuk تبوك",
+      "name": "Tabuk\nتبوك",
       "kind": "city",
       "px": 10090.7,
       "py": 7557.1,
@@ -5144,7 +5128,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Halat Ammar حالة عمار",
+      "name": "Halat Ammar\nحالة عمار",
       "kind": "town",
       "px": 10001.7,
       "py": 7394.5,
@@ -5152,7 +5136,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Bir Ibn Hirmas بئر ابن هرماس",
+      "name": "Bir Ibn Hirmas\nبئر ابن هرماس",
       "kind": "town",
       "px": 10033.6,
       "py": 7459.3,
@@ -5160,7 +5144,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Qurayyat القريات",
+      "name": "Al Qurayyat\nالقريات",
       "kind": "town",
       "px": 10233.4,
       "py": 6938.5,
@@ -5168,7 +5152,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Hadithah الحديثة",
+      "name": "Al Hadithah\nالحديثة",
       "kind": "town",
       "px": 10195,
       "py": 6908.8,
@@ -5176,7 +5160,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Turayf طريف",
+      "name": "Turayf\nطريف",
       "kind": "town",
       "px": 10473.9,
       "py": 6859.3,
@@ -5184,7 +5168,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Tubarjal طبرجل",
+      "name": "Tubarjal\nطبرجل",
       "kind": "town",
       "px": 10391.5,
       "py": 7112.1,
@@ -5192,7 +5176,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "An Nibaj النباج",
+      "name": "An Nibaj\nالنباج",
       "kind": "town",
       "px": 10423.4,
       "py": 7130.8,
@@ -5200,7 +5184,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Lasawiyah العيساوية",
+      "name": "Al Lasawiyah\nالعيساوية",
       "kind": "town",
       "px": 10346.5,
       "py": 7072.5,
@@ -5208,7 +5192,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Abraq الأبرق",
+      "name": "Al Abraq\nالأبرق",
       "kind": "town",
       "px": 10761.6,
       "py": 7549.5,
@@ -5216,7 +5200,7 @@
       "notes": "Raster recovery from palestine-jordan composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al-Ba'aj البعاج",
+      "name": "Al-Ba'aj\nالبعاج",
       "kind": "town",
       "px": 11026.9,
       "py": 5909.5,
@@ -5224,7 +5208,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Qayyarah القيارة",
+      "name": "Al Qayyarah\nالقيارة",
       "kind": "town",
       "px": 11313.5,
       "py": 5961.5,
@@ -5232,7 +5216,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Shirqat الشرقاط",
+      "name": "Al Shirqat\nالشرقاط",
       "kind": "town",
       "px": 11302.3,
       "py": 6028,
@@ -5240,7 +5224,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Hatra الحضر",
+      "name": "Hatra\nالحضر",
       "kind": "town",
       "px": 11213.1,
       "py": 6012.2,
@@ -5248,7 +5232,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Zab الزاب",
+      "name": "Al Zab\nالزاب",
       "kind": "town",
       "px": 11342.9,
       "py": 6081.1,
@@ -5256,7 +5240,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Azway City مدينة الزوية",
+      "name": "Azway City\nمدينة الزوية",
       "kind": "town",
       "px": 11295.5,
       "py": 6099.1,
@@ -5264,7 +5248,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Baiji بيجي",
+      "name": "Baiji\nبيجي",
       "kind": "town",
       "px": 11341.8,
       "py": 6136.4,
@@ -5272,7 +5256,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Hajjaj حجاج",
+      "name": "Hajjaj\nحجاج",
       "kind": "town",
       "px": 11354.2,
       "py": 6180.4,
@@ -5280,7 +5264,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Tikrit تكريت",
+      "name": "Tikrit\nتكريت",
       "kind": "city",
       "px": 11383.5,
       "py": 6230,
@@ -5288,7 +5272,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Awja العوجة",
+      "name": "Al Awja\nالعوجة",
       "kind": "town",
       "px": 11410.6,
       "py": 6260.5,
@@ -5296,7 +5280,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Qa'im القائم",
+      "name": "Qa'im\nالقائم",
       "kind": "town",
       "px": 10926.4,
       "py": 6292.1,
@@ -5304,7 +5288,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Rawa راوة",
+      "name": "Rawa\nراوة",
       "kind": "town",
       "px": 11063,
       "py": 6257.1,
@@ -5312,7 +5296,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Anah عنه",
+      "name": "Anah\nعنه",
       "kind": "town",
       "px": 11076.5,
       "py": 6309,
@@ -5320,7 +5304,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Haditha حديثة",
+      "name": "Haditha\nحديثة",
       "kind": "town",
       "px": 11146.5,
       "py": 6333.9,
@@ -5328,7 +5312,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Albaghdadi البغدادي",
+      "name": "Albaghdadi\nالبغدادي",
       "kind": "town",
       "px": 11175.8,
       "py": 6389.1,
@@ -5336,7 +5320,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Kubaysah كبيسة",
+      "name": "Kubaysah\nكبيسة",
       "kind": "town",
       "px": 11189.4,
       "py": 6451.2,
@@ -5344,7 +5328,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Tulaiha توليها",
+      "name": "Tulaiha\nتوليها",
       "kind": "town",
       "px": 10893.7,
       "py": 6581,
@@ -5352,7 +5336,7 @@
       "notes": "Raster recovery from mesopotamia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Abu Ajram أبو عجرم",
+      "name": "Abu Ajram\nأبو عجرم",
       "kind": "town",
       "px": 10588.9,
       "py": 7245.1,
@@ -5360,7 +5344,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al 'Ulaym القليم",
+      "name": "Al 'Ulaym\nالقليم",
       "kind": "town",
       "px": 10795.5,
       "py": 7478.9,
@@ -5368,7 +5352,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Abayt أبيط",
+      "name": "Abayt\nأبيط",
       "kind": "town",
       "px": 10552,
       "py": 7627.9,
@@ -5376,7 +5360,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Sahout ساحوت",
+      "name": "Sahout\nساحوت",
       "kind": "town",
       "px": 10695.6,
       "py": 7770.1,
@@ -5384,7 +5368,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Ash Shamli الشملي",
+      "name": "Ash Shamli\nالشملي",
       "kind": "town",
       "px": 10779.1,
       "py": 7872.7,
@@ -5392,7 +5376,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Ash Shwimes الشويمس",
+      "name": "Ash Shwimes\nالشويمس",
       "kind": "town",
       "px": 10759.9,
       "py": 8012.1,
@@ -5400,7 +5384,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Khaybar خيبر",
+      "name": "Khaybar\nخيبر",
       "kind": "town",
       "px": 10609.4,
       "py": 8120.1,
@@ -5408,7 +5392,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Thamad الثمد",
+      "name": "Al Thamad\nالثمد",
       "kind": "town",
       "px": 10621.8,
       "py": 8148.8,
@@ -5416,7 +5400,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Selselah الصلصلة",
+      "name": "Al Selselah\nالصلصلة",
       "kind": "town",
       "px": 10621.8,
       "py": 8209,
@@ -5424,7 +5408,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Hait الحائط",
+      "name": "Al Hait\nالحائط",
       "kind": "town",
       "px": 10820.1,
       "py": 8058.6,
@@ -5432,7 +5416,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Ghazalah الغزالة",
+      "name": "Al Ghazalah\nالغزالة",
       "kind": "town",
       "px": 10954.2,
       "py": 7886.3,
@@ -5440,7 +5424,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Sumaira سميراء",
+      "name": "Sumaira\nسميراء",
       "kind": "town",
       "px": 11099.2,
       "py": 7943.8,
@@ -5448,7 +5432,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Sulaimi السليمي",
+      "name": "Al Sulaimi\nالسليمي",
       "kind": "town",
       "px": 10963.7,
       "py": 7988.9,
@@ -5456,7 +5440,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Neqrah النقرة",
+      "name": "Al Neqrah\nالنقرة",
       "kind": "town",
       "px": 10978.8,
       "py": 8133.8,
@@ -5464,7 +5448,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Fawwarah الفوارة",
+      "name": "Al Fawwarah\nالفوارة",
       "kind": "town",
       "px": 11199,
       "py": 8034,
@@ -5472,7 +5456,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "An Nabhaniyah النبهانية",
+      "name": "An Nabhaniyah\nالنبهانية",
       "kind": "town",
       "px": 11192.2,
       "py": 8076.4,
@@ -5480,7 +5464,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Ghadya الغضياء",
+      "name": "Al Ghadya\nالغضياء",
       "kind": "town",
       "px": 11149.8,
       "py": 8133.8,
@@ -5488,7 +5472,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Dulay Rasheed ضلع رشيد",
+      "name": "Dulay Rasheed\nضلع رشيد",
       "kind": "town",
       "px": 11238.7,
       "py": 8147.5,
@@ -5496,7 +5480,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Buraydah بريدة",
+      "name": "Buraydah\nبريدة",
       "kind": "city",
       "px": 11439.8,
       "py": 7973.8,
@@ -5504,7 +5488,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Unaizah عنيزة",
+      "name": "Unaizah\nعنيزة",
       "kind": "city",
       "px": 11439.8,
       "py": 8027.1,
@@ -5512,7 +5496,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Ar Rass الرس",
+      "name": "Ar Rass\nالرس",
       "kind": "town",
       "px": 11360.5,
       "py": 8077.7,
@@ -5520,7 +5504,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Badayea البدائع",
+      "name": "Al Badayea\nالبدائع",
       "kind": "town",
       "px": 11378.2,
       "py": 8054.5,
@@ -5528,7 +5512,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Bukayriyah البكيرية",
+      "name": "Al Bukayriyah\nالبكيرية",
       "kind": "town",
       "px": 11376.9,
       "py": 8016.2,
@@ -5536,7 +5520,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Uyun Al Jawa عيون الجواء",
+      "name": "Uyun Al Jawa\nعيون الجواء",
       "kind": "town",
       "px": 11344,
       "py": 7954.7,
@@ -5544,7 +5528,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Uthal أثال",
+      "name": "Uthal\nأثال",
       "kind": "town",
       "px": 11400.1,
       "py": 7947.9,
@@ -5552,7 +5536,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Al Quwarah القوارة",
+      "name": "Al Quwarah\nالقوارة",
       "kind": "town",
       "px": 11346.8,
       "py": 7886.3,
@@ -5560,7 +5544,7 @@
       "notes": "Raster recovery from arabia composite; visual transcription and approximate marker"
     },
     {
-      "name": "Dukhna دخنة",
+      "name": "Dukhna\nدخنة",
       "kind": "town",
       "px": 11396,
       "py": 8185.7,
@@ -5733,7 +5717,7 @@
       }
     },
     {
-      "name": "Gostivar Гостивар",
+      "name": "Gostivar\nГостивар",
       "kind": "town",
       "px": 7239,
       "py": 4558,
@@ -5748,7 +5732,7 @@
       }
     },
     {
-      "name": "Drachevo Драчево",
+      "name": "Drachevo\nДрачево",
       "kind": "town",
       "px": 7350,
       "py": 4555,
@@ -5763,7 +5747,7 @@
       }
     },
     {
-      "name": "Veles Велес",
+      "name": "Veles\nВелес",
       "kind": "town",
       "px": 7397,
       "py": 4579,
@@ -5771,7 +5755,7 @@
       "notes": "Raster recovery from shqiperia; visual transcription and approximate marker."
     },
     {
-      "name": "Shtip Штип",
+      "name": "Shtip\nШтип",
       "kind": "town",
       "px": 7478,
       "py": 4573,
@@ -5786,7 +5770,7 @@
       }
     },
     {
-      "name": "Kočani Кочани",
+      "name": "Kočani\nКочани",
       "kind": "town",
       "px": 7512,
       "py": 4531,
@@ -5801,7 +5785,7 @@
       }
     },
     {
-      "name": "Radovish Радовиш",
+      "name": "Radovish\nРадовиш",
       "kind": "town",
       "px": 7523,
       "py": 4598,
@@ -5816,7 +5800,7 @@
       }
     },
     {
-      "name": "Ptolemaida Πτολεμαΐδα",
+      "name": "Ptolemaida\nΠτολεμαΐδα",
       "kind": "town",
       "px": 7379,
       "py": 4861,
@@ -5831,7 +5815,7 @@
       }
     },
     {
-      "name": "Kozani Κοζάνη",
+      "name": "Kozani\nΚοζάνη",
       "kind": "town",
       "px": 7398,
       "py": 4919,
@@ -5846,7 +5830,7 @@
       }
     },
     {
-      "name": "Kalabaka Καλαμπάκα",
+      "name": "Kalabaka\nΚαλαμπάκα",
       "kind": "town",
       "px": 7369,
       "py": 5055,
@@ -5861,7 +5845,7 @@
       }
     },
     {
-      "name": "Trikala Τρίκαλα",
+      "name": "Trikala\nΤρίκαλα",
       "kind": "city",
       "px": 7395,
       "py": 5098,
@@ -5876,7 +5860,7 @@
       }
     },
     {
-      "name": "Elassona Ελασσόνα",
+      "name": "Elassona\nΕλασσόνα",
       "kind": "town",
       "px": 7448,
       "py": 5004,
@@ -5891,7 +5875,7 @@
       }
     },
     {
-      "name": "Larissa Λάρισα",
+      "name": "Larissa\nΛάρισα",
       "kind": "city",
       "px": 7515,
       "py": 5079,
@@ -5926,7 +5910,7 @@
       ]
     },
     {
-      "name": "Drama Δράμα",
+      "name": "Drama\nΔράμα",
       "kind": "town",
       "px": 7829,
       "py": 4720,
@@ -5941,7 +5925,7 @@
       }
     },
     {
-      "name": "Kavala Καβάλα",
+      "name": "Kavala\nΚαβάλα",
       "kind": "city",
       "px": 7876,
       "py": 4768,
@@ -5956,7 +5940,7 @@
       }
     },
     {
-      "name": "Xanthi Ξάνθη",
+      "name": "Xanthi\nΞάνθη",
       "kind": "city",
       "px": 7964,
       "py": 4720,
@@ -5971,7 +5955,7 @@
       }
     },
     {
-      "name": "Komotini Κομοτηνή",
+      "name": "Komotini\nΚομοτηνή",
       "kind": "city",
       "px": 8059,
       "py": 4724,
@@ -5986,7 +5970,7 @@
       }
     },
     {
-      "name": "Alexandroupoli Αλεξανδρούπολη",
+      "name": "Alexandroupoli\nΑλεξανδρούπολη",
       "kind": "city",
       "px": 8143,
       "py": 4789,
@@ -6001,7 +5985,7 @@
       }
     },
     {
-      "name": "Keramoti Κεραμωτή",
+      "name": "Keramoti\nΚεραμωτή",
       "kind": "town",
       "px": 7931,
       "py": 4788,
@@ -6016,7 +6000,7 @@
       }
     },
     {
-      "name": "Nea Peramos Νέα Πέραμος",
+      "name": "Nea Peramos\nΝέα Πέραμος",
       "kind": "town",
       "px": 7856,
       "py": 4819,
@@ -6031,7 +6015,7 @@
       }
     },
     {
-      "name": "Thasos Λιμένας Θάσου",
+      "name": "Thasos\nΛιμένας Θάσου",
       "kind": "town",
       "px": 7928,
       "py": 4844,
@@ -6046,7 +6030,7 @@
       }
     },
     {
-      "name": "Sarti Σάρτη",
+      "name": "Sarti\nΣάρτη",
       "kind": "town",
       "px": 7797,
       "py": 4969,
@@ -6061,7 +6045,7 @@
       }
     },
     {
-      "name": "Arta Άρτα",
+      "name": "Arta\nΆρτα",
       "kind": "town",
       "px": 7254,
       "py": 5188,
@@ -6076,7 +6060,7 @@
       }
     },
     {
-      "name": "Karditsa Καρδίτσα",
+      "name": "Karditsa\nΚαρδίτσα",
       "kind": "town",
       "px": 7423,
       "py": 5138,
@@ -6091,7 +6075,7 @@
       }
     },
     {
-      "name": "Farsala Φάρσαλα",
+      "name": "Farsala\nΦάρσαλα",
       "kind": "town",
       "px": 7508,
       "py": 5163,
@@ -6106,7 +6090,7 @@
       }
     },
     {
-      "name": "Domokos Δομοκός",
+      "name": "Domokos\nΔομοκός",
       "kind": "town",
       "px": 7492,
       "py": 5200,
@@ -6121,7 +6105,7 @@
       }
     },
     {
-      "name": "Volos Βόλος",
+      "name": "Volos\nΒόλος",
       "kind": "city",
       "px": 7611,
       "py": 5142,
@@ -6136,7 +6120,7 @@
       }
     },
     {
-      "name": "Agria Αγριά",
+      "name": "Agria\nΑγριά",
       "kind": "town",
       "px": 7621,
       "py": 5173,
@@ -6151,7 +6135,7 @@
       }
     },
     {
-      "name": "Almiros Αλμυρός",
+      "name": "Almiros\nΑλμυρός",
       "kind": "town",
       "px": 7576,
       "py": 5186,
@@ -6166,7 +6150,7 @@
       }
     },
     {
-      "name": "Lamia Λαμία",
+      "name": "Lamia\nΛαμία",
       "kind": "city",
       "px": 7517,
       "py": 5252,
@@ -6181,7 +6165,7 @@
       }
     },
     {
-      "name": "Karpenissi Καρπενήσι",
+      "name": "Karpenissi\nΚαρπενήσι",
       "kind": "town",
       "px": 7400,
       "py": 5245,
@@ -6196,7 +6180,7 @@
       }
     },
     {
-      "name": "Skiathos Σκιάθος",
+      "name": "Skiathos\nΣκιάθος",
       "kind": "town",
       "px": 7710,
       "py": 5189,
@@ -6211,7 +6195,7 @@
       }
     },
     {
-      "name": "Myrina Μύρινα",
+      "name": "Myrina\nΜύρινα",
       "kind": "town",
       "px": 7991,
       "py": 5036,
@@ -6226,7 +6210,7 @@
       }
     },
     {
-      "name": "Moudros Μούδρος",
+      "name": "Moudros\nΜούδρος",
       "kind": "town",
       "px": 8061,
       "py": 5035,
@@ -6241,7 +6225,7 @@
       }
     },
     {
-      "name": "Athens Αθήνα",
+      "name": "Athens\nΑθήνα",
       "kind": "city",
       "px": 7752,
       "py": 5465,
@@ -6256,7 +6240,7 @@
       }
     },
     {
-      "name": "Piraeus Πειραιάς",
+      "name": "Piraeus\nΠειραιάς",
       "kind": "city",
       "px": 7737,
       "py": 5500,
@@ -6271,7 +6255,7 @@
       }
     },
     {
-      "name": "Patras Πάτρα",
+      "name": "Patras\nΠάτρα",
       "kind": "city",
       "px": 7390,
       "py": 5403,
@@ -6286,7 +6270,7 @@
       }
     },
     {
-      "name": "Corinth Κόρινθος",
+      "name": "Corinth\nΚόρινθος",
       "kind": "city",
       "px": 7608,
       "py": 5475,
@@ -6301,7 +6285,7 @@
       }
     },
     {
-      "name": "Chalcis Χαλκίδα",
+      "name": "Chalcis\nΧαλκίδα",
       "kind": "city",
       "px": 7732,
       "py": 5352,
@@ -6316,7 +6300,7 @@
       }
     },
     {
-      "name": "Agrinio Αγρίνιο",
+      "name": "Agrinio\nΑγρίνιο",
       "kind": "city",
       "px": 7331,
       "py": 5315,
@@ -6331,7 +6315,7 @@
       }
     },
     {
-      "name": "Amfissa Άμφισσα",
+      "name": "Amfissa\nΆμφισσα",
       "kind": "town",
       "px": 7507,
       "py": 5339,
@@ -6346,7 +6330,7 @@
       }
     },
     {
-      "name": "Messolonghi Μεσολόγγι",
+      "name": "Messolonghi\nΜεσολόγγι",
       "kind": "town",
       "px": 7334,
       "py": 5372,
@@ -6361,7 +6345,7 @@
       }
     },
     {
-      "name": "Astakos Αστακός",
+      "name": "Astakos\nΑστακός",
       "kind": "town",
       "px": 7270,
       "py": 5340,
@@ -6376,7 +6360,7 @@
       }
     },
     {
-      "name": "Vasiliki Βασιλική",
+      "name": "Vasiliki\nΒασιλική",
       "kind": "town",
       "px": 7186,
       "py": 5344,
@@ -6391,7 +6375,7 @@
       }
     },
     {
-      "name": "Aigio Αίγιο",
+      "name": "Aigio\nΑίγιο",
       "kind": "town",
       "px": 7453,
       "py": 5402,
@@ -6406,7 +6390,7 @@
       }
     },
     {
-      "name": "Kato Achaia Κάτω Αχαΐα",
+      "name": "Kato Achaia\nΚάτω Αχαΐα",
       "kind": "town",
       "px": 7390,
       "py": 5443,
@@ -6421,7 +6405,7 @@
       }
     },
     {
-      "name": "Kalavryta Καλάβρυτα",
+      "name": "Kalavryta\nΚαλάβρυτα",
       "kind": "town",
       "px": 7459,
       "py": 5452,
@@ -6436,7 +6420,7 @@
       }
     },
     {
-      "name": "Kyllini Κυλλήνη",
+      "name": "Kyllini\nΚυλλήνη",
       "kind": "town",
       "px": 7281,
       "py": 5475,
@@ -6451,7 +6435,7 @@
       }
     },
     {
-      "name": "Pyrgos Πύργος",
+      "name": "Pyrgos\nΠύργος",
       "kind": "town",
       "px": 7336,
       "py": 5537,
@@ -6466,7 +6450,7 @@
       }
     },
     {
-      "name": "Zaharo Municipality Ζαχάρω",
+      "name": "Zaharo Municipality\nΖαχάρω",
       "kind": "town",
       "px": 7374,
       "py": 5580,
@@ -6481,7 +6465,7 @@
       }
     },
     {
-      "name": "Kyparissia Κυπαρισσία",
+      "name": "Kyparissia\nΚυπαρισσία",
       "kind": "town",
       "px": 7380,
       "py": 5633,
@@ -6496,7 +6480,7 @@
       }
     },
     {
-      "name": "Filiatra Φιλιατρά",
+      "name": "Filiatra\nΦιλιατρά",
       "kind": "town",
       "px": 7383,
       "py": 5669,
@@ -6511,7 +6495,7 @@
       }
     },
     {
-      "name": "Pilos Πύλος",
+      "name": "Pilos\nΠύλος",
       "kind": "town",
       "px": 7382,
       "py": 5710,
@@ -6526,7 +6510,7 @@
       }
     },
     {
-      "name": "Methoni Μεθώνη",
+      "name": "Methoni\nΜεθώνη",
       "kind": "town",
       "px": 7385,
       "py": 5760,
@@ -6541,7 +6525,7 @@
       }
     },
     {
-      "name": "Koroni Κορώνη",
+      "name": "Koroni\nΚορώνη",
       "kind": "town",
       "px": 7431,
       "py": 5742,
@@ -6556,7 +6540,7 @@
       }
     },
     {
-      "name": "Kalamata Καλαμάτα",
+      "name": "Kalamata\nΚαλαμάτα",
       "kind": "city",
       "px": 7459,
       "py": 5682,
@@ -6571,7 +6555,7 @@
       }
     },
     {
-      "name": "Tripoli Τρίπολη",
+      "name": "Tripoli\nΤρίπολη",
       "kind": "city",
       "px": 7506,
       "py": 5574,
@@ -6586,7 +6570,7 @@
       }
     },
     {
-      "name": "Megalopolis Μεγαλόπολη",
+      "name": "Megalopolis\nΜεγαλόπολη",
       "kind": "town",
       "px": 7463,
       "py": 5598,
@@ -6601,7 +6585,7 @@
       }
     },
     {
-      "name": "Nafplion Ναύπλιο",
+      "name": "Nafplion\nΝαύπλιο",
       "kind": "town",
       "px": 7584,
       "py": 5561,
@@ -6616,7 +6600,7 @@
       }
     },
     {
-      "name": "Sparti Σπάρτη",
+      "name": "Sparti\nΣπάρτη",
       "kind": "town",
       "px": 7516,
       "py": 5674,
@@ -6631,7 +6615,7 @@
       }
     },
     {
-      "name": "Gytheio Γύθειο",
+      "name": "Gytheio\nΓύθειο",
       "kind": "town",
       "px": 7541,
       "py": 5745,
@@ -6646,7 +6630,7 @@
       }
     },
     {
-      "name": "Molaoi Μολάοι",
+      "name": "Molaoi\nΜολάοι",
       "kind": "town",
       "px": 7592,
       "py": 5735,
@@ -6661,7 +6645,7 @@
       }
     },
     {
-      "name": "Neapoli Voion Νεάπολη Βοιών",
+      "name": "Neapoli Voion\nΝεάπολη Βοιών",
       "kind": "town",
       "px": 7630,
       "py": 5800,
@@ -6669,7 +6653,7 @@
       "notes": "Raster recovery from southern-greece; visual transcription and approximate marker."
     },
     {
-      "name": "Zakinthos Ζάκυνθος",
+      "name": "Zakinthos\nΖάκυνθος",
       "kind": "town",
       "px": 7237,
       "py": 5510,
@@ -6684,7 +6668,7 @@
       }
     },
     {
-      "name": "Laganas Λαγανάς",
+      "name": "Laganas\nΛαγανάς",
       "kind": "town",
       "px": 7230,
       "py": 5525,
@@ -6699,7 +6683,7 @@
       }
     },
     {
-      "name": "Andros Άνδρος",
+      "name": "Andros\nΆνδρος",
       "kind": "town",
       "px": 7973,
       "py": 5499,
@@ -6714,7 +6698,7 @@
       }
     },
     {
-      "name": "Ermoupoli Ερμούπολη",
+      "name": "Ermoupoli\nΕρμούπολη",
       "kind": "town",
       "px": 7973,
       "py": 5590,
@@ -6729,7 +6713,7 @@
       }
     },
     {
-      "name": "Pollonia Πολλώνια",
+      "name": "Pollonia\nΠολλώνια",
       "kind": "town",
       "px": 7898,
       "py": 5743,
@@ -6744,7 +6728,7 @@
       }
     },
     {
-      "name": "Adamantas Αδάμας",
+      "name": "Adamantas\nΑδάμας",
       "kind": "town",
       "px": 7882,
       "py": 5754,
@@ -6759,7 +6743,7 @@
       }
     },
     {
-      "name": "Chora Ίος",
+      "name": "Chora\nΊος",
       "kind": "town",
       "px": 8035,
       "py": 5754,
@@ -6774,7 +6758,7 @@
       }
     },
     {
-      "name": "Fira Φηρά",
+      "name": "Fira\nΦηρά",
       "kind": "town",
       "px": 8063,
       "py": 5823,
@@ -6789,7 +6773,7 @@
       }
     },
     {
-      "name": "Perissa Περίσσα",
+      "name": "Perissa\nΠερίσσα",
       "kind": "town",
       "px": 8071,
       "py": 5842,
@@ -6804,7 +6788,7 @@
       }
     },
     {
-      "name": "Ano Mera Άνω Μερά",
+      "name": "Ano Mera\nΆνω Μερά",
       "kind": "town",
       "px": 8085,
       "py": 5594,
@@ -6819,7 +6803,7 @@
       }
     },
     {
-      "name": "Naousa Νάουσα",
+      "name": "Naousa\nΝάουσα",
       "kind": "town",
       "px": 8030,
       "py": 5661,
@@ -6827,7 +6811,7 @@
       "notes": "Raster recovery from aegean; visual transcription and approximate marker."
     },
     {
-      "name": "Kos Κως",
+      "name": "Kos\nΚως",
       "kind": "town",
       "px": 8401,
       "py": 5715,
@@ -6842,7 +6826,7 @@
       }
     },
     {
-      "name": "Rhodes Ρόδος",
+      "name": "Rhodes\nΡόδος",
       "kind": "city",
       "px": 8570,
       "py": 5818,
@@ -6857,7 +6841,7 @@
       }
     },
     {
-      "name": "Faliraki Φαληράκι",
+      "name": "Faliraki\nΦαληράκι",
       "kind": "town",
       "px": 8569,
       "py": 5864,
@@ -6872,7 +6856,7 @@
       }
     },
     {
-      "name": "Lindos Λίνδος",
+      "name": "Lindos\nΛίνδος",
       "kind": "town",
       "px": 8526,
       "py": 5904,
@@ -6887,7 +6871,7 @@
       }
     },
     {
-      "name": "Gennadi Γεννάδι",
+      "name": "Gennadi\nΓεννάδι",
       "kind": "town",
       "px": 8516,
       "py": 5934,
@@ -6902,7 +6886,7 @@
       }
     },
     {
-      "name": "Karpathos Κάρπαθος",
+      "name": "Karpathos\nΚάρπαθος",
       "kind": "town",
       "px": 8387,
       "py": 6027,
@@ -6917,7 +6901,7 @@
       }
     },
     {
-      "name": "Fri Φρυ",
+      "name": "Fri\nΦρυ",
       "kind": "town",
       "px": 8334,
       "py": 6053,
@@ -6932,7 +6916,7 @@
       }
     },
     {
-      "name": "Malia Μάλια",
+      "name": "Malia\nΜάλια",
       "kind": "town",
       "px": 8051,
       "py": 6094,
@@ -6947,7 +6931,7 @@
       }
     },
     {
-      "name": "Agios Nikolaos Άγ. Νικόλαος",
+      "name": "Agios Nikolaos\nΆγ. Νικόλαος",
       "kind": "town",
       "px": 8116,
       "py": 6096,
@@ -6962,7 +6946,7 @@
       }
     },
     {
-      "name": "Sitia Σητεία",
+      "name": "Sitia\nΣητεία",
       "kind": "town",
       "px": 8186,
       "py": 6094,
@@ -6985,7 +6969,7 @@
       "notes": "Recovered from Albanian raster crop. Distinct settlement from nearby Golem. Approximate marker position."
     },
     {
-      "name": "Kissamos Κίσσαμος",
+      "name": "Kissamos\nΚίσσαμος",
       "kind": "town",
       "px": 7739,
       "py": 6030,
@@ -7000,7 +6984,7 @@
       }
     },
     {
-      "name": "Chania Χανιά",
+      "name": "Chania\nΧανιά",
       "kind": "city",
       "px": 7805,
       "py": 6026,
@@ -7015,7 +6999,7 @@
       }
     },
     {
-      "name": "Souda Σούδα",
+      "name": "Souda\nΣούδα",
       "kind": "town",
       "px": 7816,
       "py": 6032,
@@ -7030,7 +7014,7 @@
       }
     },
     {
-      "name": "Palaiochora Παλαιόχωρα",
+      "name": "Palaiochora\nΠαλαιόχωρα",
       "kind": "town",
       "px": 7744,
       "py": 6090,
@@ -7045,7 +7029,7 @@
       }
     },
     {
-      "name": "Georgioupoli Γεωργιούπολη",
+      "name": "Georgioupoli\nΓεωργιούπολη",
       "kind": "town",
       "px": 7850,
       "py": 6060,
@@ -7053,7 +7037,7 @@
       "notes": "Recovered from original Crete raster crop; visually measured settlement marker."
     },
     {
-      "name": "Rethimno Ρέθυμνο",
+      "name": "Rethimno\nΡέθυμνο",
       "kind": "city",
       "px": 7892,
       "py": 6059,
@@ -7068,7 +7052,7 @@
       }
     },
     {
-      "name": "Myrthianos Plakias Μυρθιανός Πλακιάς",
+      "name": "Myrthianos Plakias\nΜυρθιανός Πλακιάς",
       "kind": "town",
       "px": 7874,
       "py": 6099,
@@ -7083,7 +7067,7 @@
       }
     },
     {
-      "name": "Gazi Γάζι",
+      "name": "Gazi\nΓάζι",
       "kind": "town",
       "px": 7996,
       "py": 6069,
@@ -7098,7 +7082,7 @@
       }
     },
     {
-      "name": "Heraklion Ηράκλειο",
+      "name": "Heraklion\nΗράκλειο",
       "kind": "city",
       "px": 8010,
       "py": 6065,
@@ -7113,7 +7097,7 @@
       }
     },
     {
-      "name": "Ierapetra Ιεράπετρα",
+      "name": "Ierapetra\nΙεράπετρα",
       "kind": "town",
       "px": 8119,
       "py": 6138,
@@ -7128,7 +7112,7 @@
       }
     },
     {
-      "name": "Palekastro Παλαίκαστρο Λασιθίου",
+      "name": "Palekastro\nΠαλαίκαστρο Λασιθίου",
       "kind": "town",
       "px": 8212,
       "py": 6096,
@@ -7400,7 +7384,7 @@
       "notes": "Coordinate correction from GeoNames https://www.geonames.org/254698/ (CC BY 4.0); displacement 16.18 km."
     },
     {
-      "name": "Mitilini Μυτιλήνη",
+      "name": "Mitilini\nΜυτιλήνη",
       "kind": "town",
       "px": 8268,
       "py": 5188,
@@ -7416,7 +7400,7 @@
       "layer": "Mitilini Μυτιλήνη",
       "parts": [
         {
-          "name": "Mitilini Μυτιλήνη",
+          "name": "Mitilini\nΜυτιλήνη",
           "px": 8268,
           "py": 5188
         }
@@ -9435,7 +9419,7 @@
       "notes": "GeoNames 789225 (CC BY 4.0); coordinate correction 1.73 km."
     },
     {
-      "name": "Dobrich Добрич",
+      "name": "Dobrich\nДобрич",
       "kind": "city",
       "px": 8499,
       "py": 4119,
@@ -9451,7 +9435,7 @@
       "layer": "Dobrich Добрич",
       "parts": [
         {
-          "name": "Dobrich Добрич",
+          "name": "Dobrich\nДобрич",
           "px": 8499,
           "py": 4102
         }
@@ -9469,7 +9453,7 @@
       "notes": "GeoNames 726418 (CC BY 4.0); coordinate correction 1.63 km."
     },
     {
-      "name": "Shumen Шумен",
+      "name": "Shumen\nШумен",
       "kind": "city",
       "px": 8337,
       "py": 4194,
@@ -9485,7 +9469,7 @@
       "layer": "Shumen Шумен",
       "parts": [
         {
-          "name": "Shumen Шумен",
+          "name": "Shumen\nШумен",
           "px": 8337,
           "py": 4178
         }
@@ -9623,7 +9607,7 @@
       }
     },
     {
-      "name": "Veliko Tarnovo Велико Търново",
+      "name": "Veliko Tarnovo\nВелико Търново",
       "kind": "city",
       "px": 8096,
       "py": 4243,
@@ -9639,7 +9623,7 @@
       "layer": "Veliko Tarnovo Велико Търново",
       "parts": [
         {
-          "name": "Veliko Tarnovo Велико Търново",
+          "name": "Veliko Tarnovo\nВелико Търново",
           "px": 8097,
           "py": 4211
         }
@@ -9657,7 +9641,7 @@
       "notes": "GeoNames 725993 (CC BY 4.0); coordinate correction 1.28 km."
     },
     {
-      "name": "Ruse Русе",
+      "name": "Ruse\nРусе",
       "kind": "city",
       "px": 8160,
       "py": 4053,
@@ -9673,7 +9657,7 @@
       "layer": "Ruse Русе",
       "parts": [
         {
-          "name": "Ruse Русе",
+          "name": "Ruse\nРусе",
           "px": 8180.5,
           "py": 4055
         }
@@ -9981,7 +9965,7 @@
       "notes": "GeoNames 784227 (CC BY 4.0); coordinate correction 0.94 km."
     },
     {
-      "name": "Pernik Перник",
+      "name": "Pernik\nПерник",
       "kind": "city",
       "px": 7627,
       "py": 4362,
@@ -9997,7 +9981,7 @@
       "layer": "Pernik Перник",
       "parts": [
         {
-          "name": "Pernik Перник",
+          "name": "Pernik\nПерник",
           "px": 7627.5,
           "py": 4381.5
         }
@@ -10015,7 +9999,7 @@
       "notes": "GeoNames 728330 (CC BY 4.0); coordinate correction 0.93 km."
     },
     {
-      "name": "Pleven Плевен",
+      "name": "Pleven\nПлевен",
       "kind": "city",
       "px": 7913,
       "py": 4158,
@@ -10031,7 +10015,7 @@
       "layer": "Pleven Плевен",
       "parts": [
         {
-          "name": "Pleven Плевен",
+          "name": "Pleven\nПлевен",
           "px": 7913,
           "py": 4139.5
         }
@@ -10049,7 +10033,7 @@
       "notes": "GeoNames 728203 (CC BY 4.0); coordinate correction 0.93 km."
     },
     {
-      "name": "Burgas Бургас",
+      "name": "Burgas\nБургас",
       "kind": "city",
       "px": 8432,
       "py": 4387,
@@ -10065,7 +10049,7 @@
       "layer": "Burgas Бургас",
       "parts": [
         {
-          "name": "Burgas Бургас",
+          "name": "Burgas\nБургас",
           "px": 8432.5,
           "py": 4368
         }
@@ -10117,7 +10101,7 @@
       "notes": "GeoNames 786714 (CC BY 4.0); coordinate correction 0.86 km."
     },
     {
-      "name": "Haskovo Хасково",
+      "name": "Haskovo\nХасково",
       "kind": "city",
       "px": 8085,
       "py": 4525,
@@ -10133,7 +10117,7 @@
       "layer": "Haskovo Хасково",
       "parts": [
         {
-          "name": "Haskovo Хасково",
+          "name": "Haskovo\nХасково",
           "px": 8085,
           "py": 4507.5
         }
@@ -10262,7 +10246,7 @@
       }
     },
     {
-      "name": "Stara Zagora Стара Загора",
+      "name": "Stara Zagora\nСтара Загора",
       "kind": "city",
       "px": 8100,
       "py": 4404,
@@ -10278,7 +10262,7 @@
       "layer": "Stara Zagora Стара Загора",
       "parts": [
         {
-          "name": "Stara Zagora Стара Загора",
+          "name": "Stara Zagora\nСтара Загора",
           "px": 8100,
           "py": 4387.5
         }
@@ -10548,7 +10532,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Debark ደባርቅ",
+      "name": "Debark\nደባርቅ",
       "kind": "town",
       "px": 10332,
       "py": 10532,
@@ -10556,7 +10540,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Dabat ዳባት",
+      "name": "Dabat\nዳባት",
       "kind": "town",
       "px": 10308,
       "py": 10565,
@@ -10564,7 +10548,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Gondar ጎንደር",
+      "name": "Gondar\nጎንደር",
       "kind": "city",
       "px": 10250,
       "py": 10635,
@@ -10572,7 +10556,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Aykel አይከል",
+      "name": "Aykel\nአይከል",
       "kind": "town",
       "px": 10180,
       "py": 10646,
@@ -10588,7 +10572,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Gorgora ጎርጎራ",
+      "name": "Gorgora\nጎርጎራ",
       "kind": "town",
       "px": 10220,
       "py": 10704,
@@ -10604,7 +10588,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Sekota ሰቆጣ",
+      "name": "Sekota\nሰቆጣ",
       "kind": "town",
       "px": 10539,
       "py": 10630,
@@ -10612,7 +10596,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Lalibela ላሊበላ",
+      "name": "Lalibela\nላሊበላ",
       "kind": "town",
       "px": 10541,
       "py": 10742,
@@ -10620,7 +10604,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Kobo ቆቦ",
+      "name": "Kobo\nቆቦ",
       "kind": "town",
       "px": 10648,
       "py": 10721,
@@ -10628,7 +10612,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Weldiya ወልድያ",
+      "name": "Weldiya\nወልድያ",
       "kind": "town",
       "px": 10642,
       "py": 10781,
@@ -10636,7 +10620,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Mersa መርሳ",
+      "name": "Mersa\nመርሳ",
       "kind": "town",
       "px": 10650,
       "py": 10808,
@@ -10644,7 +10628,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Ambassel አምባሰል",
+      "name": "Ambassel\nአምባሰል",
       "kind": "town",
       "px": 10577,
       "py": 10792,
@@ -10660,7 +10644,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Debre Tabor ደብረ ታቦር",
+      "name": "Debre Tabor\nደብረ ታቦር",
       "kind": "town",
       "px": 10352,
       "py": 10773,
@@ -10676,7 +10660,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Bahir Dar ባሕር ዳር",
+      "name": "Bahir Dar\nባሕር ዳር",
       "kind": "city",
       "px": 10239,
       "py": 10824,
@@ -10716,7 +10700,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Ajebar አጀባር",
+      "name": "Ajebar\nአጀባር",
       "kind": "town",
       "px": 10577,
       "py": 10889,
@@ -10724,7 +10708,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Hayk ሐይቅ",
+      "name": "Hayk\nሐይቅ",
       "kind": "town",
       "px": 10656,
       "py": 10874,
@@ -10732,7 +10716,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Dese ደሴ",
+      "name": "Dese\nደሴ",
       "kind": "town",
       "px": 10643,
       "py": 10907,
@@ -10740,7 +10724,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Kombolcha ኮምቦልቻ",
+      "name": "Kombolcha\nኮምቦልቻ",
       "kind": "town",
       "px": 10664,
       "py": 10915,
@@ -10764,7 +10748,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Motta ሞጣ",
+      "name": "Motta\nሞጣ",
       "kind": "town",
       "px": 10328,
       "py": 10919,
@@ -10780,7 +10764,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Injibara እንጅባራ",
+      "name": "Injibara\nእንጅባራ",
       "kind": "town",
       "px": 10156,
       "py": 10941,
@@ -10804,7 +10788,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Finote Selam ፍኖተ ሰላም",
+      "name": "Finote Selam\nፍኖተ ሰላም",
       "kind": "town",
       "px": 10216,
       "py": 10992,
@@ -10844,7 +10828,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Lake Tana ጣና ሐይቅ",
+      "name": "Lake Tana\nጣና ሐይቅ",
       "kind": "water",
       "px": 10240,
       "py": 10749,
@@ -10852,7 +10836,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Debre Markos ደብረ ማርቆስ",
+      "name": "Debre Markos\nደብረ ማርቆስ",
       "kind": "town",
       "px": 10301,
       "py": 11057,
@@ -10884,7 +10868,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Alem Ketema አለም ከተማ",
+      "name": "Alem Ketema\nአለም ከተማ",
       "kind": "town",
       "px": 10532,
       "py": 11108,
@@ -10892,7 +10876,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Shewa Robit ሸዋ ሮቢት",
+      "name": "Shewa Robit\nሸዋ ሮቢት",
       "kind": "town",
       "px": 10695,
       "py": 11119,
@@ -10900,7 +10884,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Debre Sina ደብረ ሲና",
+      "name": "Debre Sina\nደብረ ሲና",
       "kind": "town",
       "px": 10674,
       "py": 11146,
@@ -10908,7 +10892,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Debre Birhan ደብረ ብርሃን",
+      "name": "Debre Birhan\nደብረ ብርሃን",
       "kind": "town",
       "px": 10628,
       "py": 11178,
@@ -10924,7 +10908,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Amhara region."
     },
     {
-      "name": "Yanbu ينبع",
+      "name": "Yanbu\nينبع",
       "kind": "city",
       "px": 10362.5,
       "py": 8429.6,
@@ -10932,7 +10916,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Badr بدر",
+      "name": "Badr\nبدر",
       "kind": "town",
       "px": 10494.9,
       "py": 8492.3,
@@ -10940,7 +10924,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Ar Rayis الرايس",
+      "name": "Ar Rayis\nالرايس",
       "kind": "town",
       "px": 10459.5,
       "py": 8531.3,
@@ -10948,7 +10932,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Mastorah مستورة",
+      "name": "Mastorah\nمستورة",
       "kind": "town",
       "px": 10498.5,
       "py": 8627.1,
@@ -10956,7 +10940,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al-Abwa الأبواء",
+      "name": "Al-Abwa\nالأبواء",
       "kind": "town",
       "px": 10545.8,
       "py": 8623.6,
@@ -10964,7 +10948,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Rabigh رابغ",
+      "name": "Rabigh\nرابغ",
       "kind": "town",
       "px": 10539.9,
       "py": 8685.1,
@@ -10972,7 +10956,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Thuwal ثول",
+      "name": "Thuwal\nثول",
       "kind": "town",
       "px": 10552.9,
       "py": 8790.4,
@@ -10980,7 +10964,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "King Abdullah Economic City مدينة الملك عبد الله الاقتصادية",
+      "name": "King Abdullah Economic City\nمدينة الملك عبد الله الاقتصادية",
       "kind": "town",
       "px": 10549.3,
       "py": 8754.9,
@@ -10988,7 +10972,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Khulais خليص",
+      "name": "Khulais\nخليص",
       "kind": "town",
       "px": 10595.4,
       "py": 8814.0,
@@ -10996,7 +10980,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Dahaban ذهبان",
+      "name": "Dahaban\nذهبان",
       "kind": "town",
       "px": 10552.9,
       "py": 8857.8,
@@ -11004,7 +10988,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Jeddah جدة",
+      "name": "Jeddah\nجدة",
       "kind": "city",
       "px": 10562.3,
       "py": 8935.9,
@@ -11012,7 +10996,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Makkah مكة",
+      "name": "Makkah\nمكة",
       "kind": "city",
       "px": 10681.8,
       "py": 8956.0,
@@ -11020,7 +11004,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Taif الطائف",
+      "name": "Taif\nالطائف",
       "kind": "city",
       "px": 10792.9,
       "py": 8982.0,
@@ -11028,7 +11012,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Jumum الجموم",
+      "name": "Al Jumum\nالجموم",
       "kind": "town",
       "px": 10659.3,
       "py": 8919.3,
@@ -11036,7 +11020,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "As Sayl al Kabir السيل الكبير",
+      "name": "As Sayl al Kabir\nالسيل الكبير",
       "kind": "town",
       "px": 10743.2,
       "py": 8918.1,
@@ -11044,7 +11028,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Madrakah مدركة",
+      "name": "Madrakah\nمدركة",
       "kind": "town",
       "px": 10716.0,
       "py": 8843.6,
@@ -11052,7 +11036,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Kamil الكامل",
+      "name": "Al Kamil\nالكامل",
       "kind": "town",
       "px": 10675.8,
       "py": 8790.4,
@@ -11060,7 +11044,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Mahani المحاني",
+      "name": "Al Mahani\nالمحاني",
       "kind": "town",
       "px": 10789.4,
       "py": 8750.2,
@@ -11068,7 +11052,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Ashayrah عشيرة",
+      "name": "Ashayrah\nعشيرة",
       "kind": "town",
       "px": 10828.4,
       "py": 8896.8,
@@ -11076,7 +11060,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Radwan رضوان",
+      "name": "Radwan\nرضوان",
       "kind": "town",
       "px": 10945.4,
       "py": 8822.3,
@@ -11084,7 +11068,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Khurmah الخرمة",
+      "name": "Al Khurmah\nالخرمة",
       "kind": "town",
       "px": 11082.6,
       "py": 8855.4,
@@ -11092,7 +11076,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Gharith الغريف",
+      "name": "Al Gharith\nالغريف",
       "kind": "town",
       "px": 11055.4,
       "py": 8920.5,
@@ -11100,7 +11084,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Turbah تربة",
+      "name": "Turbah\nتربة",
       "kind": "town",
       "px": 11008.1,
       "py": 8997.4,
@@ -11108,7 +11092,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Ranyah رنية",
+      "name": "Ranyah\nرنية",
       "kind": "town",
       "px": 11232.8,
       "py": 8986.8,
@@ -11116,7 +11100,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Qia قيا",
+      "name": "Qia\nقيا",
       "kind": "town",
       "px": 10893.4,
       "py": 9028.2,
@@ -11124,7 +11108,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Ash Shafa الشفا",
+      "name": "Ash Shafa\nالشفا",
       "kind": "town",
       "px": 10768.1,
       "py": 9027.0,
@@ -11132,7 +11116,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Abu Rakh أبو راكة",
+      "name": "Abu Rakh\nأبو راكة",
       "kind": "town",
       "px": 10930.1,
       "py": 9057.7,
@@ -11140,7 +11124,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Maysaan ميسان",
+      "name": "Maysaan\nميسان",
       "kind": "town",
       "px": 10865.0,
       "py": 9092.0,
@@ -11148,7 +11132,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Adham أضم",
+      "name": "Adham\nأضم",
       "kind": "town",
       "px": 10872.1,
       "py": 9151.2,
@@ -11156,7 +11140,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Ghomygah غميقة",
+      "name": "Ghomygah\nغميقة",
       "kind": "town",
       "px": 10797.6,
       "py": 9173.7,
@@ -11164,7 +11148,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Lith الليث",
+      "name": "Al Lith\nالليث",
       "kind": "town",
       "px": 10764.5,
       "py": 9204.4,
@@ -11172,7 +11156,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Almojermah المجيرمة",
+      "name": "Almojermah\nالمجيرمة",
       "kind": "town",
       "px": 10661.7,
       "py": 9145.3,
@@ -11180,7 +11164,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Almandaq المندق",
+      "name": "Almandaq\nالمندق",
       "kind": "town",
       "px": 10888.7,
       "py": 9212.7,
@@ -11188,7 +11172,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Qilwah قلوة",
+      "name": "Qilwah\nقلوة",
       "kind": "town",
       "px": 10933.6,
       "py": 9239.9,
@@ -11196,7 +11180,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Bahah الباحة",
+      "name": "Al Bahah\nالباحة",
       "kind": "city",
       "px": 10982.1,
       "py": 9231.6,
@@ -11204,7 +11188,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Baljurashi بلجرشي",
+      "name": "Baljurashi\nبلجرشي",
       "kind": "town",
       "px": 11001.0,
       "py": 9257.6,
@@ -11212,7 +11196,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Aqiq العقيق",
+      "name": "Al Aqiq\nالعقيق",
       "kind": "town",
       "px": 11012.8,
       "py": 9180.8,
@@ -11220,7 +11204,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Makhwah المخواة",
+      "name": "Al Makhwah\nالمخواة",
       "kind": "town",
       "px": 10970.3,
       "py": 9280.1,
@@ -11228,7 +11212,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Almuzaylif المظيلف",
+      "name": "Almuzaylif\nالمظيلف",
       "kind": "town",
       "px": 10905.2,
       "py": 9320.3,
@@ -11236,7 +11220,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Namerah نمرة",
+      "name": "Namerah\nنمرة",
       "kind": "town",
       "px": 11014.0,
       "py": 9315.6,
@@ -11244,7 +11228,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Qunfudhah القنفذة",
+      "name": "Al Qunfudhah\nالقنفذة",
       "kind": "town",
       "px": 10908.8,
       "py": 9400.8,
@@ -11252,7 +11236,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "AlQouz القوز",
+      "name": "AlQouz\nالقوز",
       "kind": "town",
       "px": 10952.5,
       "py": 9428.0,
@@ -11260,7 +11244,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Sabt Aljarah سبت الجارة",
+      "name": "Sabt Aljarah\nسبت الجارة",
       "kind": "town",
       "px": 10970.3,
       "py": 9371.2,
@@ -11268,7 +11252,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Almajaridah المجاردة",
+      "name": "Almajaridah\nالمجاردة",
       "kind": "town",
       "px": 11060.1,
       "py": 9399.6,
@@ -11276,7 +11260,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Bariq بارق",
+      "name": "Bariq\nبارق",
       "kind": "town",
       "px": 11063.7,
       "py": 9438.6,
@@ -11284,7 +11268,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Sabt Al Alayah سبت العلاية",
+      "name": "Sabt Al Alayah\nسبت العلاية",
       "kind": "town",
       "px": 11072.0,
       "py": 9312.1,
@@ -11292,7 +11276,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Bani Amr بني عمرو",
+      "name": "Bani Amr\nبني عمرو",
       "kind": "town",
       "px": 11088.5,
       "py": 9351.1,
@@ -11300,7 +11284,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Namas النماص",
+      "name": "Al Namas\nالنماص",
       "kind": "town",
       "px": 11111.0,
       "py": 9402.0,
@@ -11308,7 +11292,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Tanomah تنومة",
+      "name": "Tanomah\nتنومة",
       "kind": "town",
       "px": 11115.7,
       "py": 9436.3,
@@ -11316,7 +11300,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Billasmar بللسمر",
+      "name": "Billasmar\nبللسمر",
       "kind": "town",
       "px": 11122.8,
       "py": 9467.0,
@@ -11324,7 +11308,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Muhayil محايل عسير",
+      "name": "Muhayil\nمحايل عسير",
       "kind": "town",
       "px": 11087.3,
       "py": 9512.0,
@@ -11332,7 +11316,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Qana قنا",
+      "name": "Qana\nقنا",
       "kind": "town",
       "px": 11077.9,
       "py": 9553.4,
@@ -11340,7 +11324,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Amaq عمق",
+      "name": "Amaq\nعمق",
       "kind": "town",
       "px": 10980.9,
       "py": 9528.5,
@@ -11348,7 +11332,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Birk البرك",
+      "name": "Al Birk\nالبرك",
       "kind": "town",
       "px": 10992.7,
       "py": 9575.9,
@@ -11356,7 +11340,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Abha أبها",
+      "name": "Abha\nأبها",
       "kind": "city",
       "px": 11171.3,
       "py": 9568.8,
@@ -11364,7 +11348,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Ahad Rafidah أحد رفيدة",
+      "name": "Ahad Rafidah\nأحد رفيدة",
       "kind": "town",
       "px": 11228.0,
       "py": 9581.8,
@@ -11372,7 +11356,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Harajah الحرجة",
+      "name": "Al Harajah\nالحرجة",
       "kind": "town",
       "px": 11323.8,
       "py": 9633.8,
@@ -11380,7 +11364,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Dhahran Al Janub ظهران الجنوب",
+      "name": "Dhahran Al Janub\nظهران الجنوب",
       "kind": "town",
       "px": 11334.5,
       "py": 9690.6,
@@ -11388,7 +11372,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Shuqaiq الشقيق",
+      "name": "Al Shuqaiq\nالشقيق",
       "kind": "town",
       "px": 11082.6,
       "py": 9671.7,
@@ -11396,7 +11380,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Baish بيش",
+      "name": "Baish\nبيش",
       "kind": "town",
       "px": 11176.0,
       "py": 9734.4,
@@ -11404,7 +11388,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Sabya صبيا",
+      "name": "Sabya\nصبيا",
       "kind": "town",
       "px": 11187.8,
       "py": 9777.0,
@@ -11412,7 +11396,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Jazan جازان",
+      "name": "Jazan\nجازان",
       "kind": "city",
       "px": 11181.9,
       "py": 9820.7,
@@ -11420,7 +11404,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Damad ضمد",
+      "name": "Damad\nضمد",
       "kind": "town",
       "px": 11218.6,
       "py": 9788.8,
@@ -11428,7 +11412,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Abu Arish أبو عريش",
+      "name": "Abu Arish\nأبو عريش",
       "kind": "town",
       "px": 11232.8,
       "py": 9816.0,
@@ -11436,7 +11420,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Samtah صامطة",
+      "name": "Samtah\nصامطة",
       "kind": "town",
       "px": 11250.5,
       "py": 9883.4,
@@ -11444,7 +11428,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Fayfa فيفا",
+      "name": "Fayfa\nفيفا",
       "kind": "town",
       "px": 11277.7,
       "py": 9762.8,
@@ -11452,7 +11436,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Addayer الدائر",
+      "name": "Addayer\nالدائر",
       "kind": "town",
       "px": 11289.5,
       "py": 9745.0,
@@ -11460,7 +11444,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Bisha بيشة",
+      "name": "Bisha\nبيشة",
       "kind": "town",
       "px": 11185.5,
       "py": 9232.8,
@@ -11468,7 +11452,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Tabalah تبالة",
+      "name": "Tabalah\nتبالة",
       "kind": "town",
       "px": 11120.4,
       "py": 9230.4,
@@ -11476,7 +11460,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Samakh صمخ",
+      "name": "Samakh\nصمخ",
       "kind": "town",
       "px": 11220.9,
       "py": 9360.6,
@@ -11484,7 +11468,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Tathleeth تثليث",
+      "name": "Tathleeth\nتثليث",
       "kind": "town",
       "px": 11349.8,
       "py": 9320.3,
@@ -11492,7 +11476,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Jash جاش",
+      "name": "Jash\nجاش",
       "kind": "town",
       "px": 11313.2,
       "py": 9348.7,
@@ -11500,7 +11484,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Hamdhah الحمضة",
+      "name": "Al Hamdhah\nالحمضة",
       "kind": "town",
       "px": 11367.6,
       "py": 9409.1,
@@ -11508,7 +11492,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Madha المضة",
+      "name": "Al Madha\nالمضة",
       "kind": "town",
       "px": 11306.1,
       "py": 9455.2,
@@ -11516,7 +11500,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Yaara يعرى",
+      "name": "Yaara\nيعرى",
       "kind": "town",
       "px": 11257.6,
       "py": 9483.6,
@@ -11524,7 +11508,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Tereeb طريب",
+      "name": "Tereeb\nطريب",
       "kind": "town",
       "px": 11299.0,
       "py": 9510.8,
@@ -11532,7 +11516,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Amoah الأمواه",
+      "name": "Al Amoah\nالأمواه",
       "kind": "town",
       "px": 11380.6,
       "py": 9481.2,
@@ -11540,7 +11524,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "New Muwayh المويه الجديد",
+      "name": "New Muwayh\nالمويه الجديد",
       "kind": "town",
       "px": 11030.6,
       "py": 8757.3,
@@ -11548,7 +11532,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Dhalm ظلم",
+      "name": "Dhalm\nظلم",
       "kind": "town",
       "px": 11106.2,
       "py": 8701.7,
@@ -11556,7 +11540,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Afif عفيف",
+      "name": "Afif\nعفيف",
       "kind": "town",
       "px": 11243.4,
       "py": 8465.1,
@@ -11564,7 +11548,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Surayheah السريحية",
+      "name": "Al Surayheah\nالسريحية",
       "kind": "town",
       "px": 11087.3,
       "py": 8471.0,
@@ -11572,7 +11556,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Heelan هيلان",
+      "name": "Heelan\nهيلان",
       "kind": "town",
       "px": 11023.5,
       "py": 8530.1,
@@ -11580,7 +11564,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Difainah الدفينة",
+      "name": "Al Difainah\nالدفينة",
       "kind": "town",
       "px": 11080.2,
       "py": 8585.7,
@@ -11588,7 +11572,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Naseayef النصايف",
+      "name": "Al Naseayef\nالنصايف",
       "kind": "town",
       "px": 11040.0,
       "py": 8624.8,
@@ -11596,7 +11580,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Roknah الركنة",
+      "name": "Al Roknah\nالركنة",
       "kind": "town",
       "px": 11028.2,
       "py": 8579.8,
@@ -11604,7 +11588,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Albadreah البادرية",
+      "name": "Albadreah\nالبادرية",
       "kind": "town",
       "px": 11012.8,
       "py": 8657.9,
@@ -11612,7 +11596,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Hafir Kishb حفر كشب",
+      "name": "Hafir Kishb\nحفر كشب",
       "kind": "town",
       "px": 10924.2,
       "py": 8681.5,
@@ -11620,7 +11604,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Umm Aldoom أم الدوم",
+      "name": "Umm Aldoom\nأم الدوم",
       "kind": "town",
       "px": 10960.8,
       "py": 8720.6,
@@ -11628,7 +11612,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Nimran نمران",
+      "name": "Nimran\nنمران",
       "kind": "town",
       "px": 10910.0,
       "py": 8719.4,
@@ -11636,7 +11620,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Mahd adh Dhahab مهد الذهب",
+      "name": "Mahd adh Dhahab\nمهد الذهب",
       "kind": "town",
       "px": 10863.9,
       "py": 8542.0,
@@ -11644,7 +11628,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Ad Dumayriyah الضميرية",
+      "name": "Ad Dumayriyah\nالضميرية",
       "kind": "town",
       "px": 10783.4,
       "py": 8448.5,
@@ -11652,7 +11636,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Omaq العمق",
+      "name": "Al Omaq\nالعمق",
       "kind": "town",
       "px": 10892.2,
       "py": 8455.6,
@@ -11660,7 +11644,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Wadi Reem وادي ريم",
+      "name": "Wadi Reem\nوادي ريم",
       "kind": "town",
       "px": 10609.6,
       "py": 8454.4,
@@ -11668,7 +11652,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Alyutamah اليتمة",
+      "name": "Alyutamah\nاليتمة",
       "kind": "town",
       "px": 10645.1,
       "py": 8485.2,
@@ -11676,7 +11660,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Al Faqirah الفقير",
+      "name": "Al Faqirah\nالفقير",
       "kind": "town",
       "px": 10660.5,
       "py": 8562.1,
@@ -11684,7 +11668,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Wadi Al Fora'a وادي الفرع",
+      "name": "Wadi Al Fora'a\nوادي الفرع",
       "kind": "town",
       "px": 10672.3,
       "py": 8582.2,
@@ -11692,7 +11676,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "As Suwayriqiyah السويرقية",
+      "name": "As Suwayriqiyah\nالسويرقية",
       "kind": "town",
       "px": 10772.8,
       "py": 8577.4,
@@ -11700,7 +11684,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Arabia."
     },
     {
-      "name": "Madinah المدينة المنورة",
+      "name": "Madinah\nالمدينة المنورة",
       "kind": "city",
       "px": 10643,
       "py": 8353,
@@ -11708,7 +11692,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Furaysh الفريش",
+      "name": "Al Furaysh\nالفريش",
       "kind": "town",
       "px": 10582,
       "py": 8402,
@@ -11716,7 +11700,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Mindassah المندسة",
+      "name": "Al Mindassah\nالمندسة",
       "kind": "town",
       "px": 10588,
       "py": 8320,
@@ -11724,7 +11708,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Mulaylih المليليح",
+      "name": "Al Mulaylih\nالمليليح",
       "kind": "town",
       "px": 10567,
       "py": 8288,
@@ -11732,7 +11716,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "As Suwadirah الصويدرة",
+      "name": "As Suwadirah\nالصويدرة",
       "kind": "town",
       "px": 10737,
       "py": 8306,
@@ -11740,7 +11724,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Dther دثير",
+      "name": "Dther\nدثير",
       "kind": "town",
       "px": 10738,
       "py": 8267,
@@ -11748,7 +11732,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Henakiyah الحناكية",
+      "name": "Al Henakiyah\nالحناكية",
       "kind": "town",
       "px": 10812,
       "py": 8266,
@@ -11756,7 +11740,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Nkheel النخيل",
+      "name": "Al Nkheel\nالنخيل",
       "kind": "town",
       "px": 10803,
       "py": 8227,
@@ -11764,7 +11748,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Humaij الهيمج",
+      "name": "Al Humaij\nالهيمج",
       "kind": "town",
       "px": 10938,
       "py": 8240,
@@ -11772,7 +11756,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Bilghah بلغة",
+      "name": "Bilghah\nبلغة",
       "kind": "town",
       "px": 11007,
       "py": 8259,
@@ -11780,7 +11764,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Hisu الحسو",
+      "name": "Al Hisu\nالحسو",
       "kind": "town",
       "px": 11006,
       "py": 8325,
@@ -11788,7 +11772,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Talal طلال",
+      "name": "Talal\nطلال",
       "kind": "town",
       "px": 11073,
       "py": 8315,
@@ -11796,7 +11780,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Ash Shuwaytin الشواطين",
+      "name": "Ash Shuwaytin\nالشواطين",
       "kind": "town",
       "px": 11105,
       "py": 8367,
@@ -11804,7 +11788,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Sukhaiberah صخيبـرة",
+      "name": "Sukhaiberah\nصخيبـرة",
       "kind": "town",
       "px": 10945,
       "py": 8382,
@@ -11812,7 +11796,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Thrab ثرب",
+      "name": "Thrab\nثرب",
       "kind": "town",
       "px": 11030,
       "py": 8401,
@@ -11820,7 +11804,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Sufait صفيط",
+      "name": "Sufait\nصفيط",
       "kind": "town",
       "px": 10825,
       "py": 8126,
@@ -11828,7 +11812,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Ata عطا",
+      "name": "Ata\nعطا",
       "kind": "town",
       "px": 11213,
       "py": 8107,
@@ -11836,7 +11820,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Hulayfah As Sufla الحليفة السفلى",
+      "name": "Al Hulayfah As Sufla\nالحليفة السفلى",
       "kind": "town",
       "px": 10861,
       "py": 8039,
@@ -11844,7 +11828,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Figrah الفقرة",
+      "name": "Al Figrah\nالفقرة",
       "kind": "town",
       "px": 10497,
       "py": 8372,
@@ -11852,7 +11836,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Yanbu Al-Nakhal ينبع النخل",
+      "name": "Yanbu Al-Nakhal\nينبع النخل",
       "kind": "town",
       "px": 10429,
       "py": 8378,
@@ -11860,7 +11844,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Tal'at Naza تلعة نزا",
+      "name": "Tal'at Naza\nتلعة نزا",
       "kind": "town",
       "px": 10397,
       "py": 8365,
@@ -11868,7 +11852,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Nabah النباه",
+      "name": "Al Nabah\nالنباه",
       "kind": "town",
       "px": 10280,
       "py": 8377,
@@ -11876,7 +11860,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Shadakh الشدخ",
+      "name": "Al Shadakh\nالشدخ",
       "kind": "town",
       "px": 10279,
       "py": 8306,
@@ -11884,7 +11868,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Shabhah الشبحة",
+      "name": "Al Shabhah\nالشبحة",
       "kind": "town",
       "px": 10301,
       "py": 8285,
@@ -11892,7 +11876,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Alfera الفرع",
+      "name": "Alfera\nالفرع",
       "kind": "town",
       "px": 10362,
       "py": 8250,
@@ -11900,7 +11884,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Ais العيص",
+      "name": "Al Ais\nالعيص",
       "kind": "town",
       "px": 10371,
       "py": 8234,
@@ -11908,7 +11892,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Faqa'ali الفقعلي",
+      "name": "Al Faqa'ali\nالفقعلي",
       "kind": "town",
       "px": 10426,
       "py": 8315,
@@ -11916,7 +11900,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Umluj أملج",
+      "name": "Umluj\nأملج",
       "kind": "town",
       "px": 10216,
       "py": 8240,
@@ -11924,7 +11908,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Khuff خف",
+      "name": "Khuff\nخف",
       "kind": "town",
       "px": 10228,
       "py": 8184,
@@ -11932,7 +11916,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Hanak حنك",
+      "name": "Hanak\nحنك",
       "kind": "town",
       "px": 10165,
       "py": 8134,
@@ -11940,7 +11924,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Marameh المرامية",
+      "name": "Al Marameh\nالمرامية",
       "kind": "town",
       "px": 10325,
       "py": 8118,
@@ -11948,7 +11932,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Sulailah Juhainah سليلة جهينة",
+      "name": "Sulailah Juhainah\nسليلة جهينة",
       "kind": "town",
       "px": 10421,
       "py": 8141,
@@ -11956,7 +11940,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "As Salilah السليلة",
+      "name": "As Salilah\nالسليلة",
       "kind": "town",
       "px": 10443,
       "py": 8136,
@@ -11964,7 +11948,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Tara'ah ترعة",
+      "name": "Tara'ah\nترعة",
       "kind": "town",
       "px": 10430,
       "py": 8212,
@@ -11972,7 +11956,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Shajwa شجوى",
+      "name": "Shajwa\nشجوى",
       "kind": "town",
       "px": 10528,
       "py": 8235,
@@ -11980,7 +11964,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Zobran زبران",
+      "name": "Zobran\nزبران",
       "kind": "town",
       "px": 10574,
       "py": 8127,
@@ -11988,7 +11972,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Beda'a Ben Khalaf بدع بن خلف",
+      "name": "Beda'a Ben Khalaf\nبدع بن خلف",
       "kind": "town",
       "px": 10716,
       "py": 8101,
@@ -11996,7 +11980,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Samhah سمحة",
+      "name": "Samhah\nسمحة",
       "kind": "town",
       "px": 10594,
       "py": 8063,
@@ -12004,7 +11988,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Eshash العشاش",
+      "name": "Al Eshash\nالعشاش",
       "kind": "town",
       "px": 10599,
       "py": 8032,
@@ -12012,7 +11996,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Isharah عشيرة",
+      "name": "Isharah\nعشيرة",
       "kind": "town",
       "px": 10486,
       "py": 8014,
@@ -12020,7 +12004,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Masader مصادر",
+      "name": "Masader\nمصادر",
       "kind": "town",
       "px": 10353,
       "py": 8022,
@@ -12028,7 +12012,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Mogayra مغيراء",
+      "name": "Mogayra\nمغيراء",
       "kind": "town",
       "px": 10360,
       "py": 7956,
@@ -12036,7 +12020,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Fadhla فضلا",
+      "name": "Fadhla\nفضلا",
       "kind": "town",
       "px": 10338,
       "py": 7953,
@@ -12044,7 +12028,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "AlUla العلا",
+      "name": "AlUla\nالعلا",
       "kind": "town",
       "px": 10337,
       "py": 7924,
@@ -12052,7 +12036,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Hegra الحجر",
+      "name": "Hegra\nالحجر",
       "kind": "town",
       "px": 10332,
       "py": 7874,
@@ -12060,7 +12044,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Bada بدا",
+      "name": "Bada\nبدا",
       "kind": "town",
       "px": 10155,
       "py": 7857,
@@ -12068,7 +12052,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Faraah الفرعة",
+      "name": "Al Faraah\nالفرعة",
       "kind": "town",
       "px": 10181,
       "py": 7810,
@@ -12076,7 +12060,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Nashifah النشيفة",
+      "name": "Al Nashifah\nالنشيفة",
       "kind": "town",
       "px": 10212,
       "py": 7829,
@@ -12084,7 +12068,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Buriekah البريكة",
+      "name": "Al Buriekah\nالبريكة",
       "kind": "town",
       "px": 10311,
       "py": 7766,
@@ -12092,7 +12076,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Aradah عردة",
+      "name": "Aradah\nعردة",
       "kind": "town",
       "px": 10449,
       "py": 7837,
@@ -12100,7 +12084,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Jadid الجديد",
+      "name": "Al Jadid\nالجديد",
       "kind": "town",
       "px": 10491,
       "py": 7847,
@@ -12108,7 +12092,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Qarat Al-Hayran قارة الحيران",
+      "name": "Qarat Al-Hayran\nقارة الحيران",
       "kind": "town",
       "px": 10481,
       "py": 7790,
@@ -12116,7 +12100,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Al Kutayb الكتيب",
+      "name": "Al Kutayb\nالكتيب",
       "kind": "town",
       "px": 10513,
       "py": 7747,
@@ -12124,7 +12108,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Tayma تيماء",
+      "name": "Tayma\nتيماء",
       "kind": "town",
       "px": 10444,
       "py": 7716,
@@ -12132,7 +12116,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Mudaysis مديسيس",
+      "name": "Mudaysis\nمديسيس",
       "kind": "town",
       "px": 10376,
       "py": 7697,
@@ -12140,7 +12124,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Jarish جريش",
+      "name": "Jarish\nجريش",
       "kind": "town",
       "px": 10449,
       "py": 7636,
@@ -12148,7 +12132,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "As Suwwanah الصوانة",
+      "name": "As Suwwanah\nالصوانة",
       "kind": "town",
       "px": 10470,
       "py": 7675,
@@ -12156,7 +12140,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, northern Hejaz."
     },
     {
-      "name": "Sa'dah صعدة",
+      "name": "Sa'dah\nصعدة",
       "kind": "town",
       "px": 11394.9,
       "py": 9816.8,
@@ -12164,7 +12148,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Harad حرض",
+      "name": "Harad\nحرض",
       "kind": "town",
       "px": 11271.9,
       "py": 9917.6,
@@ -12172,7 +12156,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Huth حوث",
+      "name": "Huth\nحوث",
       "kind": "town",
       "px": 11437.1,
       "py": 9952.7,
@@ -12180,7 +12164,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Al-Mahabishah المحابشة",
+      "name": "Al-Mahabishah\nالمحابشة",
       "kind": "town",
       "px": 11339.8,
       "py": 10006.6,
@@ -12188,7 +12172,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Hajjah حجة",
+      "name": "Hajjah\nحجة",
       "kind": "town",
       "px": 11370.3,
       "py": 10054.7,
@@ -12196,7 +12180,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Amran عمران",
+      "name": "Amran\nعمران",
       "kind": "town",
       "px": 11434.8,
       "py": 10060.5,
@@ -12204,7 +12188,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Sanaa صنعاء",
+      "name": "Sanaa\nصنعاء",
       "kind": "city",
       "px": 11480.5,
       "py": 10119.1,
@@ -12212,7 +12196,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Bajil باجل",
+      "name": "Bajil\nباجل",
       "kind": "town",
       "px": 11312.9,
       "py": 10174.2,
@@ -12220,7 +12204,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Al Hudaydah الحديدة",
+      "name": "Al Hudaydah\nالحديدة",
       "kind": "city",
       "px": 11254.3,
       "py": 10224.6,
@@ -12228,7 +12212,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Alqabin القبن",
+      "name": "Alqabin\nالقبن",
       "kind": "town",
       "px": 11365.6,
       "py": 10245.7,
@@ -12236,7 +12220,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Bayt al Faqih بيت الفقيه",
+      "name": "Bayt al Faqih\nبيت الفقيه",
       "kind": "town",
       "px": 11318.8,
       "py": 10276.2,
@@ -12244,7 +12228,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Ma'bar معبر",
+      "name": "Ma'bar\nمعبر",
       "kind": "town",
       "px": 11496.9,
       "py": 10224.6,
@@ -12252,7 +12236,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Zabid زبيد",
+      "name": "Zabid\nزبيد",
       "kind": "town",
       "px": 11317.6,
       "py": 10335.9,
@@ -12260,7 +12244,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Al Jarrahi الجراحي",
+      "name": "Al Jarrahi\nالجراحي",
       "kind": "town",
       "px": 11332.8,
       "py": 10350.0,
@@ -12268,7 +12252,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Yarim يريم",
+      "name": "Yarim\nيريم",
       "kind": "town",
       "px": 11509.8,
       "py": 10319.5,
@@ -12276,7 +12260,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Ibb إب",
+      "name": "Ibb\nإب",
       "kind": "city",
       "px": 11472.3,
       "py": 10380.5,
@@ -12284,7 +12268,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Al Qa'idah القاعدة",
+      "name": "Al Qa'idah\nالقاعدة",
       "kind": "town",
       "px": 11466.4,
       "py": 10415.6,
@@ -12292,7 +12276,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Al Khawkhah الخوخة",
+      "name": "Al Khawkhah\nالخوخة",
       "kind": "town",
       "px": 11307.0,
       "py": 10407.4,
@@ -12300,7 +12284,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Taizz تعز",
+      "name": "Taizz\nتعز",
       "kind": "city",
       "px": 11445.3,
       "py": 10453.1,
@@ -12308,7 +12292,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Mocha المخا",
+      "name": "Mocha\nالمخا",
       "kind": "town",
       "px": 11305.9,
       "py": 10501.2,
@@ -12316,7 +12300,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "At Turbah التربة",
+      "name": "At Turbah\nالتربة",
       "kind": "town",
       "px": 11465.2,
       "py": 10522.3,
@@ -12324,7 +12308,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Dhubab ذباب",
+      "name": "Dhubab\nذباب",
       "kind": "town",
       "px": 11335.2,
       "py": 10571.5,
@@ -12332,7 +12316,7 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, western Yemen."
     },
     {
-      "name": "Paphos Πάφος",
+      "name": "Paphos\nΠάφος",
       "kind": "city",
       "px": 9335,
       "py": 6191,
@@ -12340,12 +12324,162 @@
       "notes": "Recovered visually from Afro-Eurasia PSD, Cyprus."
     },
     {
-      "name": "Larnaca Λάρνακα",
+      "name": "Larnaca\nΛάρνακα",
       "kind": "city",
       "px": 9553,
       "py": 6159,
       "anchor": "manual-visual",
       "notes": "Recovered visually from Afro-Eurasia PSD, Cyprus."
+    },
+    {
+      "name": "T’amt’ra\nტამტრა\nTrebizond\nΤραπεζούντα",
+      "kind": "city",
+      "px": 10663,
+      "py": 4752,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "parts": [
+        {
+          "name": "Trebizond\nΤραπεζούντα",
+          "px": 10663.5,
+          "py": 4735
+        }
+      ],
+      "textPx": 10663.5,
+      "textPy": 4735,
+      "anchor": "manual-geographic",
+      "lat": 41.007286,
+      "lon": 39.711368
+    },
+    {
+      "name": "Rizini\nრიზინი\nRizounta\nΡιζούντα",
+      "kind": "city",
+      "px": 10809,
+      "py": 4748,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "parts": [
+        {
+          "name": "Rizounta\nΡιζούντα",
+          "px": 10809,
+          "py": 4730
+        }
+      ],
+      "textPx": 10809,
+      "textPy": 4730,
+      "anchor": "manual-geographic",
+      "lat": 41.023869,
+      "lon": 40.513187
+    },
+    {
+      "name": "Art'asheni\nარტაშენი\nArdashen\nԱրտաշեն",
+      "kind": "town",
+      "px": 10895,
+      "py": 4691,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "parts": [
+        {
+          "name": "Ardashen\nԱրտաշեն",
+          "px": 10895,
+          "py": 4691
+        }
+      ],
+      "anchor": "manual-geographic",
+      "lat": 41.1906,
+      "lon": 40.9794
+    },
+    {
+      "name": "Art’vini\nარტვინი\nArtvini\nართვინი",
+      "kind": "town",
+      "px": 11046,
+      "py": 4709,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "parts": [
+        {
+          "name": "Artvini\nართვინი",
+          "px": 11046,
+          "py": 4693
+        }
+      ],
+      "textPx": 11046,
+      "textPy": 4693,
+      "anchor": "manual-geographic",
+      "lat": 41.185327,
+      "lon": 41.81477
+    },
+    {
+      "name": "Atina",
+      "kind": "town",
+      "px": 3432,
+      "py": 5270.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 41.18019,
+      "lon": 40.88663,
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Tumbutu\nTin Bukt\nⵜⴾⴱⵏⵜ",
+      "kind": "town",
+      "px": 2886.5,
+      "py": 9829.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "parts": [
+        {
+          "name": "Tumbutu Tin Bukt ⵜⴾⴱⵏⵜ",
+          "px": 2886.5,
+          "py": 9829.5
+        }
+      ],
+      "anchor": "manual-geographic",
+      "lat": 16.77348,
+      "lon": -3.00742,
+      "notes": "Settlement centre: https://www.geonames.org/2449067"
     }
   ],
   "controlPoints": [
@@ -12555,6 +12689,14 @@
     "Korçë",
     "Korytsa",
     "Kamışlı",
-    "Камышлы"
+    "Камышлы",
+    "Trebizond Τραπεζούντα",
+    "T’amt’ra ტამტრა Trebizond Τραπεζούντα",
+    "Rizounta Ριζούντα",
+    "Rizini რიზინი Rizounta Ριζούντα",
+    "Ardashen Արտաշեն",
+    "Art'asheni არტაშენი",
+    "Artvini ართვინი",
+    "Tumbutu Tin Bukt ⵜⴾⴱⵏⵜ"
   ]
 }

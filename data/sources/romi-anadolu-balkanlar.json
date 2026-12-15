@@ -492,7 +492,14 @@
     "р",
     "ˇ",
     "ი",
-    "Mığon"
+    "Mığon",
+    "T’amt’ra ტამტრა",
+    "Rizounta Ριζούντα",
+    "Rizini რიზინი",
+    "Ardashen Արտաշեն",
+    "Art'asheni არტაშენი",
+    "Artvini ართვინი",
+    "Atina"
   ],
   "joinToNearest": [
     {
@@ -548,13 +555,13 @@
       "lon": 20.5122
     },
     {
-      "name": "Datça Στάδια",
+      "name": "Datça\nΣτάδια",
       "note": "Datça, Turkey",
       "lat": 36.7364,
       "lon": 27.6844
     },
     {
-      "name": "Kemer Ίδυρος",
+      "name": "Kemer\nΊδυρος",
       "note": "Kemer, Antalya, Turkey",
       "lat": 36.5979,
       "lon": 30.5603
@@ -566,13 +573,13 @@
       "lon": 32.8733
     },
     {
-      "name": "Tartus طرطوس",
+      "name": "Tartus\nطرطوس",
       "note": "Tartus, Syria",
       "lat": 34.889,
       "lon": 35.8866
     },
     {
-      "name": "Bane بانە",
+      "name": "Bane\nبانە",
       "note": "Baneh, Iran",
       "lat": 35.9975,
       "lon": 45.8853
@@ -584,43 +591,43 @@
       "lon": 52.3507
     },
     {
-      "name": "Gars Կարս",
+      "name": "Gars\nԿարս",
       "note": "Kars, Turkey",
       "lat": 40.6013,
       "lon": 43.0975
     },
     {
-      "name": "Batumi ბათუმი",
+      "name": "Batumi\nბათუმი",
       "note": "Batumi, Georgia",
       "lat": 41.6168,
       "lon": 41.6367
     },
     {
-      "name": "Qızlar Къызлар",
+      "name": "Qızlar\nКъызлар",
       "note": "Kizlyar, Dagestan",
       "lat": 43.8484,
       "lon": 46.7128
     },
     {
-      "name": "Ästerxan Әстерхан",
+      "name": "Ästerxan\nӘстерхан",
       "note": "Astrakhan, Russia",
       "lat": 46.3497,
       "lon": 48.0408
     },
     {
-      "name": "Elst Элст",
+      "name": "Elst\nЭлст",
       "note": "Elista, Kalmykia",
       "lat": 46.3078,
       "lon": 44.2558
     },
     {
-      "name": "Yalta Ялта",
+      "name": "Yalta\nЯлта",
       "note": "Yalta, Crimea",
       "lat": 44.4952,
       "lon": 34.1663
     },
     {
-      "name": "Uman' Умань",
+      "name": "Uman'\nУмань",
       "note": "Uman, Ukraine",
       "lat": 48.7484,
       "lon": 30.2218
@@ -638,7 +645,7 @@
       "lon": 35.9176
     },
     {
-      "name": "Joškar-Ola Йошкар-Ола",
+      "name": "Joškar-Ola\nЙошкар-Ола",
       "note": "Yoshkar-Ola, Mari El",
       "lat": 56.6318,
       "lon": 47.8999

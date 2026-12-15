@@ -130,13 +130,13 @@
       "lon": 30.9438
     },
     {
-      "name": "Panouf Rēs Ⲡⲁⲛⲟⲩϥ Ⲣⲏⲥ",
+      "name": "Panouf Rēs\nⲠⲁⲛⲟⲩϥ Ⲣⲏⲥ",
       "note": "Menouf, Monufia",
       "lat": 30.4658,
       "lon": 30.9308
     },
     {
-      "name": "Tōkhi Ⲧⲱϧⲓ",
+      "name": "Tōkhi\nⲦⲱϧⲓ",
       "note": "Toukh, Qalyubia",
       "lat": 30.3539,
       "lon": 31.2007
@@ -148,13 +148,13 @@
       "lon": 31.5667
     },
     {
-      "name": "Halvan Ϩⲁⲗⲃⲁⲛ",
+      "name": "Halvan\nϨⲁⲗⲃⲁⲛ",
       "note": "Helwan",
       "lat": 29.8453,
       "lon": 31.3333
     },
     {
-      "name": "Petpeh Ⲡⲉⲧⲡⲉϩ",
+      "name": "Petpeh\nⲠⲉⲧⲡⲉϩ",
       "note": "Atfih (Aphroditopolis)",
       "lat": 29.4167,
       "lon": 31.25
@@ -172,7 +172,7 @@
       "lon": 30.8441
     },
     {
-      "name": "Ehnēs Ϩⲛⲏⲥ",
+      "name": "Ehnēs\nϨⲛⲏⲥ",
       "note": "Ihnasya el-Medina (Herakleopolis)",
       "lat": 29.0875,
       "lon": 30.9444
