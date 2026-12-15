@@ -1,0 +1,442 @@
+{
+  "psd": "sources/Aotearoa (2) (2) (1).psd",
+  "added": "2026-12-15T00:29:16Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 14,
+      "maxSize": 16,
+      "count": 51,
+      "examples": [
+        "Moeraki @772,2041",
+        "Kaikōura @1158,1484",
+        "Whakaoriori @1429,1215",
+        "Porangahau @1560,1097",
+        "Taniwaka @1492,1077"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 17,
+      "maxSize": 19,
+      "count": 15,
+      "examples": [
+        "Waihōpai @430,2245",
+        "Waiharakeke @1196,1315",
+        "Orongomai @1351,1243",
+        "Te Papa-i-Oea @1422,1106",
+        "Whanganui @1344,1056"
+      ],
+      "suggestedFrom": "afro-eurasia"
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 7,
+      "examples": [
+        "Rēkohu @2366,1792",
+        "Rangiaotea @2402,1868",
+        "Te Ika-a-Māui @1479,916",
+        "Te Waipounamu @753,1769",
+        "Motu Maha @120,3146"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 22,
+      "maxSize": 24,
+      "count": 3,
+      "examples": [
+        "Ōtautahi @1009,1684",
+        "Te Whanganui-a-Tara @1308,1271",
+        "Tāmaki Makaurau @1306,488"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 3,
+      "examples": [
+        "Ōtepoti @723,2137",
+        "Tauranga @1497,635",
+        "Kirikiriroa @1377,651"
+      ],
+      "suggestedFrom": "celticland"
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [
+    {
+      "name": "Te Ika-a-Māui",
+      "kind": "region",
+      "px": 1478.5,
+      "py": 916,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Te Waipounamu",
+      "kind": "region",
+      "px": 753,
+      "py": 1768.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Motu Maha",
+      "kind": "region",
+      "px": 119.5,
+      "py": 3146,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Motu Ihupuku",
+      "kind": "region",
+      "px": 541,
+      "py": 3550.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Rakiura",
+      "kind": "region",
+      "px": 374.5,
+      "py": 2375,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Tūranga-nui-a-Kiwa",
+      "kind": "city",
+      "px": 1749.5,
+      "py": 832.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": -38.6533,
+      "lon": 178.0042,
+      "anchor": "manual-geographic",
+      "notes": "Manual approximate city-centre correction"
+    },
+    {
+      "name": "Te Rotorua-nui-a-Kahumatamomoe",
+      "kind": "city",
+      "px": 1509,
+      "py": 746.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": -38.1351,
+      "lon": 176.2545,
+      "anchor": "manual-geographic",
+      "notes": "Manual geographic correction after visual review"
+    },
+    {
+      "name": "Tāmaki Makaurau",
+      "kind": "city",
+      "px": 1305.5,
+      "py": 487.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": -36.8485,
+      "lon": 174.7635,
+      "anchor": "manual-geographic",
+      "notes": "Manual geographic correction after visual review"
+    },
+    {
+      "name": "Rēkohu",
+      "kind": "region",
+      "px": 2365.5,
+      "py": 1792,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "manual": true,
+      "lat": -43.9,
+      "lon": -176.4833,
+      "anchor": "manual-geographic",
+      "notes": "Manual geographic correction after visual review"
+    },
+    {
+      "name": "Rangiaotea",
+      "kind": "region",
+      "px": 2402,
+      "py": 1867.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "manual": true,
+      "lat": -44.2875,
+      "lon": -176.22,
+      "anchor": "manual-geographic",
+      "notes": "Manual geographic correction after visual review"
+    },
+    {
+      "name": "Whangārei-Terenga-Parāoa",
+      "kind": "city",
+      "px": 1359,
+      "py": 317,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": -35.725,
+      "lon": 174.3236,
+      "anchor": "manual-geographic",
+      "notes": "Manual geographic correction after visual review"
+    },
+    {
+      "name": "Te Rae o Papamoa",
+      "kind": "town",
+      "px": 1516,
+      "py": 683.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": -37.733,
+      "lon": 176.3,
+      "anchor": "manual-geographic",
+      "notes": "Manual geographic correction after visual review"
+    },
+    {
+      "name": "Ōpōtiki",
+      "kind": "town",
+      "px": 1651,
+      "py": 719.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": -38.0042,
+      "lon": 177.2872,
+      "anchor": "manual-geographic",
+      "notes": "Manual geographic correction after visual review"
+    }
+  ],
+  "controlPoints": [
+    {
+      "label": "Te Rerenga Wairua / Cape Reinga — provisional label centre",
+      "px": 1023.5,
+      "py": 89.5,
+      "lat": -34.433,
+      "lon": 172.683
+    },
+    {
+      "label": "Kaitāia — provisional label centre",
+      "px": 1102.5,
+      "py": 204,
+      "lat": -35.12,
+      "lon": 173.27
+    },
+    {
+      "label": "Tāmaki Makaurau / Auckland — provisional label centre",
+      "px": 1305.5,
+      "py": 487.5,
+      "lat": -36.8485,
+      "lon": 174.7635
+    },
+    {
+      "label": "Kirikiriroa / Hamilton — provisional label centre",
+      "px": 1376.5,
+      "py": 651,
+      "lat": -37.7833,
+      "lon": 175.2833
+    },
+    {
+      "label": "Tauranga — provisional label centre",
+      "px": 1496.5,
+      "py": 635,
+      "lat": -37.6861,
+      "lon": 176.1667
+    },
+    {
+      "label": "Taupō — provisional label centre",
+      "px": 1482,
+      "py": 812.5,
+      "lat": -38.6833,
+      "lon": 176.0833
+    },
+    {
+      "label": "Ngāmotu / New Plymouth — provisional label centre",
+      "px": 1211.5,
+      "py": 877.5,
+      "lat": -39.0578,
+      "lon": 174.0742
+    },
+    {
+      "label": "Te Whanganui-a-Tara / Wellington — provisional label centre",
+      "px": 1308,
+      "py": 1270.5,
+      "lat": -41.2866,
+      "lon": 174.7756
+    },
+    {
+      "label": "Whakatū / Nelson — provisional label centre",
+      "px": 1102.5,
+      "py": 1271.5,
+      "lat": -41.2708,
+      "lon": 173.284
+    },
+    {
+      "label": "Māwhera / Greymouth — provisional label centre",
+      "px": 821.5,
+      "py": 1488.5,
+      "lat": -42.46,
+      "lon": 171.2
+    },
+    {
+      "label": "Ōtautahi / Christchurch — provisional label centre",
+      "px": 1009,
+      "py": 1683.5,
+      "lat": -43.532,
+      "lon": 172.6366
+    },
+    {
+      "label": "Ōtepoti / Dunedin — provisional label centre",
+      "px": 723,
+      "py": 2136.5,
+      "lat": -45.8742,
+      "lon": 170.5036
+    },
+    {
+      "label": "Waihōpai / Invercargill — provisional label centre",
+      "px": 429.5,
+      "py": 2245,
+      "lat": -46.413,
+      "lon": 168.353
+    }
+  ],
+  "exclude": [
+    "Rēkohu",
+    "Rangiaotea",
+    "Te Ika-a-Māui",
+    "Te Waipounamu",
+    "Motu Maha",
+    "Motu Ihupuku",
+    "Rakiura",
+    "Tūranga-nui-a-Kiwa",
+    "Te Rotorua-nui- a-Kahumatamomoe",
+    "Tāmaki Makaurau",
+    "Whangārei-Terenga-Parāoa",
+    "Te Rae o Papamoa",
+    "Ōpōtiki"
+  ]
+}
