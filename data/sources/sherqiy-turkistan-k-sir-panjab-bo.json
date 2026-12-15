@@ -158,7 +158,2497 @@
     }
   ],
   "joinToNearest": [],
-  "extraLabels": [],
+  "extraLabels": [
+    {
+      "name": "Altay ئالتاي",
+      "kind": "city",
+      "px": 1487,
+      "py": 111,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 47.85,
+      "lon": 88.13,
+      "anchor": "manual-geographic",
+      "notes": "Manual approximate urban-centre correction"
+    },
+    {
+      "name": "Aqsu ئاقسۇ",
+      "kind": "city",
+      "px": 769,
+      "py": 962.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 41.17,
+      "lon": 80.27,
+      "anchor": "manual-geographic",
+      "notes": "Manual approximate urban-centre correction"
+    },
+    {
+      "name": "Chöchek چۆچەك",
+      "kind": "city",
+      "px": 1017.5,
+      "py": 255.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 46.75,
+      "lon": 82.98,
+      "anchor": "manual-geographic",
+      "notes": "Manual approximate urban-centre correction"
+    },
+    {
+      "name": "Ghulja غۇلجا",
+      "kind": "city",
+      "px": 866,
+      "py": 623.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.91,
+      "lon": 81.32,
+      "anchor": "manual-geographic",
+      "notes": "Manual approximate urban-centre correction"
+    },
+    {
+      "name": "Korla كورلا",
+      "kind": "city",
+      "px": 1305,
+      "py": 888.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 41.7606,
+      "lon": 86.1523,
+      "anchor": "manual-geographic",
+      "notes": "Manual approximate urban-centre correction"
+    },
+    {
+      "name": "Qaramay قاراماي",
+      "kind": "city",
+      "px": 1191,
+      "py": 412,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 45.5847,
+      "lon": 84.8872,
+      "anchor": "manual-geographic",
+      "notes": "Manual approximate urban-centre correction"
+    },
+    {
+      "name": "Qeshqer قەشقەر",
+      "kind": "city",
+      "px": 380,
+      "py": 1207.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 16,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 39.4707,
+      "lon": 75.9895,
+      "anchor": "manual-geographic",
+      "notes": "Manual approximate urban-centre correction"
+    },
+    {
+      "name": "Qumul قۇمۇل",
+      "kind": "city",
+      "px": 1976,
+      "py": 761,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 42.8339,
+      "lon": 93.506,
+      "anchor": "manual-geographic",
+      "notes": "Manual approximate urban-centre correction"
+    },
+    {
+      "name": "Xoten خوتەن",
+      "kind": "city",
+      "px": 740,
+      "py": 1436.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.1075,
+      "lon": 79.9355,
+      "anchor": "manual-geographic",
+      "notes": "Manual approximate urban-centre correction"
+    },
+    {
+      "name": "Ürümchi ئۈرۈمچى",
+      "kind": "city",
+      "px": 1439,
+      "py": 633.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.82,
+      "lon": 87.62,
+      "anchor": "manual-geographic",
+      "notes": "Manual approximate urban-centre correction"
+    },
+    {
+      "name": "Bortal بۆرتال",
+      "kind": "town",
+      "px": 934,
+      "py": 499,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 44.8933,
+      "lon": 82.0699,
+      "anchor": "manual-geographic",
+      "notes": "Approximate settlement-centre geographic correction"
+    },
+    {
+      "name": "Küytun كۈيتۇن",
+      "kind": "town",
+      "px": 1192,
+      "py": 560,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 44.426,
+      "lon": 84.903,
+      "anchor": "manual-geographic",
+      "notes": "Approximate settlement-centre geographic correction"
+    },
+    {
+      "name": "Shixu شىخۇ",
+      "kind": "town",
+      "px": 1151.5,
+      "py": 575,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 44.4311,
+      "lon": 84.6762,
+      "anchor": "manual-geographic",
+      "notes": "Approximate settlement-centre geographic correction"
+    },
+    {
+      "name": "Artush ئاتۇش",
+      "kind": "town",
+      "px": 396.5,
+      "py": 1135,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 39.7153,
+      "lon": 76.166,
+      "anchor": "manual-geographic",
+      "notes": "Settlement anchor: https://www.openstreetmap.org/node/244076063"
+    },
+    {
+      "name": "Turpan تۇرپان",
+      "kind": "town",
+      "px": 1581.5,
+      "py": 745.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 42.9425,
+      "lon": 89.1796,
+      "anchor": "manual-geographic",
+      "notes": "Settlement anchor: https://www.openstreetmap.org/node/244082008"
+    },
+    {
+      "name": "Qughushlugh قۇغۇشلۇغ",
+      "kind": "town",
+      "px": 395,
+      "py": 1374,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.848976767854836,
+      "lon": 75.78030385992535,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 100 (361.5, 1372.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Üch Qarasu ئۈچ قاراسۇ",
+      "kind": "town",
+      "px": 1152,
+      "py": 281,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 46.685254884905255,
+      "lon": 84.06936896997392,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 89 (1116.5, 281.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Sheydulla شەيدۇللا",
+      "kind": "town",
+      "px": 563,
+      "py": 1521,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 36.40543916012251,
+      "lon": 77.99804048539531,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 103 (563.5, 1537.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Qatw قاتۋ",
+      "kind": "town",
+      "px": 1136,
+      "py": 393,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 45.98061794012282,
+      "lon": 84.28894685368381,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 86 (1136.5, 374.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Duwa دۇۋا",
+      "kind": "town",
+      "px": 645,
+      "py": 1455,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 36.98615687968627,
+      "lon": 78.89830980860587,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 102 (645.5, 1471.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Shixshu شىخشۇ",
+      "kind": "town",
+      "px": 448,
+      "py": 1458,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 36.968623882376285,
+      "lon": 76.72448875987791,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 97 (447.5, 1473.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Lopköl لوپكۆل",
+      "kind": "town",
+      "px": 1735.5,
+      "py": 1049.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 40.46082846010313,
+      "lon": 90.8653044707952,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 43 (1735.5, 1065.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Qash Qowuq / Yùménguān قاش قوۋۇق / 玉門關",
+      "kind": "town",
+      "px": 2008,
+      "py": 1064,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 40.343837306475265,
+      "lon": 93.86254258343527,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 117 (2008.5, 1079.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Bayqurut بايقۇرۇت",
+      "kind": "town",
+      "px": 336.5,
+      "py": 1102,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 40.00845737269003,
+      "lon": 75.50583150528799,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 23 (336.5, 1119.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Kümüsh كۈمۈش",
+      "kind": "town",
+      "px": 1497.5,
+      "py": 868,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 42.2318614299159,
+      "lon": 88.25232765464743,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 39 (1497.5, 850.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Toqquztara توققۇزتارا",
+      "kind": "town",
+      "px": 948,
+      "py": 713,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.47868413241492,
+      "lon": 82.2249147468108,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 32 (948.5, 695.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Pichan پىچان",
+      "kind": "town",
+      "px": 1680,
+      "py": 753.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 42.88656741824031,
+      "lon": 90.26146529059298,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 40 (1680.5, 769.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Sentey سەنتەي",
+      "kind": "town",
+      "px": 1556,
+      "py": 607.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 44.04139471289614,
+      "lon": 88.90008241159163,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 64 (1556.5, 624.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Tatirang تاتىراڭ",
+      "kind": "town",
+      "px": 1263.5,
+      "py": 1284,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 38.470218316149875,
+      "lon": 85.69424530942715,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 112 (1264.5, 1300.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Yarkent ياركەنت",
+      "kind": "town",
+      "px": 495.5,
+      "py": 1289,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 38.42724769417741,
+      "lon": 77.26245457496715,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 8 (496.5, 1305.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Yamansu يامانسۇ",
+      "kind": "town",
+      "px": 2009,
+      "py": 879,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 41.86516971737472,
+      "lon": 93.87352147762076,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 49 (2009.5, 895.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Mughalla مۇغاللا",
+      "kind": "town",
+      "px": 902,
+      "py": 1469,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 36.86334109760759,
+      "lon": 81.71988561427804,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 109 (902.5, 1485.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Qaradöwe قارادۆۋە",
+      "kind": "town",
+      "px": 1919,
+      "py": 787,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 42.89460726587417,
+      "lon": 92.88542100092623,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 48 (1919.5, 768.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Köjey كۆجەي",
+      "kind": "town",
+      "px": 1492.5,
+      "py": 733.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.05518410569037,
+      "lon": 88.19743318371997,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 38 (1492.5, 748.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Aqchi ئاقچى",
+      "kind": "town",
+      "px": 603.5,
+      "py": 991.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 40.93504844986588,
+      "lon": 78.44817514700058,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 18 (604.5, 1008.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Guma گۇما",
+      "kind": "town",
+      "px": 590,
+      "py": 1381,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.63203177092281,
+      "lon": 78.29447062840366,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 101 (590.5, 1397.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Achchan ئاچچان",
+      "kind": "town",
+      "px": 1243.5,
+      "py": 1422.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.27486752986998,
+      "lon": 85.47466742571726,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 114 (1244.5, 1438.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Chira چىرا",
+      "kind": "town",
+      "px": 821,
+      "py": 1453.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.00368583695602,
+      "lon": 80.83059518525296,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 108 (821.5, 1469.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Nom نوم",
+      "kind": "town",
+      "px": 2108.5,
+      "py": 649,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.725025573259714,
+      "lon": 94.96043200198474,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 52 (2108.5, 664.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Maytagh مايتاغ",
+      "kind": "town",
+      "px": 1191,
+      "py": 610,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 44.30898727762928,
+      "lon": 84.89278603388603,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 91 (1191.5, 590.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Qarasheher قاراشەھەر",
+      "kind": "town",
+      "px": 1343,
+      "py": 853,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 42.07729423409479,
+      "lon": 86.56157795008123,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 5 (1343.5, 869.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Yopurgha يوپۇرغا",
+      "kind": "town",
+      "px": 448.5,
+      "py": 1227.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 39.239304932175585,
+      "lon": 76.7464465482489,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 9 (449.5, 1210.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Qaramghay قارامغاي",
+      "kind": "town",
+      "px": 1455.5,
+      "py": 268.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 46.65513473277221,
+      "lon": 87.79121409885664,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 66 (1455.5, 285.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Tashqin تاشقىن",
+      "kind": "town",
+      "px": 1726,
+      "py": 367,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 46.18612531775339,
+      "lon": 90.76649442312574,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 72 (1726.5, 347.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Qashtëshi قاشتېشى",
+      "kind": "town",
+      "px": 739.5,
+      "py": 1566.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 36.31706947028538,
+      "lon": 79.94130475622788,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 106 (740.5, 1547.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Zzevzzar ذەۋذار",
+      "kind": "town",
+      "px": 328,
+      "py": 1415,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.318515420353656,
+      "lon": 75.41800035180403,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 99 (328.5, 1433.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Tömürtam تۆمۈرتام",
+      "kind": "town",
+      "px": 1151,
+      "py": 335,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 46.14812615013592,
+      "lon": 84.45363026646623,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 88 (1151.5, 352.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Künes كۈنەس",
+      "kind": "town",
+      "px": 1043.5,
+      "py": 685,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.430888649266876,
+      "lon": 83.2679096944328,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 30 (1043.5, 701.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Tumshuq تۇمشۇق",
+      "kind": "town",
+      "px": 658,
+      "py": 1118,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 39.87384155542992,
+      "lon": 79.04103543301731,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 14 (658.5, 1135.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Gurtu گۇرتۇ",
+      "kind": "town",
+      "px": 1101,
+      "py": 546,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 44.528445762849614,
+      "lon": 83.9046855571915,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 93 (1101.5, 562.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Chëpeyze چېپەيزە",
+      "kind": "town",
+      "px": 1155,
+      "py": 499.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 44.894970585092636,
+      "lon": 84.49754584320821,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 92 (1155.5, 515.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Chongqun چوڭقۇر",
+      "kind": "town",
+      "px": 1396,
+      "py": 74.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 48.11130648215917,
+      "lon": 87.14345934191246,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 76 (1396.5, 89.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Barin بارىن",
+      "kind": "town",
+      "px": 446,
+      "py": 1163,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 39.48534728534581,
+      "lon": 76.71350986569242,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 11 (446.5, 1181.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Maralbëshi مارالبېشى",
+      "kind": "town",
+      "px": 613,
+      "py": 1166.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 39.77270595498678,
+      "lon": 78.54698519467004,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 13 (613.5, 1147.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Bayinbulaq بايىنبۇلاق",
+      "kind": "town",
+      "px": 1123,
+      "py": 774,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.007055080717244,
+      "lon": 84.14622122927238,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 36 (1123.5, 754.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Jimsar جىمسار",
+      "kind": "town",
+      "px": 1583,
+      "py": 652,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.97825529803706,
+      "lon": 89.19651255459999,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 63 (1583.5, 632.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Sarbulaq ساربۇلاق",
+      "kind": "town",
+      "px": 1265.5,
+      "py": 83,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 48.16256921960907,
+      "lon": 86.02361213499199,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 78 (1294.5, 82.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Qobuqsar قوبۇقسار",
+      "kind": "town",
+      "px": 1268,
+      "py": 289,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 46.76799876056623,
+      "lon": 85.73816088616913,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 81 (1268.5, 270.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Taranchi تارانچى",
+      "kind": "town",
+      "px": 1899,
+      "py": 723.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.12730687226274,
+      "lon": 92.66584311721633,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 47 (1899.5, 739.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Oyyaylaq ئوييايلاق",
+      "kind": "town",
+      "px": 1129,
+      "py": 1458,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 36.95985586892836,
+      "lon": 84.21209459438535,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 113 (1129.5, 1474.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Qostiq قوستىق",
+      "kind": "town",
+      "px": 1414.5,
+      "py": 154.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 47.77316316563582,
+      "lon": 87.35205833143687,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 77 (1415.5, 135.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Mori موري",
+      "kind": "town",
+      "px": 1682,
+      "py": 635.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.835945878501384,
+      "lon": 90.28342307896396,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 60 (1682.5, 650.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Tuzköl تۇزكۆل",
+      "kind": "town",
+      "px": 2047.5,
+      "py": 700,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.31123468711009,
+      "lon": 94.30169835085505,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 53 (2048.5, 716.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Awat ئاۋات",
+      "kind": "town",
+      "px": 781,
+      "py": 1027,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 40.63593379714636,
+      "lon": 80.39143941783317,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 16 (781.5, 1044.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Manas ماناس",
+      "kind": "town",
+      "px": 1313,
+      "py": 576,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 44.29328015329249,
+      "lon": 86.2322111245164,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy (1313.5, 592.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Aqdala ئاقدالا",
+      "kind": "town",
+      "px": 1660,
+      "py": 353,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 46.28480031215441,
+      "lon": 90.04188740688308,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 71 (1660.5, 334.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Chimentagh چىمەنتاغ",
+      "kind": "town",
+      "px": 1686,
+      "py": 1421,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.292329725308164,
+      "lon": 90.32733865570594,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 115 (1686.5, 1436.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Topterek توپتېرەك",
+      "kind": "town",
+      "px": 1281,
+      "py": 200.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 47.43280666680108,
+      "lon": 85.88088651058055,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 79 (1281.5, 181.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Nilqa نىلقا",
+      "kind": "town",
+      "px": 972.5,
+      "py": 637,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.804275361091506,
+      "lon": 82.48840820726267,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 31 (972.5, 654.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Qizil Tash قىزىل تاش",
+      "kind": "town",
+      "px": 1493.5,
+      "py": 164,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 47.70674590299203,
+      "lon": 88.21939097209095,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 74 (1494.5, 144.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Saven ساۋەن",
+      "kind": "town",
+      "px": 1259,
+      "py": 572,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 44.324690199754265,
+      "lon": 85.63935083849967,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 2 (1259.5, 588.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Sentangxu سەنتاڭخۇ",
+      "kind": "town",
+      "px": 1960,
+      "py": 585,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 44.22254609294348,
+      "lon": 93.33555566253152,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 55 (1960.5, 601.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Achal ئاچال",
+      "kind": "town",
+      "px": 604,
+      "py": 1106.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 39.966418380486544,
+      "lon": 78.44817514700058,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 21 (604.5, 1124.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Tashqürghan تاشقۈرغان",
+      "kind": "town",
+      "px": 311,
+      "py": 1361,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.788296267717584,
+      "lon": 75.23135915065062,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 98 (311.5, 1379.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Chakurti چاكۇرتى",
+      "kind": "town",
+      "px": 1614,
+      "py": 312.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 46.3151261543795,
+      "lon": 89.53685827435032,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 68 (1614.5, 330.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Yëngisar يېڭىسار",
+      "kind": "town",
+      "px": 396.5,
+      "py": 1264.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 38.94120416751193,
+      "lon": 76.17554405060316,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 10 (397.5, 1245.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Bügür بۈگۈر",
+      "kind": "town",
+      "px": 1133.5,
+      "py": 889,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 41.78339531084018,
+      "lon": 84.25601017112733,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 29 (1133.5, 905.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Bay باي",
+      "kind": "town",
+      "px": 917.5,
+      "py": 888.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 41.79157745113181,
+      "lon": 81.88456902706045,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 25 (917.5, 904.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Qutubi قۇتۇبى",
+      "kind": "town",
+      "px": 1374,
+      "py": 591,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 44.17534278115036,
+      "lon": 86.90192366983158,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 3 (1374.5, 607.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Benjegu بەنجەگۇ",
+      "kind": "town",
+      "px": 1634,
+      "py": 692,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.661550155509964,
+      "lon": 89.75643615806021,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 62 (1634.5, 672.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Dörbiljin دۆربىلجىن",
+      "kind": "town",
+      "px": 1075.5,
+      "py": 286,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 46.51183476359157,
+      "lon": 83.63021320255413,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 83 (1076.5, 304.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Qu'ërtish قۇئېرتىش",
+      "kind": "town",
+      "px": 1615,
+      "py": 225.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 46.97055934843643,
+      "lon": 89.5478371685358,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 67 (1615.5, 243.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Tewekkül تەۋەككۈل",
+      "kind": "town",
+      "px": 777,
+      "py": 1381,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.63203177092281,
+      "lon": 80.34752384109119,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 105 (777.5, 1397.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Arayultuz ئارايۇلتۇز",
+      "kind": "town",
+      "px": 2123,
+      "py": 889,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 41.78339531084018,
+      "lon": 95.12511541476717,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 46 (2123.5, 905.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Kuysu كۇيسۇ",
+      "kind": "town",
+      "px": 1967,
+      "py": 706,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.52644183798971,
+      "lon": 93.41240792182998,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 56 (1967.5, 689.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Qarjaw قارجاۋ",
+      "kind": "town",
+      "px": 1329.5,
+      "py": 234,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 47.17981494082435,
+      "lon": 86.4078734314843,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 80 (1329.5, 215.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Lopnur لوپنۇر",
+      "kind": "town",
+      "px": 1316.5,
+      "py": 944.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 41.33177042929692,
+      "lon": 86.26514780707288,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 6 (1316.5, 960.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Qarabura قارابۇرا",
+      "kind": "town",
+      "px": 1018,
+      "py": 328,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 46.19372200135691,
+      "lon": 82.99343733979543,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 84 (1018.5, 346.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Poskam پوسكام",
+      "kind": "town",
+      "px": 471.5,
+      "py": 1332,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 38.203388265563675,
+      "lon": 77.28441236333813,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 94 (498.5, 1331.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Burchin بۇرچىن",
+      "kind": "town",
+      "px": 1371,
+      "py": 128.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 47.6919750040658,
+      "lon": 86.8689869872751,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 73 (1371.5, 146.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Kelpin كەلپىن",
+      "kind": "town",
+      "px": 658,
+      "py": 1042.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 40.51090527203932,
+      "lon": 79.04103543301731,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 15 (658.5, 1059.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Yëtimbulaq يېتىمبۇلاق",
+      "kind": "town",
+      "px": 1671,
+      "py": 1294.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 38.384251489170296,
+      "lon": 90.16265524292352,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 42 (1671.5, 1310.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Qaghiliq قاغىلىق",
+      "kind": "town",
+      "px": 511.5,
+      "py": 1386.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.88362893873158,
+      "lon": 77.42713798774957,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 95 (511.5, 1368.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Lop لوپ",
+      "kind": "town",
+      "px": 761,
+      "py": 1480.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.073761251470295,
+      "lon": 80.17186153412327,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 107 (761.5, 1461.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Kökyar كۆكيار",
+      "kind": "town",
+      "px": 490.5,
+      "py": 1443,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.39701777771969,
+      "lon": 77.18560231566869,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 96 (489.5, 1424.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Alghuy ئالغۇي",
+      "kind": "town",
+      "px": 1464,
+      "py": 797.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 42.82221091099734,
+      "lon": 87.8900241465261,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 37 (1464.5, 777.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Könggösinghol كۆڭگۆسىنغول",
+      "kind": "town",
+      "px": 1158.5,
+      "py": 706,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.26330700996137,
+      "lon": 84.5304825257647,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 34 (1158.5, 722.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Aral ئارال‎",
+      "kind": "town",
+      "px": 863,
+      "py": 1038,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 40.544269054304266,
+      "lon": 81.29170874104373,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 24 (863.5, 1055.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Ara Türük ئارا تۈرۈك",
+      "kind": "town",
+      "px": 2084,
+      "py": 743,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.25531539241809,
+      "lon": 94.69693854153287,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 51 (2084.5, 723.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Guchung گۇچۇڭ",
+      "kind": "town",
+      "px": 1619,
+      "py": 613.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 44.001940455316095,
+      "lon": 89.5917527452778,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 61 (1619.5, 629.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Kuchar كۇچار",
+      "kind": "town",
+      "px": 1014.5,
+      "py": 896.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 41.7179005986514,
+      "lon": 82.94952176305345,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 27 (1014.5, 913.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Dure دۇرە",
+      "kind": "town",
+      "px": 1523,
+      "py": 287,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 46.50428216689062,
+      "lon": 88.5377789034703,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 69 (1523.5, 305.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Aqchi ئاقچى",
+      "kind": "town",
+      "px": 1328.5,
+      "py": 79.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 48.052657815901135,
+      "lon": 86.4078734314843,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 75 (1329.5, 97.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Ulughchat ئۇلۇغچات",
+      "kind": "town",
+      "px": 312,
+      "py": 1173.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 39.722082344425715,
+      "lon": 75.24233804483612,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 19 (312.5, 1153.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Toqsu توقسۇ",
+      "kind": "town",
+      "px": 961.5,
+      "py": 934,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 41.553871545786386,
+      "lon": 82.60917604330311,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 26 (983.5, 933.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Chaqiliq چاقىلىق",
+      "kind": "town",
+      "px": 1489,
+      "py": 1219.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 39.02650436660026,
+      "lon": 88.16449650116347,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 7 (1489.5, 1235.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Mongghulküre موڭغۇلكۈرە",
+      "kind": "town",
+      "px": 848,
+      "py": 720,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.15132892009635,
+      "lon": 81.12702532826131,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 33 (848.5, 736.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Lükchün لۈكچۈن",
+      "kind": "town",
+      "px": 1635,
+      "py": 806.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 42.74167097420891,
+      "lon": 89.76741505224571,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 41 (1635.5, 787.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Niye نىيە",
+      "kind": "town",
+      "px": 991.5,
+      "py": 1446,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.0650053618568,
+      "lon": 82.69700719678707,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 110 (991.5, 1462.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Toqsun توقسۇن",
+      "kind": "town",
+      "px": 1533,
+      "py": 798,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 42.79805993107913,
+      "lon": 88.64756784532524,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 4 (1533.5, 780.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Uchturpan ئۇچتۇرپان",
+      "kind": "town",
+      "px": 676,
+      "py": 958.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 41.208052562273046,
+      "lon": 79.23865552835622,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 17 (676.5, 975.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Chinggil چىڭگىل",
+      "kind": "town",
+      "px": 1690,
+      "py": 265.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 46.67019690698515,
+      "lon": 90.37125423244792,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 70 (1690.5, 283.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Shayar شايار",
+      "kind": "town",
+      "px": 998,
+      "py": 991,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 41.22456182245882,
+      "lon": 82.77385945608553,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 28 (998.5, 973.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Barköl باركۆل",
+      "kind": "town",
+      "px": 1932.5,
+      "py": 664,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.598007556223585,
+      "lon": 93.02814662533765,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 54 (1932.5, 680.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Yettequduq يەتتەقۇدۇق",
+      "kind": "town",
+      "px": 1790.5,
+      "py": 678,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 43.486646373543614,
+      "lon": 91.4801225451829,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 45 (1791.5, 694.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Mekit مەكىت",
+      "kind": "town",
+      "px": 531,
+      "py": 1231,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 38.89851553472201,
+      "lon": 77.64671587145946,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 12 (531.5, 1250.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Balghuntay بالغۇنتاي",
+      "kind": "town",
+      "px": 1321.5,
+      "py": 770.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 42.75778734306609,
+      "lon": 86.32004227800034,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 35 (1321.5, 785.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Muji مۇجى",
+      "kind": "town",
+      "px": 616,
+      "py": 1404,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 37.431881352226576,
+      "lon": 78.57992187722652,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 104 (616.5, 1420.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Burultoqay بۇرۇلتوقاي",
+      "kind": "town",
+      "px": 1427.5,
+      "py": 208.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 47.10517512742544,
+      "lon": 87.48380506166279,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 65 (1427.5, 225.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Ut ئۇت",
+      "kind": "town",
+      "px": 1096.5,
+      "py": 417,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 45.51350439678321,
+      "lon": 83.86076998044952,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 87 (1097.5, 435.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Washsheri ۋاششەرى",
+      "kind": "town",
+      "px": 1417,
+      "py": 1259,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 38.684687370030304,
+      "lon": 87.37401611980785,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 44 (1417.5, 1275.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Sëriqbuya سېرىقبۇيا",
+      "kind": "town",
+      "px": 547,
+      "py": 1185.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 39.2987738082234,
+      "lon": 77.82237817842739,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 20 (547.5, 1203.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Cherchen چەرچەن",
+      "kind": "town",
+      "px": 1249,
+      "py": 1323.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 38.13436946781287,
+      "lon": 85.52956189664472,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 111 (1249.5, 1339.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Toli تولى",
+      "kind": "town",
+      "px": 1073,
+      "py": 361,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 45.94247700481016,
+      "lon": 83.59727651999765,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 85 (1073.5, 379.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Orqu ئورقۇ",
+      "kind": "town",
+      "px": 1263.5,
+      "py": 379,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 46.08727288061062,
+      "lon": 85.69424530942715,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 82 (1264.5, 360.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Len hu'u ལེན་ཧུའུ",
+      "kind": "town",
+      "px": 1959,
+      "py": 1253.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 38.72750430839565,
+      "lon": 93.324576768346,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (1959.5, 1270.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Dūnhuáng 敦煌",
+      "kind": "town",
+      "px": 2080,
+      "py": 1121.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 40.1428082438913,
+      "lon": 94.65302296479088,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (2080.5, 1103.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Daan Tsan Van Balgas Даан Цан Ван Балгас",
+      "kind": "town",
+      "px": 2097,
+      "py": 1195,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 39.53614434612229,
+      "lon": 94.83966416594428,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (2097.5, 1175.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Yuānquán 渊泉镇",
+      "kind": "town",
+      "px": 2182.5,
+      "py": 1040.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 40.52758923932909,
+      "lon": 95.78384906589685,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (2183.5, 1057.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Maznshin Balgas Мазншин Балгас",
+      "kind": "town",
+      "px": 2295.5,
+      "py": 887,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 41.79157745113181,
+      "lon": 97.01348521467226,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (2295.5, 904.5); 16-point Mercator calibration"
+    },
+    {
+      "name": "Yùmén 玉门市",
+      "kind": "town",
+      "px": 2295.5,
+      "py": 1069.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          32,
+          33,
+          36
+        ]
+      },
+      "lat": 40.2852655010472,
+      "lon": 97.02446410885776,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot (2296.5, 1086.5); 16-point Mercator calibration"
+    }
+  ],
   "controlPoints": [
     {
       "note": "Ulughchat ئۇلۇغچات town dot → Wuqia (Ulughchat) county seat, Xinjiang",
@@ -272,5 +2762,137 @@
       "lat": 30.34,
       "lon": 76.39
     }
+  ],
+  "exclude": [
+    "Altay ئالتاي",
+    "Aqsu ئاقسۇ",
+    "Chöchek چۆچەك",
+    "Ghulja غۇلجا",
+    "Korla كورلا",
+    "Qaramay قاراماي",
+    "Qeshqer قەشقەر",
+    "Qumul قۇمۇل",
+    "Xoten خوتەن",
+    "Ürümchi ئۈرۈمچى",
+    "Lopnur لوپنۇر",
+    "Toqquztara توققۇزتارا",
+    "Ulughchat ئۇلۇغچات",
+    "Tashqürghan تاشقۈرغان",
+    "Uchturpan ئۇچتۇرپان",
+    "Niye نىيە",
+    "Kuchar كۇچار",
+    "Cherchen چەرچەن",
+    "Chaqiliq چاقىلىق",
+    "Toli تولى",
+    "Burchin بۇرچىن",
+    "Barköl باركۆل",
+    "Yarkent ياركەنت",
+    "Yëngisar يېڭىسار",
+    "Poskam پوسكام",
+    "Guma گۇما",
+    "Chira چىرا",
+    "Sëriqbuya سېرىقبۇيا",
+    "Nilqa نىلقا",
+    "Künes كۈنەس",
+    "Awat ئاۋات",
+    "Maralbëshi مارالبېشى",
+    "Yopurgha يوپۇرغا",
+    "Qarasheher قاراشەھەر",
+    "Jimsar جىمسار",
+    "Mori موري",
+    "Mongghulküre موڭغۇلكۈرە",
+    "Burultoqay بۇرۇلتوقاي",
+    "Pichan پىچان",
+    "Bortal بۆرتال",
+    "Qobuqsar قوبۇقسار",
+    "Topterek توپتېرەك",
+    "Qu'ërtish قۇئېرتىش",
+    "Küytun كۈيتۇن",
+    "Shixu شىخۇ",
+    "Shayar شايار",
+    "Toqsu توقسۇ",
+    "Bay باي",
+    "Qaghiliq قاغىلىق",
+    "Artush ئاتۇش",
+    "Turpan تۇرپان",
+    "Toqsun توقسۇن",
+    "Lükchün لۈكچۈن",
+    "Bügür بۈگۈر",
+    "Könggösinghol كۆڭگۆسىنغول",
+    "Bayinbulaq بايىنبۇلاق",
+    "Aral ئارال‎",
+    "Manas ماناس",
+    "Qutubi قۇتۇبى",
+    "Kümüsh كۈمۈش",
+    "Duwa دۇۋا",
+    "Muji مۇجى",
+    "Mughalla مۇغاللا",
+    "Tatirang تاتىراڭ",
+    "Achchan ئاچچان",
+    "Lop لوپ",
+    "Kökyar كۆكيار",
+    "Barin بارىن",
+    "Mekit مەكىت",
+    "Achal ئاچال",
+    "Bayqurut بايقۇرۇت",
+    "Kelpin كەلپىن",
+    "Balghuntay بالغۇنتاي",
+    "Ara Türük ئارا تۈرۈك",
+    "Kuysu كۇيسۇ",
+    "Dörbiljin دۆربىلجىن",
+    "Qarabura قارابۇرا",
+    "Maytagh مايتاغ",
+    "Chongqun چوڭقۇر",
+    "Qostiq قوستىق",
+    "Qarjaw قارجاۋ",
+    "Sarbulaq ساربۇلاق",
+    "Aqchi ئاقچى",
+    "Dure دۇرە",
+    "Chinggil چىڭگىل",
+    "Yamansu يامانسۇ",
+    "Chëpeyze چېپەيزە",
+    "Gurtu گۇرتۇ",
+    "Tewekkül تەۋەككۈل",
+    "Oyyaylaq ئوييايلاق",
+    "Qashtëshi قاشتېشى",
+    "Zzevzzar ذەۋذار",
+    "Tumshuq تۇمشۇق",
+    "Alghuy ئالغۇي",
+    "Köjey كۆجەي",
+    "Yettequduq يەتتەقۇدۇق",
+    "Arayultuz ئارايۇلتۇز",
+    "Nom نوم",
+    "Tuzköl تۇزكۆل",
+    "Sentangxu سەنتاڭخۇ",
+    "Guchung گۇچۇڭ",
+    "Ut ئۇت",
+    "Tömürtam تۆمۈرتام",
+    "Orqu ئورقۇ",
+    "Qaramghay قارامغاي",
+    "Chakurti چاكۇرتى",
+    "Aqdala ئاقدالا",
+    "Qizil Tash قىزىل تاش",
+    "Tashqin تاشقىن",
+    "Taranchi تارانچى",
+    "Qaradöwe قارادۆۋە",
+    "Yëtimbulaq يېتىمبۇلاق",
+    "Chimentagh چىمەنتاغ",
+    "Washsheri ۋاششەرى",
+    "Saven ساۋەن",
+    "Sentey سەنتەي",
+    "Benjegu بەنجەگۇ",
+    "Qughushlugh قۇغۇشلۇغ",
+    "Üch Qarasu ئۈچ قاراسۇ",
+    "Sheydulla شەيدۇللا",
+    "Qatw قاتۋ",
+    "Shixshu شىخشۇ",
+    "Lopköl لوپكۆل",
+    "Qash Qowuq / Yùménguān قاش قوۋۇق / 玉門關",
+    "Len hu'u ལེན་ཧུའུ",
+    "Dūnhuáng 玉門關",
+    "Daan Tsan Van Balgas Даан Цан Ван Балгас",
+    "Yuānquán 渊泉镇",
+    "Maznshin Balgas Мазншин Балгас",
+    "Yùmén 玉门市"
   ]
 }
