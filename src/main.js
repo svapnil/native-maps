@@ -66,7 +66,7 @@ function select(f) {
   matches = [];
   render();
   q.blur();
-  map.getSource('selected').setData(f);
+  showPlaceDetails(f);
   map.flyTo({ center: f.geometry.coordinates, zoom: ZOOM_FOR[f.properties.kind] ?? 12 });
 }
 
@@ -87,3 +87,127 @@ q.addEventListener('keydown', (e) => {
   render();
 });
 q.addEventListener('blur', () => { matches = []; render(); });
+
+
+// ---- clickable place details -----------------------
+
+const placeSidebar = document.getElementById('place-sidebar');
+
+let selectedPlace = null;
+
+function showPlaceDetails(feature) {
+  const props = feature.properties || {};
+  const coordinates = feature.geometry?.coordinates;
+
+  if (!Array.isArray(coordinates) ||
+      feature.geometry.type !== 'Point') return;
+
+  selectedPlace = feature;
+
+  document.getElementById('place-name').textContent =
+    props.name || 'Unnamed place';
+
+  document.getElementById('place-kind').textContent =
+    props.kind || 'Place';
+
+  const [rawLon, lat] = coordinates;
+  const lon = ((rawLon + 180) % 360 + 360) % 360 - 180;
+
+  const latitude =
+    `${Math.abs(lat).toFixed(5)}° ${lat >= 0 ? 'N' : 'S'}`;
+
+  const longitude =
+    `${Math.abs(lon).toFixed(5)}° ${lon >= 0 ? 'E' : 'W'}`;
+
+  document.getElementById('place-coordinates').textContent =
+    `${latitude}, ${longitude}`;
+
+  // Future metadata fields. No invented research.
+  const fields = {
+    pronunciation: 'place-pronunciation',
+    etymology: 'place-etymology',
+    notes: 'place-notes',
+    sources: 'place-sources'
+  };
+
+  for (const [key, id] of Object.entries(fields)) {
+    const value = props[key];
+
+    document.getElementById(id).textContent =
+      typeof value === 'string' && value.trim()
+        ? value
+        : 'Not yet available';
+  }
+
+  // Reuse existing search selection highlighting.
+  map.getSource('selected')?.setData({
+    type: 'FeatureCollection',
+    features: [{
+      type: 'Feature',
+      geometry: feature.geometry,
+      properties: {}
+    }]
+  });
+
+  placeSidebar.hidden = false;
+  document.body.classList.add('place-sidebar-open');
+}
+
+function closePlaceDetails() {
+  selectedPlace = null;
+  placeSidebar.hidden = true;
+  document.body.classList.remove('place-sidebar-open');
+
+  map.getSource('selected')?.setData({
+    type: 'FeatureCollection',
+    features: []
+  });
+}
+
+document.getElementById('place-close')
+  .addEventListener('click', closePlaceDetails);
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && !placeSidebar.hidden) {
+    closePlaceDetails();
+  }
+});
+
+map.on('load', () => {
+  // Includes ordinary places AND major hydronyms.
+  const clickableLayers = map.getStyle().layers
+    .filter(layer =>
+      layer.type === 'symbol' &&
+      layer.source === 'places'
+    )
+    .map(layer => layer.id);
+
+  function placeAt(point) {
+    if (!clickableLayers.length) return null;
+
+    const hits = map.queryRenderedFeatures(point, {
+      layers: clickableLayers
+    });
+
+    return hits.find(feature =>
+      feature.geometry?.type === 'Point' &&
+      feature.properties?.name
+    ) || null;
+  }
+
+  map.on('click', event => {
+    const feature = placeAt(event.point);
+
+    if (feature) {
+      showPlaceDetails(feature);
+    }
+  });
+
+  map.on('mousemove', event => {
+    map.getCanvas().style.cursor =
+      placeAt(event.point) ? 'pointer' : '';
+  });
+
+  // Handle selection made before the map finished loading.
+  if (selectedPlace) showPlaceDetails(selectedPlace);
+});
