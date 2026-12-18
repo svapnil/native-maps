@@ -1,0 +1,544 @@
+{
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Nikoolʲskix̂\nНикоольскиҳ",
+      "kind": "town",
+      "lat": 55.1976725,
+      "lon": 165.9815153,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates. Rejoined detached palatalization marker using user's research notes."
+    },
+    {
+      "name": "Peekin\nПээкин",
+      "kind": "town",
+      "lat": 69.7025693,
+      "lon": 170.3064553,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates. Cyrillic form from user's research notes."
+    },
+    {
+      "name": "Yrytkuč'yn\nЫрыткучьын",
+      "kind": "town",
+      "lat": 68.9023009,
+      "lon": 170.7383749,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates. Cyrillic form from user's research notes."
+    },
+    {
+      "name": "Ayon",
+      "kind": "town",
+      "lat": 69.9403174,
+      "lon": 167.9919231,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Çyerskey",
+      "kind": "town",
+      "lat": 68.744006,
+      "lon": 161.3480658,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Kolımskay",
+      "kind": "town",
+      "lat": 68.7415046,
+      "lon": 158.6818749,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Poxodskay",
+      "kind": "town",
+      "lat": 69.0710461,
+      "lon": 160.9599522,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Apapeḷ'gyn\nАпапэԓьгын",
+      "kind": "town",
+      "lat": 69.7761444,
+      "lon": 170.6580632,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates. Cyrillic form from user's research notes."
+    },
+    {
+      "name": "Qareŋən",
+      "kind": "town",
+      "lat": 59.1989495,
+      "lon": 162.9132429,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Qəčġet",
+      "kind": "town",
+      "lat": 59.082668,
+      "lon": 159.9393917,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Kkʔatand",
+      "kind": "town",
+      "lat": 51.7158884,
+      "lon": 143.2230639,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Kenada\nКенада",
+      "kind": "town",
+      "lat": 50.1132079,
+      "lon": 139.4725516,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates. Cyrillic form from user's research notes."
+    },
+    {
+      "name": "Vərgət\nВыргыт",
+      "kind": "town",
+      "lat": 53.5828942,
+      "lon": 142.9157496,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates. Cyrillic form from user's research notes."
+    },
+    {
+      "name": "Təlləran",
+      "kind": "town",
+      "lat": 60.4328581,
+      "lon": 166.0411466,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Rekənnok",
+      "kind": "town",
+      "lat": 60.8462486,
+      "lon": 163.6460588,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Vaikenan",
+      "kind": "town",
+      "lat": 62.4703137,
+      "lon": 166.195413,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Xesxen",
+      "kind": "town",
+      "lat": 62.0507308,
+      "lon": 166.6933978,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Poitən",
+      "kind": "town",
+      "lat": 62.4162914,
+      "lon": 163.2069239,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Vujvyn",
+      "kind": "town",
+      "lat": 64.6799257,
+      "lon": 170.4149605,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Aushin",
+      "kind": "city",
+      "lat": 53.060483,
+      "lon": 158.6271354,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Nimuoro",
+      "kind": "city",
+      "lat": 43.3333328,
+      "lon": 145.5876345,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Yamwakkanay",
+      "kind": "city",
+      "lat": 45.4130611,
+      "lon": 141.6765512,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Nay Oro",
+      "kind": "city",
+      "lat": 44.3432723,
+      "lon": 142.4528107,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Sorapuchi",
+      "kind": "city",
+      "lat": 43.5625412,
+      "lon": 141.8886951,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Pipa O I",
+      "kind": "city",
+      "lat": 43.323109,
+      "lon": 141.8447123,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Furanui",
+      "kind": "city",
+      "lat": 43.3337082,
+      "lon": 142.3794168,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Opereperekepu",
+      "kind": "city",
+      "lat": 42.9217829,
+      "lon": 143.1923991,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Rurumoppe",
+      "kind": "city",
+      "lat": 43.9384239,
+      "lon": 141.6177359,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Otaru",
+      "kind": "city",
+      "lat": 43.1951213,
+      "lon": 140.9950289,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Tomakomai",
+      "kind": "city",
+      "lat": 42.6368922,
+      "lon": 141.6102235,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Mo Ruerani",
+      "kind": "city",
+      "lat": 42.3180757,
+      "lon": 140.9656047,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Shikot",
+      "kind": "city",
+      "lat": 42.8199184,
+      "lon": 141.6468732,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Sipet",
+      "kind": "city",
+      "lat": 44.1910933,
+      "lon": 142.3941908,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Taatthee Niign",
+      "kind": "town",
+      "lat": 62.3849619,
+      "lon": -140.8690127,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; settlement/feature dot; Pacific-centred Mercator calibration, approximate coordinates. Source layer lies beyond reported PSD width; included as intentional wider map coverage."
+    },
+    {
+      "name": "Eheelex Arıılar",
+      "kind": "region",
+      "lat": 70.8310609,
+      "lon": 161.3157392,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Shumshu",
+      "kind": "region",
+      "lat": 50.7463618,
+      "lon": 156.3304488,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Paramusir",
+      "kind": "region",
+      "lat": 50.3880021,
+      "lon": 155.7810372,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Makanrushi",
+      "kind": "region",
+      "lat": 49.7768282,
+      "lon": 154.4222057,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Onekotan",
+      "kind": "region",
+      "lat": 49.4443948,
+      "lon": 154.7224645,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Kharimkotan",
+      "kind": "region",
+      "lat": 49.1193419,
+      "lon": 154.4880218,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Shiashkotan",
+      "kind": "region",
+      "lat": 48.8114688,
+      "lon": 154.0997636,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Matua",
+      "kind": "region",
+      "lat": 48.082432,
+      "lon": 153.1987104,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Rasshua",
+      "kind": "region",
+      "lat": 47.7484613,
+      "lon": 153.0045536,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Ketoy",
+      "kind": "region",
+      "lat": 47.3255135,
+      "lon": 152.4624602,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Simusir",
+      "kind": "region",
+      "lat": 46.9641974,
+      "lon": 152.0192602,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Repounmosir",
+      "kind": "region",
+      "lat": 46.4845755,
+      "lon": 150.8142739,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Urup",
+      "kind": "region",
+      "lat": 45.9165846,
+      "lon": 149.9974839,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Etuworopsir",
+      "kind": "region",
+      "lat": 45.1416191,
+      "lon": 147.9574393,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Kunasir",
+      "kind": "region",
+      "lat": 44.1644109,
+      "lon": 145.8917303,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Sikotan",
+      "kind": "region",
+      "lat": 43.8004681,
+      "lon": 146.7340175,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Ainu Mosir",
+      "kind": "region",
+      "lat": 43.5199379,
+      "lon": 142.7969515,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Risir",
+      "kind": "region",
+      "lat": 45.1708057,
+      "lon": 141.2260461,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Repun",
+      "kind": "region",
+      "lat": 45.3590931,
+      "lon": 141.0173202,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Ikusunsir",
+      "kind": "region",
+      "lat": 42.1500495,
+      "lon": 139.4676801,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Kamuykarputyamosir",
+      "kind": "region",
+      "lat": 50.7639535,
+      "lon": 142.9189293,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Alaxsxa",
+      "kind": "region",
+      "lat": 56.1001061,
+      "lon": -159.7680282,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates. Source layer lies beyond reported PSD width; included as intentional wider map coverage."
+    },
+    {
+      "name": "Nàkhų̄ Män",
+      "kind": "water",
+      "lat": 60.2687496,
+      "lon": -136.192656,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates. Detached diacritic layer in source; spelling retained pending visual review. Source layer lies beyond reported PSD width; included as intentional wider map coverage."
+    },
+    {
+      "name": "Mén Chó",
+      "kind": "water",
+      "lat": 60.1320577,
+      "lon": -134.7112647,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates. Rejoined split label; Bennett Lake identification supported by https://www.hmdb.org/m.asp?m=248963; verify water anchor. Source layer lies beyond reported PSD width; included as intentional wider map coverage."
+    },
+    {
+      "name": "Tàa'an Män",
+      "kind": "water",
+      "lat": 61.1823967,
+      "lon": -135.1816516,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates. Detached diacritic layer in source; spelling retained pending visual review. Source layer lies beyond reported PSD width; included as intentional wider map coverage."
+    },
+    {
+      "name": "Äshèyi Män",
+      "kind": "water",
+      "lat": 61.4673847,
+      "lon": -137.214193,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates. Detached diacritic layer in source; spelling retained pending visual review. Source layer lies beyond reported PSD width; included as intentional wider map coverage."
+    },
+    {
+      "name": "Łù'à Män",
+      "kind": "water",
+      "lat": 61.2761407,
+      "lon": -138.715798,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates. Detached diacritic layer in source; spelling retained pending visual review. Source layer lies beyond reported PSD width; included as intentional wider map coverage."
+    },
+    {
+      "name": "Üa K'ènji",
+      "kind": "water",
+      "lat": 61.5182093,
+      "lon": -138.6388356,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates. Detached diacritic layer in source; spelling retained pending visual review. Source layer lies beyond reported PSD width; included as intentional wider map coverage."
+    },
+    {
+      "name": "Tthechä̀l Mǟn",
+      "kind": "water",
+      "lat": 61.4575,
+      "lon": -137.5719443,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates. Rejoined split label and restored spelling per Yukon Geographical Place Names Board; coordinate NRCan KBADN. Source layer lies beyond reported PSD width; included as intentional wider map coverage."
+    },
+    {
+      "name": "Tasok-poh",
+      "kind": "water",
+      "lat": 70.5682785,
+      "lon": -153.4946188,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates. Source layer lies beyond reported PSD width; included as intentional wider map coverage."
+    },
+    {
+      "name": "Lam'in qəχ / Pila ğerq",
+      "kind": "water",
+      "lat": 58.2715505,
+      "lon": 156.2182812,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Yanranay",
+      "kind": "park",
+      "lat": 70.0266886,
+      "lon": 171.0719851,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    },
+    {
+      "name": "Eeniwa",
+      "kind": "park",
+      "lat": 42.9381437,
+      "lon": 140.9547061,
+      "anchor": "manual-geographic",
+      "notes": "From Kamcakka - Ainu Mosir (12).psd; label centre; Pacific-centred Mercator calibration, approximate coordinates."
+    }
+  ],
+  "controlPoints": [],
+  "added": "2026-12-15",
+  "source": "kamcakka-ainu-mosir-gazetteer"
+}

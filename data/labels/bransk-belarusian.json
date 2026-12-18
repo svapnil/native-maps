@@ -1,0 +1,307 @@
+{
+  "source": "bransk-belarusian",
+  "coordinateMode": "geographic",
+  "controlPoints": [],
+  "labels": [
+    {
+      "name": "Klincy\nКлінцы",
+      "kind": "city",
+      "lat": 52.76033,
+      "lon": 32.23905,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 66336,
+      "feature": "PPLA2",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "547475",
+      "identification": "Klintsy",
+      "forms": [
+        "Klincy",
+        "Клінцы"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    },
+    {
+      "name": "Navazybkaŭ\nНавазыбкаў",
+      "kind": "city",
+      "lat": 52.53711,
+      "lon": 31.93659,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 42571,
+      "feature": "PPLA2",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "517269",
+      "identification": "Novozybkov",
+      "forms": [
+        "Navazybkaŭ",
+        "Навазыбкаў"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    },
+    {
+      "name": "Unieča\nУнеча",
+      "kind": "city",
+      "lat": 52.84294,
+      "lon": 32.68761,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 29028,
+      "feature": "PPLA2",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "479028",
+      "identification": "Unecha",
+      "forms": [
+        "Unieča",
+        "Унеча"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    },
+    {
+      "name": "Staradub\nСтарадуб",
+      "kind": "town",
+      "lat": 52.58501,
+      "lon": 32.76314,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 18539,
+      "feature": "PPLA2",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "488852",
+      "identification": "Starodub",
+      "forms": [
+        "Staradub",
+        "Старадуб"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    },
+    {
+      "name": "Trubčeŭsk\nТрубчэўск",
+      "kind": "town",
+      "lat": 52.58031,
+      "lon": 33.76574,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 16100,
+      "feature": "PPLA2",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "481350",
+      "identification": "Trubchevsk",
+      "forms": [
+        "Trubčeŭsk",
+        "Трубчэўск"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    },
+    {
+      "name": "Počap\nПочап",
+      "kind": "town",
+      "lat": 52.9331,
+      "lon": 33.44702,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 15100,
+      "feature": "PPLA2",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "508656",
+      "identification": "Pochep",
+      "forms": [
+        "Počap",
+        "Почап"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    },
+    {
+      "name": "Klimava\nКлімава",
+      "kind": "town",
+      "lat": 52.37877,
+      "lon": 32.1963,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 14482,
+      "feature": "PPLA2",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "547591",
+      "identification": "Klimovo",
+      "forms": [
+        "Klimava",
+        "Клімава"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    },
+    {
+      "name": "Klatnia\nКлятня",
+      "kind": "town",
+      "lat": 53.38981,
+      "lon": 33.21732,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 13658,
+      "feature": "PPLA2",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "547681",
+      "identification": "Kletnya",
+      "forms": [
+        "Klatnia",
+        "Клятня"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    },
+    {
+      "name": "Suraž\nСураж",
+      "kind": "town",
+      "lat": 53.01747,
+      "lon": 32.39178,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 11962,
+      "feature": "PPL",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "486148",
+      "identification": "Surazh",
+      "forms": [
+        "Suraž",
+        "Сураж"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    },
+    {
+      "name": "Pahar\nПагар",
+      "kind": "town",
+      "lat": 52.55287,
+      "lon": 33.25961,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 11242,
+      "feature": "PPLA2",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "507875",
+      "identification": "Pogar",
+      "forms": [
+        "Pahar",
+        "Пагар"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    },
+    {
+      "name": "Mhlin\nМглін",
+      "kind": "town",
+      "lat": 53.06026,
+      "lon": 32.84775,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8368,
+      "feature": "PPLA2",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "527217",
+      "identification": "Mglin",
+      "forms": [
+        "Mhlin",
+        "Мглін"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    },
+    {
+      "name": "Papova Hara\nПапова Гара",
+      "kind": "town",
+      "lat": 52.9995,
+      "lon": 31.6023,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6468,
+      "feature": "PPLA2",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "542788",
+      "identification": "Krasnaya Gora",
+      "forms": [
+        "Papova Hara",
+        "Папова Гара"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    },
+    {
+      "name": "Złynka\nЗлынка",
+      "kind": "town",
+      "lat": 52.42679,
+      "lon": 31.73859,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5260,
+      "feature": "PPLA2",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "462413",
+      "identification": "Zlynka",
+      "forms": [
+        "Złynka",
+        "Злынка"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    },
+    {
+      "name": "Hardziejeŭka\nГардзееўка",
+      "kind": "town",
+      "lat": 52.9569,
+      "lon": 31.9703,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3005,
+      "feature": "PPLA2",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "560191",
+      "identification": "Gordeyevka",
+      "forms": [
+        "Hardziejeŭka",
+        "Гардзееўка"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    },
+    {
+      "name": "Žyracina\nЖыраціна",
+      "kind": "town",
+      "lat": 53.22659,
+      "lon": 33.72612,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2324,
+      "feature": "PPLA2",
+      "country": "RU",
+      "language": "be",
+      "geonames_id": "462964",
+      "identification": "Zhiryatino",
+      "forms": [
+        "Žyracina",
+        "Жыраціна"
+      ],
+      "notes": "Belarusian geographic usage; curated editorial Latin spelling."
+    }
+  ]
+}

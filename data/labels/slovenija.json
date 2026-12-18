@@ -1,0 +1,176 @@
+{
+  "source": "slovenija",
+  "coordinateMode": "geographic",
+  "added": "2026-12-15",
+  "controlPoints": [],
+  "labels": [
+    {
+      "name": "Ljubljana",
+      "kind": "city",
+      "lat": 46.05108,
+      "lon": 14.50513,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3196359; native settlement name"
+    },
+    {
+      "name": "Maribor",
+      "kind": "town",
+      "lat": 46.55583,
+      "lon": 15.64593,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3195506; native settlement name"
+    },
+    {
+      "name": "Celje",
+      "kind": "town",
+      "lat": 46.23092,
+      "lon": 15.26044,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3202781; native settlement name"
+    },
+    {
+      "name": "Kranj",
+      "kind": "town",
+      "lat": 46.23887,
+      "lon": 14.35561,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3197378; native settlement name"
+    },
+    {
+      "name": "Koper",
+      "kind": "town",
+      "lat": 45.5482,
+      "lon": 13.72963,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3197753; native settlement name"
+    },
+    {
+      "name": "Novo Mesto",
+      "kind": "town",
+      "lat": 45.80397,
+      "lon": 15.16886,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3194351; native settlement name"
+    },
+    {
+      "name": "Velenje",
+      "kind": "town",
+      "lat": 46.35719,
+      "lon": 15.11277,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3189075; native settlement name"
+    },
+    {
+      "name": "Ptuj",
+      "kind": "town",
+      "lat": 46.42005,
+      "lon": 15.87018,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3192241; native settlement name"
+    },
+    {
+      "name": "Trbovlje",
+      "kind": "town",
+      "lat": 46.1541,
+      "lon": 15.05178,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3188915; native settlement name"
+    },
+    {
+      "name": "Kamnik",
+      "kind": "town",
+      "lat": 46.22587,
+      "lon": 14.61207,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3198365; native settlement name"
+    },
+    {
+      "name": "Jesenice",
+      "kind": "town",
+      "lat": 46.4324,
+      "lon": 14.06232,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3198647; native settlement name"
+    },
+    {
+      "name": "Domžale",
+      "kind": "town",
+      "lat": 46.13774,
+      "lon": 14.59371,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3201730; native settlement name"
+    },
+    {
+      "name": "Nova Gorica",
+      "kind": "town",
+      "lat": 45.95604,
+      "lon": 13.64837,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3194452; native settlement name"
+    },
+    {
+      "name": "Škofja Loka",
+      "kind": "town",
+      "lat": 46.16551,
+      "lon": 14.30626,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3190717; native settlement name"
+    },
+    {
+      "name": "Izola",
+      "kind": "town",
+      "lat": 45.53661,
+      "lon": 13.66015,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3199017; native settlement name"
+    },
+    {
+      "name": "Murska Sobota",
+      "kind": "town",
+      "lat": 46.66264,
+      "lon": 16.16643,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3194648; native settlement name"
+    },
+    {
+      "name": "Postojna",
+      "kind": "town",
+      "lat": 45.77435,
+      "lon": 14.21528,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3192673; native settlement name"
+    },
+    {
+      "name": "Logatec",
+      "kind": "town",
+      "lat": 45.9168,
+      "lon": 14.22652,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3218907; native settlement name"
+    },
+    {
+      "name": "Šentilj v Slov. Goricah",
+      "kind": "town",
+      "lat": 46.68167,
+      "lon": 15.64806,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3191039; native settlement name"
+    },
+    {
+      "name": "Vrhnika",
+      "kind": "town",
+      "lat": 45.9635,
+      "lon": 14.29484,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3187214; native settlement name"
+    },
+    {
+      "name": "Kočevje",
+      "kind": "town",
+      "lat": 45.64323,
+      "lon": 14.86036,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3197943; native settlement name"
+    }
+  ]
+}

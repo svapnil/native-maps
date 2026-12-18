@@ -1,0 +1,13 @@
+{
+  "records": [
+    {
+      "name": "Isıq-Köl\nЫсык-Көл",
+      "kind": "water",
+      "lat": 42.41667,
+      "lon": 77.25,
+      "identification": "Issyk-Kul",
+      "notes": "Kyrgyz endonym, meaning hot lake.",
+      "source": "https://www.geonames.org/1527005/"
+    }
+  ]
+}

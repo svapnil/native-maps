@@ -1,0 +1,536 @@
+{
+  "source": "slovensko",
+  "coordinateMode": "geographic",
+  "added": "2026-12-15",
+  "controlPoints": [],
+  "labels": [
+    {
+      "name": "Bratislava",
+      "kind": "city",
+      "lat": 48.14816,
+      "lon": 17.10674,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3060972; native settlement name"
+    },
+    {
+      "name": "Petržalka",
+      "kind": "city",
+      "lat": 48.12331,
+      "lon": 17.12866,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058213; native settlement name"
+    },
+    {
+      "name": "Nitra",
+      "kind": "town",
+      "lat": 48.30763,
+      "lon": 18.08453,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058531; native settlement name"
+    },
+    {
+      "name": "Žilina",
+      "kind": "town",
+      "lat": 49.22315,
+      "lon": 18.73941,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3056508; native settlement name"
+    },
+    {
+      "name": "Banská Bystrica",
+      "kind": "town",
+      "lat": 48.73947,
+      "lon": 19.14932,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3061186; native settlement name"
+    },
+    {
+      "name": "Trnava",
+      "kind": "town",
+      "lat": 48.37773,
+      "lon": 17.58603,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3057124; native settlement name"
+    },
+    {
+      "name": "Trenčín",
+      "kind": "town",
+      "lat": 48.89452,
+      "lon": 18.04436,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3057140; native settlement name"
+    },
+    {
+      "name": "Martin",
+      "kind": "town",
+      "lat": 49.06651,
+      "lon": 18.92399,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058780; native settlement name"
+    },
+    {
+      "name": "Poprad",
+      "kind": "town",
+      "lat": 49.06144,
+      "lon": 20.29798,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 723846; native settlement name"
+    },
+    {
+      "name": "Prievidza",
+      "kind": "town",
+      "lat": 48.77446,
+      "lon": 18.6275,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058000; native settlement name"
+    },
+    {
+      "name": "Zvolen",
+      "kind": "town",
+      "lat": 48.57442,
+      "lon": 19.15324,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3056459; native settlement name"
+    },
+    {
+      "name": "Považská Bystrica",
+      "kind": "town",
+      "lat": 49.12153,
+      "lon": 18.42169,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058060; native settlement name"
+    },
+    {
+      "name": "Nové Zámky",
+      "kind": "town",
+      "lat": 47.98544,
+      "lon": 18.16195,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058472; native settlement name"
+    },
+    {
+      "name": "Karlova Ves",
+      "kind": "town",
+      "lat": 48.15344,
+      "lon": 17.05522,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3059564; native settlement name"
+    },
+    {
+      "name": "Dúbravka",
+      "kind": "town",
+      "lat": 48.18872,
+      "lon": 17.03521,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3060322; native settlement name"
+    },
+    {
+      "name": "Spišská Nová Ves",
+      "kind": "town",
+      "lat": 48.94464,
+      "lon": 20.56153,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 723526; native settlement name"
+    },
+    {
+      "name": "Komárno",
+      "kind": "town",
+      "lat": 48.11667,
+      "lon": 18.31667,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3059435; native settlement name"
+    },
+    {
+      "name": "Levice",
+      "kind": "town",
+      "lat": 48.21563,
+      "lon": 18.60705,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3059101; native settlement name"
+    },
+    {
+      "name": "Liptovský Mikuláš",
+      "kind": "town",
+      "lat": 49.08061,
+      "lon": 19.62218,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3059050; native settlement name"
+    },
+    {
+      "name": "Piešťany",
+      "kind": "town",
+      "lat": 48.59479,
+      "lon": 17.82591,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058202; native settlement name"
+    },
+    {
+      "name": "Ružomberok",
+      "kind": "town",
+      "lat": 49.0748,
+      "lon": 19.30751,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3057789; native settlement name"
+    },
+    {
+      "name": "Lučenec",
+      "kind": "town",
+      "lat": 48.33249,
+      "lon": 19.66708,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058986; native settlement name"
+    },
+    {
+      "name": "Pezinok",
+      "kind": "town",
+      "lat": 48.28986,
+      "lon": 17.26664,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058210; native settlement name"
+    },
+    {
+      "name": "Topoľčany",
+      "kind": "town",
+      "lat": 48.56361,
+      "lon": 18.16712,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3057174; native settlement name"
+    },
+    {
+      "name": "Podunajské Biskupice",
+      "kind": "town",
+      "lat": 48.13246,
+      "lon": 17.20963,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058117; native settlement name"
+    },
+    {
+      "name": "Trebišov",
+      "kind": "town",
+      "lat": 48.62858,
+      "lon": 21.71954,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 723358; native settlement name"
+    },
+    {
+      "name": "Dunajská Streda",
+      "kind": "town",
+      "lat": 47.99268,
+      "lon": 17.61211,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3060308; native settlement name"
+    },
+    {
+      "name": "Čadca",
+      "kind": "town",
+      "lat": 49.43503,
+      "lon": 18.78895,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3060835; native settlement name"
+    },
+    {
+      "name": "Dubnica nad Váhom",
+      "kind": "town",
+      "lat": 48.95981,
+      "lon": 18.16634,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3060346; native settlement name"
+    },
+    {
+      "name": "Rimavská Sobota",
+      "kind": "town",
+      "lat": 48.38284,
+      "lon": 20.02239,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 723736; native settlement name"
+    },
+    {
+      "name": "Partizánske",
+      "kind": "town",
+      "lat": 48.62861,
+      "lon": 18.38455,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058268; native settlement name"
+    },
+    {
+      "name": "Vranov nad Topľou",
+      "kind": "town",
+      "lat": 48.88836,
+      "lon": 21.68479,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 723195; native settlement name"
+    },
+    {
+      "name": "Šaľa",
+      "kind": "town",
+      "lat": 48.15127,
+      "lon": 17.88062,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3057769; native settlement name"
+    },
+    {
+      "name": "Senec",
+      "kind": "town",
+      "lat": 48.21951,
+      "lon": 17.40043,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3057692; native settlement name"
+    },
+    {
+      "name": "Hlohovec",
+      "kind": "town",
+      "lat": 48.43174,
+      "lon": 17.8031,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3060095; native settlement name"
+    },
+    {
+      "name": "Brezno",
+      "kind": "town",
+      "lat": 48.80431,
+      "lon": 19.63631,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3060950; native settlement name"
+    },
+    {
+      "name": "Senica",
+      "kind": "town",
+      "lat": 48.67922,
+      "lon": 17.36697,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3057691; native settlement name"
+    },
+    {
+      "name": "Nové Mesto nad Váhom",
+      "kind": "town",
+      "lat": 48.75763,
+      "lon": 17.8309,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058477; native settlement name"
+    },
+    {
+      "name": "Malacky",
+      "kind": "town",
+      "lat": 48.43604,
+      "lon": 17.02188,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058897; native settlement name"
+    },
+    {
+      "name": "Dolný Kubín",
+      "kind": "town",
+      "lat": 49.20983,
+      "lon": 19.30341,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3060405; native settlement name"
+    },
+    {
+      "name": "Devínska Nová Ves",
+      "kind": "town",
+      "lat": 48.20711,
+      "lon": 16.9786,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3077170; native settlement name"
+    },
+    {
+      "name": "Rožňava",
+      "kind": "town",
+      "lat": 48.66009,
+      "lon": 20.53758,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 723713; native settlement name"
+    },
+    {
+      "name": "Púchov",
+      "kind": "town",
+      "lat": 49.12494,
+      "lon": 18.32597,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3057963; native settlement name"
+    },
+    {
+      "name": "Žiar nad Hronom",
+      "kind": "town",
+      "lat": 48.59184,
+      "lon": 18.84958,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3056523; native settlement name"
+    },
+    {
+      "name": "Bánovce nad Bebravou",
+      "kind": "town",
+      "lat": 48.7213,
+      "lon": 18.25754,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3061188; native settlement name"
+    },
+    {
+      "name": "Handlová",
+      "kind": "town",
+      "lat": 48.7276,
+      "lon": 18.76012,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3060139; native settlement name"
+    },
+    {
+      "name": "Skalica",
+      "kind": "town",
+      "lat": 48.8449,
+      "lon": 17.22635,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3057630; native settlement name"
+    },
+    {
+      "name": "Galanta",
+      "kind": "town",
+      "lat": 48.19001,
+      "lon": 17.72747,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3060219; native settlement name"
+    },
+    {
+      "name": "Kežmarok",
+      "kind": "town",
+      "lat": 49.13571,
+      "lon": 20.43352,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 724503; native settlement name"
+    },
+    {
+      "name": "Sereď",
+      "kind": "town",
+      "lat": 48.29117,
+      "lon": 17.73331,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3057685; native settlement name"
+    },
+    {
+      "name": "Kysucké Nové Mesto",
+      "kind": "town",
+      "lat": 49.3,
+      "lon": 18.78333,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3059179; native settlement name"
+    },
+    {
+      "name": "Levoča",
+      "kind": "town",
+      "lat": 49.02173,
+      "lon": 20.59212,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 724294; native settlement name"
+    },
+    {
+      "name": "Detva",
+      "kind": "town",
+      "lat": 48.56082,
+      "lon": 19.41954,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3060589; native settlement name"
+    },
+    {
+      "name": "Šamorín",
+      "kind": "town",
+      "lat": 48.03015,
+      "lon": 17.30972,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3057757; native settlement name"
+    },
+    {
+      "name": "Stupava",
+      "kind": "town",
+      "lat": 48.27474,
+      "lon": 17.03173,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3057384; native settlement name"
+    },
+    {
+      "name": "Sabinov",
+      "kind": "town",
+      "lat": 49.10309,
+      "lon": 21.0988,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 723674; native settlement name"
+    },
+    {
+      "name": "Zlaté Moravce",
+      "kind": "town",
+      "lat": 48.38553,
+      "lon": 18.40063,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3056495; native settlement name"
+    },
+    {
+      "name": "Bytča",
+      "kind": "town",
+      "lat": 49.22404,
+      "lon": 18.55878,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3060852; native settlement name"
+    },
+    {
+      "name": "Revúca",
+      "kind": "town",
+      "lat": 48.68346,
+      "lon": 20.11734,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 723747; native settlement name"
+    },
+    {
+      "name": "Holíč",
+      "kind": "town",
+      "lat": 48.81105,
+      "lon": 17.16238,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3060077; native settlement name"
+    },
+    {
+      "name": "Myjava",
+      "kind": "town",
+      "lat": 48.75876,
+      "lon": 17.56866,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058611; native settlement name"
+    },
+    {
+      "name": "Veľký Krtíš",
+      "kind": "town",
+      "lat": 48.21059,
+      "lon": 19.35043,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3056825; native settlement name"
+    },
+    {
+      "name": "Kolárovo",
+      "kind": "town",
+      "lat": 47.92294,
+      "lon": 17.98467,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3059448; native settlement name"
+    },
+    {
+      "name": "Nová Dubnica",
+      "kind": "town",
+      "lat": 48.93479,
+      "lon": 18.14632,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3058496; native settlement name"
+    },
+    {
+      "name": "Bernolákovo",
+      "kind": "town",
+      "lat": 48.20068,
+      "lon": 17.30186,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3061107; native settlement name"
+    },
+    {
+      "name": "Moldava nad Bodvou",
+      "kind": "town",
+      "lat": 48.61428,
+      "lon": 20.99957,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 724111; native settlement name"
+    }
+  ]
+}

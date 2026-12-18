@@ -12518,30 +12518,6 @@
       "anchor": "embedded-dot-proposed"
     },
     {
-      "name": "Γέμουρα",
-      "kind": "town",
-      "px": 10691.5,
-      "py": 4773.5,
-      "style": {
-        "font": "Roboto-Regular",
-        "size": 12,
-        "color": [
-          0,
-          0,
-          0
-        ]
-      },
-      "layer": "Γέμουρα",
-      "parts": [
-        {
-          "name": "Γέμουρα",
-          "px": 10691.5,
-          "py": 4773.5
-        }
-      ],
-      "anchor": "text-centre-fallback"
-    },
-    {
       "name": "Sourmena\nΣούρμενα",
       "kind": "town",
       "px": 10736,
@@ -12615,32 +12591,6 @@
       ],
       "textPx": 10777,
       "textPy": 4767,
-      "anchor": "embedded-dot-proposed"
-    },
-    {
-      "name": "Ματζούκα",
-      "kind": "town",
-      "px": 10645,
-      "py": 4799,
-      "style": {
-        "font": "Roboto-Regular",
-        "size": 12,
-        "color": [
-          0,
-          0,
-          0
-        ]
-      },
-      "layer": "Ματζούκα",
-      "parts": [
-        {
-          "name": "Ματζούκα",
-          "px": 10643.5,
-          "py": 4788.5
-        }
-      ],
-      "textPx": 10643.5,
-      "textPy": 4788.5,
       "anchor": "embedded-dot-proposed"
     },
     {
@@ -14837,7 +14787,10 @@
           "py": 6076
         }
       ],
-      "anchor": "text-centre-fallback"
+      "anchor": "manual-geographic",
+      "lat": 35.29369,
+      "lon": -2.93833,
+      "notes": "Corrected Melilla city-centre coordinates."
     },
     {
       "name": "Tizi Wezzu ⵜⵉⵣⵉ ⵓⵣⵣⵓ",
@@ -23421,7 +23374,10 @@
       ],
       "textPx": 685.5,
       "textPy": 9873,
-      "anchor": "embedded-dot-proposed"
+      "anchor": "manual-geographic",
+      "lat": 16.64892,
+      "lon": -14.96073,
+      "notes": "Corrected Podor town-centre coordinates."
     },
     {
       "name": "Rooso",
@@ -23471,7 +23427,10 @@
           "py": 9960.5
         }
       ],
-      "anchor": "text-centre-fallback"
+      "anchor": "manual-geographic",
+      "lat": 16.15071,
+      "lon": -13.50582,
+      "notes": "Corrected Kaédi city-centre coordinates."
     },
     {
       "name": "Teekaan",
@@ -26542,7 +26501,10 @@
       ],
       "textPx": 3478,
       "textPy": 9948,
-      "anchor": "embedded-dot-proposed"
+      "anchor": "manual-geographic",
+      "lat": 16.27167,
+      "lon": -0.04472,
+      "notes": "Corrected Gao city-centre coordinates."
     },
     {
       "name": "Tumbutu\nTin Bukt\nⵜⴾⴱⵏⵜ",
@@ -30933,7 +30895,10 @@
       ],
       "textPx": 5026,
       "textPy": 6314,
-      "anchor": "embedded-dot-proposed"
+      "anchor": "manual-geographic",
+      "lat": 34.28688,
+      "lon": 8.74803,
+      "notes": "Corrected Mdhilla town centre; OSM node 2177279829."
     },
     {
       "name": "Negrin ⵏⴻⴳⵔⵉⵏ",
@@ -61324,10 +61289,12 @@
       "kind": "city",
       "px": 9958.5,
       "py": 6337,
-      "notes": "Recovered rasterized label; provisional position",
-      "anchor": "manual-provisional",
+      "notes": "Beirut city centre — GeoNames 276781",
+      "anchor": "manual-geographic",
       "layer": null,
-      "manual": true
+      "manual": true,
+      "lat": 33.89332,
+      "lon": 35.50157
     },
     {
       "name": "Al-Mudawwara\nالمدورة",
@@ -74889,6 +74856,16 @@
       "lat": 41.18019,
       "lon": 40.88663,
       "anchor": "manual-geographic"
+    },
+    {
+      "name": "Izmail\nІзмаїл",
+      "kind": "city",
+      "lat": 45.35058,
+      "lon": 28.83751,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "notes": "Ukrainian endonym; GeoNames ID 707308."
     }
   ]
 }
