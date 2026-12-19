@@ -1,0 +1,85 @@
+{
+  "title": "nunatsiavut",
+  "records": [
+    {
+      "name": "Nunainguk",
+      "kind": "town",
+      "lat": 56.534,
+      "lon": -61.747,
+      "anchor": "manual-geographic",
+      "identification": "Nain",
+      "coordinate_source": "https://norrisresearch.com/ref/lang/nunatsiavummiutut.htm",
+      "notes": "New research; Labrador Inuttitut forms: https://tusaalanga.ca/index.php/node/2503; approximate census locality anchor; geographic reference: https://norrisresearch.com/ref/lang/nunatsiavummiutut.htm"
+    },
+    {
+      "name": "Apvitok",
+      "kind": "town",
+      "lat": 55.459,
+      "lon": -60.205,
+      "anchor": "manual-geographic",
+      "identification": "Hopedale",
+      "coordinate_source": "https://norrisresearch.com/ref/lang/nunatsiavummiutut.htm",
+      "notes": "New research; Labrador Inuttitut forms: https://tusaalanga.ca/index.php/node/2503; approximate census locality anchor; geographic reference: https://norrisresearch.com/ref/lang/nunatsiavummiutut.htm"
+    },
+    {
+      "name": "Maggovik",
+      "kind": "town",
+      "lat": 55.091,
+      "lon": -59.165,
+      "anchor": "manual-geographic",
+      "identification": "Makkovik",
+      "coordinate_source": "https://norrisresearch.com/ref/lang/nunatsiavummiutut.htm",
+      "notes": "New research; Labrador Inuttitut forms: https://tusaalanga.ca/index.php/node/2503; approximate census locality anchor; geographic reference: https://norrisresearch.com/ref/lang/nunatsiavummiutut.htm"
+    },
+    {
+      "name": "KipukKak",
+      "kind": "town",
+      "lat": 54.903,
+      "lon": -59.768,
+      "anchor": "manual-geographic",
+      "identification": "Postville",
+      "coordinate_source": "https://norrisresearch.com/ref/lang/nunatsiavummiutut.htm",
+      "notes": "New research; Labrador Inuttitut forms: https://tusaalanga.ca/index.php/node/2503; approximate census locality anchor; geographic reference: https://norrisresearch.com/ref/lang/nunatsiavummiutut.htm"
+    },
+    {
+      "name": "Kikiak",
+      "kind": "town",
+      "lat": 54.175,
+      "lon": -58.423,
+      "anchor": "manual-geographic",
+      "identification": "Rigolet",
+      "coordinate_source": "https://norrisresearch.com/ref/lang/nunatsiavummiutut.htm",
+      "notes": "New research; Labrador Inuttitut forms: https://tusaalanga.ca/index.php/node/2503; approximate census locality anchor; geographic reference: https://norrisresearch.com/ref/lang/nunatsiavummiutut.htm"
+    },
+    {
+      "name": "Nunatsiavut",
+      "kind": "region",
+      "lat": 56.8,
+      "lon": -62.5,
+      "anchor": "manual-geographic",
+      "identification": "Nunatsiavut",
+      "coordinate_source": "https://tusaalanga.ca/index.php/node/2503",
+      "notes": "User notes paragraph 7054; approximate display anchor; geographic reference: https://tusaalanga.ca/index.php/node/2503"
+    },
+    {
+      "name": "Killiniq",
+      "kind": "region",
+      "lat": 60.4125,
+      "lon": -64.64028,
+      "anchor": "manual-geographic",
+      "identification": "Killiniq Island",
+      "coordinate_source": "https://toponymes.rncan.gc.ca/search-place-names/unique?id=OAAFP",
+      "notes": "User notes paragraph 7103; island, not former settlement; geographic reference: https://toponymes.rncan.gc.ca/search-place-names/unique?id=OAAFP"
+    },
+    {
+      "name": "Gꞌtaqamgug",
+      "kind": "region",
+      "lat": 48.6,
+      "lon": -56,
+      "anchor": "manual-geographic",
+      "identification": "Newfoundland",
+      "coordinate_source": "User notes paragraph 7842",
+      "notes": "Approximate island display anchor; Mi’kmaq spelling from notes; geographic reference: User notes paragraph 7842"
+    }
+  ]
+}

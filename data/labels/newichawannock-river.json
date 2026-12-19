@@ -1,0 +1,95 @@
+{
+  "source": "newichawannock-river",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Newichawannock",
+      "kind": "water",
+      "lat": 43.5510728,
+      "lon": -70.9507887,
+      "angle": 81.8,
+      "notes": "Indigenous name for the Salmon Falls River, interpreted as 'river with many falls'.\n\nSource: Town of Rollinsford. A Brief Overview of the History of Rollinsford. https://rollinsford.nh.us/history/\n\nSource: Old Berwick Historical Society. South Berwick's First People. https://www.oldberwick.org/history-articles/people/17th-century/south-berwicks-first-people.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Newichawannock",
+      "kind": "water",
+      "lat": 43.5129424,
+      "lon": -70.9572766,
+      "angle": 83.7,
+      "notes": "Indigenous name for the Salmon Falls River, interpreted as 'river with many falls'.\n\nSource: Town of Rollinsford. A Brief Overview of the History of Rollinsford. https://rollinsford.nh.us/history/\n\nSource: Old Berwick Historical Society. South Berwick's First People. https://www.oldberwick.org/history-articles/people/17th-century/south-berwicks-first-people.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Newichawannock",
+      "kind": "water",
+      "lat": 43.4782881,
+      "lon": -70.9760561,
+      "angle": -63.8,
+      "notes": "Indigenous name for the Salmon Falls River, interpreted as 'river with many falls'.\n\nSource: Town of Rollinsford. A Brief Overview of the History of Rollinsford. https://rollinsford.nh.us/history/\n\nSource: Old Berwick Historical Society. South Berwick's First People. https://www.oldberwick.org/history-articles/people/17th-century/south-berwicks-first-people.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Newichawannock",
+      "kind": "water",
+      "lat": 43.4383782,
+      "lon": -70.9586654,
+      "angle": 89.6,
+      "notes": "Indigenous name for the Salmon Falls River, interpreted as 'river with many falls'.\n\nSource: Town of Rollinsford. A Brief Overview of the History of Rollinsford. https://rollinsford.nh.us/history/\n\nSource: Old Berwick Historical Society. South Berwick's First People. https://www.oldberwick.org/history-articles/people/17th-century/south-berwicks-first-people.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Newichawannock",
+      "kind": "water",
+      "lat": 43.3989234,
+      "lon": -70.9824209,
+      "angle": 72.2,
+      "notes": "Indigenous name for the Salmon Falls River, interpreted as 'river with many falls'.\n\nSource: Town of Rollinsford. A Brief Overview of the History of Rollinsford. https://rollinsford.nh.us/history/\n\nSource: Old Berwick Historical Society. South Berwick's First People. https://www.oldberwick.org/history-articles/people/17th-century/south-berwicks-first-people.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Newichawannock",
+      "kind": "water",
+      "lat": 43.3556953,
+      "lon": -70.9738078,
+      "angle": 60.0,
+      "notes": "Indigenous name for the Salmon Falls River, interpreted as 'river with many falls'.\n\nSource: Town of Rollinsford. A Brief Overview of the History of Rollinsford. https://rollinsford.nh.us/history/\n\nSource: Old Berwick Historical Society. South Berwick's First People. https://www.oldberwick.org/history-articles/people/17th-century/south-berwicks-first-people.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Newichawannock",
+      "kind": "water",
+      "lat": 43.3359188,
+      "lon": -70.9398547,
+      "angle": -29.5,
+      "notes": "Indigenous name for the Salmon Falls River, interpreted as 'river with many falls'.\n\nSource: Town of Rollinsford. A Brief Overview of the History of Rollinsford. https://rollinsford.nh.us/history/\n\nSource: Old Berwick Historical Society. South Berwick's First People. https://www.oldberwick.org/history-articles/people/17th-century/south-berwicks-first-people.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Newichawannock",
+      "kind": "water",
+      "lat": 43.2916888,
+      "lon": -70.9025774,
+      "angle": -1.1,
+      "notes": "Indigenous name for the Salmon Falls River, interpreted as 'river with many falls'.\n\nSource: Town of Rollinsford. A Brief Overview of the History of Rollinsford. https://rollinsford.nh.us/history/\n\nSource: Old Berwick Historical Society. South Berwick's First People. https://www.oldberwick.org/history-articles/people/17th-century/south-berwicks-first-people.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Newichawannock",
+      "kind": "water",
+      "lat": 43.2659073,
+      "lon": -70.8662065,
+      "angle": 14.3,
+      "notes": "Indigenous name for the Salmon Falls River, interpreted as 'river with many falls'.\n\nSource: Town of Rollinsford. A Brief Overview of the History of Rollinsford. https://rollinsford.nh.us/history/\n\nSource: Old Berwick Historical Society. South Berwick's First People. https://www.oldberwick.org/history-articles/people/17th-century/south-berwicks-first-people.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Newichawannock",
+      "kind": "water",
+      "lat": 43.2398726,
+      "lon": -70.8229656,
+      "angle": 44.8,
+      "notes": "Indigenous name for the Salmon Falls River, interpreted as 'river with many falls'.\n\nSource: Town of Rollinsford. A Brief Overview of the History of Rollinsford. https://rollinsford.nh.us/history/\n\nSource: Old Berwick Historical Society. South Berwick's First People. https://www.oldberwick.org/history-articles/people/17th-century/south-berwicks-first-people.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Newichawannock",
+      "kind": "water",
+      "lat": 43.1966031,
+      "lon": -70.8187003,
+      "angle": 76.9,
+      "notes": "Indigenous name for the Salmon Falls River, interpreted as 'river with many falls'.\n\nSource: Town of Rollinsford. A Brief Overview of the History of Rollinsford. https://rollinsford.nh.us/history/\n\nSource: Old Berwick Historical Society. South Berwick's First People. https://www.oldberwick.org/history-articles/people/17th-century/south-berwicks-first-people.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    }
+  ]
+}

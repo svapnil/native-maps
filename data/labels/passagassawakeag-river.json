@@ -1,0 +1,79 @@
+{
+  "source": "passagassawakeag-river",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Passagassawakeag",
+      "kind": "water",
+      "lat": 44.4918021,
+      "lon": -69.1167216,
+      "angle": 75.7,
+      "notes": "Wabanaki hydronym interpreted as a place for spearing sturgeon by torchlight.\n\nSource: US Fish and Wildlife Service (2012). Reviving a river: From the field. https://usfwsnortheast.wordpress.com/2012/06/12/reviving-a-river-from-the-field/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Passagassawakeag",
+      "kind": "water",
+      "lat": 44.4583053,
+      "lon": -69.1194265,
+      "angle": -18.7,
+      "notes": "Wabanaki hydronym interpreted as a place for spearing sturgeon by torchlight.\n\nSource: US Fish and Wildlife Service (2012). Reviving a river: From the field. https://usfwsnortheast.wordpress.com/2012/06/12/reviving-a-river-from-the-field/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Passagassawakeag",
+      "kind": "water",
+      "lat": 44.4309138,
+      "lon": -69.111686,
+      "angle": 16.6,
+      "notes": "Wabanaki hydronym interpreted as a place for spearing sturgeon by torchlight.\n\nSource: US Fish and Wildlife Service (2012). Reviving a river: From the field. https://usfwsnortheast.wordpress.com/2012/06/12/reviving-a-river-from-the-field/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Passagassawakeag",
+      "kind": "water",
+      "lat": 44.4380912,
+      "lon": -69.0729328,
+      "angle": -29.6,
+      "notes": "Wabanaki hydronym interpreted as a place for spearing sturgeon by torchlight.\n\nSource: US Fish and Wildlife Service (2012). Reviving a river: From the field. https://usfwsnortheast.wordpress.com/2012/06/12/reviving-a-river-from-the-field/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Passagassawakeag",
+      "kind": "water",
+      "lat": 44.4491905,
+      "lon": -69.0295419,
+      "angle": 48.3,
+      "notes": "Wabanaki hydronym interpreted as a place for spearing sturgeon by torchlight.\n\nSource: US Fish and Wildlife Service (2012). Reviving a river: From the field. https://usfwsnortheast.wordpress.com/2012/06/12/reviving-a-river-from-the-field/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Passagassawakeag",
+      "kind": "water",
+      "lat": 44.4210655,
+      "lon": -68.9863245,
+      "angle": 38.9,
+      "notes": "Wabanaki hydronym interpreted as a place for spearing sturgeon by torchlight.\n\nSource: US Fish and Wildlife Service (2012). Reviving a river: From the field. https://usfwsnortheast.wordpress.com/2012/06/12/reviving-a-river-from-the-field/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Passagassawakeag",
+      "kind": "water",
+      "lat": 44.3985029,
+      "lon": -68.9337319,
+      "angle": 66.4,
+      "notes": "Wabanaki hydronym interpreted as a place for spearing sturgeon by torchlight.\n\nSource: US Fish and Wildlife Service (2012). Reviving a river: From the field. https://usfwsnortheast.wordpress.com/2012/06/12/reviving-a-river-from-the-field/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Passagassawakeag",
+      "kind": "water",
+      "lat": 44.3541074,
+      "lon": -68.9301336,
+      "angle": -89.8,
+      "notes": "Wabanaki hydronym interpreted as a place for spearing sturgeon by torchlight.\n\nSource: US Fish and Wildlife Service (2012). Reviving a river: From the field. https://usfwsnortheast.wordpress.com/2012/06/12/reviving-a-river-from-the-field/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Passagassawakeag",
+      "kind": "water",
+      "lat": 44.3117743,
+      "lon": -68.9455543,
+      "angle": 86.3,
+      "notes": "Wabanaki hydronym interpreted as a place for spearing sturgeon by torchlight.\n\nSource: US Fish and Wildlife Service (2012). Reviving a river: From the field. https://usfwsnortheast.wordpress.com/2012/06/12/reviving-a-river-from-the-field/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "psd": "sources/Kamcakka - Ainu Mosir (12).psd",
+  "added": "2026-12-15T22:48:17Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 14,
+      "maxSize": 16,
+      "count": 234,
+      "examples": [
+        "Sun'aq @9962,4815",
+        "Masiqsiraq @9897,4795",
+        "Nuniaq @9842,4940",
+        "Kasukuak @9720,5004",
+        "Kal'ut @9683,4846"
+      ],
+      "suggestedFrom": "aotearoa"
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 72,
+      "examples": [
+        "Qik'rtaq @9823,4896",
+        "Unimax @8375,5549",
+        "Sivuqaq @7549,3254",
+        "Eheelex Arıılar @3644,609",
+        "Umqiḷir @6276,431"
+      ],
+      "suggestedFrom": "aotearoa"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 17,
+      "maxSize": 19,
+      "count": 16,
+      "examples": [
+        "Tanan @10604,2775",
+        "Kwanlin @12334,4007",
+        "Aushin @3278,5930",
+        "Nimuoro @1498,7930",
+        "Yamwakkanay @964,7534"
+      ],
+      "suggestedFrom": "afro-eurasia"
+    },
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 14,
+      "examples": [
+        "Nanvarpak @9615,4334",
+        "Nàkhų̄ Män @12176,4144",
+        "Mén @12360,4186",
+        "Chó @12397,4178",
+        "Tàa'an Män @12314,3889"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 17,
+      "maxSize": 19,
+      "count": 3,
+      "examples": [
+        "Deenaalee @10216,3310",
+        "Yanranay @4976,937",
+        "Eeniwa @865,8016"
+      ],
+      "suggestedFrom": "great-turtle-island"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 1,
+      "examples": [
+        "Dgheyay Kaq' @10305,3865"
+      ],
+      "suggestedFrom": "aotearoa"
+    },
+    {
+      "kind": "TODO",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 9,
+      "maxSize": 11,
+      "count": 1,
+      "examples": [
+        "j @4291,5428"
+      ]
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": []
+}

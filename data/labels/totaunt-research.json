@@ -1,0 +1,381 @@
+{
+  "source": "totaunt-research",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Menotomy",
+      "kind": "town",
+      "lat": 42.41872,
+      "lon": -71.16391,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Arlington, Massachusetts. Coordinates represent the modern locality, not a verified historical village site."
+    },
+    {
+      "name": "Wimmisimmet",
+      "kind": "town",
+      "lat": 42.39682,
+      "lon": -71.03135,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Chelsea, Massachusetts. Coordinates represent the modern locality, not a verified historical village site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Waban",
+      "kind": "neighborhood",
+      "lat": 42.3273,
+      "lon": -71.2308,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Waban, Newton, Massachusetts. Coordinates represent the modern locality, not a verified historical village site."
+    },
+    {
+      "name": "Cowate",
+      "kind": "town",
+      "lat": 42.32926,
+      "lon": -71.25367,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Newton Lower Falls, Massachusetts. Coordinates represent the modern locality, not a verified historical village site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Manamooskeagin",
+      "kind": "town",
+      "lat": 42.11576,
+      "lon": -70.9566,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Abington, Massachusetts. Coordinates represent the modern locality, not a verified historical village site."
+    },
+    {
+      "name": "Conohassett",
+      "kind": "town",
+      "lat": 42.24177,
+      "lon": -70.80365,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Cohasset, Massachusetts. Coordinates represent the modern locality, not a verified historical village site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Sayoghas",
+      "kind": "town",
+      "lat": 42.46843,
+      "lon": -71.01395,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Saugus, Massachusetts. Coordinates represent the modern locality, not a verified historical village site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Magaehnak",
+      "kind": "town",
+      "lat": 42.36043,
+      "lon": -71.3611,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Wayland, Massachusetts. Coordinates represent the modern locality, not a verified historical village site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Nahatan",
+      "kind": "town",
+      "lat": 42.21965,
+      "lon": -71.21677,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Westwood, Massachusetts. Coordinates represent the modern locality, not a verified historical village site."
+    },
+    {
+      "name": "Natoscot",
+      "kind": "town",
+      "lat": 42.34023,
+      "lon": -70.8833,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Hull, Massachusetts. Coordinates represent the modern locality, not a verified historical village site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Nankeag",
+      "kind": "town",
+      "lat": 42.53428,
+      "lon": -70.96978,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Peabody, Massachusetts. Coordinates represent the modern locality, not a verified historical village site."
+    },
+    {
+      "name": "Mystic",
+      "kind": "town",
+      "lat": 42.42384,
+      "lon": -71.10923,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Medford, Massachusetts. Coordinates represent the modern locality, not a verified historical village site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Ponkapoag",
+      "kind": "town",
+      "lat": 42.17574,
+      "lon": -71.12539,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Canton, Massachusetts. Coordinates represent the modern locality, not a verified historical village site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Wessagusset",
+      "kind": "town",
+      "lat": 42.2073,
+      "lon": -70.94369,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Weymouth, Massachusetts. Coordinates represent the modern locality, not a verified historical village site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Pawtucket",
+      "kind": "town",
+      "lat": 42.47477,
+      "lon": -70.96204,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Lynn, Massachusetts. Coordinates represent the modern locality, not a verified historical village site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Unquityquesset",
+      "kind": "town",
+      "lat": 42.24156,
+      "lon": -71.08244,
+      "notes": "Research source: Indigenous Americas research notes. Present-day geographical reference: Milton, Massachusetts. Coordinates represent the modern locality, not a verified historical village site."
+    },
+    {
+      "name": "Totaunt",
+      "kind": "city",
+      "lat": 42.3588,
+      "lon": -71.0578,
+      "notes": "Indigenous name for Boston. Label positioned in the historical downtown core near the Old State House, rather than Quinobequin.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Whipsuppenike",
+      "kind": "town",
+      "lat": 42.34593,
+      "lon": -71.55229,
+      "notes": "Source: Indigenous Americas research notes. Modern reference: Marlborough, Massachusetts. Approximate locality reference coordinates, not a surveyed historical settlement site."
+    },
+    {
+      "name": "Pompositicut",
+      "kind": "town",
+      "lat": 42.431,
+      "lon": -71.481,
+      "notes": "Source: Indigenous Americas research notes. Modern reference: Stow Lower Village, Massachusetts. Approximate locality reference coordinates, not a surveyed historical settlement site."
+    },
+    {
+      "name": "Tadmuck",
+      "kind": "town",
+      "lat": 42.5793,
+      "lon": -71.4378,
+      "notes": "Source: Indigenous Americas research notes. Modern reference: Westford Center, Massachusetts. Approximate locality reference coordinates, not a surveyed historical settlement site."
+    },
+    {
+      "name": "Natick",
+      "kind": "town",
+      "lat": 42.28343,
+      "lon": -71.3495,
+      "notes": "Source: Indigenous Americas research notes. Modern reference: Natick Center, Massachusetts. Approximate locality reference coordinates, not a surveyed historical settlement site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Nonantum",
+      "kind": "neighborhood",
+      "lat": 42.359,
+      "lon": -71.2,
+      "notes": "Source: Indigenous Americas research notes. Modern reference: Nonantum, Newton, Massachusetts. Approximate locality reference coordinates, not a surveyed historical settlement site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Mishawum",
+      "kind": "neighborhood",
+      "lat": 42.37787,
+      "lon": -71.062,
+      "notes": "Source: Indigenous Americas research notes. Modern reference: Charlestown, Massachusetts. Approximate locality reference coordinates, not a surveyed historical settlement site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Mattapan",
+      "kind": "neighborhood",
+      "lat": 42.27232,
+      "lon": -71.087,
+      "notes": "Source: Indigenous Americas research notes. Modern reference: Mattapan, Massachusetts. Approximate locality reference coordinates, not a surveyed historical settlement site."
+    },
+    {
+      "name": "Neponset",
+      "kind": "neighborhood",
+      "lat": 42.287,
+      "lon": -71.041,
+      "notes": "Source: Indigenous Americas research notes. Modern reference: Port Norfolk, Massachusetts. Approximate locality reference coordinates, not a surveyed historical settlement site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Pequimmit",
+      "kind": "town",
+      "lat": 42.119,
+      "lon": -71.104,
+      "notes": "Source: Indigenous Americas research notes. Modern reference: Stoughton, Massachusetts. Approximate locality reference coordinates, not a surveyed historical settlement site.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Muhshapák",
+      "kind": "water",
+      "lat": 42.0168392,
+      "lon": -72.1320716,
+      "angle": -80,
+      "notes": "Mashapaug Pond, Union, Connecticut. Indigenous spelling supplied by Abhishek Kodumagulla. Meaning: large pond. Coordinates: USGS GNIS feature 208753. Linguistic reconstruction subject to review."
+    },
+    {
+      "name": "Tantiusques",
+      "kind": "park",
+      "lat": 42.05722,
+      "lon": -72.13111,
+      "angle": 0,
+      "notes": "Tantiusques Forest Reserve, Sturbridge area, MA. Possible meanings: 'the place between two low hills' or 'to a black deposit between two hills'. Variants: Tantiusque, Tantousque. Etymology uncertain. Source: Indigenous Americas research notes."
+    },
+    {
+      "name": "Winnacunnet",
+      "kind": "town",
+      "lat": 42.93759,
+      "lon": -70.83894,
+      "angle": 0,
+      "notes": "Winnacunnet /wəna:kənət/? 'Pleasant pines' (Hampton, NH). Tentative phonetic transcription. Source: Indigenous place names part 2.odt, Abenaki placenames section."
+    },
+    {
+      "name": "Titicut",
+      "kind": "town",
+      "lat": 41.94722,
+      "lon": -70.93694,
+      "angle": 0,
+      "notes": "Indigenous settlement and later praying town in parts of present-day Middleborough and Bridgewater, along the Taunton River. Name and identification from Indigenous Americas research notes. Approximate historical locality reference.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Scituate",
+      "kind": "town",
+      "lat": 42.19583,
+      "lon": -70.72639,
+      "angle": 0,
+      "notes": "Indigenous placename retained in modern usage. Recorded in the Massachusett placenames section of the original research.\n\nName attestation: Massachusett Tribe at Ponkapoag. We Are The Massachusett. Towns (Olanash) of the Indigenous Massachusett, 1620. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Conhesett",
+      "kind": "town",
+      "lat": 41.99038,
+      "lon": -70.97504,
+      "angle": 0,
+      "notes": "Indigenous placename associated with present-day Bridgewater, Massachusetts. Coordinates represent an approximate modern locality, not a verified archaeological settlement location. Source: Massachusett Tribe at Ponkapoag. We Are The Massachusett. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Saughtucket",
+      "kind": "town",
+      "lat": 42.0334,
+      "lon": -70.9592,
+      "angle": 0,
+      "notes": "Indigenous placename associated with present-day East Bridgewater, Massachusetts. Coordinates represent an approximate modern locality, not a verified archaeological settlement location. Original bibliographic attribution pending."
+    },
+    {
+      "name": "Cocheset",
+      "kind": "town",
+      "lat": 42.01889,
+      "lon": -71.00833,
+      "angle": 0,
+      "notes": "Indigenous placename associated with present-day West Bridgewater, Massachusetts. Coordinates represent an approximate modern locality, not a verified archaeological settlement location. Original bibliographic attribution pending."
+    },
+    {
+      "name": "Muttock",
+      "kind": "town",
+      "lat": 41.89316,
+      "lon": -70.91199,
+      "angle": 0,
+      "notes": "Indigenous placename associated with present-day Middleborough, Massachusetts. Coordinates represent an approximate modern locality, not a verified archaeological settlement location. Original bibliographic attribution pending."
+    },
+    {
+      "name": "Assinippi",
+      "kind": "town",
+      "lat": 42.1584,
+      "lon": -70.8509,
+      "angle": 0,
+      "notes": "Indigenous placename associated with present-day Assinippi village, Massachusetts. Coordinates represent an approximate modern locality, not a verified archaeological settlement location. Source: Massachusett Tribe at Ponkapoag. We Are The Massachusett. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Monponsett",
+      "kind": "town",
+      "lat": 42.01833,
+      "lon": -70.84722,
+      "angle": 0,
+      "notes": "Indigenous placename associated with present-day Monponsett village, Massachusetts. Coordinates represent an approximate modern locality, not a verified archaeological settlement location. Source: Massachusett Tribe at Ponkapoag. We Are The Massachusett. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Mattakeeset",
+      "kind": "town",
+      "lat": 42.07149,
+      "lon": -70.8092,
+      "angle": 0,
+      "notes": "Indigenous placename associated with present-day Pembroke, Massachusetts. Coordinates represent an approximate modern locality, not a verified archaeological settlement location. Source: Massachusett Tribe at Ponkapoag. We Are The Massachusett. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Cohannet",
+      "kind": "town",
+      "lat": 41.90036,
+      "lon": -71.09763,
+      "angle": 0,
+      "notes": "Indigenous placename associated with present-day Taunton, Massachusetts. Coordinates represent an approximate modern locality, not a verified archaeological settlement location. Original bibliographic attribution pending."
+    },
+    {
+      "name": "Monatiquot",
+      "kind": "town",
+      "lat": 42.2079,
+      "lon": -71.004,
+      "angle": 0,
+      "notes": "Indigenous placename associated with present-day Braintree, Massachusetts. Coordinates represent an approximate modern locality, not a verified archaeological settlement location. Original bibliographic attribution pending."
+    },
+    {
+      "name": "Suntaug",
+      "kind": "town",
+      "lat": 42.53898,
+      "lon": -71.04811,
+      "angle": 0,
+      "notes": "Indigenous placename associated with present-day Lynnfield, Massachusetts. Coordinates represent an approximate modern locality, not a verified archaeological settlement location. Original bibliographic attribution pending."
+    },
+    {
+      "name": "Cochichewick",
+      "kind": "town",
+      "lat": 42.6612,
+      "lon": -70.9967,
+      "angle": 0,
+      "notes": "Indigenous placename associated with present-day Boxford, Massachusetts. Coordinates represent an approximate modern locality, not a verified archaeological settlement location. Source: Massachusett Tribe at Ponkapoag. We Are The Massachusett. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Cochituate",
+      "kind": "town",
+      "lat": 42.29649,
+      "lon": -71.29256,
+      "angle": 0,
+      "notes": "Indigenous placename associated with present-day Wellesley, Massachusetts. Coordinates represent an approximate modern locality, not a verified archaeological settlement location. Source: Massachusett Tribe at Ponkapoag. We Are The Massachusett. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Mattapoisit",
+      "kind": "town",
+      "lat": 41.65844,
+      "lon": -70.81615,
+      "angle": 0,
+      "notes": "Indigenous settlement on Buzzards Bay, present-day Mattapoisett, Massachusetts. Traditionally interpreted as 'place of rest'. Recorded as MTTAPOIST by the Massachusett Tribe at Ponkapoag. Coordinates represent the modern settlement.\n\nSource: Massachusett Tribe at Ponkapoag. We Are The Massachusett. https://massachusetttribe.org/we-are-the-massachusett\n\nSource: Town of Mattapoisett. The Community. https://www.mattapoisett.gov/380/The-Community\n\nSource: USGS Geographic Names Information System. Feature 619471. https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/619471"
+    },
+    {
+      "name": "Mattacheese",
+      "kind": "town",
+      "lat": 41.705,
+      "lon": -70.228,
+      "angle": 0,
+      "notes": "Wôpanâak placename associated with Yarmouth. Historical name also applied to surrounding lands.\n\nSource: Historical Society of Old Yarmouth. A Brief History of Old Yarmouth. https://www.hsoy.org/brief-history-of-old-yarmouth"
+    },
+    {
+      "name": "Cotacheset",
+      "kind": "town",
+      "lat": 41.62833,
+      "lon": -70.38694,
+      "angle": 0,
+      "notes": "Indigenous placename associated with Osterville.\n\nSource: Osterville Village Association. https://ovatoday.com/about"
+    },
+    {
+      "name": "Sesuit",
+      "kind": "town",
+      "lat": 41.752318,
+      "lon": -70.158398,
+      "angle": 0,
+      "notes": "Wôpanâak placename associated with Sesuit Neck. Original bibliographic attribution pending."
+    },
+    {
+      "name": "Quivet",
+      "kind": "town",
+      "lat": 41.758356,
+      "lon": -70.12483,
+      "angle": 0,
+      "notes": "Wôpanâak placename associated with Quivett Neck. Original bibliographic attribution pending."
+    },
+    {
+      "name": "Nashawena",
+      "kind": "region",
+      "lat": 41.430114,
+      "lon": -70.875206,
+      "angle": 0,
+      "notes": "Nashawena Island. Interpreted as middle island in the compiled linguistic research. Etymological source attribution pending."
+    },
+    {
+      "name": "Naushon",
+      "kind": "region",
+      "lat": 41.483442,
+      "lon": -70.757808,
+      "angle": 0,
+      "notes": "Naushon Island, Elizabeth Islands.\n\nSource: USGS Geographic Names Information System. https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/615249"
+    }
+  ]
+}

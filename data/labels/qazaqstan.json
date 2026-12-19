@@ -1,0 +1,492 @@
+{
+  "source": "qazaqstan",
+  "coordinateMode": "geographic",
+  "added": "2026-12-15",
+  "controlPoints": [],
+  "labels": [
+    {
+      "name": "Almaty\nАлматы",
+      "kind": "city",
+      "lat": 43.25249,
+      "lon": 76.9115,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1977011,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1526384",
+      "identification": "Almaty",
+      "forms": [
+        "Almaty",
+        "Алматы"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Aqmola\nАқмола",
+      "kind": "city",
+      "lat": 51.1801,
+      "lon": 71.44598,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1544142,
+      "feature": "PPLC",
+      "country": "KZ",
+      "geonames_id": "1526273",
+      "identification": "Astana",
+      "forms": [
+        "Aqmola",
+        "Ақмола"
+      ],
+      "language": "Kazakh",
+      "notes": "Preferred historical Qazaq toponym: Aqmola."
+    },
+    {
+      "name": "Şymkent\nШымкент",
+      "kind": "city",
+      "lat": 42.30988,
+      "lon": 69.60042,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1200000,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1518980",
+      "identification": "Shymkent",
+      "forms": [
+        "Şymkent",
+        "Шымкент"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Aqtöbe\nАқтөбе",
+      "kind": "city",
+      "lat": 50.27969,
+      "lon": 57.20718,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 500757,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "610611",
+      "identification": "Aktobe",
+      "forms": [
+        "Aqtöbe",
+        "Ақтөбе"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Qarağandy\nҚарағанды",
+      "kind": "city",
+      "lat": 49.80187,
+      "lon": 73.10211,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 497777,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "609655",
+      "identification": "Karagandy",
+      "forms": [
+        "Qarağandy",
+        "Қарағанды"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Taraz\nТараз",
+      "kind": "city",
+      "lat": 42.89799,
+      "lon": 71.37334,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 358153,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1516905",
+      "identification": "Taraz",
+      "forms": [
+        "Taraz",
+        "Тараз"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Qyzylorda\nҚызылорда",
+      "kind": "city",
+      "lat": 44.85278,
+      "lon": 65.50917,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 354800,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1519922",
+      "identification": "Kyzylorda",
+      "forms": [
+        "Qyzylorda",
+        "Қызылорда"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Oral\nОрал",
+      "kind": "city",
+      "lat": 51.24601,
+      "lon": 51.42558,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 330000,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "608668",
+      "identification": "Oral",
+      "forms": [
+        "Oral",
+        "Орал"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Kereku\nКереку",
+      "kind": "city",
+      "lat": 52.27601,
+      "lon": 76.96881,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 329002,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1520240",
+      "identification": "Pavlodar",
+      "forms": [
+        "Kereku",
+        "Кереку"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization. Established Kazakh alternative name; historical etymology disputed. https://abai.kz/index.php/lt/post/100125",
+      "former_names": [
+        "Pavlodar",
+        "Павлодар"
+      ]
+    },
+    {
+      "name": "Öskemen\nӨскемен",
+      "kind": "city",
+      "lat": 49.97143,
+      "lon": 82.60586,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 319067,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1520316",
+      "identification": "Öskemen",
+      "forms": [
+        "Öskemen",
+        "Өскемен"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Semey\nСемей",
+      "kind": "city",
+      "lat": 50.42064,
+      "lon": 80.25025,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 292780,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1519422",
+      "identification": "Semey",
+      "forms": [
+        "Semey",
+        "Семей"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Atyrau\nАтырау",
+      "kind": "city",
+      "lat": 47.1048,
+      "lon": 51.88427,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 290700,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "610529",
+      "identification": "Atyrau",
+      "forms": [
+        "Atyrau",
+        "Атырау"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Türkistan\nТүркістан",
+      "kind": "city",
+      "lat": 43.29458,
+      "lon": 68.25685,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 227098,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1517945",
+      "identification": "Turkistan",
+      "forms": [
+        "Türkistan",
+        "Түркістан"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Qostanay\nҚостанай",
+      "kind": "city",
+      "lat": 53.21435,
+      "lon": 63.62463,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 210000,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1519928",
+      "identification": "Kostanay",
+      "forms": [
+        "Qostanay",
+        "Қостанай"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Qyzyljar\nҚызылжар",
+      "kind": "city",
+      "lat": 54.87343,
+      "lon": 69.15065,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 200920,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1520172",
+      "identification": "Petropavl",
+      "forms": [
+        "Qyzyljar",
+        "Қызылжар"
+      ],
+      "language": "Kazakh",
+      "notes": "Preferred Qazaq toponym: Qyzyljar."
+    },
+    {
+      "name": "Kökşetau\nКөкшетау",
+      "kind": "city",
+      "lat": 53.28414,
+      "lon": 69.39364,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 150649,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1522203",
+      "identification": "Kokshetau",
+      "forms": [
+        "Kökşetau",
+        "Көкшетау"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Aqtau\nАқтау",
+      "kind": "city",
+      "lat": 43.66105,
+      "lon": 51.17392,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 147443,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "610612",
+      "identification": "Aktau",
+      "forms": [
+        "Aqtau",
+        "Ақтау"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Ekibastūz\nЕкібастұз",
+      "kind": "city",
+      "lat": 51.72371,
+      "lon": 75.32287,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 121470,
+      "feature": "PPLA2",
+      "country": "KZ",
+      "geonames_id": "1524325",
+      "identification": "Ekibastuz",
+      "forms": [
+        "Ekibastūz",
+        "Екібастұз"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Taldyqorğan\nТалдықорған",
+      "kind": "city",
+      "lat": 45.01556,
+      "lon": 78.37389,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 116558,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1518542",
+      "identification": "Taldykorgan",
+      "forms": [
+        "Taldyqorğan",
+        "Талдықорған"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Jezqazğan\nЖезқазған",
+      "kind": "city",
+      "lat": 47.79411,
+      "lon": 67.70628,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 104357,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1516589",
+      "identification": "Zhezqazghan",
+      "forms": [
+        "Jezqazğan",
+        "Жезқазған"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Balqaş\nБалқаш",
+      "kind": "town",
+      "lat": 46.84546,
+      "lon": 74.98213,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 81364,
+      "feature": "PPLA2",
+      "country": "KZ",
+      "geonames_id": "1525798",
+      "identification": "Balqash",
+      "forms": [
+        "Balqaş",
+        "Балқаш"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Bayqoñyr\nБайқоңыр",
+      "kind": "city",
+      "lat": 45.61667,
+      "lon": 63.31667,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 70000,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1521368",
+      "identification": "Baikonur",
+      "forms": [
+        "Bayqoñyr",
+        "Байқоңыр"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Sätbaev\nСәтбаев",
+      "kind": "town",
+      "lat": 47.90409,
+      "lon": 67.54112,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 69782,
+      "feature": "PPLA2",
+      "country": "KZ",
+      "geonames_id": "1520692",
+      "identification": "Satpayev",
+      "forms": [
+        "Sätbaev",
+        "Сәтбаев"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    },
+    {
+      "name": "Qonaev\nҚонаев",
+      "kind": "city",
+      "lat": 43.86681,
+      "lon": 77.06304,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 42167,
+      "feature": "PPLA",
+      "country": "KZ",
+      "geonames_id": "1519948",
+      "identification": "Konayev",
+      "forms": [
+        "Qonaev",
+        "Қонаев"
+      ],
+      "language": "Kazakh",
+      "notes": "curated Qazaq spelling; editorial Latin romanization."
+    }
+  ]
+}

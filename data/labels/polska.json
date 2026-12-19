@@ -1,0 +1,1288 @@
+{
+  "source": "polska",
+  "coordinateMode": "geographic",
+  "added": "2026-12-15",
+  "controlPoints": [],
+  "labels": [
+    {
+      "name": "Kraków",
+      "kind": "city",
+      "lat": 50.06143,
+      "lon": 19.93658,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3094802; native settlement name"
+    },
+    {
+      "name": "Wrocław",
+      "kind": "city",
+      "lat": 51.10286,
+      "lon": 17.03006,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3081368; native settlement name"
+    },
+    {
+      "name": "Łódź",
+      "kind": "city",
+      "lat": 51.77058,
+      "lon": 19.47395,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3093133; native settlement name"
+    },
+    {
+      "name": "Poznań",
+      "kind": "city",
+      "lat": 52.40692,
+      "lon": 16.92993,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3088171; native settlement name"
+    },
+    {
+      "name": "Gdańsk",
+      "kind": "city",
+      "lat": 54.35227,
+      "lon": 18.64912,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3099434; native settlement name"
+    },
+    {
+      "name": "Szczecin",
+      "kind": "city",
+      "lat": 53.42894,
+      "lon": 14.55302,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3083829; native settlement name"
+    },
+    {
+      "name": "Lublin",
+      "kind": "city",
+      "lat": 51.25058,
+      "lon": 22.57009,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 765876; native settlement name"
+    },
+    {
+      "name": "Bydgoszcz",
+      "kind": "city",
+      "lat": 53.1235,
+      "lon": 18.00762,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3102014; native settlement name"
+    },
+    {
+      "name": "Białystok",
+      "kind": "city",
+      "lat": 53.13333,
+      "lon": 23.16433,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 776069; native settlement name"
+    },
+    {
+      "name": "Katowice",
+      "kind": "city",
+      "lat": 50.2597,
+      "lon": 19.02173,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3096472; native settlement name"
+    },
+    {
+      "name": "Gdynia",
+      "kind": "city",
+      "lat": 54.51889,
+      "lon": 18.53188,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3099424; native settlement name"
+    },
+    {
+      "name": "Częstochowa",
+      "kind": "city",
+      "lat": 50.79646,
+      "lon": 19.12409,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3100946; native settlement name"
+    },
+    {
+      "name": "Sosnowiec",
+      "kind": "city",
+      "lat": 50.28682,
+      "lon": 19.10385,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3085128; native settlement name"
+    },
+    {
+      "name": "Radom",
+      "kind": "city",
+      "lat": 51.40253,
+      "lon": 21.14714,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 760778; native settlement name"
+    },
+    {
+      "name": "Mokotów",
+      "kind": "city",
+      "lat": 52.1934,
+      "lon": 21.03487,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 764484; native settlement name"
+    },
+    {
+      "name": "Gliwice",
+      "kind": "town",
+      "lat": 50.29761,
+      "lon": 18.67658,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3099230; native settlement name"
+    },
+    {
+      "name": "Rzeszów",
+      "kind": "city",
+      "lat": 50.04132,
+      "lon": 21.99901,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 759734; native settlement name"
+    },
+    {
+      "name": "Toruń",
+      "kind": "city",
+      "lat": 53.01375,
+      "lon": 18.59814,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3083271; native settlement name"
+    },
+    {
+      "name": "Kielce",
+      "kind": "city",
+      "lat": 50.87033,
+      "lon": 20.62752,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 769250; native settlement name"
+    },
+    {
+      "name": "Zabrze",
+      "kind": "town",
+      "lat": 50.32492,
+      "lon": 18.78576,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3080985; native settlement name"
+    },
+    {
+      "name": "Bytom",
+      "kind": "town",
+      "lat": 50.34802,
+      "lon": 18.93282,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3101950; native settlement name"
+    },
+    {
+      "name": "Praga Południe",
+      "kind": "town",
+      "lat": 52.24424,
+      "lon": 21.08545,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 6545348; native settlement name"
+    },
+    {
+      "name": "Bielsko-Biala",
+      "kind": "town",
+      "lat": 49.82245,
+      "lon": 19.04686,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3103402; native settlement name"
+    },
+    {
+      "name": "Olsztyn",
+      "kind": "city",
+      "lat": 53.78376,
+      "lon": 20.49272,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 763166; native settlement name"
+    },
+    {
+      "name": "Ursynów",
+      "kind": "town",
+      "lat": 52.15051,
+      "lon": 21.05041,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 6545326; native settlement name"
+    },
+    {
+      "name": "Ruda Śląska",
+      "kind": "town",
+      "lat": 50.2584,
+      "lon": 18.85632,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3086800; native settlement name"
+    },
+    {
+      "name": "Rybnik",
+      "kind": "town",
+      "lat": 50.09713,
+      "lon": 18.54179,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3086586; native settlement name"
+    },
+    {
+      "name": "Wola",
+      "kind": "town",
+      "lat": 52.23477,
+      "lon": 20.96004,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 755330; native settlement name"
+    },
+    {
+      "name": "Bielany",
+      "kind": "town",
+      "lat": 52.29242,
+      "lon": 20.93531,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 776029; native settlement name"
+    },
+    {
+      "name": "Tychy",
+      "kind": "town",
+      "lat": 50.13717,
+      "lon": 18.96641,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3082914; native settlement name"
+    },
+    {
+      "name": "Białołeka",
+      "kind": "town",
+      "lat": 52.32127,
+      "lon": 20.97204,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 776103; native settlement name"
+    },
+    {
+      "name": "Opole",
+      "kind": "city",
+      "lat": 50.67119,
+      "lon": 17.92604,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3090048; native settlement name"
+    },
+    {
+      "name": "Elbląg",
+      "kind": "town",
+      "lat": 54.1522,
+      "lon": 19.40884,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3099759; native settlement name"
+    },
+    {
+      "name": "Płock",
+      "kind": "town",
+      "lat": 52.54682,
+      "lon": 19.70638,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3088825; native settlement name"
+    },
+    {
+      "name": "Wałbrzych",
+      "kind": "town",
+      "lat": 50.77141,
+      "lon": 16.28432,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3082707; native settlement name"
+    },
+    {
+      "name": "Targówek",
+      "kind": "town",
+      "lat": 52.29185,
+      "lon": 21.04845,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 757065; native settlement name"
+    },
+    {
+      "name": "Bemowo",
+      "kind": "town",
+      "lat": 52.2546,
+      "lon": 20.90844,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 776251; native settlement name"
+    },
+    {
+      "name": "Włocławek",
+      "kind": "town",
+      "lat": 52.64817,
+      "lon": 19.0678,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3081741; native settlement name"
+    },
+    {
+      "name": "Zielona Góra",
+      "kind": "city",
+      "lat": 51.93548,
+      "lon": 15.50643,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3080165; native settlement name"
+    },
+    {
+      "name": "Tarnów",
+      "kind": "town",
+      "lat": 50.01381,
+      "lon": 20.98698,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 757026; native settlement name"
+    },
+    {
+      "name": "Dąbrowa Górnicza",
+      "kind": "town",
+      "lat": 50.33394,
+      "lon": 19.20479,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3100796; native settlement name"
+    },
+    {
+      "name": "Gorzów Wielkopolski",
+      "kind": "city",
+      "lat": 52.73371,
+      "lon": 15.22505,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3098722; native settlement name"
+    },
+    {
+      "name": "Chorzów",
+      "kind": "town",
+      "lat": 50.30582,
+      "lon": 18.9742,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3101619; native settlement name"
+    },
+    {
+      "name": "Kalisz",
+      "kind": "town",
+      "lat": 51.76109,
+      "lon": 18.09102,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3096880; native settlement name"
+    },
+    {
+      "name": "Koszalin",
+      "kind": "town",
+      "lat": 54.19438,
+      "lon": 16.17222,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3095049; native settlement name"
+    },
+    {
+      "name": "Legnica",
+      "kind": "town",
+      "lat": 51.21006,
+      "lon": 16.1619,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3093692; native settlement name"
+    },
+    {
+      "name": "Słupsk",
+      "kind": "town",
+      "lat": 54.46405,
+      "lon": 17.02872,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3085450; native settlement name"
+    },
+    {
+      "name": "Jaworzno",
+      "kind": "town",
+      "lat": 50.20528,
+      "lon": 19.27498,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3097333; native settlement name"
+    },
+    {
+      "name": "Jastrzębie Zdrój",
+      "kind": "town",
+      "lat": 49.95542,
+      "lon": 18.57479,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3097391; native settlement name"
+    },
+    {
+      "name": "Praga Północ",
+      "kind": "town",
+      "lat": 52.25443,
+      "lon": 21.03472,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 6545347; native settlement name"
+    },
+    {
+      "name": "Grudziądz",
+      "kind": "town",
+      "lat": 53.48411,
+      "lon": 18.75366,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3098218; native settlement name"
+    },
+    {
+      "name": "Nowy Sącz",
+      "kind": "town",
+      "lat": 49.62177,
+      "lon": 20.69705,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 763534; native settlement name"
+    },
+    {
+      "name": "Konin",
+      "kind": "town",
+      "lat": 52.22338,
+      "lon": 18.25121,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3095321; native settlement name"
+    },
+    {
+      "name": "Piotrków Trybunalski",
+      "kind": "town",
+      "lat": 51.40547,
+      "lon": 19.70321,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3088972; native settlement name"
+    },
+    {
+      "name": "Inowrocław",
+      "kind": "town",
+      "lat": 52.79886,
+      "lon": 18.26387,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3097872; native settlement name"
+    },
+    {
+      "name": "Lubin",
+      "kind": "town",
+      "lat": 51.40089,
+      "lon": 16.20149,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3092931; native settlement name"
+    },
+    {
+      "name": "Jelenia Góra",
+      "kind": "town",
+      "lat": 50.89973,
+      "lon": 15.72899,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3097257; native settlement name"
+    },
+    {
+      "name": "Wawer",
+      "kind": "town",
+      "lat": 52.19656,
+      "lon": 21.17752,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 756092; native settlement name"
+    },
+    {
+      "name": "Siedlce",
+      "kind": "town",
+      "lat": 52.16772,
+      "lon": 22.29006,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 759412; native settlement name"
+    },
+    {
+      "name": "Piła",
+      "kind": "town",
+      "lat": 53.15145,
+      "lon": 16.73782,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3089033; native settlement name"
+    },
+    {
+      "name": "Ostrowiec Świętokrzyski",
+      "kind": "town",
+      "lat": 50.92936,
+      "lon": 21.38525,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 762863; native settlement name"
+    },
+    {
+      "name": "Siemianowice Śląskie",
+      "kind": "town",
+      "lat": 50.32738,
+      "lon": 19.02901,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3086024; native settlement name"
+    },
+    {
+      "name": "Ostrów Wielkopolski",
+      "kind": "town",
+      "lat": 51.65501,
+      "lon": 17.80686,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3089684; native settlement name"
+    },
+    {
+      "name": "Mysłowice",
+      "kind": "town",
+      "lat": 50.20745,
+      "lon": 19.16668,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3091232; native settlement name"
+    },
+    {
+      "name": "Stargard",
+      "kind": "town",
+      "lat": 53.33672,
+      "lon": 15.0499,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3084840; native settlement name"
+    },
+    {
+      "name": "Pabianice",
+      "kind": "town",
+      "lat": 51.66446,
+      "lon": 19.35473,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3089578; native settlement name"
+    },
+    {
+      "name": "Gniezno",
+      "kind": "town",
+      "lat": 52.53481,
+      "lon": 17.58259,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3099112; native settlement name"
+    },
+    {
+      "name": "Fordon",
+      "kind": "town",
+      "lat": 53.14821,
+      "lon": 18.17036,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3099654; native settlement name"
+    },
+    {
+      "name": "Suwałki",
+      "kind": "town",
+      "lat": 54.11175,
+      "lon": 22.93087,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 757718; native settlement name"
+    },
+    {
+      "name": "Tomaszów Mazowiecki",
+      "kind": "town",
+      "lat": 51.53131,
+      "lon": 20.00855,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 756867; native settlement name"
+    },
+    {
+      "name": "Przemyśl",
+      "kind": "town",
+      "lat": 49.78498,
+      "lon": 22.76728,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 761168; native settlement name"
+    },
+    {
+      "name": "Stalowa Wola",
+      "kind": "town",
+      "lat": 50.58286,
+      "lon": 22.05334,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 758445; native settlement name"
+    },
+    {
+      "name": "Zamość",
+      "kind": "town",
+      "lat": 50.72314,
+      "lon": 23.25196,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 753866; native settlement name"
+    },
+    {
+      "name": "Kędzierzyn-Koźle",
+      "kind": "town",
+      "lat": 50.34984,
+      "lon": 18.22606,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3096372; native settlement name"
+    },
+    {
+      "name": "Głogów",
+      "kind": "town",
+      "lat": 51.66361,
+      "lon": 16.0845,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3099213; native settlement name"
+    },
+    {
+      "name": "Leszno",
+      "kind": "town",
+      "lat": 51.84034,
+      "lon": 16.57494,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3093524; native settlement name"
+    },
+    {
+      "name": "Żory",
+      "kind": "town",
+      "lat": 50.04523,
+      "lon": 18.70062,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3080004; native settlement name"
+    },
+    {
+      "name": "Bełchatów",
+      "kind": "town",
+      "lat": 51.36883,
+      "lon": 19.35671,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3103709; native settlement name"
+    },
+    {
+      "name": "Łomża",
+      "kind": "town",
+      "lat": 53.17806,
+      "lon": 22.05935,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 766027; native settlement name"
+    },
+    {
+      "name": "Tarnowskie Góry",
+      "kind": "town",
+      "lat": 50.44548,
+      "lon": 18.86147,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3083440; native settlement name"
+    },
+    {
+      "name": "Świdnica",
+      "kind": "town",
+      "lat": 50.84378,
+      "lon": 16.48859,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3084093; native settlement name"
+    },
+    {
+      "name": "Chełm",
+      "kind": "town",
+      "lat": 51.14312,
+      "lon": 23.4716,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 774558; native settlement name"
+    },
+    {
+      "name": "Tczew",
+      "kind": "town",
+      "lat": 54.09242,
+      "lon": 18.77787,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3083426; native settlement name"
+    },
+    {
+      "name": "Piekary Śląskie",
+      "kind": "town",
+      "lat": 50.38017,
+      "lon": 18.92653,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3089125; native settlement name"
+    },
+    {
+      "name": "Mielec",
+      "kind": "town",
+      "lat": 50.28709,
+      "lon": 21.4239,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 764849; native settlement name"
+    },
+    {
+      "name": "Racibórz",
+      "kind": "town",
+      "lat": 50.09195,
+      "lon": 18.21928,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3087584; native settlement name"
+    },
+    {
+      "name": "Będzin",
+      "kind": "town",
+      "lat": 50.32607,
+      "lon": 19.12565,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3103719; native settlement name"
+    },
+    {
+      "name": "Zgierz",
+      "kind": "town",
+      "lat": 51.85561,
+      "lon": 19.40623,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3080251; native settlement name"
+    },
+    {
+      "name": "Biała Podlaska",
+      "kind": "town",
+      "lat": 52.03238,
+      "lon": 23.11652,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 776175; native settlement name"
+    },
+    {
+      "name": "Ełk",
+      "kind": "town",
+      "lat": 53.82824,
+      "lon": 22.36469,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 772621; native settlement name"
+    },
+    {
+      "name": "Świętochłowice",
+      "kind": "town",
+      "lat": 50.29636,
+      "lon": 18.91726,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3083988; native settlement name"
+    },
+    {
+      "name": "Pruszków",
+      "kind": "town",
+      "lat": 52.17072,
+      "lon": 20.81214,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 761228; native settlement name"
+    },
+    {
+      "name": "Ostrołęka",
+      "kind": "town",
+      "lat": 53.08621,
+      "lon": 21.57566,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 762909; native settlement name"
+    },
+    {
+      "name": "Starachowice",
+      "kind": "town",
+      "lat": 51.0374,
+      "lon": 21.07126,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 758390; native settlement name"
+    },
+    {
+      "name": "Zawiercie",
+      "kind": "town",
+      "lat": 50.48766,
+      "lon": 19.41679,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3080526; native settlement name"
+    },
+    {
+      "name": "Żoliborz",
+      "kind": "town",
+      "lat": 52.26896,
+      "lon": 20.98644,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 753142; native settlement name"
+    },
+    {
+      "name": "Legionowo",
+      "kind": "town",
+      "lat": 52.40149,
+      "lon": 20.92664,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 766555; native settlement name"
+    },
+    {
+      "name": "Tarnobrzeg",
+      "kind": "town",
+      "lat": 50.57304,
+      "lon": 21.67937,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 757033; native settlement name"
+    },
+    {
+      "name": "Puławy",
+      "kind": "town",
+      "lat": 51.41655,
+      "lon": 21.96939,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 760924; native settlement name"
+    },
+    {
+      "name": "Wodzisław Śląski",
+      "kind": "town",
+      "lat": 50.00377,
+      "lon": 18.47205,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3081677; native settlement name"
+    },
+    {
+      "name": "Skarżysko-Kamienna",
+      "kind": "town",
+      "lat": 51.11311,
+      "lon": 20.87162,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 759141; native settlement name"
+    },
+    {
+      "name": "Skierniewice",
+      "kind": "town",
+      "lat": 51.95485,
+      "lon": 20.15837,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 759123; native settlement name"
+    },
+    {
+      "name": "Kutno",
+      "kind": "town",
+      "lat": 52.23064,
+      "lon": 19.36409,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3094170; native settlement name"
+    },
+    {
+      "name": "Krosno",
+      "kind": "town",
+      "lat": 49.68866,
+      "lon": 21.77058,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 767470; native settlement name"
+    },
+    {
+      "name": "Dębica",
+      "kind": "town",
+      "lat": 50.05146,
+      "lon": 21.41141,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 773380; native settlement name"
+    },
+    {
+      "name": "Ursus",
+      "kind": "town",
+      "lat": 52.19517,
+      "lon": 20.88419,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 756320; native settlement name"
+    },
+    {
+      "name": "Nysa",
+      "kind": "town",
+      "lat": 50.47379,
+      "lon": 17.33437,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3090436; native settlement name"
+    },
+    {
+      "name": "Starogard Gdański",
+      "kind": "town",
+      "lat": 53.96396,
+      "lon": 18.52638,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3084826; native settlement name"
+    },
+    {
+      "name": "Wejherowo",
+      "kind": "town",
+      "lat": 54.60568,
+      "lon": 18.23559,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3082473; native settlement name"
+    },
+    {
+      "name": "Ciechanów",
+      "kind": "town",
+      "lat": 52.88141,
+      "lon": 20.61996,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 774208; native settlement name"
+    },
+    {
+      "name": "Rumia",
+      "kind": "town",
+      "lat": 54.57092,
+      "lon": 18.38802,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3086706; native settlement name"
+    },
+    {
+      "name": "Radomsko",
+      "kind": "town",
+      "lat": 51.06713,
+      "lon": 19.44477,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3087497; native settlement name"
+    },
+    {
+      "name": "Zduńska Wola",
+      "kind": "town",
+      "lat": 51.59915,
+      "lon": 18.93974,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3080414; native settlement name"
+    },
+    {
+      "name": "Sieradz",
+      "kind": "town",
+      "lat": 51.59584,
+      "lon": 18.73023,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3085978; native settlement name"
+    },
+    {
+      "name": "Kołobrzeg",
+      "kind": "town",
+      "lat": 54.17565,
+      "lon": 15.58342,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3095795; native settlement name"
+    },
+    {
+      "name": "Otwock",
+      "kind": "town",
+      "lat": 52.10577,
+      "lon": 21.26129,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 762788; native settlement name"
+    },
+    {
+      "name": "Bieńczyce",
+      "kind": "town",
+      "lat": 50.08809,
+      "lon": 20.02786,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 775984; native settlement name"
+    },
+    {
+      "name": "Żyrardów",
+      "kind": "town",
+      "lat": 52.0488,
+      "lon": 20.44599,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 752967; native settlement name"
+    },
+    {
+      "name": "Świnoujście",
+      "kind": "town",
+      "lat": 53.91053,
+      "lon": 14.24712,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3083955; native settlement name"
+    },
+    {
+      "name": "Bolesławiec",
+      "kind": "town",
+      "lat": 51.26418,
+      "lon": 15.5697,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3102987; native settlement name"
+    },
+    {
+      "name": "Nowa Sól",
+      "kind": "town",
+      "lat": 51.80333,
+      "lon": 15.71702,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3090764; native settlement name"
+    },
+    {
+      "name": "Świdnik",
+      "kind": "town",
+      "lat": 51.21898,
+      "lon": 22.69621,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 757692; native settlement name"
+    },
+    {
+      "name": "Chrzanów",
+      "kind": "town",
+      "lat": 50.13546,
+      "lon": 19.40203,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3101547; native settlement name"
+    },
+    {
+      "name": "Knurów",
+      "kind": "town",
+      "lat": 50.21971,
+      "lon": 18.65067,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3095971; native settlement name"
+    },
+    {
+      "name": "Sanok",
+      "kind": "town",
+      "lat": 49.55573,
+      "lon": 22.2056,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 759591; native settlement name"
+    },
+    {
+      "name": "Mikołów",
+      "kind": "town",
+      "lat": 50.17103,
+      "lon": 18.9041,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3091831; native settlement name"
+    },
+    {
+      "name": "Chojnice",
+      "kind": "town",
+      "lat": 53.69554,
+      "lon": 17.55701,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3101672; native settlement name"
+    },
+    {
+      "name": "Żary",
+      "kind": "town",
+      "lat": 51.64205,
+      "lon": 15.13727,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3080644; native settlement name"
+    },
+    {
+      "name": "Szczecinek",
+      "kind": "town",
+      "lat": 53.70791,
+      "lon": 16.69937,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3083826; native settlement name"
+    },
+    {
+      "name": "Sochaczew",
+      "kind": "town",
+      "lat": 52.22944,
+      "lon": 20.23838,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 758682; native settlement name"
+    },
+    {
+      "name": "Brzeg",
+      "kind": "town",
+      "lat": 50.86079,
+      "lon": 17.4674,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3102459; native settlement name"
+    },
+    {
+      "name": "Jasło",
+      "kind": "town",
+      "lat": 49.74506,
+      "lon": 21.47252,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 770293; native settlement name"
+    },
+    {
+      "name": "Olkusz",
+      "kind": "town",
+      "lat": 50.2813,
+      "lon": 19.56503,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3090146; native settlement name"
+    },
+    {
+      "name": "Kwidzyn",
+      "kind": "town",
+      "lat": 53.72495,
+      "lon": 18.93114,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3094086; native settlement name"
+    },
+    {
+      "name": "Mińsk Mazowiecki",
+      "kind": "town",
+      "lat": 52.17935,
+      "lon": 21.57251,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 764679; native settlement name"
+    },
+    {
+      "name": "Oleśnica",
+      "kind": "town",
+      "lat": 51.21338,
+      "lon": 17.38986,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3090170; native settlement name"
+    },
+    {
+      "name": "Malbork",
+      "kind": "town",
+      "lat": 54.03591,
+      "lon": 19.0266,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3092472; native settlement name"
+    },
+    {
+      "name": "Wołomin",
+      "kind": "town",
+      "lat": 52.34006,
+      "lon": 21.24207,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 754800; native settlement name"
+    },
+    {
+      "name": "Piaseczno",
+      "kind": "town",
+      "lat": 52.0814,
+      "lon": 21.02397,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 762423; native settlement name"
+    },
+    {
+      "name": "Włochy",
+      "kind": "town",
+      "lat": 52.17941,
+      "lon": 20.94612,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 755475; native settlement name"
+    },
+    {
+      "name": "Kraśnik",
+      "kind": "town",
+      "lat": 50.9236,
+      "lon": 22.22706,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 767623; native settlement name"
+    },
+    {
+      "name": "Cieszyn",
+      "kind": "town",
+      "lat": 49.75133,
+      "lon": 18.63213,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3101321; native settlement name"
+    },
+    {
+      "name": "Jarosław",
+      "kind": "town",
+      "lat": 50.01623,
+      "lon": 22.67776,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 770380; native settlement name"
+    },
+    {
+      "name": "Lębork",
+      "kind": "town",
+      "lat": 54.53921,
+      "lon": 17.75012,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3093739; native settlement name"
+    },
+    {
+      "name": "Sopot",
+      "kind": "town",
+      "lat": 54.4418,
+      "lon": 18.56003,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3085151; native settlement name"
+    },
+    {
+      "name": "Czechowice-Dziedzice",
+      "kind": "town",
+      "lat": 49.91342,
+      "lon": 19.00479,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3101076; native settlement name"
+    },
+    {
+      "name": "Police",
+      "kind": "town",
+      "lat": 53.55214,
+      "lon": 14.57182,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3088461; native settlement name"
+    },
+    {
+      "name": "Czeladź",
+      "kind": "town",
+      "lat": 50.31542,
+      "lon": 19.07824,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3101057; native settlement name"
+    },
+    {
+      "name": "Oświęcim",
+      "kind": "town",
+      "lat": 50.03437,
+      "lon": 19.21037,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3089658; native settlement name"
+    },
+    {
+      "name": "Dzierżoniów",
+      "kind": "town",
+      "lat": 50.7282,
+      "lon": 16.65141,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3099828; native settlement name"
+    },
+    {
+      "name": "Nowy Targ",
+      "kind": "town",
+      "lat": 49.47783,
+      "lon": 20.03228,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 763523; native settlement name"
+    },
+    {
+      "name": "Ostróda",
+      "kind": "town",
+      "lat": 53.69671,
+      "lon": 19.96486,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3089779; native settlement name"
+    },
+    {
+      "name": "Myszków",
+      "kind": "town",
+      "lat": 50.5752,
+      "lon": 19.32461,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3091217; native settlement name"
+    },
+    {
+      "name": "Oława",
+      "kind": "town",
+      "lat": 50.9466,
+      "lon": 17.2926,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3090205; native settlement name"
+    },
+    {
+      "name": "Iława",
+      "kind": "town",
+      "lat": 53.59601,
+      "lon": 19.56849,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3097902; native settlement name"
+    },
+    {
+      "name": "Żywiec",
+      "kind": "town",
+      "lat": 49.68529,
+      "lon": 19.19243,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3079855; native settlement name"
+    },
+    {
+      "name": "Karłowice-Różanka",
+      "kind": "town",
+      "lat": 51.13675,
+      "lon": 17.04323,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 8425978; native settlement name"
+    },
+    {
+      "name": "Pilczyce-Kozanów-Popowice Północne",
+      "kind": "town",
+      "lat": 51.13092,
+      "lon": 16.97654,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 8425966; native settlement name"
+    },
+    {
+      "name": "Łuków",
+      "kind": "town",
+      "lat": 51.929,
+      "lon": 22.37956,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 765749; native settlement name"
+    },
+    {
+      "name": "Śrem",
+      "kind": "town",
+      "lat": 52.08868,
+      "lon": 17.01508,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3085056; native settlement name"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "source": "panuwapskewtoq-river",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 45.5939099,
+      "lon": -68.4869045,
+      "angle": -1.0,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 45.5633578,
+      "lon": -68.4004285,
+      "angle": 51.9,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 45.4940832,
+      "lon": -68.3661743,
+      "angle": -63.9,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 45.4411617,
+      "lon": -68.4426538,
+      "angle": -46.4,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 45.3823499,
+      "lon": -68.5073067,
+      "angle": 1.2,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 45.3353679,
+      "lon": -68.589601,
+      "angle": -57.5,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 45.2758133,
+      "lon": -68.6423947,
+      "angle": -86.9,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 45.2050565,
+      "lon": -68.628595,
+      "angle": 53.6,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 45.1364158,
+      "lon": -68.6242718,
+      "angle": -53.9,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 45.0735188,
+      "lon": -68.661526,
+      "angle": 69.9,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 44.9972154,
+      "lon": -68.6448512,
+      "angle": 67.2,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 44.9277807,
+      "lon": -68.6411867,
+      "angle": 74.9,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 44.8601166,
+      "lon": -68.6731726,
+      "angle": -66.9,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 44.8104207,
+      "lon": -68.7405999,
+      "angle": -25.9,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 44.7542096,
+      "lon": -68.8136034,
+      "angle": -61.6,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 44.6880928,
+      "lon": -68.8243709,
+      "angle": 18.5,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 44.6204029,
+      "lon": -68.847533,
+      "angle": -85.0,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 44.5563398,
+      "lon": -68.8050404,
+      "angle": -68.3,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 44.4780475,
+      "lon": -68.7991099,
+      "angle": 75.2,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Panuwapskewtoq",
+      "kind": "water",
+      "lat": 44.4174083,
+      "lon": -68.8503168,
+      "angle": -51.2,
+      "notes": "Peskotomuhkati-Wolastoqey name for the Penobscot River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/p?page=7\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    }
+  ]
+}

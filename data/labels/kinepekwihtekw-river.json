@@ -1,0 +1,183 @@
+{
+  "source": "kinepekwihtekw-river",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 45.5185425,
+      "lon": -69.8149348,
+      "angle": -54.2,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 45.4346559,
+      "lon": -69.8966822,
+      "angle": -59.5,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 45.3555451,
+      "lon": -69.954181,
+      "angle": -36.4,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 45.2621189,
+      "lon": -69.9952652,
+      "angle": 71.6,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 45.1618759,
+      "lon": -69.9795471,
+      "angle": 42.5,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 45.0794749,
+      "lon": -69.9192152,
+      "angle": 50.7,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 44.9912484,
+      "lon": -69.8707179,
+      "angle": -53.0,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 44.8985086,
+      "lon": -69.8553483,
+      "angle": 64.7,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 44.8256404,
+      "lon": -69.8726658,
+      "angle": 71.3,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 44.7555082,
+      "lon": -69.8581179,
+      "angle": 24.5,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 44.7471116,
+      "lon": -69.7501397,
+      "angle": -45.0,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 44.7318711,
+      "lon": -69.6425075,
+      "angle": -85.9,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 44.6376031,
+      "lon": -69.5902531,
+      "angle": 57.4,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 44.5479104,
+      "lon": -69.6272565,
+      "angle": -83.2,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 44.4546498,
+      "lon": -69.6888615,
+      "angle": -67.9,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 44.3594422,
+      "lon": -69.7470696,
+      "angle": -68.9,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 44.2632628,
+      "lon": -69.7741222,
+      "angle": 47.7,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 44.1643517,
+      "lon": -69.7634283,
+      "angle": -70.0,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 44.066788,
+      "lon": -69.7845488,
+      "angle": -72.3,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 43.9787266,
+      "lon": -69.8272229,
+      "angle": 59.2,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 43.8877157,
+      "lon": -69.8098712,
+      "angle": 76.7,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Kinəpékʷihtəkʷ",
+      "kind": "water",
+      "lat": 43.7967696,
+      "lon": -69.7888855,
+      "angle": 87.7,
+      "notes": "Penobscot name for the Kennebec River.\n\nSource: Penobscot Dictionary, entry kinəpékʷihtəkʷ. https://penobscot-dictionary.appspot.com/entry/6359281855102976/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    }
+  ]
+}

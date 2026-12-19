@@ -1,0 +1,15 @@
+{
+  "source": "harraseeket-river",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Harraseeket",
+      "kind": "water",
+      "lat": 43.8356783,
+      "lon": -70.0868893,
+      "angle": -69.6,
+      "notes": "Historical Indigenous hydronym preserved in the modern name Harraseeket River, near Freeport, Maine.\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    }
+  ]
+}

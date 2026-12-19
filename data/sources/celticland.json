@@ -147,7 +147,3618 @@
     }
   ],
   "joinToNearest": [],
-  "extraLabels": [],
+  "extraLabels": [
+    {
+      "name": "Baile Átha Cliath",
+      "kind": "city",
+      "px": 1575,
+      "py": 2375,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.357446,
+      "lon": -6.252723,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 47"
+    },
+    {
+      "name": "Dùn Èideann",
+      "kind": "city",
+      "px": 1994,
+      "py": 1762,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.95472,
+      "lon": -3.180109,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 48"
+    },
+    {
+      "name": "Londinion",
+      "kind": "city",
+      "px": 2412,
+      "py": 2789.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.508267,
+      "lon": -0.114829,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 53"
+    },
+    {
+      "name": "Manceinion",
+      "kind": "city",
+      "px": 2123,
+      "py": 2350,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.470997,
+      "lon": -2.234126,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 54"
+    },
+    {
+      "name": "Lerpwl",
+      "kind": "city",
+      "px": 2023,
+      "py": 2400.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.409892,
+      "lon": -2.967446,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 52"
+    },
+    {
+      "name": "Naoned",
+      "kind": "city",
+      "px": 2217,
+      "py": 3690.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.217086,
+      "lon": -1.544804,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 50"
+    },
+    {
+      "name": "Parision",
+      "kind": "city",
+      "px": 2750,
+      "py": 3391,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.863021,
+      "lon": 2.363795,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 55"
+    },
+    {
+      "name": "Turīkon",
+      "kind": "city",
+      "px": 3593.5,
+      "py": 3693.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.381071,
+      "lon": 8.553023,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 56"
+    },
+    {
+      "name": "Lugudunon",
+      "kind": "city",
+      "px": 3092,
+      "py": 3981.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 45.759216,
+      "lon": 4.871752,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 57"
+    },
+    {
+      "name": "Glaschu",
+      "kind": "city",
+      "px": 1799,
+      "py": 1801.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.868477,
+      "lon": -4.243424,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: town dot copy 49"
+    },
+    {
+      "name": "Bré",
+      "kind": "city",
+      "px": 1596.5,
+      "py": 2416.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.201916,
+      "lon": -6.098726,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 61"
+    },
+    {
+      "name": "Trá Lí",
+      "kind": "city",
+      "px": 1105.5,
+      "py": 2626.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.270262,
+      "lon": -9.699331,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 64"
+    },
+    {
+      "name": "Sligeach",
+      "kind": "city",
+      "px": 1271.5,
+      "py": 2168,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.285201,
+      "lon": -8.474685,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 65"
+    },
+    {
+      "name": "Port Láirge",
+      "kind": "city",
+      "px": 1458.5,
+      "py": 2631,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.256808,
+      "lon": -7.110708,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 62"
+    },
+    {
+      "name": "Cill Chainnigh",
+      "kind": "city",
+      "px": 1439,
+      "py": 2542,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.654205,
+      "lon": -7.250039,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 63"
+    },
+    {
+      "name": "Droichead Átha",
+      "kind": "city",
+      "px": 1563.5,
+      "py": 2296,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.721043,
+      "lon": -6.340722,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 66"
+    },
+    {
+      "name": "Henffordd",
+      "kind": "city",
+      "px": 2059,
+      "py": 2673.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.059016,
+      "lon": -2.703451,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 71"
+    },
+    {
+      "name": "Durowernon",
+      "kind": "city",
+      "px": 2576,
+      "py": 2845,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.281957,
+      "lon": 1.087817,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 88"
+    },
+    {
+      "name": "Montroulez",
+      "kind": "city",
+      "px": 1906.5,
+      "py": 3416.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.585078,
+      "lon": -3.825432,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 79"
+    },
+    {
+      "name": "Sant-Brieg",
+      "kind": "city",
+      "px": 2051,
+      "py": 3434.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.507464,
+      "lon": -2.762116,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 83"
+    },
+    {
+      "name": "Felger",
+      "kind": "city",
+      "px": 2266.5,
+      "py": 3467,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.347009,
+      "lon": -1.185477,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 92"
+    },
+    {
+      "name": "Sant-Maloù",
+      "kind": "city",
+      "px": 2152,
+      "py": 3404.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.64321,
+      "lon": -2.021463,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 84"
+    },
+    {
+      "name": "Gwitreg",
+      "kind": "city",
+      "px": 2262,
+      "py": 3540.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.127391,
+      "lon": -1.21481,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 90"
+    },
+    {
+      "name": "Gwened",
+      "kind": "city",
+      "px": 2050,
+      "py": 3606.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.655718,
+      "lon": -2.76945,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 85"
+    },
+    {
+      "name": "Sant-Nazer",
+      "kind": "city",
+      "px": 2127,
+      "py": 3684,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.27429,
+      "lon": -2.204793,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 86"
+    },
+    {
+      "name": "Lannuon",
+      "kind": "city",
+      "px": 1956,
+      "py": 3387,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.730283,
+      "lon": -3.458771,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 82"
+    },
+    {
+      "name": "Konk-Kerne",
+      "kind": "city",
+      "px": 1895.5,
+      "py": 3589.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.872435,
+      "lon": -3.906097,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 80"
+    },
+    {
+      "name": "An Oriant",
+      "kind": "city",
+      "px": 1967.5,
+      "py": 3615,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.749411,
+      "lon": -3.370773,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 81"
+    },
+    {
+      "name": "Wrecsam",
+      "kind": "city",
+      "px": 2021.5,
+      "py": 2453,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.043617,
+      "lon": -2.974779,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 72"
+    },
+    {
+      "name": "Amwythig",
+      "kind": "city",
+      "px": 2052.5,
+      "py": 2527,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.707512,
+      "lon": -2.74745,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 87"
+    },
+    {
+      "name": "Lindon",
+      "kind": "city",
+      "px": 2357,
+      "py": 2407.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.237015,
+      "lon": -0.525488,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 89"
+    },
+    {
+      "name": "Doolish",
+      "kind": "city",
+      "px": 1818,
+      "py": 2225.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.152388,
+      "lon": -4.470754,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 69"
+    },
+    {
+      "name": "Dún Dealgan",
+      "kind": "city",
+      "px": 1555,
+      "py": 2235,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.997618,
+      "lon": -6.399387,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 67"
+    },
+    {
+      "name": "Inbhir Àir",
+      "kind": "city",
+      "px": 1796.5,
+      "py": 1885,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.465544,
+      "lon": -4.632084,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 73"
+    },
+    {
+      "name": "Peairt",
+      "kind": "city",
+      "px": 1961.5,
+      "py": 1660,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 56.39726,
+      "lon": -3.422105,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 77"
+    },
+    {
+      "name": "Inbhir Nis",
+      "kind": "city",
+      "px": 1850.5,
+      "py": 1388.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.480452,
+      "lon": -4.236091,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 78"
+    },
+    {
+      "name": "Dùn Phris",
+      "kind": "city",
+      "px": 1938,
+      "py": 1980.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.073138,
+      "lon": -3.590769,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 74"
+    },
+    {
+      "name": "Baile Laobhainn",
+      "kind": "city",
+      "px": 1949,
+      "py": 1807.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.8993,
+      "lon": -3.510104,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 76"
+    },
+    {
+      "name": "Caer Luel",
+      "kind": "city",
+      "px": 2028.5,
+      "py": 2024.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.888124,
+      "lon": -2.923447,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 75"
+    },
+    {
+      "name": "Beannchar",
+      "kind": "city",
+      "px": 1703.5,
+      "py": 2095.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.647178,
+      "lon": -5.6734,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: village dot copy 68"
+    },
+    {
+      "name": "Cill Mhantáin",
+      "kind": "town",
+      "px": 1604,
+      "py": 2467.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.981899,
+      "lon": -6.047393,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 260"
+    },
+    {
+      "name": "Caergybi",
+      "kind": "town",
+      "px": 1799,
+      "py": 2397,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.298368,
+      "lon": -4.617418,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 308"
+    },
+    {
+      "name": "Pwllheli",
+      "kind": "town",
+      "px": 1824,
+      "py": 2487.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.893576,
+      "lon": -4.434088,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 309"
+    },
+    {
+      "name": "Bae Colwyn",
+      "kind": "town",
+      "px": 1920,
+      "py": 2399,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.289608,
+      "lon": -3.7301,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 318"
+    },
+    {
+      "name": "Croesoswallt",
+      "kind": "town",
+      "px": 2012,
+      "py": 2497.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.849348,
+      "lon": -3.055445,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 319"
+    },
+    {
+      "name": "Aberystwyth",
+      "kind": "town",
+      "px": 1871.5,
+      "py": 2596,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.417985,
+      "lon": -4.082094,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 310"
+    },
+    {
+      "name": "Truru",
+      "kind": "town",
+      "px": 1738.5,
+      "py": 3066,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.262553,
+      "lon": -5.05741,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 321"
+    },
+    {
+      "name": "Tewynblustri",
+      "kind": "town",
+      "px": 1735,
+      "py": 3036,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.407542,
+      "lon": -5.086743,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 322"
+    },
+    {
+      "name": "Tre war Venydh",
+      "kind": "town",
+      "px": 1780,
+      "py": 2982,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.659048,
+      "lon": -4.756749,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 375"
+    },
+    {
+      "name": "Karaez-Plougêr",
+      "kind": "town",
+      "px": 1942.5,
+      "py": 3485,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.264153,
+      "lon": -3.568769,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 376"
+    },
+    {
+      "name": "Loudieg",
+      "kind": "town",
+      "px": 2054,
+      "py": 3504,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.17139,
+      "lon": -2.74745,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 379"
+    },
+    {
+      "name": "Ploermael",
+      "kind": "town",
+      "px": 2102,
+      "py": 3553.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.921562,
+      "lon": -2.395456,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 384"
+    },
+    {
+      "name": "Kiberen",
+      "kind": "town",
+      "px": 2004,
+      "py": 3664.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.487636,
+      "lon": -3.11411,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 385"
+    },
+    {
+      "name": "Pondivi",
+      "kind": "town",
+      "px": 2025,
+      "py": 3547.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.06377,
+      "lon": -2.960113,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 380"
+    },
+    {
+      "name": "Dinan",
+      "kind": "town",
+      "px": 2151.5,
+      "py": 3445,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.454035,
+      "lon": -2.036129,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 382"
+    },
+    {
+      "name": "Kastell-Briant",
+      "kind": "town",
+      "px": 2241,
+      "py": 3594.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.719842,
+      "lon": -1.37614,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 386"
+    },
+    {
+      "name": "Ankiniz",
+      "kind": "town",
+      "px": 2268.5,
+      "py": 3664,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.373628,
+      "lon": -1.17081,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 391"
+    },
+    {
+      "name": "Redon",
+      "kind": "town",
+      "px": 2146,
+      "py": 3609.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.645846,
+      "lon": -2.072795,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 389"
+    },
+    {
+      "name": "Pornizh",
+      "kind": "town",
+      "px": 2142,
+      "py": 3716.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.11496,
+      "lon": -2.102128,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 387"
+    },
+    {
+      "name": "Klison",
+      "kind": "town",
+      "px": 2255,
+      "py": 3722.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.085033,
+      "lon": -1.273475,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 390"
+    },
+    {
+      "name": "Ingena",
+      "kind": "town",
+      "px": 2244,
+      "py": 3400.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.67709,
+      "lon": -1.354141,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 383"
+    },
+    {
+      "name": "Lambal",
+      "kind": "town",
+      "px": 2087,
+      "py": 3466.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.463754,
+      "lon": -2.505454,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 381"
+    },
+    {
+      "name": "Pempoull",
+      "kind": "town",
+      "px": 2050,
+      "py": 3391,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.778592,
+      "lon": -3.055445,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 378"
+    },
+    {
+      "name": "Porth Ia",
+      "kind": "town",
+      "px": 1678,
+      "py": 3077.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.20631,
+      "lon": -5.504736,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 323"
+    },
+    {
+      "name": "Pennsans",
+      "kind": "town",
+      "px": 1634.5,
+      "py": 3107,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.117121,
+      "lon": -5.548735,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 324"
+    },
+    {
+      "name": "Aberfala",
+      "kind": "town",
+      "px": 1734.5,
+      "py": 3111.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.154695,
+      "lon": -5.086743,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 320"
+    },
+    {
+      "name": "Merthyr Tudful",
+      "kind": "town",
+      "px": 1967,
+      "py": 2745,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.74707,
+      "lon": -3.385439,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 317"
+    },
+    {
+      "name": "Aberteifi",
+      "kind": "town",
+      "px": 1792,
+      "py": 2668.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.08604,
+      "lon": -4.66875,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 311"
+    },
+    {
+      "name": "Trefynwy",
+      "kind": "town",
+      "px": 2059,
+      "py": 2729,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.810539,
+      "lon": -2.710784,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 316"
+    },
+    {
+      "name": "Pen-y-bont ar Ogwr",
+      "kind": "town",
+      "px": 1940.5,
+      "py": 2830,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.501426,
+      "lon": -3.583436,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 315"
+    },
+    {
+      "name": "Caerfyrddin",
+      "kind": "town",
+      "px": 1840,
+      "py": 2719,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.855819,
+      "lon": -4.316756,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 314"
+    },
+    {
+      "name": "Abergwaun",
+      "kind": "town",
+      "px": 1749.5,
+      "py": 2711,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.000409,
+      "lon": -4.976745,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 312"
+    },
+    {
+      "name": "Doc Penfro",
+      "kind": "town",
+      "px": 1755.5,
+      "py": 2776.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.697139,
+      "lon": -4.940079,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 313"
+    },
+    {
+      "name": "Ceatharlach",
+      "kind": "town",
+      "px": 1484,
+      "py": 2502.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.827216,
+      "lon": -6.927378,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 262"
+    },
+    {
+      "name": "Cluain Meala",
+      "kind": "town",
+      "px": 1381,
+      "py": 2609.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.350899,
+      "lon": -7.682699,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 264"
+    },
+    {
+      "name": "Tiobraid Árann",
+      "kind": "town",
+      "px": 1316.5,
+      "py": 2581.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.47158,
+      "lon": -8.152024,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 265"
+    },
+    {
+      "name": "Mala",
+      "kind": "town",
+      "px": 1249,
+      "py": 2657.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.13554,
+      "lon": -8.650682,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 266"
+    },
+    {
+      "name": "Cionn tSáile",
+      "kind": "town",
+      "px": 1267.5,
+      "py": 2753.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.706222,
+      "lon": -8.518684,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 267"
+    },
+    {
+      "name": "Cloich na Coillte",
+      "kind": "town",
+      "px": 1214.5,
+      "py": 2794.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.615315,
+      "lon": -8.907344,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 268"
+    },
+    {
+      "name": "Beanntraí",
+      "kind": "town",
+      "px": 1140,
+      "py": 2760.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.674425,
+      "lon": -9.457335,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 269"
+    },
+    {
+      "name": "Cill Airne",
+      "kind": "town",
+      "px": 1131.5,
+      "py": 2675.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.059016,
+      "lon": -9.516,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 270"
+    },
+    {
+      "name": "Cathair Saidhbhín",
+      "kind": "town",
+      "px": 1034.5,
+      "py": 2700.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.946242,
+      "lon": -10.219988,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 274"
+    },
+    {
+      "name": "Lios Tuathail",
+      "kind": "town",
+      "px": 1136,
+      "py": 2589.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.444791,
+      "lon": -9.479334,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 275"
+    },
+    {
+      "name": "Sionainn",
+      "kind": "town",
+      "px": 1217.5,
+      "py": 2530,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.711952,
+      "lon": -8.878011,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 277"
+    },
+    {
+      "name": "Inis",
+      "kind": "town",
+      "px": 1203.5,
+      "py": 2500,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.844922,
+      "lon": -8.988009,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 278"
+    },
+    {
+      "name": "Caisleán an Bharraigh",
+      "kind": "town",
+      "px": 1162,
+      "py": 2271,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.850915,
+      "lon": -9.288671,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 282"
+    },
+    {
+      "name": "An Clochán",
+      "kind": "town",
+      "px": 1061,
+      "py": 2352.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.490619,
+      "lon": -10.029325,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 285"
+    },
+    {
+      "name": "Cora Droma Rúisc",
+      "kind": "town",
+      "px": 1325,
+      "py": 2248.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.941586,
+      "lon": -8.093358,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 286"
+    },
+    {
+      "name": "Ros Comáin",
+      "kind": "town",
+      "px": 1312,
+      "py": 2322.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.621202,
+      "lon": -8.18869,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 287"
+    },
+    {
+      "name": "An Longfort",
+      "kind": "town",
+      "px": 1365,
+      "py": 2300,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.725379,
+      "lon": -7.80003,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 288"
+    },
+    {
+      "name": "An Iúraigh",
+      "kind": "town",
+      "px": 1564.5,
+      "py": 2196,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.173839,
+      "lon": -6.333388,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 295"
+    },
+    {
+      "name": "Inis Ceithleann",
+      "kind": "town",
+      "px": 1389.5,
+      "py": 2156.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.336498,
+      "lon": -7.624033,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 296"
+    },
+    {
+      "name": "An Srath Bán",
+      "kind": "town",
+      "px": 1413,
+      "py": 2041.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.824856,
+      "lon": -7.448036,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 302"
+    },
+    {
+      "name": "Dún Fionnachaidh",
+      "kind": "town",
+      "px": 1342,
+      "py": 1957.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.17788,
+      "lon": -7.968694,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 304"
+    },
+    {
+      "name": "Dún na nGall",
+      "kind": "town",
+      "px": 1322,
+      "py": 2083.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.647178,
+      "lon": -8.115358,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 306"
+    },
+    {
+      "name": "An Ómaigh",
+      "kind": "town",
+      "px": 1431.5,
+      "py": 2096,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.596269,
+      "lon": -7.308705,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 307"
+    },
+    {
+      "name": "An Clochán Liath",
+      "kind": "town",
+      "px": 1290.5,
+      "py": 2036.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.942876,
+      "lon": -8.342687,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 305"
+    },
+    {
+      "name": "Leitir Ceanainn",
+      "kind": "town",
+      "px": 1374,
+      "py": 2011,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.9555,
+      "lon": -7.734031,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 303"
+    },
+    {
+      "name": "Ard Mhacha",
+      "kind": "town",
+      "px": 1521.5,
+      "py": 2154.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.345041,
+      "lon": -6.648716,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 297"
+    },
+    {
+      "name": "An Baile Meánach",
+      "kind": "town",
+      "px": 1572.5,
+      "py": 2032.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.862829,
+      "lon": -6.274723,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 299"
+    },
+    {
+      "name": "Cúil Rathain",
+      "kind": "town",
+      "px": 1521,
+      "py": 1992.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.123448,
+      "lon": -6.65605,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 300"
+    },
+    {
+      "name": "Baile an Chaistil",
+      "kind": "town",
+      "px": 1575.5,
+      "py": 1972.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.202977,
+      "lon": -6.260056,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 301"
+    },
+    {
+      "name": "Inbhir Gharbhain",
+      "kind": "town",
+      "px": 1768,
+      "py": 1965.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.244771,
+      "lon": -4.844747,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 325"
+    },
+    {
+      "name": "Grianaig",
+      "kind": "town",
+      "px": 1777,
+      "py": 1771.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.952668,
+      "lon": -4.778748,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 344"
+    },
+    {
+      "name": "Craoibh",
+      "kind": "town",
+      "px": 1906,
+      "py": 1688.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 56.376979,
+      "lon": -3.832765,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 345"
+    },
+    {
+      "name": "Obar Bhrothaig",
+      "kind": "town",
+      "px": 2078,
+      "py": 1624,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 56.555086,
+      "lon": -2.571453,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 329"
+    },
+    {
+      "name": "Monadh Rois",
+      "kind": "town",
+      "px": 2092.5,
+      "py": 1584.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 56.708234,
+      "lon": -2.468788,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 332"
+    },
+    {
+      "name": "Cala na Creige",
+      "kind": "town",
+      "px": 2129,
+      "py": 1524,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 56.956776,
+      "lon": -2.197459,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 333"
+    },
+    {
+      "name": "Bealadair",
+      "kind": "town",
+      "px": 2015.5,
+      "py": 1500.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.044572,
+      "lon": -3.033445,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 334"
+    },
+    {
+      "name": "An Aghaidh Mhòr",
+      "kind": "town",
+      "px": 1907,
+      "py": 1465,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.191762,
+      "lon": -3.825432,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 335"
+    },
+    {
+      "name": "Port Rìgh",
+      "kind": "town",
+      "px": 1584,
+      "py": 1409,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.413426,
+      "lon": -6.194057,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 347"
+    },
+    {
+      "name": "Baile Chloichridh",
+      "kind": "town",
+      "px": 1921,
+      "py": 1585.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 56.704212,
+      "lon": -3.722767,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 346"
+    },
+    {
+      "name": "An Gearasdan",
+      "kind": "town",
+      "px": 1732.5,
+      "py": 1556.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 56.820683,
+      "lon": -5.10141,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 337"
+    },
+    {
+      "name": "Cille Chuimein",
+      "kind": "town",
+      "px": 1792,
+      "py": 1475.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.144089,
+      "lon": -4.66875,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 371"
+    },
+    {
+      "name": "Druim na Drochaid",
+      "kind": "town",
+      "px": 1819,
+      "py": 1427.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.334413,
+      "lon": -4.470754,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 372"
+    },
+    {
+      "name": "Malaig",
+      "kind": "town",
+      "px": 1635,
+      "py": 1513,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.0007,
+      "lon": -5.820064,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 374"
+    },
+    {
+      "name": "Caol Loch Aillse",
+      "kind": "town",
+      "px": 1649,
+      "py": 1429.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.282964,
+      "lon": -5.717399,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 373"
+    },
+    {
+      "name": "Steòrnabhagh",
+      "kind": "town",
+      "px": 1555.5,
+      "py": 1204,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 58.213533,
+      "lon": -6.399387,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 348"
+    },
+    {
+      "name": "Ùige",
+      "kind": "town",
+      "px": 1562.5,
+      "py": 1362,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.582726,
+      "lon": -6.355388,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 349"
+    },
+    {
+      "name": "An Tairbeart",
+      "kind": "town",
+      "px": 1498,
+      "py": 1282.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.899514,
+      "lon": -6.824713,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 350"
+    },
+    {
+      "name": "Àrnol",
+      "kind": "town",
+      "px": 1527.5,
+      "py": 1166.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 58.344523,
+      "lon": -6.604717,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 352"
+    },
+    {
+      "name": "Loch nam Madadh",
+      "kind": "town",
+      "px": 1451.5,
+      "py": 1358.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.602362,
+      "lon": -7.169374,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 353"
+    },
+    {
+      "name": "Baile Chèith",
+      "kind": "town",
+      "px": 2025,
+      "py": 1374.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.539492,
+      "lon": -2.960113,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 354"
+    },
+    {
+      "name": "Eilginn",
+      "kind": "town",
+      "px": 1974.5,
+      "py": 1348,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.649443,
+      "lon": -3.334107,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 356"
+    },
+    {
+      "name": "Inbhir Ghòrdain",
+      "kind": "town",
+      "px": 1859,
+      "py": 1336.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.692547,
+      "lon": -4.177425,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 357"
+    },
+    {
+      "name": "Toirbheartan",
+      "kind": "town",
+      "px": 1675.5,
+      "py": 1372.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.551288,
+      "lon": -5.519402,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 359"
+    },
+    {
+      "name": "An Luirg",
+      "kind": "town",
+      "px": 1828.5,
+      "py": 1254.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 58.02002,
+      "lon": -4.397422,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 360"
+    },
+    {
+      "name": "Dòrnach",
+      "kind": "town",
+      "px": 1879.5,
+      "py": 1288.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.880039,
+      "lon": -4.030761,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 361"
+    },
+    {
+      "name": "Inbhir Ùige",
+      "kind": "town",
+      "px": 2008.5,
+      "py": 1143,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 58.444365,
+      "lon": -3.084778,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 362"
+    },
+    {
+      "name": "Inbhir Theòrsa",
+      "kind": "town",
+      "px": 1948.5,
+      "py": 1103.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 58.593598,
+      "lon": -3.52477,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 365"
+    },
+    {
+      "name": "Tunga",
+      "kind": "town",
+      "px": 1825.5,
+      "py": 1135.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 58.478859,
+      "lon": -4.419421,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 366"
+    },
+    {
+      "name": "Diùranais",
+      "kind": "town",
+      "px": 1781,
+      "py": 1108.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 58.574501,
+      "lon": -4.749416,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 367"
+    },
+    {
+      "name": "Sgobhairigh",
+      "kind": "town",
+      "px": 1725.5,
+      "py": 1169,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 58.348368,
+      "lon": -5.152742,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 368"
+    },
+    {
+      "name": "Loch an Inbhir",
+      "kind": "town",
+      "px": 1714.5,
+      "py": 1218.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 58.151723,
+      "lon": -5.240741,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 369"
+    },
+    {
+      "name": "Bàgh na h-Eaglaise",
+      "kind": "town",
+      "px": 2023,
+      "py": 1025,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 58.984684,
+      "lon": -2.974779,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 370"
+    },
+    {
+      "name": "Liùrabaigh",
+      "kind": "town",
+      "px": 2271,
+      "py": 688,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 60.14632,
+      "lon": -1.156144,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 388"
+    },
+    {
+      "name": "Bun Ilidh",
+      "kind": "town",
+      "px": 1930,
+      "py": 1228.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 58.113038,
+      "lon": -3.656768,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 363"
+    },
+    {
+      "name": "Liabost",
+      "kind": "town",
+      "px": 1982.5,
+      "py": 1179.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 58.302197,
+      "lon": -3.275441,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 364"
+    },
+    {
+      "name": "Ulapul",
+      "kind": "town",
+      "px": 1725,
+      "py": 1284,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.89562,
+      "lon": -5.160075,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 358"
+    },
+    {
+      "name": "Obar Lobhair",
+      "kind": "town",
+      "px": 1991,
+      "py": 1413.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.476513,
+      "lon": -3.209442,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 355"
+    },
+    {
+      "name": "An t-Òb",
+      "kind": "town",
+      "px": 1470,
+      "py": 1311.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.782509,
+      "lon": -7.030043,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 351"
+    },
+    {
+      "name": "Gleann Comhann",
+      "kind": "town",
+      "px": 1734,
+      "py": 1591.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 56.680069,
+      "lon": -5.094076,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 338"
+    },
+    {
+      "name": "Ceann Loch Chille Chiarain",
+      "kind": "town",
+      "px": 1664,
+      "py": 1929.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.423983,
+      "lon": -5.607401,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 343"
+    },
+    {
+      "name": "An t-Òban",
+      "kind": "town",
+      "px": 1682.5,
+      "py": 1680.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 56.417531,
+      "lon": -5.46807,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 339"
+    },
+    {
+      "name": "Port Ìlein",
+      "kind": "town",
+      "px": 1586,
+      "py": 1872.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.631352,
+      "lon": -6.179391,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 342"
+    },
+    {
+      "name": "Creag an Iubhair",
+      "kind": "town",
+      "px": 1644.5,
+      "py": 1640,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 56.490416,
+      "lon": -5.754065,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 340"
+    },
+    {
+      "name": "Cala Ghearraidh",
+      "kind": "town",
+      "px": 1575,
+      "py": 1615.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 56.583344,
+      "lon": -6.260056,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 341"
+    },
+    {
+      "name": "Baile Ùr an t-Sléibh",
+      "kind": "town",
+      "px": 1869,
+      "py": 1516.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.06848,
+      "lon": -4.104093,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 336"
+    },
+    {
+      "name": "Hamhaig",
+      "kind": "town",
+      "px": 2051,
+      "py": 1896,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.440613,
+      "lon": -2.76945,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 327"
+    },
+    {
+      "name": "An Geal Àth",
+      "kind": "town",
+      "px": 2046,
+      "py": 1849.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.623078,
+      "lon": -2.806116,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 328"
+    },
+    {
+      "name": "Inbhir Uraidh",
+      "kind": "town",
+      "px": 2107.5,
+      "py": 1441.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.279004,
+      "lon": -2.35879,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 330"
+    },
+    {
+      "name": "A' Bhruaich",
+      "kind": "town",
+      "px": 2156,
+      "py": 1339.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.680796,
+      "lon": -1.999463,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 331"
+    },
+    {
+      "name": "An t-Sròn Reamhar",
+      "kind": "town",
+      "px": 1745,
+      "py": 2023.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.900766,
+      "lon": -5.013411,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 326"
+    },
+    {
+      "name": "An Chorr Chríochach",
+      "kind": "town",
+      "px": 1508.5,
+      "py": 2075.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.642938,
+      "lon": -6.744048,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 298"
+    },
+    {
+      "name": "Baile Átha Luain",
+      "kind": "town",
+      "px": 1346,
+      "py": 2368.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.416443,
+      "lon": -7.939361,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 289"
+    },
+    {
+      "name": "Biorra",
+      "kind": "town",
+      "px": 1351,
+      "py": 2464,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.096448,
+      "lon": -7.902695,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 290"
+    },
+    {
+      "name": "An tAonach",
+      "kind": "town",
+      "px": 1309.5,
+      "py": 2496.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.858197,
+      "lon": -8.203356,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 291"
+    },
+    {
+      "name": "An Muileann gCearr",
+      "kind": "town",
+      "px": 1425.5,
+      "py": 2336,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.521125,
+      "lon": -7.338038,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 292"
+    },
+    {
+      "name": "An Cabhán",
+      "kind": "town",
+      "px": 1424.5,
+      "py": 2261.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.984694,
+      "lon": -7.360037,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 293"
+    },
+    {
+      "name": "An Uaimh",
+      "kind": "town",
+      "px": 1517.5,
+      "py": 2338.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.651614,
+      "lon": -6.678049,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 294"
+    },
+    {
+      "name": "Béal an Átha",
+      "kind": "town",
+      "px": 1181.5,
+      "py": 2206.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.118045,
+      "lon": -9.14934,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 284"
+    },
+    {
+      "name": "Cathair na Mart",
+      "kind": "town",
+      "px": 1133.5,
+      "py": 2302.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.799015,
+      "lon": -9.501334,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 283"
+    },
+    {
+      "name": "Baile Locha Riach",
+      "kind": "town",
+      "px": 1259,
+      "py": 2410.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.197527,
+      "lon": -8.562683,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 280"
+    },
+    {
+      "name": "Clár Chlainne Mhuiris",
+      "kind": "town",
+      "px": 1197,
+      "py": 2331.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.721043,
+      "lon": -9.017342,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 281"
+    },
+    {
+      "name": "Daingean Uí Chúis",
+      "kind": "town",
+      "px": 1028,
+      "py": 2649,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.13554,
+      "lon": -10.271321,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 273"
+    },
+    {
+      "name": "An Neidín",
+      "kind": "town",
+      "px": 1121.5,
+      "py": 2716.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.873918,
+      "lon": -9.581999,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 271"
+    },
+    {
+      "name": "Baile Chaisleáin Bhéarra",
+      "kind": "town",
+      "px": 1076,
+      "py": 2797.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.647153,
+      "lon": -9.90466,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 272"
+    },
+    {
+      "name": "Corcaigh",
+      "kind": "city",
+      "px": 1272,
+      "py": 2709,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.896532,
+      "lon": -8.478352,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 98"
+    },
+    {
+      "name": "Abertawe",
+      "kind": "city",
+      "px": 1889.5,
+      "py": 2764,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.638059,
+      "lon": -3.946429,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 103"
+    },
+    {
+      "name": "Dùn Dè",
+      "kind": "city",
+      "px": 2025.5,
+      "py": 1641,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 56.462088,
+      "lon": -2.956446,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 105"
+    },
+    {
+      "name": "Obar Dheathain",
+      "kind": "city",
+      "px": 2143,
+      "py": 1470,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 57.148064,
+      "lon": -2.091128,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 106"
+    },
+    {
+      "name": "Caerdydd",
+      "kind": "city",
+      "px": 1993,
+      "py": 2799,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.48774,
+      "lon": -3.191109,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 104"
+    },
+    {
+      "name": "Kamulodunon",
+      "kind": "city",
+      "px": 2551,
+      "py": 2706,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.901053,
+      "lon": 0.900821,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 118"
+    },
+    {
+      "name": "Tig Guocobauc",
+      "kind": "city",
+      "px": 2272,
+      "py": 2473,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.951006,
+      "lon": -1.145144,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 113"
+    },
+    {
+      "name": "Eburākon",
+      "kind": "city",
+      "px": 2282,
+      "py": 2239,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.963146,
+      "lon": -1.071812,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 117"
+    },
+    {
+      "name": "Cair Grauth",
+      "kind": "city",
+      "px": 2446,
+      "py": 2639,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.202952,
+      "lon": 0.130834,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 114"
+    },
+    {
+      "name": "Caerwysg",
+      "kind": "city",
+      "px": 1945,
+      "py": 2998,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.714757,
+      "lon": -3.543103,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 115"
+    },
+    {
+      "name": "Caerloyw",
+      "kind": "city",
+      "px": 2127.5,
+      "py": 2750,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.860344,
+      "lon": -2.208459,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 116"
+    },
+    {
+      "name": "Caer Odor",
+      "kind": "city",
+      "px": 2076.5,
+      "py": 2836,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.451224,
+      "lon": -2.582453,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 111"
+    },
+    {
+      "name": "Brest",
+      "kind": "city",
+      "px": 1817.5,
+      "py": 3455,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.385954,
+      "lon": -4.481754,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 107"
+    },
+    {
+      "name": "Kemper",
+      "kind": "city",
+      "px": 1870,
+      "py": 3537,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.995167,
+      "lon": -4.100427,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 109"
+    },
+    {
+      "name": "Roazhon",
+      "kind": "city",
+      "px": 2200,
+      "py": 3511,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.112716,
+      "lon": -1.673135,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 110"
+    },
+    {
+      "name": "Kenabonā",
+      "kind": "city",
+      "px": 2688,
+      "py": 3554,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.901917,
+      "lon": 1.90547,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 119"
+    },
+    {
+      "name": "Katumagos",
+      "kind": "city",
+      "px": 2378.5,
+      "py": 3292,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 49.182553,
+      "lon": -0.367824,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 112"
+    },
+    {
+      "name": "Béal Feirste",
+      "kind": "city",
+      "px": 1620.5,
+      "py": 2124,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.592024,
+      "lon": -5.926395,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 101"
+    },
+    {
+      "name": "Doire",
+      "kind": "city",
+      "px": 1432.5,
+      "py": 1996,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 55.001756,
+      "lon": -7.305038,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 102"
+    },
+    {
+      "name": "Luimneach",
+      "kind": "city",
+      "px": 1252,
+      "py": 2564,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.667538,
+      "lon": -8.625016,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 99"
+    },
+    {
+      "name": "Gaillimh",
+      "kind": "city",
+      "px": 1192.5,
+      "py": 2431,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.267702,
+      "lon": -9.057675,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: smalltown dot copy 100"
+    },
+    {
+      "name": "Loch Garman",
+      "kind": "town",
+      "px": 1547,
+      "py": 2613.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.332993,
+      "lon": -6.465386,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 263"
+    },
+    {
+      "name": "An tInbhear Mór",
+      "kind": "town",
+      "px": 1590,
+      "py": 2509.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.796213,
+      "lon": -6.150058,
+      "anchor": "manual-geographic",
+      "notes": "Original PSD settlement dot: Layer 5 copy 261"
+    }
+  ],
   "controlPoints": [
     {
       "px": 2270.5,
@@ -254,5 +3865,197 @@
       "lat": 47.902,
       "lon": 1.909
     }
+  ],
+  "exclude": [
+    "Baile Átha Cliath",
+    "Dùn Èideann",
+    "Londinion",
+    "Manceinion",
+    "Lerpwl",
+    "Naoned",
+    "Parision",
+    "Turīkon",
+    "Lugudunon",
+    "Glaschu",
+    "Bré",
+    "Trá Lí",
+    "Sligeach",
+    "Port Láirge",
+    "Cill Chainnigh",
+    "Droichead Átha",
+    "Henffordd",
+    "Durowernon",
+    "Montroulez",
+    "Sant-Brieg",
+    "Felger",
+    "Sant-Maloù",
+    "Gwitreg",
+    "Gwened",
+    "Sant-Nazer",
+    "Lannuon",
+    "Konk-Kerne",
+    "An Oriant",
+    "Wrecsam",
+    "Amwythig",
+    "Lindon",
+    "Doolish",
+    "Dún Dealgan",
+    "Inbhir Àir",
+    "Peairt",
+    "Inbhir Nis",
+    "Dùn Phris",
+    "Baile Laobhainn",
+    "Caer Luel",
+    "Beannchar",
+    "Cill Mhantáin",
+    "Caergybi",
+    "Pwllheli",
+    "Bae Colwyn",
+    "Croesoswallt",
+    "Aberystwyth",
+    "Truru",
+    "Tewynblustri",
+    "Tre war Venydh",
+    "Karaez-Plougêr",
+    "Loudieg",
+    "Ploermael",
+    "Kiberen",
+    "Pondivi",
+    "Dinan",
+    "Kastell-Briant",
+    "Ankiniz",
+    "Redon",
+    "Pornizh",
+    "Klison",
+    "Ingena",
+    "Lambal",
+    "Pempoull",
+    "Porth Ia",
+    "Pennsans",
+    "Aberfala",
+    "Merthyr Tudful",
+    "Aberteifi",
+    "Trefynwy",
+    "Pen-y-bont ar Ogwr",
+    "Caerfyrddin",
+    "Abergwaun",
+    "Doc Penfro",
+    "Ceatharlach",
+    "Cluain Meala",
+    "Tiobraid Árann",
+    "Mala",
+    "Cionn tSáile",
+    "Cloich na Coillte",
+    "Beanntraí",
+    "Cill Airne",
+    "Cathair Saidhbhín",
+    "Lios Tuathail",
+    "Sionainn",
+    "Inis",
+    "Caisleán an Bharraigh",
+    "An Clochán",
+    "Cora Droma Rúisc",
+    "Ros Comáin",
+    "An Longfort",
+    "An Iúraigh",
+    "Inis Ceithleann",
+    "An Srath Bán",
+    "Dún Fionnachaidh",
+    "Dún na nGall",
+    "An Ómaigh",
+    "An Clochán Liath",
+    "Leitir Ceanainn",
+    "Ard Mhacha",
+    "An Baile Meánach",
+    "Cúil Rathain",
+    "Baile an Chaistil",
+    "Inbhir Gharbhain",
+    "Grianaig",
+    "Craoibh",
+    "Obar Bhrothaig",
+    "Monadh Rois",
+    "Cala na Creige",
+    "Bealadair",
+    "An Aghaidh Mhòr",
+    "Port Rìgh",
+    "Baile Chloichridh",
+    "An Gearasdan",
+    "Cille Chuimein",
+    "Druim na Drochaid",
+    "Malaig",
+    "Caol Loch Aillse",
+    "Steòrnabhagh",
+    "Ùige",
+    "An Tairbeart",
+    "Àrnol",
+    "Loch nam Madadh",
+    "Baile Chèith",
+    "Eilginn",
+    "Inbhir Ghòrdain",
+    "Toirbheartan",
+    "An Luirg",
+    "Dòrnach",
+    "Inbhir Ùige",
+    "Inbhir Theòrsa",
+    "Tunga",
+    "Diùranais",
+    "Sgobhairigh",
+    "Loch an Inbhir",
+    "Bàgh na h-Eaglaise",
+    "Liùrabaigh",
+    "Bun Ilidh",
+    "Liabost",
+    "Ulapul",
+    "Obar Lobhair",
+    "An t-Òb",
+    "Gleann Comhann",
+    "Ceann Loch Chille Chiarain",
+    "An t-Òban",
+    "Port Ìlein",
+    "Creag an Iubhair",
+    "Cala Ghearraidh",
+    "Baile Ùr an t-Sléibh",
+    "Hamhaig",
+    "An Geal Àth",
+    "Inbhir Uraidh",
+    "A' Bhruaich",
+    "An t-Sròn Reamhar",
+    "An Chorr Chríochach",
+    "Baile Átha Luain",
+    "Biorra",
+    "An tAonach",
+    "An Muileann gCearr",
+    "An Cabhán",
+    "An Uaimh",
+    "Béal an Átha",
+    "Cathair na Mart",
+    "Baile Locha Riach",
+    "Clár Chlainne Mhuiris",
+    "Daingean Uí Chúis",
+    "An Neidín",
+    "Baile Chaisleáin Bhéarra",
+    "Corcaigh",
+    "Abertawe",
+    "Dùn Dè",
+    "Obar Dheathain",
+    "Caerdydd",
+    "Kamulodunon",
+    "Tig Guocobauc",
+    "Eburākon",
+    "Cair Grauth",
+    "Caerwysg",
+    "Caerloyw",
+    "Caer Odor",
+    "Brest",
+    "Kemper",
+    "Roazhon",
+    "Kenabonā",
+    "Katumagos",
+    "Béal Feirste",
+    "Doire",
+    "Luimneach",
+    "Gaillimh",
+    "Loch Garman",
+    "An tInbhear Mór"
   ]
 }

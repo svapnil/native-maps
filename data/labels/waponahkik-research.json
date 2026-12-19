@@ -1,0 +1,63 @@
+{
+  "source": "waponahkik-research",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Pesamkuk",
+      "kind": "region",
+      "lat": 44.342827,
+      "lon": -68.307138,
+      "angle": 0,
+      "notes": "Mount Desert Island. Peskotomuhkati-Wolastoqey placename referring to the entire island, distinct from Moneskatik (Bar Harbor). Full etymology uncertain.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal; Language Keepers and Peskotomuhkati-Wolastoqey Dictionary Project. https://pmportal.org/dictionary?page=468\n\nSource: Abbe Museum. About the Wabanaki Nations. https://www.abbemuseum.org/about-the-wabanaki-nations"
+    },
+    {
+      "name": "Skutik",
+      "kind": "town",
+      "lat": 44.332812,
+      "lon": -68.060946,
+      "angle": 0,
+      "notes": "Schoodic Point, Maine. The same Indigenous name also refers to the St. Croix River, a separate geographical feature.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal; Language Keepers and Peskotomuhkati-Wolastoqey Dictionary Project. https://pmportal.org/dictionary/s/skutik"
+    },
+    {
+      "name": "Kenotaskiyak",
+      "kind": "town",
+      "lat": 44.8012,
+      "lon": -68.7778,
+      "angle": 0,
+      "notes": "Peskotomuhkati-Wolastoqey name for Bangor, also used for the Kenduskeag River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal; Language Keepers and Peskotomuhkati-Wolastoqey Dictionary Project. https://pmportal.org/dictionary?page=146"
+    },
+    {
+      "name": "Pejepscot",
+      "kind": "town",
+      "lat": 43.9146,
+      "lon": -69.9653,
+      "angle": 0,
+      "notes": "Abenaki name for the Brunswick area, referring to the long rocky rapids of the Androscoggin River. Historically also applied to the wider Brunswick, Topsham and Harpswell region.\n\nSource: Pejepscot History Center. Brunswick History. https://pejepscothistorical.org/local-history/brunswick-history/"
+    },
+    {
+      "name": "Sagadahoc",
+      "kind": "town",
+      "lat": 43.9106,
+      "lon": -69.8206,
+      "angle": 0,
+      "notes": "Indigenous name associated with the lower Kennebec River and the Bath area, meaning 'mouth of the big river'. The label represents the modern Bath locality.\n\nSource: Sagadahoc County historical place names. https://www.usgenwebsites.org/MESagadahoc/places.html"
+    },
+    {
+      "name": "Westcustogo",
+      "kind": "town",
+      "lat": 43.8006,
+      "lon": -70.1867,
+      "angle": 0,
+      "notes": "Historical Abenaki name for the Yarmouth area. Variant Wescustogo also refers to the Royal River.\n\nSource: Congregational Library & Archives. First Church records in North Yarmouth, Maine. https://congregationallibrary.quartexcollections.com/manuscript-collections/browse-the-first-church-records-in-north-yarmouth-maine"
+    },
+    {
+      "name": "Kennebunk",
+      "kind": "town",
+      "lat": 43.3839,
+      "lon": -70.5448,
+      "angle": 0,
+      "notes": "Indigenous placename meaning 'long cut bank', possibly referring originally to Great Hill near the mouth of the Mousam River.\n\nSource: Town of Kennebunk. History of Kennebunk. https://www.kennebunkmaine.us/311/History-of-Kennebunk"
+    }
+  ]
+}

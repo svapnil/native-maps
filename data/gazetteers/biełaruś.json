@@ -1,0 +1,3327 @@
+{
+  "title": "biełaruś",
+  "source": "GeoNames.org",
+  "license": "CC BY 4.0",
+  "records": [
+    {
+      "name": "Miensk\nМенск",
+      "kind": "city",
+      "lat": 53.90019,
+      "lon": 27.56653,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1742124,
+      "feature": "PPLC",
+      "country": "BY",
+      "geonames_id": "625144",
+      "identification": "Minsk",
+      "forms": [
+        "Miensk",
+        "Менск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Homiel\nГомель",
+      "kind": "city",
+      "lat": 52.4345,
+      "lon": 30.9754,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 501193,
+      "feature": "PPLA",
+      "country": "BY",
+      "geonames_id": "627907",
+      "identification": "Homyel'",
+      "forms": [
+        "Homiel",
+        "Гомель"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Hrodna\nГродна",
+      "kind": "city",
+      "lat": 53.6758,
+      "lon": 23.82887,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 363718,
+      "feature": "PPLA",
+      "country": "BY",
+      "geonames_id": "627904",
+      "identification": "Hrodna",
+      "forms": [
+        "Hrodna",
+        "Гродна"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Viciebsk\nВіцебск",
+      "kind": "city",
+      "lat": 55.1904,
+      "lon": 30.2049,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 358927,
+      "feature": "PPLA",
+      "country": "BY",
+      "geonames_id": "620127",
+      "identification": "Viciebsk",
+      "forms": [
+        "Viciebsk",
+        "Віцебск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Mahiloŭ\nМагілёў",
+      "kind": "city",
+      "lat": 53.90876,
+      "lon": 30.34044,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 352896,
+      "feature": "PPLA",
+      "country": "BY",
+      "geonames_id": "625665",
+      "identification": "Mahilioŭ",
+      "forms": [
+        "Mahiloŭ",
+        "Магілёў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Bieraście\nБерасце",
+      "kind": "city",
+      "lat": 52.10894,
+      "lon": 23.71749,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 347138,
+      "feature": "PPLA",
+      "country": "BY",
+      "geonames_id": "629634",
+      "identification": "Brest",
+      "forms": [
+        "Bieraście",
+        "Берасце"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Babrujsk\nБабруйск",
+      "kind": "city",
+      "lat": 53.14676,
+      "lon": 29.20548,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 205502,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "630468",
+      "identification": "Bobruysk",
+      "forms": [
+        "Babrujsk",
+        "Бабруйск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Baranavičy\nБаранавічы",
+      "kind": "city",
+      "lat": 53.13255,
+      "lon": 26.00775,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 170039,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "630429",
+      "identification": "Baranovichi",
+      "forms": [
+        "Baranavičy",
+        "Баранавічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Barysaŭ\nБарысаў",
+      "kind": "city",
+      "lat": 54.2279,
+      "lon": 28.505,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 133700,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "630376",
+      "identification": "Barysaw",
+      "forms": [
+        "Barysaŭ",
+        "Барысаў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Pinsk\nПінск",
+      "kind": "city",
+      "lat": 52.12153,
+      "lon": 26.06726,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 123283,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "623549",
+      "identification": "Pinsk",
+      "forms": [
+        "Pinsk",
+        "Пінск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Mazyr\nМазыр",
+      "kind": "city",
+      "lat": 52.04162,
+      "lon": 29.21631,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 104517,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "625324",
+      "identification": "Mazyr",
+      "forms": [
+        "Mazyr",
+        "Мазыр"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Lida\nЛіда",
+      "kind": "city",
+      "lat": 53.88333,
+      "lon": 25.29972,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 103262,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "626081",
+      "identification": "Lida",
+      "forms": [
+        "Lida",
+        "Ліда"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Orša\nОрша",
+      "kind": "city",
+      "lat": 54.51362,
+      "lon": 30.40365,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 101662,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "624079",
+      "identification": "Orsha",
+      "forms": [
+        "Orša",
+        "Орша"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Salihorsk\nСалігорск",
+      "kind": "city",
+      "lat": 52.78981,
+      "lon": 27.53583,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 96418,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "622428",
+      "identification": "Soligorsk",
+      "forms": [
+        "Salihorsk",
+        "Салігорск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Navapołack\nНаваполацк",
+      "kind": "city",
+      "lat": 55.52618,
+      "lon": 28.59308,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 95370,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "624784",
+      "identification": "Novopolotsk",
+      "forms": [
+        "Navapołack",
+        "Наваполацк"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Maładziečna\nМаладзечна",
+      "kind": "city",
+      "lat": 54.3167,
+      "lon": 26.854,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 87339,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "625625",
+      "identification": "Maladziečna",
+      "forms": [
+        "Maładziečna",
+        "Маладзечна"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Połacak\nПолацак",
+      "kind": "city",
+      "lat": 55.4879,
+      "lon": 28.7856,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 79285,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "623317",
+      "identification": "Polotsk",
+      "forms": [
+        "Połacak",
+        "Полацак"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Žłobin\nЖлобін",
+      "kind": "city",
+      "lat": 52.8926,
+      "lon": 30.024,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 76304,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "618806",
+      "identification": "Zhlobin",
+      "forms": [
+        "Žłobin",
+        "Жлобін"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Rečyca\nРэчыца",
+      "kind": "city",
+      "lat": 52.3617,
+      "lon": 30.3916,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 64733,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "622794",
+      "identification": "Rechytsa",
+      "forms": [
+        "Rečyca",
+        "Рэчыца"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Žodzina\nЖодзiна",
+      "kind": "city",
+      "lat": 54.0985,
+      "lon": 28.3331,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 62983,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "618800",
+      "identification": "Horad Zhodzina",
+      "forms": [
+        "Žodzina",
+        "Жодзiна"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Svietłahorsk\nСветлагорск",
+      "kind": "city",
+      "lat": 52.6329,
+      "lon": 29.7389,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 61812,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "621074",
+      "identification": "Svetlogorsk",
+      "forms": [
+        "Svietłahorsk",
+        "Светлагорск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Słuck\nСлуцк",
+      "kind": "city",
+      "lat": 53.01522,
+      "lon": 27.54159,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 58995,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "621741",
+      "identification": "Slutsk",
+      "forms": [
+        "Słuck",
+        "Слуцк"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Kobryn\nКобрын",
+      "kind": "city",
+      "lat": 52.21173,
+      "lon": 24.3563,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 52235,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "627145",
+      "identification": "Kobryn",
+      "forms": [
+        "Kobryn",
+        "Кобрын"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Słonim\nСлонім",
+      "kind": "town",
+      "lat": 53.08751,
+      "lon": 25.31707,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 48402,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "621754",
+      "identification": "Slonim",
+      "forms": [
+        "Słonim",
+        "Слонім"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Vaŭkavysk\nВаўкавыск",
+      "kind": "town",
+      "lat": 53.1561,
+      "lon": 24.4513,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 41020,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "620391",
+      "identification": "Vaukavysk",
+      "forms": [
+        "Vaŭkavysk",
+        "Ваўкавыск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Smarhoń\nСмаргонь",
+      "kind": "town",
+      "lat": 54.4798,
+      "lon": 26.3957,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 35072,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "621713",
+      "identification": "Smarhoń",
+      "forms": [
+        "Smarhoń",
+        "Смаргонь"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Rahačoŭ\nРагачоў",
+      "kind": "town",
+      "lat": 53.09255,
+      "lon": 30.04862,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 31490,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "622739",
+      "identification": "Rahachow",
+      "forms": [
+        "Rahačoŭ",
+        "Рагачоў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Dziaržynsk\nДзяржынск",
+      "kind": "town",
+      "lat": 53.68477,
+      "lon": 27.13171,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 29607,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "628634",
+      "identification": "Dzyarzhynsk",
+      "forms": [
+        "Dziaržynsk",
+        "Дзяржынск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Asipopovičy\nАсіпоповічы",
+      "kind": "town",
+      "lat": 53.30588,
+      "lon": 28.62872,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 28745,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "624034",
+      "identification": "Osipovichi",
+      "forms": [
+        "Asipopovičy",
+        "Асіпоповічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Horki\nГоркі",
+      "kind": "town",
+      "lat": 54.28606,
+      "lon": 30.98604,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 28626,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "627905",
+      "identification": "Horki",
+      "forms": [
+        "Horki",
+        "Горкі"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Biaroza\nБяроза",
+      "kind": "town",
+      "lat": 52.53129,
+      "lon": 24.9782,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 27986,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "629454",
+      "identification": "Byaroza",
+      "forms": [
+        "Biaroza",
+        "Бяроза"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Navahrudak\nНавагрудак",
+      "kind": "town",
+      "lat": 53.5942,
+      "lon": 25.8191,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 27624,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "624785",
+      "identification": "Novogrudok",
+      "forms": [
+        "Navahrudak",
+        "Навагрудак"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Vilejka\nВілейка",
+      "kind": "town",
+      "lat": 54.4914,
+      "lon": 26.9111,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 26015,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "620181",
+      "identification": "Vileyka",
+      "forms": [
+        "Vilejka",
+        "Вілейка"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Horad Smalavičy\nГорад Смалявічы",
+      "kind": "town",
+      "lat": 54.0249,
+      "lon": 28.0894,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 24402,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "621729",
+      "identification": "Smaliavičy",
+      "forms": [
+        "Horad Smalavičy",
+        "Горад Смалявічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Łuniniec\nЛунінец",
+      "kind": "town",
+      "lat": 52.24864,
+      "lon": 26.80061,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 23396,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "625818",
+      "identification": "Luninyets",
+      "forms": [
+        "Łuniniec",
+        "Лунінец"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Kryčaŭ\nКрычаў",
+      "kind": "town",
+      "lat": 53.71924,
+      "lon": 31.71356,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 22973,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "626450",
+      "identification": "Krychaw",
+      "forms": [
+        "Kryčaŭ",
+        "Крычаў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Ivacevičy\nІвацэвічы",
+      "kind": "town",
+      "lat": 52.70793,
+      "lon": 25.33509,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 22189,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "627800",
+      "identification": "Ivatsevichi",
+      "forms": [
+        "Ivacevičy",
+        "Івацэвічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Marina Horka\nМар’іна Горка",
+      "kind": "town",
+      "lat": 53.509,
+      "lon": 28.147,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 19892,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "625409",
+      "identification": "Mar’ina Gorka",
+      "forms": [
+        "Marina Horka",
+        "Мар’іна Горка"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Fanipal\nФанiпаль",
+      "kind": "town",
+      "lat": 53.74998,
+      "lon": 27.33338,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 19006,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "6846555",
+      "identification": "Fanipol",
+      "forms": [
+        "Fanipal",
+        "Фанiпаль"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Pružany\nПружаны",
+      "kind": "town",
+      "lat": 52.55464,
+      "lon": 24.45483,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 18994,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "622997",
+      "identification": "Pruzhany",
+      "forms": [
+        "Pružany",
+        "Пружаны"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Pastavy\nПаставы",
+      "kind": "town",
+      "lat": 55.11676,
+      "lon": 26.83263,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 18450,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "623760",
+      "identification": "Pastavy",
+      "forms": [
+        "Pastavy",
+        "Паставы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Dobruš\nДобруш",
+      "kind": "town",
+      "lat": 52.41471,
+      "lon": 31.31429,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 17901,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "629018",
+      "identification": "Dobrush",
+      "forms": [
+        "Dobruš",
+        "Добруш"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Hłybokaje\nГлыбокае",
+      "kind": "town",
+      "lat": 55.13933,
+      "lon": 27.69143,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 17807,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "627908",
+      "identification": "Hlybokaye",
+      "forms": [
+        "Hłybokaje",
+        "Глыбокае"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Stoŭbcy\nСтоўбцы",
+      "kind": "town",
+      "lat": 53.47994,
+      "lon": 26.7351,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 17603,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "621266",
+      "identification": "Stowbtsy",
+      "forms": [
+        "Stoŭbcy",
+        "Стоўбцы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Liepiel\nЛепель",
+      "kind": "town",
+      "lat": 54.8814,
+      "lon": 28.699,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 17400,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "625743",
+      "identification": "Lyepyel’",
+      "forms": [
+        "Liepiel",
+        "Лепель"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Zasłaŭje\nЗаслаўе",
+      "kind": "town",
+      "lat": 54.0114,
+      "lon": 27.2695,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 17166,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "619066",
+      "identification": "Zaslawye",
+      "forms": [
+        "Zasłaŭje",
+        "Заслаўе"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Kałodziščy\nКалодзішчы",
+      "kind": "town",
+      "lat": 53.944,
+      "lon": 27.7823,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 17000,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "627083",
+      "identification": "Kalodzishchy",
+      "forms": [
+        "Kałodziščy",
+        "Калодзішчы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Ašmiany\nАшмяны",
+      "kind": "town",
+      "lat": 54.41815,
+      "lon": 25.93734,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 16804,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "630515",
+      "identification": "Oshmyany",
+      "forms": [
+        "Ašmiany",
+        "Ашмяны"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Bychaŭ\nБыхаў",
+      "kind": "town",
+      "lat": 53.52131,
+      "lon": 30.23078,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 16296,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "629447",
+      "identification": "Bykhov",
+      "forms": [
+        "Bychaŭ",
+        "Быхаў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Niasviž\nНясвіж",
+      "kind": "town",
+      "lat": 53.22186,
+      "lon": 26.67679,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 15897,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "624700",
+      "identification": "Nesvizh",
+      "forms": [
+        "Niasviž",
+        "Нясвіж"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Ivanava\nІванава",
+      "kind": "town",
+      "lat": 52.14724,
+      "lon": 25.53198,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 15833,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "627811",
+      "identification": "Ivanovo",
+      "forms": [
+        "Ivanava",
+        "Іванава"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Žytkavičy\nЖыткавічы",
+      "kind": "town",
+      "lat": 52.2168,
+      "lon": 27.8561,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 15788,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "618815",
+      "identification": "Žytkavičy",
+      "forms": [
+        "Žytkavičy",
+        "Жыткавічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Łahojsk\nЛагойск",
+      "kind": "town",
+      "lat": 54.2064,
+      "lon": 27.8512,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 15543,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "625972",
+      "identification": "Logoysk",
+      "forms": [
+        "Łahojsk",
+        "Лагойск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Astraviec\nАстравец",
+      "kind": "town",
+      "lat": 54.61378,
+      "lon": 25.95537,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 15265,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "623941",
+      "identification": "Astraviec",
+      "forms": [
+        "Astraviec",
+        "Астравец"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Ščučyn\nШчучын",
+      "kind": "town",
+      "lat": 53.6014,
+      "lon": 24.7465,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 15127,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "622113",
+      "identification": "Shchuchyn",
+      "forms": [
+        "Ščučyn",
+        "Шчучын"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Lasny\nЛясны",
+      "kind": "town",
+      "lat": 54.0072,
+      "lon": 27.6963,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 15000,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "8247407",
+      "identification": "Lyasny",
+      "forms": [
+        "Lasny",
+        "Лясны"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Klimavičy\nКлімавічы",
+      "kind": "town",
+      "lat": 53.60492,
+      "lon": 31.95632,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 14868,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "627202",
+      "identification": "Klimovichi",
+      "forms": [
+        "Klimavičy",
+        "Клімавічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Kasciukovičy\nКасцюковічы",
+      "kind": "town",
+      "lat": 53.35488,
+      "lon": 32.05128,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 14757,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "626808",
+      "identification": "Kostyukovichi",
+      "forms": [
+        "Kasciukovičy",
+        "Касцюковічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Škłoŭ\nШклоў",
+      "kind": "town",
+      "lat": 54.21298,
+      "lon": 30.28724,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 14738,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "622034",
+      "identification": "Shklov",
+      "forms": [
+        "Škłoŭ",
+        "Шклоў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Drahičyn\nДрагічын",
+      "kind": "town",
+      "lat": 52.1874,
+      "lon": 25.1597,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 14659,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "628884",
+      "identification": "Drogichin",
+      "forms": [
+        "Drahičyn",
+        "Драгічын"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Žabinka\nЖабінка",
+      "kind": "town",
+      "lat": 52.19857,
+      "lon": 24.01064,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 14430,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "618913",
+      "identification": "Zhabinka",
+      "forms": [
+        "Žabinka",
+        "Жабінка"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Masty\nМасты",
+      "kind": "town",
+      "lat": 53.4122,
+      "lon": 24.5387,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 14239,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "625367",
+      "identification": "Mosty",
+      "forms": [
+        "Masty",
+        "Масты"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Stolin\nСтолін",
+      "kind": "town",
+      "lat": 51.89008,
+      "lon": 26.83596,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 14034,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "621277",
+      "identification": "Stolin",
+      "forms": [
+        "Stolin",
+        "Столін"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Hancavičy\nГанцавічы",
+      "kind": "town",
+      "lat": 52.75874,
+      "lon": 26.43096,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 13155,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "627909",
+      "identification": "Hantsavichy",
+      "forms": [
+        "Hancavičy",
+        "Ганцавічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Chojniki\nХойнікі",
+      "kind": "town",
+      "lat": 51.90773,
+      "lon": 29.98258,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 13001,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "627362",
+      "identification": "Khoyniki",
+      "forms": [
+        "Chojniki",
+        "Хойнікі"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Małaryta\nМаларыта",
+      "kind": "town",
+      "lat": 51.79467,
+      "lon": 24.07461,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 12593,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "625539",
+      "identification": "Malorita",
+      "forms": [
+        "Małaryta",
+        "Маларыта"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Mikašievičy\nМікашевічы",
+      "kind": "town",
+      "lat": 52.2173,
+      "lon": 27.476,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 11823,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "625228",
+      "identification": "Mikashevichy",
+      "forms": [
+        "Mikašievičy",
+        "Мікашевічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Biarozaŭka\nБярозаўка",
+      "kind": "town",
+      "lat": 53.72406,
+      "lon": 25.49709,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 11800,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "630166",
+      "identification": "Byarozawka",
+      "forms": [
+        "Biarozaŭka",
+        "Бярозаўка"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Haradok\nГарадок",
+      "kind": "town",
+      "lat": 55.4624,
+      "lon": 29.98451,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 11321,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "628155",
+      "identification": "Gorodok",
+      "forms": [
+        "Haradok",
+        "Гарадок"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Lubań\nЛюбань",
+      "kind": "town",
+      "lat": 52.7985,
+      "lon": 28.0048,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 11165,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "625721",
+      "identification": "Lyuban’",
+      "forms": [
+        "Lubań",
+        "Любань"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Bierazino\nБеразіно",
+      "kind": "town",
+      "lat": 53.8391,
+      "lon": 28.9879,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 11125,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "630197",
+      "identification": "Bierazino",
+      "forms": [
+        "Bierazino",
+        "Беразіно"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Kleck\nКлецк",
+      "kind": "town",
+      "lat": 53.06379,
+      "lon": 26.63922,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 11072,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "627214",
+      "identification": "Kletsk",
+      "forms": [
+        "Kleck",
+        "Клецк"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Biełaaziorsk\nБелаазёрск",
+      "kind": "town",
+      "lat": 52.4731,
+      "lon": 25.1784,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10984,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "630279",
+      "identification": "Byelaazyorsk",
+      "forms": [
+        "Biełaaziorsk",
+        "Белаазёрск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Mačuliščy\nМачулішчы",
+      "kind": "town",
+      "lat": 53.7788,
+      "lon": 27.5948,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10869,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "625671",
+      "identification": "Machulishchy",
+      "forms": [
+        "Mačuliščy",
+        "Мачулішчы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Staryja Darohi\nСтарыя Дарогі",
+      "kind": "town",
+      "lat": 53.0402,
+      "lon": 28.267,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10683,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "621396",
+      "identification": "Staryye Dorogi",
+      "forms": [
+        "Staryja Darohi",
+        "Старыя Дарогі"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Červień\nЧэрвень",
+      "kind": "town",
+      "lat": 53.7059,
+      "lon": 28.4313,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10617,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "629273",
+      "identification": "Červień",
+      "forms": [
+        "Červień",
+        "Чэрвень"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Kasciukoŭka\nКасцюкоўка",
+      "kind": "town",
+      "lat": 52.5387,
+      "lon": 30.9173,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10552,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "626806",
+      "identification": "Kastsyukowka",
+      "forms": [
+        "Kasciukoŭka",
+        "Касцюкоўка"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Uzda\nУзда",
+      "kind": "town",
+      "lat": 53.4627,
+      "lon": 27.2137,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10474,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "620483",
+      "identification": "Uzda",
+      "forms": [
+        "Uzda",
+        "Узда"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Lachavičy\nЛяхавічы",
+      "kind": "town",
+      "lat": 53.03931,
+      "lon": 26.26311,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10473,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "625772",
+      "identification": "Lyakhovichi",
+      "forms": [
+        "Lachavičy",
+        "Ляхавічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Pietrykaŭ\nПетрыкаў",
+      "kind": "town",
+      "lat": 52.1299,
+      "lon": 28.49625,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10278,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "623581",
+      "identification": "Petrikov",
+      "forms": [
+        "Pietrykaŭ",
+        "Петрыкаў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Barań\nБарань",
+      "kind": "town",
+      "lat": 54.47737,
+      "lon": 30.30936,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10131,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "630431",
+      "identification": "Baran’",
+      "forms": [
+        "Barań",
+        "Барань"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Mscisłaŭ\nМсціслаў",
+      "kind": "town",
+      "lat": 54.0185,
+      "lon": 31.7217,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9959,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "624889",
+      "identification": "Mscislau",
+      "forms": [
+        "Mscisłaŭ",
+        "Мсціслаў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Vałožyn\nВаложын",
+      "kind": "town",
+      "lat": 54.08911,
+      "lon": 26.52731,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9840,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "620445",
+      "identification": "Volozhin",
+      "forms": [
+        "Vałožyn",
+        "Валожын"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Kapyl\nКапыль",
+      "kind": "town",
+      "lat": 53.1516,
+      "lon": 27.0913,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9767,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "626956",
+      "identification": "Kopyl’",
+      "forms": [
+        "Kapyl",
+        "Капыль"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Skidziel\nСкідзель",
+      "kind": "town",
+      "lat": 53.5904,
+      "lon": 24.2478,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9707,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "611866",
+      "identification": "Skidel’",
+      "forms": [
+        "Skidziel",
+        "Скідзель"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Čavusy\nЧавусы",
+      "kind": "town",
+      "lat": 53.80737,
+      "lon": 30.96584,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9690,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "629395",
+      "identification": "Chausy",
+      "forms": [
+        "Čavusy",
+        "Чавусы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Białyničy\nБялынічы",
+      "kind": "town",
+      "lat": 53.9952,
+      "lon": 29.7091,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9553,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "630245",
+      "identification": "Belynichi",
+      "forms": [
+        "Białyničy",
+        "Бялынічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Tałačyn\nТалачын",
+      "kind": "town",
+      "lat": 54.40988,
+      "lon": 29.69348,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9542,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "620833",
+      "identification": "Tolochin",
+      "forms": [
+        "Tałačyn",
+        "Талачын"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Brasłaŭ\nБраслаў",
+      "kind": "town",
+      "lat": 55.64387,
+      "lon": 27.05715,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9338,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "629640",
+      "identification": "Braslav",
+      "forms": [
+        "Brasłaŭ",
+        "Браслаў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Družny\nДружны",
+      "kind": "town",
+      "lat": 53.6238,
+      "lon": 27.8977,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8978,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "8020004",
+      "identification": "Druzhny",
+      "forms": [
+        "Družny",
+        "Дружны"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Čačersk\nЧачэрск",
+      "kind": "town",
+      "lat": 52.9164,
+      "lon": 30.9179,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8926,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "629390",
+      "identification": "Chachersk",
+      "forms": [
+        "Čačersk",
+        "Чачэрск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Jelsk\nЕльск",
+      "kind": "town",
+      "lat": 51.81363,
+      "lon": 29.1544,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8623,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "619598",
+      "identification": "Yel’sk",
+      "forms": [
+        "Jelsk",
+        "Ельск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Vietka\nВетка",
+      "kind": "town",
+      "lat": 52.55428,
+      "lon": 31.18067,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8580,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "620214",
+      "identification": "Vyetka",
+      "forms": [
+        "Vietka",
+        "Ветка"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Buda-kašalova\nБуда-Кашалёва",
+      "kind": "town",
+      "lat": 52.71725,
+      "lon": 30.5679,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8534,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "629564",
+      "identification": "Buda-Kashalyova",
+      "forms": [
+        "Buda-kašalova",
+        "Буда-Кашалёва"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Naroŭla\nНароўля",
+      "kind": "town",
+      "lat": 51.79724,
+      "lon": 29.49784,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8388,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "624799",
+      "identification": "Narovlya",
+      "forms": [
+        "Naroŭla",
+        "Нароўля"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Krupki\nКрупкі",
+      "kind": "town",
+      "lat": 54.3178,
+      "lon": 29.1374,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8276,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "626471",
+      "identification": "Krupki",
+      "forms": [
+        "Krupki",
+        "Крупкі"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Kamianiec\nКамянец",
+      "kind": "town",
+      "lat": 52.40013,
+      "lon": 23.81,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8114,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "627711",
+      "identification": "Kamenets",
+      "forms": [
+        "Kamianiec",
+        "Камянец"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Hatava\nГатава",
+      "kind": "town",
+      "lat": 53.7829,
+      "lon": 27.6407,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8000,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "628511",
+      "identification": "Hatava",
+      "forms": [
+        "Hatava",
+        "Гатава"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Kiraŭsk\nКіраўск",
+      "kind": "town",
+      "lat": 53.27003,
+      "lon": 29.47064,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7806,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "627272",
+      "identification": "Kirovsk",
+      "forms": [
+        "Kiraŭsk",
+        "Кіраўск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Pleščanicy\nПлешчаніцы",
+      "kind": "town",
+      "lat": 54.4235,
+      "lon": 27.8301,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7800,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "623512",
+      "identification": "Plyeshchanitsy",
+      "forms": [
+        "Pleščanicy",
+        "Плешчаніцы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Hłusk\nГлуск",
+      "kind": "town",
+      "lat": 52.90197,
+      "lon": 28.68308,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7800,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "628387",
+      "identification": "Glusk",
+      "forms": [
+        "Hłusk",
+        "Глуск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Miory\nМёры",
+      "kind": "town",
+      "lat": 55.6222,
+      "lon": 27.6281,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7756,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "625130",
+      "identification": "Miory",
+      "forms": [
+        "Miory",
+        "Мёры"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Čerykaŭ\nЧэрыкаў",
+      "kind": "town",
+      "lat": 53.56855,
+      "lon": 31.38467,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7710,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "629347",
+      "identification": "Cherikov",
+      "forms": [
+        "Čerykaŭ",
+        "Чэрыкаў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Słaŭharad\nСлаўгарад",
+      "kind": "town",
+      "lat": 53.44312,
+      "lon": 31.00025,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7647,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "621838",
+      "identification": "Slawharad",
+      "forms": [
+        "Słaŭharad",
+        "Слаўгарад"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Dziatłava\nДзятлава",
+      "kind": "town",
+      "lat": 53.46215,
+      "lon": 25.40757,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7596,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "628658",
+      "identification": "Dyatlovo",
+      "forms": [
+        "Dziatłava",
+        "Дзятлава"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Čašniki\nЧашнікі",
+      "kind": "town",
+      "lat": 54.85096,
+      "lon": 29.16645,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7573,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "629400",
+      "identification": "Chashniki",
+      "forms": [
+        "Čašniki",
+        "Чашнікі"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Kruhłaje\nКруглае",
+      "kind": "town",
+      "lat": 54.2531,
+      "lon": 29.79567,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7300,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "626491",
+      "identification": "Krugloye",
+      "forms": [
+        "Kruhłaje",
+        "Круглае"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Krasnasielski\nКраснасельскі",
+      "kind": "town",
+      "lat": 53.26494,
+      "lon": 24.42398,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7300,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "626621",
+      "identification": "Krasnosel’skiy",
+      "forms": [
+        "Krasnasielski",
+        "Краснасельскі"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Kličaŭ\nКлічаў",
+      "kind": "town",
+      "lat": 53.4923,
+      "lon": 29.3356,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7249,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "627205",
+      "identification": "Kličaŭ",
+      "forms": [
+        "Kličaŭ",
+        "Клічаў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Šumilina\nШуміліна",
+      "kind": "town",
+      "lat": 55.29841,
+      "lon": 29.61279,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7223,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "621986",
+      "identification": "Shumilino",
+      "forms": [
+        "Šumilina",
+        "Шуміліна"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Akciabrski\nАкцябрскі",
+      "kind": "town",
+      "lat": 52.64844,
+      "lon": 28.87993,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7167,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "624199",
+      "identification": "Aktsyabrski",
+      "forms": [
+        "Akciabrski",
+        "Акцябрскі"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Višnieva\nВішнева",
+      "kind": "town",
+      "lat": 54.7102,
+      "lon": 26.5228,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7000,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "620146",
+      "identification": "Vishnyeva",
+      "forms": [
+        "Višnieva",
+        "Вішнева"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Sianno\nСянно",
+      "kind": "town",
+      "lat": 54.81175,
+      "lon": 29.70061,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6974,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "622258",
+      "identification": "Senno",
+      "forms": [
+        "Sianno",
+        "Сянно"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Dubroŭna\nДуброўна",
+      "kind": "town",
+      "lat": 54.57187,
+      "lon": 30.69117,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6945,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "628758",
+      "identification": "Dubrowna",
+      "forms": [
+        "Dubroŭna",
+        "Дуброўна"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Iŭje\nІўе",
+      "kind": "town",
+      "lat": 53.93173,
+      "lon": 25.7763,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6906,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "627793",
+      "identification": "Iwye",
+      "forms": [
+        "Iŭje",
+        "Іўе"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Miadzieł\nМядзел",
+      "kind": "town",
+      "lat": 54.87894,
+      "lon": 26.93619,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6822,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "624861",
+      "identification": "Myadzyel",
+      "forms": [
+        "Miadzieł",
+        "Мядзел"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Biešankovičy\nБешанковічы",
+      "kind": "town",
+      "lat": 55.04335,
+      "lon": 29.45738,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6819,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "630136",
+      "identification": "Beshenkovichi",
+      "forms": [
+        "Biešankovičy",
+        "Бешанковічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Vierchniadzvinsk\nВерхнядзвінск",
+      "kind": "town",
+      "lat": 55.77655,
+      "lon": 27.93657,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6771,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "620255",
+      "identification": "Verkhnedvinsk",
+      "forms": [
+        "Vierchniadzvinsk",
+        "Верхнядзвінск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Dokšycy\nДокшыцы",
+      "kind": "town",
+      "lat": 54.89097,
+      "lon": 27.76654,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6601,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "629002",
+      "identification": "Dokshytsy",
+      "forms": [
+        "Dokšycy",
+        "Докшыцы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Łošnica\nЛошніца",
+      "kind": "town",
+      "lat": 54.2796,
+      "lon": 28.7649,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6524,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "625931",
+      "identification": "Loshnitsa",
+      "forms": [
+        "Łošnica",
+        "Лошніца"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Lozna\nЛёзна",
+      "kind": "town",
+      "lat": 55.0199,
+      "lon": 30.7969,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6515,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "626064",
+      "identification": "Liozno",
+      "forms": [
+        "Lozna",
+        "Лёзна"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Rakaŭ\nРакаў",
+      "kind": "town",
+      "lat": 53.9674,
+      "lon": 27.0562,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6300,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "622849",
+      "identification": "Rakaw",
+      "forms": [
+        "Rakaŭ",
+        "Ракаў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Roś\nРось",
+      "kind": "town",
+      "lat": 53.28411,
+      "lon": 24.40721,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6200,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "622700",
+      "identification": "Ross’",
+      "forms": [
+        "Roś",
+        "Рось"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Zelva\nЗэльва",
+      "kind": "town",
+      "lat": 53.14931,
+      "lon": 24.81201,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6193,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "618932",
+      "identification": "Zel’va",
+      "forms": [
+        "Zelva",
+        "Зэльва"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Radaškovičy\nРадашковічы",
+      "kind": "town",
+      "lat": 54.1554,
+      "lon": 27.2412,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6100,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "622877",
+      "identification": "Radaškovičy",
+      "forms": [
+        "Radaškovičy",
+        "Радашковічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Krasnapołle\nКраснаполле",
+      "kind": "town",
+      "lat": 53.33578,
+      "lon": 31.40065,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6100,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "626625",
+      "identification": "Krasnapollye",
+      "forms": [
+        "Krasnapołle",
+        "Краснаполле"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Łojeŭ\nЛоеў",
+      "kind": "town",
+      "lat": 51.94115,
+      "lon": 30.79343,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6028,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "625907",
+      "identification": "Loyev",
+      "forms": [
+        "Łojeŭ",
+        "Лоеў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Starobin\nСтаробін",
+      "kind": "town",
+      "lat": 52.7267,
+      "lon": 27.4606,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6000,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "621462",
+      "identification": "Starobin",
+      "forms": [
+        "Starobin",
+        "Старобін"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Šarkaŭščyna\nШаркаўшчына",
+      "kind": "town",
+      "lat": 55.36807,
+      "lon": 27.46971,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5945,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "622179",
+      "identification": "Sharkovshchina",
+      "forms": [
+        "Šarkaŭščyna",
+        "Шаркаўшчына"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Svisłač\nСвіслач",
+      "kind": "town",
+      "lat": 53.03431,
+      "lon": 24.09717,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5851,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "621048",
+      "identification": "Svislach",
+      "forms": [
+        "Svisłač",
+        "Свіслач"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Ušačy\nУшачы",
+      "kind": "town",
+      "lat": 55.17611,
+      "lon": 28.61949,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5773,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "620540",
+      "identification": "Ushachi",
+      "forms": [
+        "Ušačy",
+        "Ушачы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Davyd-haradok\nДавыд-Гарадок",
+      "kind": "town",
+      "lat": 52.0566,
+      "lon": 27.2161,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5658,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "629159",
+      "identification": "Davyd-Haradok",
+      "forms": [
+        "Davyd-haradok",
+        "Давыд-Гарадок"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Vialikaja Bierastavica\nВялікая Бераставіца",
+      "kind": "town",
+      "lat": 53.19563,
+      "lon": 24.01992,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5647,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "629986",
+      "identification": "Vyalikaya Byerastavitsa",
+      "forms": [
+        "Vialikaja Bierastavica",
+        "Вялікая Бераставіца"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Kareličy\nКарэлічы",
+      "kind": "town",
+      "lat": 53.5648,
+      "lon": 26.1406,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5546,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "626939",
+      "identification": "Korelichi",
+      "forms": [
+        "Kareličy",
+        "Карэлічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Voranava\nВоранава",
+      "kind": "town",
+      "lat": 54.15387,
+      "lon": 25.31226,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5532,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "619979",
+      "identification": "Voronovo",
+      "forms": [
+        "Voranava",
+        "Воранава"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Rasony\nРасоны",
+      "kind": "town",
+      "lat": 55.90603,
+      "lon": 28.81332,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5400,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "622690",
+      "identification": "Rossony",
+      "forms": [
+        "Rasony",
+        "Расоны"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Čysć\nЧысць",
+      "kind": "town",
+      "lat": 54.2698,
+      "lon": 27.1067,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5300,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "8247399",
+      "identification": "Chyst’",
+      "forms": [
+        "Čysć",
+        "Чысць"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Smiłavičy\nСмілавічы",
+      "kind": "town",
+      "lat": 53.7496,
+      "lon": 28.0115,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5200,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "621732",
+      "identification": "Smilavičy",
+      "forms": [
+        "Smiłavičy",
+        "Смілавічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Ždanovičy\nЖдановічы",
+      "kind": "town",
+      "lat": 53.9432,
+      "lon": 27.425,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5000,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "618883",
+      "identification": "Zhdanovichy",
+      "forms": [
+        "Ždanovičy",
+        "Ждановічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Sienica\nСеніца",
+      "kind": "town",
+      "lat": 53.8313,
+      "lon": 27.5343,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5000,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "622274",
+      "identification": "Syenitsa",
+      "forms": [
+        "Sienica",
+        "Сеніца"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Halšany\nГальшаны",
+      "kind": "town",
+      "lat": 54.2585,
+      "lon": 26.0144,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5000,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "628317",
+      "identification": "Hal’shany",
+      "forms": [
+        "Halšany",
+        "Гальшаны"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Vysokaje\nВысокае",
+      "kind": "town",
+      "lat": 52.37091,
+      "lon": 23.37083,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4940,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "619818",
+      "identification": "Vysokaye",
+      "forms": [
+        "Vysokaje",
+        "Высокае"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Michanavičy\nМіханавічы",
+      "kind": "town",
+      "lat": 53.73937,
+      "lon": 27.69276,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4800,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "8285492",
+      "identification": "Michanovichi",
+      "forms": [
+        "Michanavičy",
+        "Міханавічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Čyrvonaja Słabada\nЧырвоная Слабада",
+      "kind": "town",
+      "lat": 52.8522,
+      "lon": 27.1698,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4700,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "626660",
+      "identification": "Chyrvonaya Slabada",
+      "forms": [
+        "Čyrvonaja Słabada",
+        "Чырвоная Слабада"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Brahin\nБрагін",
+      "kind": "town",
+      "lat": 51.79067,
+      "lon": 30.26709,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4579,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "629646",
+      "identification": "Bragin",
+      "forms": [
+        "Brahin",
+        "Брагін"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Kochanava\nКоханава",
+      "kind": "town",
+      "lat": 54.46061,
+      "lon": 29.99935,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4300,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "627123",
+      "identification": "Kokhanovo",
+      "forms": [
+        "Kochanava",
+        "Коханава"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Ivianiec\nІвянец",
+      "kind": "town",
+      "lat": 53.8864,
+      "lon": 26.7432,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4206,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "627798",
+      "identification": "Ivyanyets",
+      "forms": [
+        "Ivianiec",
+        "Івянец"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Svisłač\nСвіслач",
+      "kind": "town",
+      "lat": 53.6404,
+      "lon": 27.9199,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4200,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "8020001",
+      "identification": "Svislach",
+      "forms": [
+        "Svisłač",
+        "Свіслач"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Motal\nМоталь",
+      "kind": "town",
+      "lat": 52.3138,
+      "lon": 25.6072,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4079,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "624908",
+      "identification": "Motal’",
+      "forms": [
+        "Motal",
+        "Моталь"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Bujničy\nБуйнічы",
+      "kind": "town",
+      "lat": 53.8536,
+      "lon": 30.2671,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4000,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "629471",
+      "identification": "Buynichy",
+      "forms": [
+        "Bujničy",
+        "Буйнічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Cielachany\nЦеляханы",
+      "kind": "town",
+      "lat": 52.5175,
+      "lon": 25.8429,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3625,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "620945",
+      "identification": "Tsyelyakhany",
+      "forms": [
+        "Cielachany",
+        "Целяханы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Bałbasava\nБалбасава",
+      "kind": "town",
+      "lat": 54.4168,
+      "lon": 30.28839,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3600,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "793279",
+      "identification": "Bolbasovo",
+      "forms": [
+        "Bałbasava",
+        "Балбасава"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Haradzieja\nГарадзея",
+      "kind": "town",
+      "lat": 53.31195,
+      "lon": 26.53986,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3576,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "628182",
+      "identification": "Gorodeya",
+      "forms": [
+        "Haradzieja",
+        "Гарадзея"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Balšavik\nБальшавік",
+      "kind": "town",
+      "lat": 54.0036,
+      "lon": 27.5669,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3470,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "8247409",
+      "identification": "Bal’shavik",
+      "forms": [
+        "Balšavik",
+        "Бальшавік"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Narač\nНарач",
+      "kind": "town",
+      "lat": 54.9102,
+      "lon": 26.708,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3400,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "624804",
+      "identification": "Narach",
+      "forms": [
+        "Narač",
+        "Нарач"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Narač\nНарач",
+      "kind": "town",
+      "lat": 54.5652,
+      "lon": 26.7314,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3400,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "624805",
+      "identification": "Narach",
+      "forms": [
+        "Narač",
+        "Нарач"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Urečča\nУрэчча",
+      "kind": "town",
+      "lat": 52.9479,
+      "lon": 27.893,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3300,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "620558",
+      "identification": "Urechcha",
+      "forms": [
+        "Urečča",
+        "Урэчча"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Vasilevičy\nВасілевічы",
+      "kind": "town",
+      "lat": 52.2512,
+      "lon": 29.8288,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3143,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "620425",
+      "identification": "Vasilyevichy",
+      "forms": [
+        "Vasilevičy",
+        "Васілевічы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Turaŭ\nТураў",
+      "kind": "town",
+      "lat": 52.0683,
+      "lon": 27.735,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3100,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "620676",
+      "identification": "Turaŭ",
+      "forms": [
+        "Turaŭ",
+        "Тураў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Kreva\nКрэва",
+      "kind": "town",
+      "lat": 54.3118,
+      "lon": 26.2916,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3100,
+      "feature": "PPL",
+      "country": "BY",
+      "geonames_id": "626548",
+      "identification": "Kreva",
+      "forms": [
+        "Kreva",
+        "Крэва"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Drybin\nДрыбін",
+      "kind": "town",
+      "lat": 54.12063,
+      "lon": 31.09037,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2900,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "628865",
+      "identification": "Drybin",
+      "forms": [
+        "Drybin",
+        "Дрыбін"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Lelčycy\nЛельчыцы",
+      "kind": "town",
+      "lat": 51.78613,
+      "lon": 28.32824,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "626188",
+      "identification": "Lel’chitsy",
+      "forms": [
+        "Lelčycy",
+        "Лельчыцы"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Karma\nКарма",
+      "kind": "town",
+      "lat": 53.1301,
+      "lon": 30.8016,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "626917",
+      "identification": "Korma",
+      "forms": [
+        "Karma",
+        "Карма"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Chocimsk\nХоцімск",
+      "kind": "town",
+      "lat": 53.40843,
+      "lon": 32.57949,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "627381",
+      "identification": "Khotimsk",
+      "forms": [
+        "Chocimsk",
+        "Хоцімск"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Horad Kryčaŭ\nГорад Крычаў",
+      "kind": "town",
+      "lat": 53.69889,
+      "lon": 31.71417,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "828920",
+      "identification": "Horad Krychaw",
+      "forms": [
+        "Horad Kryčaŭ",
+        "Горад Крычаў"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    },
+    {
+      "name": "Rahozna\nРагозна",
+      "kind": "town",
+      "lat": 52.15732,
+      "lon": 24.08434,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPLA2",
+      "country": "BY",
+      "geonames_id": "13192474",
+      "identification": "Rahozna",
+      "forms": [
+        "Rahozna",
+        "Рагозна"
+      ],
+      "language": "be",
+      "notes": "GeoNames native-language alternate. Latin form is editorial Łacinka."
+    }
+  ]
+}

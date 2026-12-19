@@ -14,3 +14,116 @@ html, body { margin: 0; height: 100%; font-family: system-ui, -apple-system, 'Se
 #results li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 20px; cursor: pointer; font-size: 14px; }
 #results li.active, #results li:hover { background: #f1f3f4; }
 #results .kind { color: #80868b; font-size: 12px; text-transform: capitalize; }
+
+
+/* ---- place details sidebar ---- */
+
+#place-sidebar[hidden] {
+  display: none !important;
+}
+
+#place-sidebar {
+  position: absolute;
+  z-index: 10;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(360px, 90vw);
+  box-sizing: border-box;
+  background: #fff;
+  color: #202124;
+  padding: 20px 24px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  box-shadow: -4px 0 18px rgba(0,0,0,.14);
+}
+
+.place-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #70757a;
+  font-size: 13px;
+}
+
+#place-close {
+  border: 0;
+  background: #f1f3f4;
+  color: #3c4043;
+  font-size: 24px;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  line-height: 1;
+}
+
+#place-close:hover {
+  background: #e2e5e9;
+}
+
+#place-name {
+  margin: 22px 0 12px;
+  font-size: 26px;
+  line-height: 1.35;
+  font-weight: 500;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+#place-kind {
+  text-transform: capitalize;
+  color: #5f6368;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+#place-coordinates {
+  color: #80868b;
+  font-size: 12px;
+  margin-bottom: 24px;
+}
+
+.place-section {
+  border-top: 1px solid #e8eaed;
+  padding: 17px 0;
+}
+
+.place-section h2 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 9px;
+}
+
+.place-section p {
+  font-size: 14px;
+  color: #5f6368;
+  line-height: 1.6;
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 701px) {
+  .place-sidebar-open .maplibregl-ctrl-bottom-right {
+    right: 360px;
+  }
+}
+
+@media (max-width: 700px) {
+  #place-sidebar {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    max-height: 45vh;
+    border-radius: 20px 20px 0 0;
+    padding: 16px 22px;
+  }
+
+  .place-sidebar-open .maplibregl-ctrl-bottom-right,
+  .place-sidebar-open .maplibregl-ctrl-bottom-left {
+    bottom: 45vh;
+  }
+}

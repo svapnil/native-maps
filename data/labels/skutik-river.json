@@ -1,0 +1,199 @@
+{
+  "source": "skutik-river",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.8106171,
+      "lon": -67.7915239,
+      "angle": -41.3,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.7539028,
+      "lon": -67.8011163,
+      "angle": 62.0,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.6969655,
+      "lon": -67.7981957,
+      "angle": 58.1,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.6633378,
+      "lon": -67.7300614,
+      "angle": 14.8,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.6248149,
+      "lon": -67.6659521,
+      "angle": 12.7,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.6043126,
+      "lon": -67.5844646,
+      "angle": 34.1,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.5859075,
+      "lon": -67.5033343,
+      "angle": 0.7,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.5892137,
+      "lon": -67.4369213,
+      "angle": 51.2,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.5403311,
+      "lon": -67.4316228,
+      "angle": -24.9,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.5030812,
+      "lon": -67.4309235,
+      "angle": 44.7,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.4972064,
+      "lon": -67.4637699,
+      "angle": 86.1,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.4690871,
+      "lon": -67.4900599,
+      "angle": 43.7,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.42227,
+      "lon": -67.4613764,
+      "angle": 41.7,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.3730036,
+      "lon": -67.4239421,
+      "angle": -7.0,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.3289559,
+      "lon": -67.4508794,
+      "angle": -23.5,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.291557,
+      "lon": -67.4860939,
+      "angle": -48.1,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.2416948,
+      "lon": -67.458228,
+      "angle": 11.4,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.190937,
+      "lon": -67.4201311,
+      "angle": 37.1,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.148368,
+      "lon": -67.3772621,
+      "angle": 55.8,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.1413119,
+      "lon": -67.3194934,
+      "angle": -84.4,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.1828355,
+      "lon": -67.2914443,
+      "angle": -88.1,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.1641912,
+      "lon": -67.2277407,
+      "angle": 21.8,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.1541969,
+      "lon": -67.1477869,
+      "angle": 62.4,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Skutik",
+      "kind": "water",
+      "lat": 45.0996316,
+      "lon": -67.1067102,
+      "angle": 64.6,
+      "notes": "Peskotomuhkati-Wolastoqey name for the St. Croix River.\n\nSource: Peskotomuhkati-Wolastoqey Language Portal. https://pmportal.org/dictionary/s/skutik\n\nRiver geometry: OpenStreetMap contributors."
+    }
+  ]
+}

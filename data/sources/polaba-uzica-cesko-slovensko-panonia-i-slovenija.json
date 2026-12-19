@@ -107,25 +107,3151 @@
   ],
   "extraLabels": [
     {
+      "name": "Labe",
+      "kind": "water",
+      "px": 1190,
+      "py": 1339,
+      "note": "'La' text layer completes basemap 'be' near Kolín"
+    },
+    {
+      "name": "Praha",
+      "kind": "city",
+      "px": 1061,
+      "py": 1326.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.0755,
+      "lon": 14.4378,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Warszawa",
+      "kind": "city",
+      "px": 2274,
+      "py": 701,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.2297,
+      "lon": 21.0122,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Viedeň",
+      "kind": "city",
+      "px": 1417.5,
+      "py": 1846.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.2082,
+      "lon": 16.3738,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Gradec",
+      "kind": "city",
+      "px": 1248.5,
+      "py": 2154.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.06733,
+      "lon": 15.44197,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2778067: Graz, AT"
+    },
+    {
+      "name": "Budapešť",
+      "kind": "city",
+      "px": 1914.5,
+      "py": 2039.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.4979,
+      "lon": 19.0402,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Lipsk",
+      "kind": "city",
+      "px": 684.5,
+      "py": 964,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.3397,
+      "lon": 12.3731,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Nürnberg",
+      "kind": "city",
+      "px": 463,
+      "py": 1503,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 49.4521,
+      "lon": 11.0767,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "München",
+      "kind": "city",
+      "px": 554,
+      "py": 1866.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.1374,
+      "lon": 11.5755,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Drježdźany",
+      "kind": "city",
+      "px": 954,
+      "py": 1049,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.0504,
+      "lon": 13.7373,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Zverin",
+      "kind": "town",
+      "px": 457,
+      "py": 277,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.6355,
+      "lon": 11.4012,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Ľaibaićă",
+      "kind": "town",
+      "px": 375,
+      "py": 206,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.86893,
+      "lon": 10.68729,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2875601: Lübeck, DE"
+    },
+    {
+      "name": "Nüvĕ Strelcă",
+      "kind": "town",
+      "px": 820.5,
+      "py": 361,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.36024,
+      "lon": 13.07261,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2864005: Neustrelitz, DE"
+    },
+    {
+      "name": "Słubice",
+      "kind": "town",
+      "px": 1027.5,
+      "py": 665,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.35088,
+      "lon": 14.56065,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3085495: Słubice, PL"
+    },
+    {
+      "name": "Tąplin",
+      "kind": "town",
+      "px": 879.5,
+      "py": 436,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.11865,
+      "lon": 13.5022,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2823533: Templin, DE"
+    },
+    {
+      "name": "Prenclov",
+      "kind": "town",
+      "px": 953,
+      "py": 375,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.31702,
+      "lon": 13.86397,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2852218: Prenzlau, DE"
+    },
+    {
+      "name": "Sjot",
+      "kind": "town",
+      "px": 988,
+      "py": 452,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.05963,
+      "lon": 14.28154,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2834629: Schwedt (Oder), DE"
+    },
+    {
+      "name": "Dåimin",
+      "kind": "town",
+      "px": 800.5,
+      "py": 193.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.90762,
+      "lon": 13.03142,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2938284: Demmin, DE"
+    },
+    {
+      "name": "Vålüďüsto",
+      "kind": "town",
+      "px": 939,
+      "py": 148.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.052,
+      "lon": 13.77105,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2806501: Wolgast, DE"
+    },
+    {
+      "name": "Wkryujście",
+      "kind": "town",
+      "px": 991,
+      "py": 247,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.7333,
+      "lon": 14.0447,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Ťoterüv",
+      "kind": "town",
+      "px": 715,
+      "py": 233,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.77356,
+      "lon": 12.57551,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2823398: Teterow, DE"
+    },
+    {
+      "name": "Grobüv",
+      "kind": "town",
+      "px": 532,
+      "py": 386,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.27904,
+      "lon": 11.56366,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2918405: Grabow, DE"
+    },
+    {
+      "name": "Gäustarüv",
+      "kind": "town",
+      "px": 587,
+      "py": 226,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.7972,
+      "lon": 12.17337,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2913433: Güstrow, DE"
+    },
+    {
+      "name": "Våisüḿor",
+      "kind": "town",
+      "px": 520.5,
+      "py": 198.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.89218,
+      "lon": 11.45563,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2807465: Wismar, DE"
+    },
+    {
+      "name": "Nüvĕ Råipin",
+      "kind": "town",
+      "px": 768.5,
+      "py": 494.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.92815,
+      "lon": 12.80311,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2864276: Neuruppin, DE"
+    },
+    {
+      "name": "Brånĕbör",
+      "kind": "town",
+      "px": 713,
+      "py": 646.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.41667,
+      "lon": 12.55,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2945358: Brandenburg an der Havel, DE"
+    },
+    {
+      "name": "Råtnüv",
+      "kind": "town",
+      "px": 671.5,
+      "py": 589.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.60659,
+      "lon": 12.33696,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2850213: Rathenow, DE"
+    },
+    {
+      "name": "Ľauxüv",
+      "kind": "town",
+      "px": 455,
+      "py": 481,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.96743,
+      "lon": 11.15804,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2875542: Lüchow, DE"
+    },
+    {
+      "name": "Voisüťă",
+      "kind": "town",
+      "px": 700,
+      "py": 420.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.16118,
+      "lon": 12.48287,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2807201: Wittstock, DE"
+    },
+    {
+      "name": "Vilsin",
+      "kind": "town",
+      "px": 344.5,
+      "py": 481,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.96449,
+      "lon": 10.56704,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2820456: Uelzen, DE"
+    },
+    {
+      "name": "Prĕrüv",
+      "kind": "town",
+      "px": 670,
+      "py": 25,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.44469,
+      "lon": 12.57677,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2856191: Ostseebad Prerow, DE"
+    },
+    {
+      "name": "Stŕolüv",
+      "kind": "town",
+      "px": 808,
+      "py": 68,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.30911,
+      "lon": 13.0818,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2826287: Stralsund, DE"
+    },
+    {
+      "name": "Ryzawa",
+      "kind": "town",
+      "px": 843.5,
+      "py": 973,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.30777,
+      "lon": 13.29168,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2846939: Riesa, DE"
+    },
+    {
+      "name": "Pěrno",
+      "kind": "town",
+      "px": 961,
+      "py": 1074,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.95843,
+      "lon": 13.93702,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2853572: Pirna, DE"
+    },
+    {
+      "name": "Radobyle",
+      "kind": "town",
+      "px": 917.5,
+      "py": 1032,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.10654,
+      "lon": 13.66047,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2851077: Radebeul, DE"
+    },
+    {
+      "name": "Kamjenc",
+      "kind": "town",
+      "px": 996,
+      "py": 983,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.26798,
+      "lon": 14.09374,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2893437: Kamenz, DE"
+    },
+    {
+      "name": "Wojerecy",
+      "kind": "town",
+      "px": 1026.5,
+      "py": 935,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.43787,
+      "lon": 14.23549,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2898304: Hoyerswerda, DE"
+    },
+    {
+      "name": "Mišno",
+      "kind": "town",
+      "px": 881,
+      "py": 1015,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.16158,
+      "lon": 13.4737,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2872155: Meissen, DE"
+    },
+    {
+      "name": "Žitawa",
+      "kind": "town",
+      "px": 1075,
+      "py": 1090,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.89772,
+      "lon": 14.80764,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2804008: Zittau, DE"
+    },
+    {
+      "name": "Doblin",
+      "kind": "town",
+      "px": 810.5,
+      "py": 1026,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.1221,
+      "lon": 13.11027,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2936658: Döbeln, DE"
+    },
+    {
+      "name": "Šwikawa",
+      "kind": "town",
+      "px": 706.5,
+      "py": 1142,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.72724,
+      "lon": 12.48839,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2803560: Zwickau, DE"
+    },
+    {
+      "name": "Žič",
+      "kind": "town",
+      "px": 624,
+      "py": 1048,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.04962,
+      "lon": 12.1369,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2804922: Zeitz, DE"
+    },
+    {
+      "name": "Namgard",
+      "kind": "town",
+      "px": 524.5,
+      "py": 1019,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.14987,
+      "lon": 11.80979,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2866906: Naumburg, DE"
+    },
+    {
+      "name": "Starohród",
+      "kind": "town",
+      "px": 697.5,
+      "py": 1064,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.98763,
+      "lon": 12.43684,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2957773: Altenburg, DE"
+    },
+    {
+      "name": "Grima",
+      "kind": "town",
+      "px": 696,
+      "py": 994,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.23367,
+      "lon": 12.71959,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2917325: Grimma, DE"
+    },
+    {
+      "name": "Pławno",
+      "kind": "town",
+      "px": 636,
+      "py": 1207,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.4973,
+      "lon": 12.13782,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2853292: Plauen, DE"
+    },
+    {
+      "name": "Dwórc",
+      "kind": "town",
+      "px": 593,
+      "py": 1259,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.31297,
+      "lon": 11.91261,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2902768: Hof, DE"
+    },
+    {
+      "name": "Babin",
+      "kind": "town",
+      "px": 407,
+      "py": 1377,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 49.89873,
+      "lon": 10.90067,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2952984: Bamberg, DE"
+    },
+    {
+      "name": "Plzeň",
+      "kind": "city",
+      "px": 859,
+      "py": 1421.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 49.74747,
+      "lon": 13.37759,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3068160: Pilsen, CZ"
+    },
+    {
+      "name": "Kamjenica",
+      "kind": "city",
+      "px": 790,
+      "py": 1113.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 50.8357,
+      "lon": 12.92922,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2940132: Chemnitz, DE"
+    },
+    {
+      "name": "Linec",
+      "kind": "city",
+      "px": 1024,
+      "py": 1819.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.30639,
+      "lon": 14.28611,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2772400: Linz, AT"
+    },
+    {
+      "name": "Beograd",
+      "kind": "city",
+      "px": 2156,
+      "py": 2739.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 44.8125,
+      "lon": 20.4612,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Miškovec",
+      "kind": "city",
+      "px": 2221,
+      "py": 1875.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.10327,
+      "lon": 20.77806,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 717582: Miskolc, HU"
+    },
+    {
+      "name": "Trst",
+      "kind": "city",
+      "px": 924.5,
+      "py": 2528.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 45.6495,
+      "lon": 13.7768,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Pečuh",
+      "kind": "city",
+      "px": 1744,
+      "py": 2417.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.0727,
+      "lon": 18.2323,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Chóśebuz",
+      "kind": "city",
+      "px": 1012,
+      "py": 831.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.75769,
+      "lon": 14.32888,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2939811: Cottbus, DE"
+    },
+    {
+      "name": "Råztük",
+      "kind": "city",
+      "px": 631,
+      "py": 135,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.0887,
+      "lon": 12.14049,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2844588: Rostock, DE"
+    },
+    {
+      "name": "Lubnjow",
+      "kind": "town",
+      "px": 968,
+      "py": 810,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.86217,
+      "lon": 13.95168,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2875623: Lubnjow, DE"
+    },
+    {
+      "name": "Lubin",
+      "kind": "town",
+      "px": 950.5,
+      "py": 787,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.93814,
+      "lon": 13.88826,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2875625: Lubin, DE"
+    },
+    {
+      "name": "Budyšin",
+      "kind": "town",
+      "px": 1055,
+      "py": 1010,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.18035,
+      "lon": 14.43494,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2951881: Bautzen, DE"
+    },
+    {
+      "name": "Ráb",
+      "kind": "town",
+      "px": 1631.5,
+      "py": 1988,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.68333,
+      "lon": 17.63512,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3052009: Győr, HU"
+    },
+    {
+      "name": "Bezprím",
+      "kind": "town",
+      "px": 1689,
+      "py": 2146,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.09327,
+      "lon": 17.91149,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3042929: Veszprém, HU"
+    },
+    {
+      "name": "Topoľca",
+      "kind": "town",
+      "px": 1601.5,
+      "py": 2204.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.88152,
+      "lon": 17.44117,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3044141: Tapolca, HU"
+    },
+    {
+      "name": "Lentiba",
+      "kind": "town",
+      "px": 1435.5,
+      "py": 2273,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.62403,
+      "lon": 16.53863,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3048847: Lenti, HU"
+    },
+    {
+      "name": "Ljubina",
+      "kind": "town",
+      "px": 1173,
+      "py": 2073,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.379,
+      "lon": 15.094,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2772649: Leoben, AT"
+    },
+    {
+      "name": "Volšperk",
+      "kind": "town",
+      "px": 1132.5,
+      "py": 2215,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.84056,
+      "lon": 14.84417,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2760910: Wolfsberg, AT"
+    },
+    {
+      "name": "Špital ob Dravi",
+      "kind": "town",
+      "px": 840.5,
+      "py": 2221,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "notes": "GeoNames 2764786: Spittal an der Drau, AT",
+      "lat": 46.8,
+      "lon": 13.5,
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Celovec",
+      "kind": "town",
+      "px": 1034,
+      "py": 2272,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.6247,
+      "lon": 14.3053,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Šentvid ob Glini",
+      "kind": "town",
+      "px": 1039.5,
+      "py": 2228,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "notes": "GeoNames 2766359: Sankt Veit an der Glan, AT",
+      "lat": 46.76806,
+      "lon": 14.36028,
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Beljak",
+      "kind": "town",
+      "px": 945.5,
+      "py": 2278,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.61028,
+      "lon": 13.85583,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2762372: Villach, AT"
+    },
+    {
+      "name": "Jageršek",
+      "kind": "town",
+      "px": 1498.5,
+      "py": 2216,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.83695,
+      "lon": 16.84401,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3042638: Zalaegerszeg, HU"
+    },
+    {
+      "name": "Tržič",
+      "kind": "town",
+      "px": 883,
+      "py": 2487,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 45.80463,
+      "lon": 13.53292,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3173153: Monfalcone, IT"
+    },
+    {
+      "name": "Gorica",
+      "kind": "town",
+      "px": 861,
+      "py": 2453,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 45.94088,
+      "lon": 13.62167,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3175986: Gorizia, IT"
+    },
+    {
+      "name": "Kamenec",
+      "kind": "town",
+      "px": 1459,
+      "py": 2111,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.23088,
+      "lon": 16.62155,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3044310: Szombathely, HU"
+    },
+    {
+      "name": "Šopron",
+      "kind": "town",
+      "px": 1444.5,
+      "py": 1990,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.68501,
+      "lon": 16.59049,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3045190: Sopron, HU"
+    },
+    {
+      "name": "Kysak",
+      "kind": "town",
+      "px": 1393.5,
+      "py": 2070,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.38922,
+      "lon": 16.541,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3049366: Kőszeg, HU"
+    },
+    {
+      "name": "Keremendin",
+      "kind": "town",
+      "px": 1458.5,
+      "py": 2169,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.01096,
+      "lon": 16.60596,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3049430: Körmend, HU"
+    },
+    {
+      "name": "Švechaty",
+      "kind": "town",
+      "px": 1429,
+      "py": 1865,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.13333,
+      "lon": 16.46667,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2765388: Schwechat, AT"
+    },
+    {
+      "name": "Segedin",
+      "kind": "town",
+      "px": 2095,
+      "py": 2365,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.253,
+      "lon": 20.14824,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 715429: Szeged, HU"
+    },
+    {
+      "name": "Сегедин",
+      "kind": "town",
+      "px": 2096.5,
+      "py": 2376.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.253,
+      "lon": 20.14824,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 715429: Szeged, HU"
+    },
+    {
+      "name": "Vašarhelj",
+      "kind": "town",
+      "px": 2134,
+      "py": 2323,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.41667,
+      "lon": 20.33333,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 719965: Hódmezővásárhely, HU"
+    },
+    {
+      "name": "Вашархељ",
+      "kind": "town",
+      "px": 2138.5,
+      "py": 2335,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.41667,
+      "lon": 20.33333,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 719965: Hódmezővásárhely, HU"
+    },
+    {
+      "name": "Crnograd",
+      "kind": "town",
+      "px": 2069.5,
+      "py": 2230,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.71332,
+      "lon": 20.14241,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 721592: Csongrád, HU"
+    },
+    {
+      "name": "Црноград",
+      "kind": "town",
+      "px": 2070.5,
+      "py": 2242,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.71332,
+      "lon": 20.14241,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 721592: Csongrád, HU"
+    },
+    {
+      "name": "Ostrihom",
+      "kind": "town",
+      "px": 1844.5,
+      "py": 1961,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.7928,
+      "lon": 18.74148,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3053163: Esztergom, HU"
+    },
+    {
+      "name": "Svätý Ondrej",
+      "kind": "town",
+      "px": 1911.5,
+      "py": 1991,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.66943,
+      "lon": 19.07561,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3044681: Szentendre, HU"
+    },
+    {
+      "name": "Vacov",
+      "kind": "town",
+      "px": 1906.5,
+      "py": 1962,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.77591,
+      "lon": 19.13612,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3043293: Vác, HU"
+    },
+    {
+      "name": "Jedľovo",
+      "kind": "town",
+      "px": 1953.5,
+      "py": 2011.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.59657,
+      "lon": 19.35515,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3052236: Gödöllő, HU"
+    },
+    {
+      "name": "Solnok",
+      "kind": "town",
+      "px": 2100.5,
+      "py": 2129,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.18066,
+      "lon": 20.19835,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 715126: Szolnok, HU"
+    },
+    {
+      "name": "Medzitur",
+      "kind": "town",
+      "px": 2182.5,
+      "py": 2172,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.0,
+      "lon": 20.63333,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 717635: Mezőtúr, HU"
+    },
+    {
+      "name": "Itfalău sau Uifalău",
+      "kind": "town",
+      "px": 2346.5,
+      "py": 2119.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "notes": "GeoNames 722324: Berettyóújfalu, HU",
+      "lat": 47.22362,
+      "lon": 21.53656,
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Mohač",
+      "kind": "town",
+      "px": 1824,
+      "py": 2436,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 45.9902,
+      "lon": 18.68621,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3047967: Mohács, HU"
+    },
+    {
+      "name": "Baja",
+      "kind": "town",
+      "px": 1869.5,
+      "py": 2391,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.18299,
+      "lon": 18.95307,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3055685: Baja, HU"
+    },
+    {
+      "name": "Komlov",
+      "kind": "town",
+      "px": 1749,
+      "py": 2388,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.19278,
+      "lon": 18.26494,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3049512: Komló, HU"
+    },
+    {
+      "name": "Kapošvar",
+      "kind": "town",
+      "px": 1672,
+      "py": 2344,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.36667,
+      "lon": 17.8,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3050616: Kaposvár, HU"
+    },
+    {
+      "name": "Siget",
+      "kind": "town",
+      "px": 1660,
+      "py": 2425,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.04865,
+      "lon": 17.80554,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3044469: Szigetvár, HU"
+    },
+    {
+      "name": "Barča",
+      "kind": "town",
+      "px": 1600,
+      "py": 2448,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 45.96,
+      "lon": 17.45861,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3055368: Barcs, HU"
+    },
+    {
+      "name": "Seksar",
+      "kind": "town",
+      "px": 1785,
+      "py": 2346,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.34723,
+      "lon": 18.71189,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3044760: Szekszárd, HU"
+    },
+    {
+      "name": "Kaloča",
+      "kind": "town",
+      "px": 1880,
+      "py": 2298,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.52981,
+      "lon": 18.97283,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3050719: Kalocsa, HU"
+    },
+    {
+      "name": "Tolňa",
+      "kind": "town",
+      "px": 1838.5,
+      "py": 2325,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.42677,
+      "lon": 18.78248,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3043849: Tolna, HU"
+    },
+    {
+      "name": "Oroš",
+      "kind": "town",
+      "px": 2180.5,
+      "py": 2287,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.56667,
+      "lon": 20.66667,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 716736: Orosháza, HU"
+    },
+    {
+      "name": "Macovia",
+      "kind": "town",
+      "px": 2156.5,
+      "py": 2379,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.21667,
+      "lon": 20.48333,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 717902: Makó, HU"
+    },
+    {
+      "name": "Níreďháza",
+      "kind": "town",
+      "px": 2325.5,
+      "py": 1916.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.95539,
+      "lon": 21.71671,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 716935: Nyíregyháza, HU"
+    },
+    {
+      "name": "Blatný Porok",
+      "kind": "town",
+      "px": 2366.5,
+      "py": 1816,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.3245,
+      "lon": 21.57383,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 715867: Sárospatak, HU"
+    },
+    {
+      "name": "Jáger",
+      "kind": "town",
+      "px": 2132,
+      "py": 1931,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.90265,
+      "lon": 20.37329,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 721239: Eger, HU"
+    },
+    {
+      "name": "Heveš",
+      "kind": "town",
+      "px": 2114.5,
+      "py": 2013,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.6,
+      "lon": 20.28333,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 720006: Heves, HU"
+    },
+    {
+      "name": "Šalgotarján",
+      "kind": "town",
+      "px": 2041,
+      "py": 1878,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.09872,
+      "lon": 19.80303,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3045643: Salgótarján, HU"
+    },
+    {
+      "name": "Kazinec",
+      "kind": "town",
+      "px": 2181,
+      "py": 1835,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.25,
+      "lon": 20.63333,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 719311: Kazincbarcika, HU"
+    },
+    {
+      "name": "Sebeslav",
+      "kind": "town",
+      "px": 2326,
+      "py": 2054,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.45,
+      "lon": 21.4,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 720276: Hajdúszoboszló, HU"
+    },
+    {
+      "name": "Debrețin",
+      "kind": "town",
+      "px": 2367,
+      "py": 2032.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.5316,
+      "lon": 21.6273,
+      "anchor": "manual-geographic",
+      "notes": "Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Serenč",
+      "kind": "town",
+      "px": 2241,
+      "py": 1860,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.15993,
+      "lon": 21.2097,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 715302: Szerencs, HU"
+    },
+    {
+      "name": "Stoličný Belehrad",
+      "kind": "town",
+      "px": 1730.5,
+      "py": 2123,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.18995,
+      "lon": 18.41034,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3044774: Székesfehérvár, HU"
+    },
+    {
+      "name": "Brunov",
+      "kind": "town",
+      "px": 800,
+      "py": 1834,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.25628,
+      "lon": 13.04343,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2781520: Braunau am Inn, AT"
+    },
+    {
+      "name": "Pasov",
+      "kind": "town",
+      "px": 827.5,
+      "py": 1748,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.5665,
+      "lon": 13.43122,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2855328: Passau, DE"
+    },
+    {
+      "name": "Svízel",
+      "kind": "town",
+      "px": 793.5,
+      "py": 1624,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 49.01693,
+      "lon": 13.23765,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2803537: Zwiesel, DE"
+    },
+    {
+      "name": "Řezno",
+      "kind": "town",
+      "px": 627,
+      "py": 1624,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 49.01513,
+      "lon": 12.10161,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2849483: Regensburg, DE"
+    },
+    {
+      "name": "Medlík",
+      "kind": "town",
+      "px": 1220.5,
+      "py": 1841,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.22737,
+      "lon": 15.33186,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2771682: Melk, AT"
+    },
+    {
+      "name": "Kremže",
+      "kind": "town",
+      "px": 1268,
+      "py": 1791,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.40921,
+      "lon": 15.61415,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2773549: Krems an der Donau, AT"
+    },
+    {
+      "name": "Cáhlov",
+      "kind": "town",
+      "px": 1064,
+      "py": 1766,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.51103,
+      "lon": 14.50453,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2779275: Freistadt, AT"
+    },
+    {
+      "name": "Štýr",
+      "kind": "town",
+      "px": 1042,
+      "py": 1890,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.04274,
+      "lon": 14.42127,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2764359: Steyr, AT"
+    },
+    {
+      "name": "Bejdov nad Jívicí",
+      "kind": "town",
+      "px": 1113,
+      "py": 1909,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "notes": "GeoNames 2762077: Waidhofen an der Ybbs, AT",
+      "lat": 47.96004,
+      "lon": 14.77361,
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Travna",
+      "kind": "town",
+      "px": 1015.5,
+      "py": 1843,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.22086,
+      "lon": 14.23833,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2763423: Traun, AT"
+    },
+    {
+      "name": "Enže",
+      "kind": "town",
+      "px": 1053.5,
+      "py": 1845,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.21346,
+      "lon": 14.47612,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2780048: Enns, AT"
+    },
+    {
       "name": "Barlin",
       "kind": "city",
       "px": 869,
       "py": 616,
-      "note": "basemap 'Berlin' with the 'e' overpainted by an 'a' text layer"
+      "note": "basemap 'Berlin' with the 'e' overpainted by an 'a' text layer",
+      "manual": true,
+      "lat": 52.52437,
+      "lon": 13.41053,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2950159: Berlin, DE"
     },
     {
       "name": "Hradec Králové",
       "kind": "city",
       "px": 1306,
       "py": 1288,
-      "note": "'Hradec' is basemap pixels, 'Králové' a text layer"
+      "note": "'Hradec' is basemap pixels, 'Králové' a text layer",
+      "manual": true,
+      "lat": 50.20923,
+      "lon": 15.83277,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3074967: Hradec Králové, CZ"
     },
     {
-      "name": "Labe",
-      "kind": "water",
-      "px": 1190,
-      "py": 1339,
-      "note": "'La' text layer completes basemap 'be' near Kolín"
+      "name": "Sjǫtüvăci",
+      "kind": "town",
+      "px": 429,
+      "py": 50,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.37037,
+      "lon": 10.97628,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2907589: Heiligenhafen, DE; original research identification"
+    },
+    {
+      "name": "Storügord",
+      "kind": "town",
+      "px": 416,
+      "py": 75,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.29498,
+      "lon": 10.89043,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2857451: Oldenburg in Holstein, DE; original research identification"
+    },
+    {
+      "name": "Sgoni",
+      "kind": "town",
+      "px": 731,
+      "py": 30,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.43572,
+      "lon": 12.6888,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2804135: Zingst, DE; original research identification"
+    },
+    {
+      "name": "Graimă",
+      "kind": "town",
+      "px": 799,
+      "py": 131,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.11215,
+      "lon": 13.04051,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2917309: Grimmen, DE; original research identification"
+    },
+    {
+      "name": "Zelĕn",
+      "kind": "town",
+      "px": 914.5,
+      "py": 47,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.37846,
+      "lon": 13.69394,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2856189: Sellin, DE; original research identification"
+    },
+    {
+      "name": "Cieszęcin",
+      "kind": "town",
+      "px": 1010.5,
+      "py": 179,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.95,
+      "lon": 14.16667,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2864900: Heringsdorf, DE; original research identification"
+    },
+    {
+      "name": "Nüvĕ Brånĕbör",
+      "kind": "town",
+      "px": 864,
+      "py": 298.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.55735,
+      "lon": 13.26105,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2866135: Neubrandenburg, DE; original research identification"
+    },
+    {
+      "name": "Glain",
+      "kind": "town",
+      "px": 317.5,
+      "py": 395,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.25122,
+      "lon": 10.41548,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2875115: Lüneburg, DE; original research identification"
+    },
+    {
+      "name": "Bücüv",
+      "kind": "town",
+      "px": 834.5,
+      "py": 544,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.748,
+      "lon": 13.25194,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2857129: Oranienburg, DE; original research identification"
+    },
+    {
+      "name": "B́olă Ďöră",
+      "kind": "town",
+      "px": 571.5,
+      "py": 471,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 53.00005,
+      "lon": 11.74944,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2807344: Wittenberge, DE; original research identification"
+    },
+    {
+      "name": "Våstrüv",
+      "kind": "town",
+      "px": 637,
+      "py": 54.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.34735,
+      "lon": 12.39841,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2856187: Wustrow, DE; original research identification"
+    },
+    {
+      "name": "Běła Hora",
+      "kind": "town",
+      "px": 735,
+      "py": 808,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.8661,
+      "lon": 12.64973,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 7303020: Wittenberg, DE; original research identification"
+    },
+    {
+      "name": "B́ordü",
+      "kind": "town",
+      "px": 738.5,
+      "py": 50,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.36346,
+      "lon": 12.72491,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2952372: Barth, DE; original research identification"
+    },
+    {
+      "name": "Zły Komorow",
+      "kind": "town",
+      "px": 992,
+      "py": 912,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.52517,
+      "lon": 14.00164,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2833073: Senftenberg, DE; original research identification"
+    },
+    {
+      "name": "Baršć",
+      "kind": "town",
+      "px": 1087,
+      "py": 845,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.73544,
+      "lon": 14.63971,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2925832: Forst, DE; original research identification"
+    },
+    {
+      "name": "Pśibrjog",
+      "kind": "town",
+      "px": 1041.5,
+      "py": 728,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.15,
+      "lon": 14.65,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2931481: Eisenhüttenstadt, DE; original research identification"
+    },
+    {
+      "name": "Zhorjelc",
+      "kind": "town",
+      "px": 1101.5,
+      "py": 1019,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.15518,
+      "lon": 14.98853,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2918987: Görlitz, DE; original research identification"
+    },
+    {
+      "name": "Komárno",
+      "kind": "town",
+      "px": 1731.5,
+      "py": 1968,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.76356,
+      "lon": 18.12263,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3059436: Komárno, SK; original research identification"
+    },
+    {
+      "name": "Starý Hrad",
+      "kind": "town",
+      "px": 1579.5,
+      "py": 1940,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.86789,
+      "lon": 17.26994,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3047896: Mosonmagyaróvár, HU; original research identification"
+    },
+    {
+      "name": "Banská Stará",
+      "kind": "town",
+      "px": 1792,
+      "py": 2021,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.59247,
+      "lon": 18.38099,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3044082: Tatabánya, HU; original research identification"
+    },
+    {
+      "name": "Velika Kaniža",
+      "kind": "town",
+      "px": 1536.5,
+      "py": 2317,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.45347,
+      "lon": 16.99104,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3047679: Nagykanizsa, HU; original research identification"
+    },
+    {
+      "name": "Viedenské Nové Mesto",
+      "kind": "town",
+      "px": 1396,
+      "py": 1960,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "notes": "GeoNames 2761353: Wiener Neustadt, AT; original research identification",
+      "lat": 47.80485,
+      "lon": 16.23196,
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Cuieni",
+      "kind": "town",
+      "px": 2276,
+      "py": 2166,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 47.03333,
+      "lon": 21.16667,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 715422: Szeghalom, HU; original research identification"
+    },
+    {
+      "name": "Kozí Priesmyk",
+      "kind": "town",
+      "px": 2029.5,
+      "py": 2201,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.90618,
+      "lon": 19.69128,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3050434: Kecskemét, HU; original research identification"
+    },
+    {
+      "name": "Olaš",
+      "kind": "town",
+      "px": 1966,
+      "py": 2323,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.43402,
+      "lon": 19.48479,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3049880: Kiskunhalas, HU; original research identification"
+    },
+    {
+      "name": "Békešská Čaba",
+      "kind": "town",
+      "px": 2286.5,
+      "py": 2258.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.68333,
+      "lon": 21.1,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 722437: Békéscsaba, HU; original research identification"
+    },
+    {
+      "name": "Nové Mesto pod Šiatrom",
+      "kind": "town",
+      "px": 2308.5,
+      "py": 1789,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "notes": "GeoNames 715839: Sátoraljaújhely, HU; original research identification",
+      "lat": 48.39492,
+      "lon": 21.65871,
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Dunajské Nové Mesto",
+      "kind": "town",
+      "px": 1887,
+      "py": 2183,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.96479,
+      "lon": 18.93974,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3053438: Dunaújváros, HU; original research identification"
+    },
+    {
+      "name": "Nové Mesto nad Tisou",
+      "kind": "town",
+      "px": 2198.5,
+      "py": 1920,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "notes": "GeoNames 714697: Tiszaújváros, HU; original research identification",
+      "lat": 47.93333,
+      "lon": 21.08333,
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Blatenské Teplice",
+      "kind": "town",
+      "px": 1629,
+      "py": 2183,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 46.96188,
+      "lon": 17.87187,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3055566: Balatonfüred, HU; original research identification"
+    },
+    {
+      "name": "Blatenski Kostel",
+      "kind": "town",
+      "px": 1571.5,
+      "py": 2229,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "notes": "GeoNames 3050212: Keszthely, HU; original research identification",
+      "lat": 46.76812,
+      "lon": 17.24317,
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Svatý Hypolit",
+      "kind": "town",
+      "px": 1287,
+      "py": 1848,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.20762,
+      "lon": 15.63725,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2766429: Sankt Pölten, AT; original research identification"
+    },
+    {
+      "name": "Grodk",
+      "kind": "town",
+      "px": 1041.5,
+      "py": 896,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 51.5696,
+      "lon": 14.37385,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2830085: Spremberg, DE; original research identification"
+    },
+    {
+      "name": "Ǫtin",
+      "kind": "town",
+      "px": 319.5,
+      "py": 123,
+      "style": {
+        "font": "DejaVuSans",
+        "size": 11,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 54.13503,
+      "lon": 10.61148,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2928381: Eutin, DE"
+    },
+    {
+      "name": "Košice\nКошіцї",
+      "kind": "city",
+      "px": 2307,
+      "py": 1698.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.71441,
+      "lon": 21.25802,
+      "anchor": "manual-geographic",
+      "notes": "Slovak and Rusyn forms from original PSD; GeoNames 724443: Košice, SK"
+    },
+    {
+      "name": "Prešov\nПряшів",
+      "kind": "city",
+      "px": 2293.5,
+      "py": 1622.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.99923,
+      "lon": 21.2355,
+      "anchor": "manual-geographic",
+      "notes": "Slovak and Rusyn forms from original PSD; GeoNames 723819: Prešov, SK"
+    },
+    {
+      "name": "Humenné\nГуменне",
+      "kind": "town",
+      "px": 2361.5,
+      "py": 1641,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.93707,
+      "lon": 21.91625,
+      "anchor": "manual-geographic",
+      "notes": "Slovak and Rusyn forms from original PSD; GeoNames 724627: Humenné, SK"
+    },
+    {
+      "name": "Bardejov\nБардеёв",
+      "kind": "town",
+      "px": 2303,
+      "py": 1543,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 49.29175,
+      "lon": 21.27271,
+      "anchor": "manual-geographic",
+      "notes": "Slovak and Rusyn forms from original PSD; GeoNames 725168: Bardejov, SK"
+    },
+    {
+      "name": "Stará Ľubovňa\nСтара Любовня",
+      "kind": "town",
+      "px": 2211,
+      "py": 1540,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 49.29859,
+      "lon": 20.6862,
+      "anchor": "manual-geographic",
+      "notes": "Slovak and Rusyn forms from original PSD; GeoNames 723505: Stará Ľubovňa, SK; original research identification"
+    },
+    {
+      "name": "Snina\nСнина",
+      "kind": "town",
+      "px": 2455.5,
+      "py": 1626,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.9881,
+      "lon": 22.1567,
+      "anchor": "manual-geographic",
+      "notes": "Slovak and Rusyn forms from original PSD; Existing geographic calibration settlement dot"
+    },
+    {
+      "name": "Michalovce\nМихалївцї",
+      "kind": "town",
+      "px": 2427,
+      "py": 1690,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 12,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 48.75434,
+      "lon": 21.9195,
+      "anchor": "manual-geographic",
+      "notes": "Slovak and Rusyn forms from original PSD; GeoNames 724144: Michalovce, SK"
+    },
+    {
+      "name": "Püdstǫpomĕ",
+      "kind": "city",
+      "px": 823,
+      "py": 655.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lat": 52.39886,
+      "lon": 13.06566,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2852458: Potsdam, DE; original research identification"
     }
   ],
   "controlPoints": [
@@ -262,6 +3388,179 @@
     "a",
     "o",
     "Králové",
-    "La"
+    "La",
+    "Praha",
+    "Warszawa",
+    "Viedeň",
+    "Košice",
+    "Кошіцї",
+    "Gradec",
+    "Budapešť",
+    "Lipsk",
+    "Nürnberg",
+    "München",
+    "Drježdźany",
+    "Zverin",
+    "Ľaibaićă",
+    "Nüvĕ Strelcă",
+    "Słubice",
+    "Tąplin",
+    "Prenclov",
+    "Sjot",
+    "Dåimin",
+    "Vålüďüsto",
+    "Wkryujście",
+    "Ťoterüv",
+    "Grobüv",
+    "Gäustarüv",
+    "Våisüḿor",
+    "Nüvĕ Råipin",
+    "Brånĕbör",
+    "Råtnüv",
+    "Ľauxüv",
+    "Voisüťă",
+    "Vilsin",
+    "Prĕrüv",
+    "Stŕolüv",
+    "Ryzawa",
+    "Pěrno",
+    "Radobyle",
+    "Kamjenc",
+    "Wojerecy",
+    "Mišno",
+    "Žitawa",
+    "Doblin",
+    "Šwikawa",
+    "Žič",
+    "Namgard",
+    "Starohród",
+    "Grima",
+    "Pławno",
+    "Dwórc",
+    "Babin",
+    "Plzeň",
+    "Kamjenica",
+    "Linec",
+    "Beograd",
+    "Пряшів",
+    "Prešov",
+    "Miškovec",
+    "Trst",
+    "Pečuh",
+    "Chóśebuz",
+    "Råztük",
+    "Lubnjow",
+    "Lubin",
+    "Otin",
+    "Budyšin",
+    "Ráb",
+    "Bezprím",
+    "Topoľca",
+    "Lentiba",
+    "Ljubina",
+    "Volšperk",
+    "Špital ob Dravi",
+    "Celovec",
+    "Šentvid ob Glini",
+    "Beljak",
+    "Jageršek",
+    "Tržič",
+    "Gorica",
+    "Kamenec",
+    "Šopron",
+    "Kysak",
+    "Keremendin",
+    "Švechaty",
+    "Segedin",
+    "Сегедин",
+    "Vašarhelj",
+    "Вашархељ",
+    "Crnograd",
+    "Црноград",
+    "Ostrihom",
+    "Svätý Ondrej",
+    "Vacov",
+    "Jedľovo",
+    "Solnok",
+    "Medzitur",
+    "Itfalău sau Uifalău",
+    "Mohač",
+    "Baja",
+    "Komlov",
+    "Kapošvar",
+    "Siget",
+    "Barča",
+    "Seksar",
+    "Kaloča",
+    "Tolňa",
+    "Oroš",
+    "Macovia",
+    "Níreďháza",
+    "Blatný Porok",
+    "Jáger",
+    "Heveš",
+    "Šalgotarján",
+    "Kazinec",
+    "Sebeslav",
+    "Debrețin",
+    "Serenč",
+    "Humenné",
+    "Гуменне",
+    "Bardejov",
+    "Бардеёв",
+    "Snina",
+    "Снина",
+    "Michalovce",
+    "Михалївцї",
+    "Stoličný Belehrad",
+    "Brunov",
+    "Pasov",
+    "Svízel",
+    "Řezno",
+    "Medlík",
+    "Kremže",
+    "Cáhlov",
+    "Štýr",
+    "Bejdov nad Jívicí",
+    "Travna",
+    "Enže",
+    "Barlin",
+    "Hradec Králové",
+    "Sjǫtüvăci",
+    "Storügord",
+    "Sgoni",
+    "Graimă",
+    "Zelĕn",
+    "Cieszęcin",
+    "Nüvĕ Brånĕbör",
+    "Glain",
+    "Bücüv",
+    "B́olă Ďöră",
+    "Våstrüv",
+    "Běła Hora",
+    "B́ordü",
+    "Zły Komorow",
+    "Baršć",
+    "Püdstopomĕ",
+    "Pśibrjog",
+    "Zhorjelc",
+    "Komárno",
+    "Starý Hrad",
+    "Banská Stará",
+    "Velika Kaniža",
+    "Viedenské Nové Mesto",
+    "Cuieni",
+    "Kozí Priesmyk",
+    "Olaš",
+    "Békešská Čaba",
+    "Nové Mesto pod Šiatrom",
+    "Dunajské Nové Mesto",
+    "Nové Mesto nad Tisou",
+    "Stará Ľubovňa",
+    "Стара Любовня",
+    "Blatenské Teplice",
+    "Blatenski Kostel",
+    "Svatý Hypolit",
+    "Grodk"
   ]
 }

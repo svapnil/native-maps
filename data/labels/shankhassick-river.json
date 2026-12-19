@@ -1,0 +1,39 @@
+{
+  "source": "shankhassick-river",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Shankhassick",
+      "kind": "water",
+      "lat": 43.1527556,
+      "lon": -70.9893775,
+      "angle": -37.3,
+      "notes": "Shankhassick is the documented Indigenous name of the Oyster River, flowing through Durham, New Hampshire, into the Great Bay estuary. Etymology not yet established.\\n\\nSource: New Hampshire Department of Environmental Services. The Oyster River (2024). https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/rl-27.pdf\\n\\nSource: Oyster River Management Plan (2014). https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/oyster-river-mgmt-plan-2014.pdf\\n\\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Shankhassick",
+      "kind": "water",
+      "lat": 43.1336961,
+      "lon": -70.9549886,
+      "angle": -36.1,
+      "notes": "Shankhassick is the documented Indigenous name of the Oyster River, flowing through Durham, New Hampshire, into the Great Bay estuary. Etymology not yet established.\\n\\nSource: New Hampshire Department of Environmental Services. The Oyster River (2024). https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/rl-27.pdf\\n\\nSource: Oyster River Management Plan (2014). https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/oyster-river-mgmt-plan-2014.pdf\\n\\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Shankhassick",
+      "kind": "water",
+      "lat": 43.1290669,
+      "lon": -70.9222772,
+      "angle": -55.2,
+      "notes": "Shankhassick is the documented Indigenous name of the Oyster River, flowing through Durham, New Hampshire, into the Great Bay estuary. Etymology not yet established.\\n\\nSource: New Hampshire Department of Environmental Services. The Oyster River (2024). https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/rl-27.pdf\\n\\nSource: Oyster River Management Plan (2014). https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/oyster-river-mgmt-plan-2014.pdf\\n\\nRiver geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Shankhassick",
+      "kind": "water",
+      "lat": 43.1291776,
+      "lon": -70.8824145,
+      "angle": 56.8,
+      "notes": "Shankhassick is the documented Indigenous name of the Oyster River, flowing through Durham, New Hampshire, into the Great Bay estuary. Etymology not yet established.\\n\\nSource: New Hampshire Department of Environmental Services. The Oyster River (2024). https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/rl-27.pdf\\n\\nSource: Oyster River Management Plan (2014). https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/oyster-river-mgmt-plan-2014.pdf\\n\\nRiver geometry: OpenStreetMap contributors."
+    }
+  ]
+}

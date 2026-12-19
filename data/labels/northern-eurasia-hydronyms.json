@@ -1,0 +1,354 @@
+{
+  "source": "northern-eurasia-hydronyms",
+  "coordinateMode": "geographic",
+  "controlPoints": [],
+  "labels": [
+    {
+      "name": "Ока",
+      "kind": "water",
+      "lat": 53.47589578099629,
+      "lon": 101.38085109766376,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Oka",
+      "forms": [
+        "Ока",
+        "Йока"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "Yayıq\nЯйыҡ",
+      "kind": "water",
+      "lat": 51.24821881778214,
+      "lon": 51.659075545272,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Ural",
+      "forms": [
+        "Yayıq",
+        "Яйыҡ",
+        "Jaiyq",
+        "Жайық",
+        "Яйык"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "As\nАс",
+      "kind": "water",
+      "lat": 59.427945920060736,
+      "lon": 79.98679879548887,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Ob",
+      "forms": [
+        "As",
+        "Ас",
+        "Ümär",
+        "Үмәр",
+        "Саля-ям",
+        "Kwaj",
+        "Квай",
+        "Eme",
+        "Еме",
+        "Kuaj",
+        "Куай"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "Eyärteş\nЭйәртеш",
+      "kind": "water",
+      "lat": 57.24246126950521,
+      "lon": 73.66283615436335,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Irtysh",
+      "forms": [
+        "Eyärteş",
+        "Эйәртеш",
+        "İrteş",
+        "Иртеш"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "Esıl\nЕсіл",
+      "kind": "water",
+      "lat": 51.5899575504847,
+      "lon": 67.58722769732555,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Ishim",
+      "forms": [
+        "Esıl",
+        "Есіл",
+        "İşem",
+        "Ишем"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "Tubıl\nТубыл",
+      "kind": "water",
+      "lat": 54.58804731401487,
+      "lon": 64.87578211042917,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Tobol",
+      "forms": [
+        "Tubıl",
+        "Тубыл",
+        "Tobyl",
+        "Тобыл"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "Türé\nТүрé",
+      "kind": "water",
+      "lat": 58.181672252395266,
+      "lon": 63.18670864421372,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Tura",
+      "forms": [
+        "Türé",
+        "Түрé"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "qūk",
+      "kind": "water",
+      "lat": 64.1542945607322,
+      "lon": 87.54960065683487,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Yenisei",
+      "forms": [
+        "qūk"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "Jeljujene\nЕлюенэ",
+      "kind": "water",
+      "lat": 64.60801526003468,
+      "lon": 125.61364809612867,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Lena",
+      "forms": [
+        "Jeljujene",
+        "Елюенэ",
+        "Ulaxan Örüs",
+        "Улахан Өрүс",
+        "Zülxe",
+        "Зүлхэ"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "Bülüü\nБүлүү",
+      "kind": "water",
+      "lat": 62.79736370761724,
+      "lon": 117.48021515946922,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Vilyuy",
+      "forms": [
+        "Bülüü",
+        "Бүлүү"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "Эжва",
+      "kind": "water",
+      "lat": 62.0882996213694,
+      "lon": 50.241102970239005,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Vychegda",
+      "forms": [
+        "Эжва"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "Емва",
+      "kind": "water",
+      "lat": 63.35437638552898,
+      "lon": 51.403489984265725,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Vym",
+      "forms": [
+        "Емва"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "Печӧра",
+      "kind": "water",
+      "lat": 65.02693025701218,
+      "lon": 57.297448644405854,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Pechora",
+      "forms": [
+        "Печӧра",
+        "Санэроˮ яха"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "sahaliyan ula",
+      "kind": "water",
+      "lat": 47.73348508277642,
+      "lon": 131.3597042685999,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Amur",
+      "forms": [
+        "sahaliyan ula"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "usuri ula",
+      "kind": "water",
+      "lat": 47.055584524721695,
+      "lon": 134.11378064260407,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Ussuri",
+      "forms": [
+        "usuri ula"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "sunggari ula",
+      "kind": "water",
+      "lat": 45.99302660852792,
+      "lon": 127.53379711975214,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Songhua",
+      "forms": [
+        "sunggari ula"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "Тумждин",
+      "kind": "water",
+      "lat": 50.332780064497356,
+      "lon": 140.03200026268567,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Tumnin",
+      "forms": [
+        "Тумждин"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
+    },
+    {
+      "name": "Laudoga",
+      "kind": "water",
+      "lat": 60.85,
+      "lon": 31.45,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Lake Ladoga",
+      "forms": [
+        "Laudoga"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from approximate interior geographic anchor."
+    },
+    {
+      "name": "Änižjärv",
+      "kind": "water",
+      "lat": 61.68,
+      "lon": 35.65,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Lake Onega",
+      "forms": [
+        "Änižjärv",
+        "Änine",
+        "Oniegujärvi"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from approximate interior geographic anchor."
+    },
+    {
+      "name": "Vaugedjärv",
+      "kind": "water",
+      "lat": 60.17,
+      "lon": 37.65,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Lake Beloye",
+      "forms": [
+        "Vaugedjärv",
+        "Valgjärv"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from approximate interior geographic anchor."
+    },
+    {
+      "name": "Baigal dalay\nБайгал далай",
+      "kind": "water",
+      "lat": 53.45,
+      "lon": 108.05,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Lake Baikal",
+      "forms": [
+        "Baigal dalay",
+        "Байгал далай"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from approximate interior geographic anchor."
+    },
+    {
+      "name": "Lamˀin qəχ\nЛам‘ин ӄыӽ",
+      "kind": "water",
+      "lat": 54.5,
+      "lon": 149.5,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "identification": "Sea of Okhotsk",
+      "forms": [
+        "Lamˀin qəχ",
+        "Лам‘ин ӄыӽ",
+        "Pila ɣerq",
+        "Пила ғерӄ"
+      ],
+      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from approximate interior geographic anchor."
+    }
+  ]
+}

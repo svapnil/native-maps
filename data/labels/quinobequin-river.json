@@ -1,0 +1,183 @@
+{
+  "source": "quinobequin-river",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.1195764,
+      "lon": -71.506654,
+      "angle": 59.8,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.0939845,
+      "lon": -71.4822704,
+      "angle": 8.5,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.1101975,
+      "lon": -71.4571555,
+      "angle": -74.8,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.137655,
+      "lon": -71.4322235,
+      "angle": -48.3,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.1381697,
+      "lon": -71.3858618,
+      "angle": 62.7,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.144481,
+      "lon": -71.3506353,
+      "angle": -16.5,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.1710953,
+      "lon": -71.3300544,
+      "angle": -37.5,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.193846,
+      "lon": -71.3400897,
+      "angle": 73.5,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.2217525,
+      "lon": -71.3418823,
+      "angle": -70.5,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.2617403,
+      "lon": -71.326036,
+      "angle": 59.0,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.2726098,
+      "lon": -71.2963887,
+      "angle": -40.7,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.259325,
+      "lon": -71.2662244,
+      "angle": -66.1,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.2677139,
+      "lon": -71.2146231,
+      "angle": 15.7,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.2570817,
+      "lon": -71.1856468,
+      "angle": 9.8,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.2803162,
+      "lon": -71.1879145,
+      "angle": 29.9,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.3106217,
+      "lon": -71.2264548,
+      "angle": -88.3,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.3305564,
+      "lon": -71.2678959,
+      "angle": -11.5,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.3628006,
+      "lon": -71.2454927,
+      "angle": -57.3,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.3656752,
+      "lon": -71.1925932,
+      "angle": 27.5,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.369157,
+      "lon": -71.1321336,
+      "angle": -67.7,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.3549959,
+      "lon": -71.0891993,
+      "angle": -23.1,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Quinobequin",
+      "kind": "water",
+      "lat": 42.3700165,
+      "lon": -71.0559852,
+      "angle": -20.5,
+      "notes": "Quinobequin — 'meandering'. Charles River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    }
+  ]
+}

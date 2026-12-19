@@ -1,0 +1,79 @@
+{
+  "source": "assabet-river",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Assabet",
+      "kind": "water",
+      "lat": 42.2620299,
+      "lon": -71.6531619,
+      "angle": 7.4,
+      "notes": "Indigenous hydronym preserved in the modern name Assabet River. Probably Nipmuc in origin; precise etymology uncertain.\n\nSource: OARS. River Facts. https://oars3rivers.org/our-rivers/river-facts/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Assabet",
+      "kind": "water",
+      "lat": 42.295886,
+      "lon": -71.6370413,
+      "angle": -56.0,
+      "notes": "Indigenous hydronym preserved in the modern name Assabet River. Probably Nipmuc in origin; precise etymology uncertain.\n\nSource: OARS. River Facts. https://oars3rivers.org/our-rivers/river-facts/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Assabet",
+      "kind": "water",
+      "lat": 42.3329271,
+      "lon": -71.6265818,
+      "angle": -37.6,
+      "notes": "Indigenous hydronym preserved in the modern name Assabet River. Probably Nipmuc in origin; precise etymology uncertain.\n\nSource: OARS. River Facts. https://oars3rivers.org/our-rivers/river-facts/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Assabet",
+      "kind": "water",
+      "lat": 42.3655655,
+      "lon": -71.6027465,
+      "angle": -27.2,
+      "notes": "Indigenous hydronym preserved in the modern name Assabet River. Probably Nipmuc in origin; precise etymology uncertain.\n\nSource: OARS. River Facts. https://oars3rivers.org/our-rivers/river-facts/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Assabet",
+      "kind": "water",
+      "lat": 42.3883577,
+      "lon": -71.5595235,
+      "angle": -35.3,
+      "notes": "Indigenous hydronym preserved in the modern name Assabet River. Probably Nipmuc in origin; precise etymology uncertain.\n\nSource: OARS. River Facts. https://oars3rivers.org/our-rivers/river-facts/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Assabet",
+      "kind": "water",
+      "lat": 42.4020018,
+      "lon": -71.5196374,
+      "angle": -78.7,
+      "notes": "Indigenous hydronym preserved in the modern name Assabet River. Probably Nipmuc in origin; precise etymology uncertain.\n\nSource: OARS. River Facts. https://oars3rivers.org/our-rivers/river-facts/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Assabet",
+      "kind": "water",
+      "lat": 42.4204749,
+      "lon": -71.478644,
+      "angle": -29.9,
+      "notes": "Indigenous hydronym preserved in the modern name Assabet River. Probably Nipmuc in origin; precise etymology uncertain.\n\nSource: OARS. River Facts. https://oars3rivers.org/our-rivers/river-facts/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Assabet",
+      "kind": "water",
+      "lat": 42.4448851,
+      "lon": -71.4256322,
+      "angle": -25.6,
+      "notes": "Indigenous hydronym preserved in the modern name Assabet River. Probably Nipmuc in origin; precise etymology uncertain.\n\nSource: OARS. River Facts. https://oars3rivers.org/our-rivers/river-facts/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Assabet",
+      "kind": "water",
+      "lat": 42.4689474,
+      "lon": -71.3831926,
+      "angle": -25.6,
+      "notes": "Indigenous hydronym preserved in the modern name Assabet River. Probably Nipmuc in origin; precise etymology uncertain.\n\nSource: OARS. River Facts. https://oars3rivers.org/our-rivers/river-facts/\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    }
+  ]
+}

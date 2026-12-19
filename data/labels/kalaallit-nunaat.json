@@ -1,0 +1,56 @@
+{
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Qaanaaq",
+      "kind": "town",
+      "lat": 77.46666,
+      "lon": -69.23155,
+      "anchor": "manual-geographic",
+      "notes": "Qaanaaq; user research notes paragraph 7131; geographic reference: https://www.geonames.org/search.html?q=Greenland%2F&startRow=700. "
+    },
+    {
+      "name": "Nuuk",
+      "kind": "city",
+      "lat": 64.1814,
+      "lon": -51.6942,
+      "anchor": "manual-geographic",
+      "notes": "Nuuk; user research notes paragraph 7132; geographic reference: https://www.scribd.com/document/804233073/gl. "
+    },
+    {
+      "name": "Qeqertaq",
+      "kind": "town",
+      "lat": 69.99722,
+      "lon": -51.30278,
+      "anchor": "manual-geographic",
+      "notes": "Qeqertaq settlement, Nuussuaq Peninsula; user research notes paragraph 7135; geographic reference: https://en.wikipedia.org/wiki/Qeqertaq. "
+    },
+    {
+      "name": "Savigsivik\nHavighivik",
+      "kind": "town",
+      "lat": 76.01944,
+      "lon": -65.11389,
+      "anchor": "manual-geographic",
+      "notes": "Savissivik; user research notes paragraph 7137; geographic reference: https://en.wikipedia.org/wiki/Savissivik. Original West Greenlandic historical spelling and Inuktun alternative retained."
+    },
+    {
+      "name": "Ingmikortilaq",
+      "kind": "region",
+      "lat": 71.86388888888888,
+      "lon": -27.94472222222222,
+      "anchor": "manual-geographic",
+      "notes": "Sea cliff; user research notes paragraph 7140; geographic reference: Coordinates explicitly supplied in user notes. "
+    },
+    {
+      "name": "Kalaallit Nunaat",
+      "kind": "region",
+      "lat": 72,
+      "lon": -42,
+      "anchor": "manual-geographic",
+      "notes": "Greenland; user research notes paragraph 7127; geographic reference: Cartographic label anchor chosen for the island interior. Approximate display position, not surveyed coordinates."
+    }
+  ],
+  "controlPoints": [],
+  "added": "2026-12-15",
+  "source": "kalaallit-nunaat"
+}
