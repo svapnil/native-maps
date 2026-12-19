@@ -1,0 +1,39 @@
+{
+  "source": "peske-tegwe-river",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Peske-tegwe",
+      "kind": "water",
+      "lat": 43.1539465,
+      "lon": -70.8310699,
+      "angle": -70.0,
+      "notes": "Peske-tegwe. Abenaki: peske, branch; tegwe, river with a strong current, possibly tidal. Alternative form pesgatak was, the water looks dark. Piscataqua River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Peske-tegwe",
+      "kind": "water",
+      "lat": 43.1154894,
+      "lon": -70.8061228,
+      "angle": 40.5,
+      "notes": "Peske-tegwe. Abenaki: peske, branch; tegwe, river with a strong current, possibly tidal. Alternative form pesgatak was, the water looks dark. Piscataqua River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Peske-tegwe",
+      "kind": "water",
+      "lat": 43.0849974,
+      "lon": -70.7601292,
+      "angle": 64.9,
+      "notes": "Peske-tegwe. Abenaki: peske, branch; tegwe, river with a strong current, possibly tidal. Alternative form pesgatak was, the water looks dark. Piscataqua River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    },
+    {
+      "name": "Peske-tegwe",
+      "kind": "water",
+      "lat": 43.0738311,
+      "lon": -70.7044828,
+      "angle": 40.0,
+      "notes": "Peske-tegwe. Abenaki: peske, branch; tegwe, river with a strong current, possibly tidal. Alternative form pesgatak was, the water looks dark. Piscataqua River. Name from Indigenous Americas research. River geometry: OpenStreetMap contributors."
+    }
+  ]
+}

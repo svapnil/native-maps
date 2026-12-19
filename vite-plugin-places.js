@@ -8,14 +8,19 @@ const ROUTE = 'api/places.geojson';
 
 function readPlaces(dbPath) {
   const db = new DatabaseSync(dbPath, { readOnly: true });
-  const rows = db.prepare('SELECT id, name, kind, lat, lon, angle FROM places').all();
+  const rows = db.prepare('SELECT id, name, kind, lat, lon, angle, notes FROM places').all();
   db.close();
   return {
     type: 'FeatureCollection',
-    features: rows.map(({ id, name, kind, lat, lon, angle }) => ({
+    features: rows.map(({ id, name, kind, lat, lon, angle, notes }) => ({
       type: 'Feature',
       id,
-      properties: angle == null ? { name, kind } : { name, kind, angle },
+      properties: {
+        name,
+        kind,
+        ...(angle == null ? {} : { angle }),
+        ...placeResearchProperties(notes)
+      },
       geometry: { type: 'Point', coordinates: [lon, lat] },
     })),
   };
@@ -38,5 +43,29 @@ export default function places({ db = 'data/places.sqlite' } = {}) {
     generateBundle() {
       this.emitFile({ type: 'asset', fileName: ROUTE, source: JSON.stringify(readPlaces(dbPath)) });
     },
+  };
+}
+
+
+function placeResearchProperties(rawNotes) {
+  if (typeof rawNotes !== 'string' || !rawNotes.trim()) {
+    return {};
+  }
+
+  const sources = [];
+
+  const notes = rawNotes.replace(
+    /(?:Name attestation|Sources?|River geometry):\s*([^\n]+)/gi,
+    (_, citation) => {
+      sources.push(citation.trim());
+      return '';
+    }
+  ).replace(/\n{3,}/g, '\n\n').trim();
+
+  return {
+    ...(notes ? { notes } : {}),
+    ...(sources.length
+      ? { sources: [...new Set(sources)].join('\n\n') }
+      : {})
   };
 }

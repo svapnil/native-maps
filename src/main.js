@@ -1,3 +1,4 @@
+import placeEnhancements from "../data/enhancements/pilot.json";
 import * as maplibregl from 'maplibre-gl';
 // MapLibre finds its worker relative to its own module URL at runtime, which the
 // bundler can't see, so production builds shipped without it. Import it as an
@@ -95,6 +96,119 @@ const placeSidebar = document.getElementById('place-sidebar');
 
 let selectedPlace = null;
 
+
+function findPlaceEnhancement(feature) {
+  const props = feature.properties || {};
+  const [lon, lat] = feature.geometry.coordinates;
+
+  return placeEnhancements.find(record =>
+    record.name === props.name &&
+    record.kind === props.kind &&
+    Math.abs(record.lat - lat) < 0.001 &&
+    Math.abs(record.lon - lon) < 0.001
+  ) || {};
+}
+
+
+// ---- on-demand enhanced research -------------------
+
+let enhancementIndexPromise = null;
+
+async function loadEnhancedPlace(feature) {
+  const name = feature.properties.name;
+  const kind = feature.properties.kind;
+  const [lon, lat] = feature.geometry.coordinates;
+
+  const base = `${import.meta.env.BASE_URL}enhancements/`;
+
+  try {
+    if (!enhancementIndexPromise) {
+      enhancementIndexPromise = fetch(base + 'index.json')
+        .then(response => {
+          if (!response.ok) return {};
+          return response.json();
+        })
+        .catch(() => ({}));
+    }
+
+    const index = await enhancementIndexPromise;
+
+    const match = Object.entries(index).find(([key, value]) =>
+      value[0] === name &&
+      value[1] === kind &&
+      Math.abs(value[2] - lat) < 0.001 &&
+      Math.abs(value[3] - lon) < 0.001
+    );
+
+    if (!match) return;
+
+    const response = await fetch(base + match[0] + '.json');
+
+    if (!response.ok) return;
+
+    const record = await response.json();
+
+    // Never overwrite another place's open sidebar.
+    if (selectedPlace !== feature || placeSidebar.hidden) return;
+
+    const fields = {
+      pronunciation: 'place-pronunciation',
+      etymology: 'place-etymology',
+      notes: 'place-notes',
+      sources: 'place-sources'
+    };
+
+    for (const [key, id] of Object.entries(fields)) {
+      if (typeof record[key] === 'string' && record[key].trim()) {
+        
+        if (key === 'sources') {
+          renderPlaceSources(record[key]);
+        } else {
+          document.getElementById(id).textContent = record[key];
+        }
+
+      }
+    }
+
+    if (record.needs_review) {
+      const sources = document.getElementById('place-sources');
+
+      sources.append(
+        '\n\nAI-assisted research draft — awaiting review.');
+    }
+
+  } catch (error) {
+    console.warn('Enhancement unavailable:', error);
+  }
+}
+
+
+function renderPlaceSources(value) {
+  const el = document.getElementById('place-sources');
+  el.replaceChildren();
+  el.style.whiteSpace = 'pre-wrap';
+  el.style.overflowWrap = 'anywhere';
+
+  const text = typeof value === 'string' && value.trim()
+    ? value
+    : 'Not yet available';
+
+  for (const part of text.split(/(https?:\/\/[^\s<>]+)/g)) {
+    if (/^https?:\/\//.test(part)) {
+      const link = document.createElement('a');
+      link.href = part;
+      link.textContent = part;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.style.color = '#337ab7';
+      link.style.textDecoration = 'underline';
+      el.append(link);
+    } else {
+      el.append(document.createTextNode(part));
+    }
+  }
+}
+
 function showPlaceDetails(feature) {
   const props = feature.properties || {};
   const coordinates = feature.geometry?.coordinates;
@@ -131,7 +245,14 @@ function showPlaceDetails(feature) {
   };
 
   for (const [key, id] of Object.entries(fields)) {
-    const value = props[key];
+    const enhanced = findPlaceEnhancement(feature);
+    const value = enhanced[key] ?? props[key];
+
+    if (key === 'sources') {
+      renderPlaceSources(value);
+      continue;
+    }
+
 
     document.getElementById(id).textContent =
       typeof value === 'string' && value.trim()
@@ -150,6 +271,7 @@ function showPlaceDetails(feature) {
   });
 
   placeSidebar.hidden = false;
+  void loadEnhancedPlace(feature);
   document.body.classList.add('place-sidebar-open');
 }
 

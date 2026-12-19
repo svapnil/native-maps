@@ -1,0 +1,3499 @@
+{
+ "source": "celticland",
+ "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/celticland.json and re-run",
+ "added": "2026-12-09T05:00:05Z",
+ "image": {
+  "file": "sources/indigenous-place-names-2026-12-08/CelticLand (24) (3).psd",
+  "sha256": "3bd1cb2d65da0425c2d82280a8d350593f07c843ad00bb9d404222128ea58602",
+  "width": 4200,
+  "height": 4200
+ },
+ "controlPoints": [
+  {
+   "label": "Liùrabaigh — Lerwick, Shetland (settlement dot)",
+   "px": 2270.5,
+   "py": 699,
+   "note": "Liùrabaigh — Lerwick, Shetland (settlement dot)",
+   "lat": 60.1546,
+   "lon": -1.1494
+  },
+  {
+   "label": "Bàgh na h-Eaglaise — Kirkwall, Orkney (settlement dot)",
+   "px": 2022.5,
+   "py": 1012,
+   "note": "Bàgh na h-Eaglaise — Kirkwall, Orkney (settlement dot)",
+   "lat": 58.981,
+   "lon": -2.9594
+  },
+  {
+   "label": "Steòrnabhagh — Stornoway, Lewis (settlement dot)",
+   "px": 1555.5,
+   "py": 1214,
+   "note": "Steòrnabhagh — Stornoway, Lewis (settlement dot)",
+   "lat": 58.209,
+   "lon": -6.387
+  },
+  {
+   "label": "Inbhir Ùige — Wick, Caithness (settlement dot)",
+   "px": 2007.5,
+   "py": 1154,
+   "note": "Inbhir Ùige — Wick, Caithness (settlement dot)",
+   "lat": 58.439,
+   "lon": -3.093
+  },
+  {
+   "label": "Obar Dheathain — Aberdeen (settlement dot)",
+   "px": 2143,
+   "py": 1486,
+   "note": "Obar Dheathain — Aberdeen (settlement dot)",
+   "lat": 57.1497,
+   "lon": -2.0943
+  },
+  {
+   "label": "Malaig — Mallaig (settlement dot)",
+   "px": 1634.5,
+   "py": 1523,
+   "note": "Malaig — Mallaig (settlement dot)",
+   "lat": 57.004,
+   "lon": -5.829
+  },
+  {
+   "label": "Port Ìlein — Port Ellen, Islay (settlement dot)",
+   "px": 1585.5,
+   "py": 1860,
+   "note": "Port Ìlein — Port Ellen, Islay (settlement dot)",
+   "lat": 55.629,
+   "lon": -6.19
+  },
+  {
+   "label": "An Clochán — Clifden, Co. Galway (settlement dot)",
+   "px": 1060.5,
+   "py": 2364,
+   "note": "An Clochán — Clifden, Co. Galway (settlement dot)",
+   "lat": 53.489,
+   "lon": -10.019
+  },
+  {
+   "label": "Cathair Saidhbhín — Cahersiveen, Co. Kerry (settlement dot)",
+   "px": 1034.5,
+   "py": 2712,
+   "note": "Cathair Saidhbhín — Cahersiveen, Co. Kerry (settlement dot)",
+   "lat": 51.948,
+   "lon": -10.222
+  },
+  {
+   "label": "Caergybi — Holyhead, Anglesey (settlement dot)",
+   "px": 1798.5,
+   "py": 2408,
+   "note": "Caergybi — Holyhead, Anglesey (settlement dot)",
+   "lat": 53.309,
+   "lon": -4.633
+  },
+  {
+   "label": "Kamulodunon — Colchester (settlement dot)",
+   "px": 2551,
+   "py": 2722,
+   "note": "Kamulodunon — Colchester (settlement dot)",
+   "lat": 51.889,
+   "lon": 0.901
+  },
+  {
+   "label": "Truru — Truro, Cornwall (settlement dot)",
+   "px": 1738.5,
+   "py": 3078,
+   "note": "Truru — Truro, Cornwall (settlement dot)",
+   "lat": 50.263,
+   "lon": -5.051
+  },
+  {
+   "label": "Brest — Brest, Finistère (settlement dot)",
+   "px": 1817,
+   "py": 3471,
+   "note": "Brest — Brest, Finistère (settlement dot)",
+   "lat": 48.39,
+   "lon": -4.486
+  },
+  {
+   "label": "Katumagos — Caen, Normandy (settlement dot)",
+   "px": 2378,
+   "py": 3306,
+   "note": "Katumagos — Caen, Normandy (settlement dot)",
+   "lat": 49.182,
+   "lon": -0.37
+  },
+  {
+   "label": "Kenabonā — Orléans (settlement dot)",
+   "px": 2688,
+   "py": 3570,
+   "note": "Kenabonā — Orléans (settlement dot)",
+   "lat": 47.902,
+   "lon": 1.909
+  }
+ ],
+ "labels": [
+  {
+   "name": "Baile Átha Cliath",
+   "kind": "city",
+   "px": 1575,
+   "py": 2375,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 23,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Baile Átha Cliath"
+  },
+  {
+   "name": "Dùn Èideann",
+   "kind": "city",
+   "px": 1994,
+   "py": 1762,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 23,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Dùn Èideann"
+  },
+  {
+   "name": "Londinion",
+   "kind": "city",
+   "px": 2412,
+   "py": 2789.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 23,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Londinion"
+  },
+  {
+   "name": "Manceinion",
+   "kind": "city",
+   "px": 2123,
+   "py": 2350,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 23,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Manceinion"
+  },
+  {
+   "name": "Lerpwl",
+   "kind": "city",
+   "px": 2023,
+   "py": 2400.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 23,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Lerpwl"
+  },
+  {
+   "name": "Naoned",
+   "kind": "city",
+   "px": 2217,
+   "py": 3690.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 23,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Naoned"
+  },
+  {
+   "name": "Parision",
+   "kind": "city",
+   "px": 2750,
+   "py": 3391,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 23,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Parision"
+  },
+  {
+   "name": "Turīkon",
+   "kind": "city",
+   "px": 3593.5,
+   "py": 3693.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 23,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Turīkon"
+  },
+  {
+   "name": "Lugudunon",
+   "kind": "city",
+   "px": 3092,
+   "py": 3981.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 23,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Lugudunon"
+  },
+  {
+   "name": "Glaschu",
+   "kind": "city",
+   "px": 1799,
+   "py": 1801.5,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 23,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Glaschu"
+  },
+  {
+   "name": "Bré",
+   "kind": "city",
+   "px": 1596.5,
+   "py": 2416.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Bré"
+  },
+  {
+   "name": "Trá Lí",
+   "kind": "city",
+   "px": 1105.5,
+   "py": 2626.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Trá Lí"
+  },
+  {
+   "name": "Sligeach",
+   "kind": "city",
+   "px": 1271.5,
+   "py": 2168,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sligeach"
+  },
+  {
+   "name": "Port Láirge",
+   "kind": "city",
+   "px": 1458.5,
+   "py": 2631,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Port Láirge"
+  },
+  {
+   "name": "Cill Chainnigh",
+   "kind": "city",
+   "px": 1439,
+   "py": 2542,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cill Chainnigh"
+  },
+  {
+   "name": "Droichead Átha",
+   "kind": "city",
+   "px": 1563.5,
+   "py": 2296,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Droichead Átha"
+  },
+  {
+   "name": "Henffordd",
+   "kind": "city",
+   "px": 2059,
+   "py": 2673.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Henffordd"
+  },
+  {
+   "name": "Durowernon",
+   "kind": "city",
+   "px": 2576,
+   "py": 2845,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Durowernon"
+  },
+  {
+   "name": "Montroulez",
+   "kind": "city",
+   "px": 1906.5,
+   "py": 3416.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Montroulez"
+  },
+  {
+   "name": "Sant-Brieg",
+   "kind": "city",
+   "px": 2051,
+   "py": 3434.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sant-Brieg"
+  },
+  {
+   "name": "Felger",
+   "kind": "city",
+   "px": 2266.5,
+   "py": 3467,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Felger"
+  },
+  {
+   "name": "Sant-Maloù",
+   "kind": "city",
+   "px": 2152,
+   "py": 3404.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sant-Maloù"
+  },
+  {
+   "name": "Gwitreg",
+   "kind": "city",
+   "px": 2262,
+   "py": 3540.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Gwitreg"
+  },
+  {
+   "name": "Gwened",
+   "kind": "city",
+   "px": 2050,
+   "py": 3606.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Gwened"
+  },
+  {
+   "name": "Sant-Nazer",
+   "kind": "city",
+   "px": 2127,
+   "py": 3684,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sant-Nazer"
+  },
+  {
+   "name": "Lannuon",
+   "kind": "city",
+   "px": 1956,
+   "py": 3387,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Lannuon"
+  },
+  {
+   "name": "Konk-Kerne",
+   "kind": "city",
+   "px": 1895.5,
+   "py": 3589.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Konk-Kerne"
+  },
+  {
+   "name": "An Oriant",
+   "kind": "city",
+   "px": 1967.5,
+   "py": 3615,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Oriant"
+  },
+  {
+   "name": "Wrecsam",
+   "kind": "city",
+   "px": 2021.5,
+   "py": 2453,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Wrecsam"
+  },
+  {
+   "name": "Amwythig",
+   "kind": "city",
+   "px": 2052.5,
+   "py": 2527,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Amwythig"
+  },
+  {
+   "name": "Lindon",
+   "kind": "city",
+   "px": 2357,
+   "py": 2407.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Lindon"
+  },
+  {
+   "name": "Doolish",
+   "kind": "city",
+   "px": 1818,
+   "py": 2225.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Doolish"
+  },
+  {
+   "name": "Dún Dealgan",
+   "kind": "city",
+   "px": 1555,
+   "py": 2235,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Dún Dealgan"
+  },
+  {
+   "name": "Inbhir Àir",
+   "kind": "city",
+   "px": 1796.5,
+   "py": 1885,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Inbhir Àir"
+  },
+  {
+   "name": "Peairt",
+   "kind": "city",
+   "px": 1961.5,
+   "py": 1660,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Peairt"
+  },
+  {
+   "name": "Inbhir Nis",
+   "kind": "city",
+   "px": 1850.5,
+   "py": 1388.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Inbhir Nis"
+  },
+  {
+   "name": "Dùn Phris",
+   "kind": "city",
+   "px": 1938,
+   "py": 1980.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Dùn Phris"
+  },
+  {
+   "name": "Baile Laobhainn",
+   "kind": "city",
+   "px": 1949,
+   "py": 1807.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Baile Laobhainn"
+  },
+  {
+   "name": "Caer Luel",
+   "kind": "city",
+   "px": 2028.5,
+   "py": 2024.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Caer Luel"
+  },
+  {
+   "name": "Beannchar",
+   "kind": "city",
+   "px": 1703.5,
+   "py": 2095.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 18,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Beannchar"
+  },
+  {
+   "name": "Cill Mhantáin",
+   "kind": "town",
+   "px": 1604,
+   "py": 2467.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cill Mhantáin"
+  },
+  {
+   "name": "Caergybi",
+   "kind": "town",
+   "px": 1799,
+   "py": 2397,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Caergybi"
+  },
+  {
+   "name": "Pwllheli",
+   "kind": "town",
+   "px": 1824,
+   "py": 2487.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pwllheli"
+  },
+  {
+   "name": "Bae Colwyn",
+   "kind": "town",
+   "px": 1920,
+   "py": 2399,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Bae Colwyn"
+  },
+  {
+   "name": "Croesoswallt",
+   "kind": "town",
+   "px": 2012,
+   "py": 2497.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Croesoswallt"
+  },
+  {
+   "name": "Aberystwyth",
+   "kind": "town",
+   "px": 1871.5,
+   "py": 2596,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Aberystwyth"
+  },
+  {
+   "name": "Truru",
+   "kind": "town",
+   "px": 1738.5,
+   "py": 3066,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Truru"
+  },
+  {
+   "name": "Tewynblustri",
+   "kind": "town",
+   "px": 1735,
+   "py": 3036,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tewynblustri"
+  },
+  {
+   "name": "Tre war Venydh",
+   "kind": "town",
+   "px": 1780,
+   "py": 2982,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tre war Venydh"
+  },
+  {
+   "name": "Karaez-Plougêr",
+   "kind": "town",
+   "px": 1942.5,
+   "py": 3485,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Karaez-Plougêr"
+  },
+  {
+   "name": "Loudieg",
+   "kind": "town",
+   "px": 2054,
+   "py": 3504,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Loudieg"
+  },
+  {
+   "name": "Ploermael",
+   "kind": "town",
+   "px": 2102,
+   "py": 3553.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ploermael"
+  },
+  {
+   "name": "Kiberen",
+   "kind": "town",
+   "px": 2004,
+   "py": 3664.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kiberen"
+  },
+  {
+   "name": "Pondivi",
+   "kind": "town",
+   "px": 2025,
+   "py": 3547.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pondivi"
+  },
+  {
+   "name": "Dinan",
+   "kind": "town",
+   "px": 2151.5,
+   "py": 3445,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Dinan"
+  },
+  {
+   "name": "Kastell-Briant",
+   "kind": "town",
+   "px": 2241,
+   "py": 3594.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kastell-Briant"
+  },
+  {
+   "name": "Ankiniz",
+   "kind": "town",
+   "px": 2268.5,
+   "py": 3664,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ankiniz"
+  },
+  {
+   "name": "Redon",
+   "kind": "town",
+   "px": 2146,
+   "py": 3609.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Redon"
+  },
+  {
+   "name": "Pornizh",
+   "kind": "town",
+   "px": 2142,
+   "py": 3716.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pornizh"
+  },
+  {
+   "name": "Klison",
+   "kind": "town",
+   "px": 2255,
+   "py": 3722.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Klison"
+  },
+  {
+   "name": "Ingena",
+   "kind": "town",
+   "px": 2244,
+   "py": 3400.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ingena"
+  },
+  {
+   "name": "Lambal",
+   "kind": "town",
+   "px": 2087,
+   "py": 3466.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Lambal"
+  },
+  {
+   "name": "Pempoull",
+   "kind": "town",
+   "px": 2050,
+   "py": 3391,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pempoull"
+  },
+  {
+   "name": "Porth Ia",
+   "kind": "town",
+   "px": 1678,
+   "py": 3077.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Porth Ia"
+  },
+  {
+   "name": "Pennsans",
+   "kind": "town",
+   "px": 1634.5,
+   "py": 3107,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pennsans"
+  },
+  {
+   "name": "Aberfala",
+   "kind": "town",
+   "px": 1734.5,
+   "py": 3111.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Aberfala"
+  },
+  {
+   "name": "Merthyr Tudful",
+   "kind": "town",
+   "px": 1967,
+   "py": 2745,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Merthyr Tudful"
+  },
+  {
+   "name": "Aberteifi",
+   "kind": "town",
+   "px": 1792,
+   "py": 2668.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Aberteifi"
+  },
+  {
+   "name": "Trefynwy",
+   "kind": "town",
+   "px": 2059,
+   "py": 2729,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Trefynwy"
+  },
+  {
+   "name": "Pen-y-bont ar Ogwr",
+   "kind": "town",
+   "px": 1940.5,
+   "py": 2830,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Pen-y-bont ar Ogwr"
+  },
+  {
+   "name": "Caerfyrddin",
+   "kind": "town",
+   "px": 1840,
+   "py": 2719,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Caerfyrddin"
+  },
+  {
+   "name": "Abergwaun",
+   "kind": "town",
+   "px": 1749.5,
+   "py": 2711,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Abergwaun"
+  },
+  {
+   "name": "Doc Penfro",
+   "kind": "town",
+   "px": 1755.5,
+   "py": 2776.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Doc Penfro"
+  },
+  {
+   "name": "Ceatharlach",
+   "kind": "town",
+   "px": 1484,
+   "py": 2502.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ceatharlach"
+  },
+  {
+   "name": "Cluain Meala",
+   "kind": "town",
+   "px": 1381,
+   "py": 2609.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cluain Meala"
+  },
+  {
+   "name": "Tiobraid Árann",
+   "kind": "town",
+   "px": 1316.5,
+   "py": 2581.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tiobraid Árann"
+  },
+  {
+   "name": "Mala",
+   "kind": "town",
+   "px": 1249,
+   "py": 2657.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mala"
+  },
+  {
+   "name": "Cionn tSáile",
+   "kind": "town",
+   "px": 1267.5,
+   "py": 2753.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cionn tSáile"
+  },
+  {
+   "name": "Cloich na Coillte",
+   "kind": "town",
+   "px": 1214.5,
+   "py": 2794.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cloich na Coillte"
+  },
+  {
+   "name": "Beanntraí",
+   "kind": "town",
+   "px": 1140,
+   "py": 2760.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Beanntraí"
+  },
+  {
+   "name": "Cill Airne",
+   "kind": "town",
+   "px": 1131.5,
+   "py": 2675.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cill Airne"
+  },
+  {
+   "name": "Cathair Saidhbhín",
+   "kind": "town",
+   "px": 1034.5,
+   "py": 2700.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cathair Saidhbhín"
+  },
+  {
+   "name": "Lios Tuathail",
+   "kind": "town",
+   "px": 1136,
+   "py": 2589.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Lios Tuathail"
+  },
+  {
+   "name": "Sionainn",
+   "kind": "town",
+   "px": 1217.5,
+   "py": 2530,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sionainn"
+  },
+  {
+   "name": "Inis",
+   "kind": "town",
+   "px": 1203.5,
+   "py": 2500,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Inis"
+  },
+  {
+   "name": "Caisleán an Bharraigh",
+   "kind": "town",
+   "px": 1162,
+   "py": 2271,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Caisleán an Bharraigh"
+  },
+  {
+   "name": "An Clochán",
+   "kind": "town",
+   "px": 1061,
+   "py": 2352.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Clochán"
+  },
+  {
+   "name": "Cora Droma Rúisc",
+   "kind": "town",
+   "px": 1325,
+   "py": 2248.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cora Droma Rúisc"
+  },
+  {
+   "name": "Ros Comáin",
+   "kind": "town",
+   "px": 1312,
+   "py": 2322.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ros Comáin"
+  },
+  {
+   "name": "An Longfort",
+   "kind": "town",
+   "px": 1365,
+   "py": 2300,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Longfort"
+  },
+  {
+   "name": "An Iúraigh",
+   "kind": "town",
+   "px": 1564.5,
+   "py": 2196,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Iúraigh"
+  },
+  {
+   "name": "Inis Ceithleann",
+   "kind": "town",
+   "px": 1389.5,
+   "py": 2156.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Inis Ceithleann"
+  },
+  {
+   "name": "An Srath Bán",
+   "kind": "town",
+   "px": 1413,
+   "py": 2041.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Srath Bán"
+  },
+  {
+   "name": "Dún Fionnachaidh",
+   "kind": "town",
+   "px": 1342,
+   "py": 1957.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Dún Fionnachaidh"
+  },
+  {
+   "name": "Dún na nGall",
+   "kind": "town",
+   "px": 1322,
+   "py": 2083.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Dún na nGall"
+  },
+  {
+   "name": "An Ómaigh",
+   "kind": "town",
+   "px": 1431.5,
+   "py": 2096,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Ómaigh"
+  },
+  {
+   "name": "An Clochán Liath",
+   "kind": "town",
+   "px": 1290.5,
+   "py": 2036.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Clochán Liath"
+  },
+  {
+   "name": "Leitir Ceanainn",
+   "kind": "town",
+   "px": 1374,
+   "py": 2011,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Leitir Ceanainn"
+  },
+  {
+   "name": "Ard Mhacha",
+   "kind": "town",
+   "px": 1521.5,
+   "py": 2154.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ard Mhacha"
+  },
+  {
+   "name": "An Baile Meánach",
+   "kind": "town",
+   "px": 1572.5,
+   "py": 2032.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Baile Meánach"
+  },
+  {
+   "name": "Cúil Rathain",
+   "kind": "town",
+   "px": 1521,
+   "py": 1992.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cúil Rathain"
+  },
+  {
+   "name": "Baile an Chaistil",
+   "kind": "town",
+   "px": 1575.5,
+   "py": 1972.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Baile an Chaistil"
+  },
+  {
+   "name": "Inbhir Gharbhain",
+   "kind": "town",
+   "px": 1768,
+   "py": 1965.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Inbhir Gharbhain"
+  },
+  {
+   "name": "Grianaig",
+   "kind": "town",
+   "px": 1777,
+   "py": 1771.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Grianaig"
+  },
+  {
+   "name": "Craoibh",
+   "kind": "town",
+   "px": 1906,
+   "py": 1688.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Craoibh"
+  },
+  {
+   "name": "Obar Bhrothaig",
+   "kind": "town",
+   "px": 2078,
+   "py": 1624,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Obar Bhrothaig"
+  },
+  {
+   "name": "Monadh Rois",
+   "kind": "town",
+   "px": 2092.5,
+   "py": 1584.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Monadh Rois"
+  },
+  {
+   "name": "Cala na Creige",
+   "kind": "town",
+   "px": 2129,
+   "py": 1524,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cala na Creige"
+  },
+  {
+   "name": "Bealadair",
+   "kind": "town",
+   "px": 2015.5,
+   "py": 1500.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Bealadair"
+  },
+  {
+   "name": "An Aghaidh Mhòr",
+   "kind": "town",
+   "px": 1907,
+   "py": 1465,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Aghaidh Mhòr"
+  },
+  {
+   "name": "Port Rìgh",
+   "kind": "town",
+   "px": 1584,
+   "py": 1409,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Port Rìgh"
+  },
+  {
+   "name": "Baile Chloichridh",
+   "kind": "town",
+   "px": 1921,
+   "py": 1585.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Baile Chloichridh"
+  },
+  {
+   "name": "An Gearasdan",
+   "kind": "town",
+   "px": 1732.5,
+   "py": 1556.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Gearasdan"
+  },
+  {
+   "name": "Cille Chuimein",
+   "kind": "town",
+   "px": 1792,
+   "py": 1475.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cille Chuimein"
+  },
+  {
+   "name": "Druim na Drochaid",
+   "kind": "town",
+   "px": 1819,
+   "py": 1427.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Druim na Drochaid"
+  },
+  {
+   "name": "Malaig",
+   "kind": "town",
+   "px": 1635,
+   "py": 1513,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Malaig"
+  },
+  {
+   "name": "Caol Loch Aillse",
+   "kind": "town",
+   "px": 1649,
+   "py": 1429.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Caol  Loch Aillse"
+  },
+  {
+   "name": "Steòrnabhagh",
+   "kind": "town",
+   "px": 1555.5,
+   "py": 1204,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Steòrnabhagh"
+  },
+  {
+   "name": "Ùige",
+   "kind": "town",
+   "px": 1562.5,
+   "py": 1362,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ùige"
+  },
+  {
+   "name": "An Tairbeart",
+   "kind": "town",
+   "px": 1498,
+   "py": 1282.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Tairbeart"
+  },
+  {
+   "name": "Àrnol",
+   "kind": "town",
+   "px": 1527.5,
+   "py": 1166.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Àrnol"
+  },
+  {
+   "name": "Loch nam Madadh",
+   "kind": "town",
+   "px": 1451.5,
+   "py": 1358.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Loch nam Madadh"
+  },
+  {
+   "name": "Baile Chèith",
+   "kind": "town",
+   "px": 2025,
+   "py": 1374.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Baile Chèith"
+  },
+  {
+   "name": "Eilginn",
+   "kind": "town",
+   "px": 1974.5,
+   "py": 1348,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Eilginn"
+  },
+  {
+   "name": "Inbhir Ghòrdain",
+   "kind": "town",
+   "px": 1859,
+   "py": 1336.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Inbhir Ghòrdain"
+  },
+  {
+   "name": "Toirbheartan",
+   "kind": "town",
+   "px": 1675.5,
+   "py": 1372.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Toirbheartan"
+  },
+  {
+   "name": "An Luirg",
+   "kind": "town",
+   "px": 1828.5,
+   "py": 1254.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Luirg"
+  },
+  {
+   "name": "Dòrnach",
+   "kind": "town",
+   "px": 1879.5,
+   "py": 1288.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Dòrnach"
+  },
+  {
+   "name": "Inbhir Ùige",
+   "kind": "town",
+   "px": 2008.5,
+   "py": 1143,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Inbhir Ùige"
+  },
+  {
+   "name": "Inbhir Theòrsa",
+   "kind": "town",
+   "px": 1948.5,
+   "py": 1103.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Inbhir Theòrsa"
+  },
+  {
+   "name": "Tunga",
+   "kind": "town",
+   "px": 1825.5,
+   "py": 1135.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tunga"
+  },
+  {
+   "name": "Diùranais",
+   "kind": "town",
+   "px": 1781,
+   "py": 1108.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Diùranais"
+  },
+  {
+   "name": "Sgobhairigh",
+   "kind": "town",
+   "px": 1725.5,
+   "py": 1169,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Sgobhairigh"
+  },
+  {
+   "name": "Loch an Inbhir",
+   "kind": "town",
+   "px": 1714.5,
+   "py": 1218.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Loch an Inbhir"
+  },
+  {
+   "name": "Bàgh na h-Eaglaise",
+   "kind": "town",
+   "px": 2023,
+   "py": 1025,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Bàgh na h-Eaglaise"
+  },
+  {
+   "name": "Liùrabaigh",
+   "kind": "town",
+   "px": 2271,
+   "py": 688,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Liùrabaigh"
+  },
+  {
+   "name": "ARCAIBH",
+   "kind": "region",
+   "px": 1967.5,
+   "py": 961.5,
+   "angle": -58.2,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 17,
+    "color": [
+     58,
+     60,
+     77
+    ]
+   },
+   "layer": "A R C A I B H"
+  },
+  {
+   "name": "NA HEILEANAN SIAR",
+   "kind": "region",
+   "px": 1406,
+   "py": 1274.5,
+   "angle": -63.4,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 17,
+    "color": [
+     58,
+     60,
+     77
+    ]
+   },
+   "layer": "N A    H E I L E A N A N     S I"
+  },
+  {
+   "name": "SEALTAINN",
+   "kind": "region",
+   "px": 2205,
+   "py": 576.5,
+   "angle": -58.1,
+   "style": {
+    "font": "Roboto-Medium",
+    "size": 17,
+    "color": [
+     58,
+     60,
+     77
+    ]
+   },
+   "layer": "S E A L T A I N N"
+  },
+  {
+   "name": "Bun Ilidh",
+   "kind": "town",
+   "px": 1930,
+   "py": 1228.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Bun Ilidh"
+  },
+  {
+   "name": "Liabost",
+   "kind": "town",
+   "px": 1982.5,
+   "py": 1179.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Liabost"
+  },
+  {
+   "name": "Ulapul",
+   "kind": "town",
+   "px": 1725,
+   "py": 1284,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ulapul"
+  },
+  {
+   "name": "Obar Lobhair",
+   "kind": "town",
+   "px": 1991,
+   "py": 1413.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Obar Lobhair"
+  },
+  {
+   "name": "An t-Òb",
+   "kind": "town",
+   "px": 1470,
+   "py": 1311.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An t-Òb"
+  },
+  {
+   "name": "Gleann Comhann",
+   "kind": "town",
+   "px": 1734,
+   "py": 1591.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Gleann Comhann"
+  },
+  {
+   "name": "Ceann Loch Chille Chiarain",
+   "kind": "town",
+   "px": 1664,
+   "py": 1929.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ceann Loch  Chille Chiarain"
+  },
+  {
+   "name": "An t-Òban",
+   "kind": "town",
+   "px": 1682.5,
+   "py": 1680.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An t-Òban"
+  },
+  {
+   "name": "Port Ìlein",
+   "kind": "town",
+   "px": 1586,
+   "py": 1872.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Port Ìlein"
+  },
+  {
+   "name": "Creag an Iubhair",
+   "kind": "town",
+   "px": 1644.5,
+   "py": 1640,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Creag an Iubhair"
+  },
+  {
+   "name": "Cala Ghearraidh",
+   "kind": "town",
+   "px": 1575,
+   "py": 1615.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cala Ghearraidh"
+  },
+  {
+   "name": "Baile Ùr an t-Sléibh",
+   "kind": "town",
+   "px": 1869,
+   "py": 1516.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Baile Ùr an t-Sléibh"
+  },
+  {
+   "name": "Hamhaig",
+   "kind": "town",
+   "px": 2051,
+   "py": 1896,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Hamhaig"
+  },
+  {
+   "name": "An Geal Àth",
+   "kind": "town",
+   "px": 2046,
+   "py": 1849.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Geal Àth"
+  },
+  {
+   "name": "Inbhir Uraidh",
+   "kind": "town",
+   "px": 2107.5,
+   "py": 1441.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Inbhir Uraidh"
+  },
+  {
+   "name": "A' Bhruaich",
+   "kind": "town",
+   "px": 2156,
+   "py": 1339.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "A' Bhruaich"
+  },
+  {
+   "name": "Loch nEathach",
+   "kind": "water",
+   "px": 1560.5,
+   "py": 2108,
+   "angle": -51.8,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 16.7,
+    "color": [
+     77,
+     129,
+     198
+    ]
+   },
+   "layer": "Loch  nEathach"
+  },
+  {
+   "name": "An t-Sròn Reamhar",
+   "kind": "town",
+   "px": 1745,
+   "py": 2023.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An t-Sròn Reamhar"
+  },
+  {
+   "name": "An Chorr Chríochach",
+   "kind": "town",
+   "px": 1508.5,
+   "py": 2075.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Chorr Chríochach"
+  },
+  {
+   "name": "Baile Átha Luain",
+   "kind": "town",
+   "px": 1346,
+   "py": 2368.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Baile Átha Luain"
+  },
+  {
+   "name": "Biorra",
+   "kind": "town",
+   "px": 1351,
+   "py": 2464,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Biorra"
+  },
+  {
+   "name": "An tAonach",
+   "kind": "town",
+   "px": 1309.5,
+   "py": 2496.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An tAonach"
+  },
+  {
+   "name": "An Muileann gCearr",
+   "kind": "town",
+   "px": 1425.5,
+   "py": 2336,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Muileann  gCearr"
+  },
+  {
+   "name": "An Cabhán",
+   "kind": "town",
+   "px": 1424.5,
+   "py": 2261.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Cabhán"
+  },
+  {
+   "name": "An Uaimh",
+   "kind": "town",
+   "px": 1517.5,
+   "py": 2338.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Uaimh"
+  },
+  {
+   "name": "Béal an Átha",
+   "kind": "town",
+   "px": 1181.5,
+   "py": 2206.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Béal an Átha"
+  },
+  {
+   "name": "Cathair na Mart",
+   "kind": "town",
+   "px": 1133.5,
+   "py": 2302.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cathair na Mart"
+  },
+  {
+   "name": "Baile Locha Riach",
+   "kind": "town",
+   "px": 1259,
+   "py": 2410.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Baile Locha  Riach"
+  },
+  {
+   "name": "Clár Chlainne Mhuiris",
+   "kind": "town",
+   "px": 1197,
+   "py": 2331.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Clár Chlainne  Mhuiris"
+  },
+  {
+   "name": "Daingean Uí Chúis",
+   "kind": "town",
+   "px": 1028,
+   "py": 2649,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Daingean Uí Chúis"
+  },
+  {
+   "name": "An Neidín",
+   "kind": "town",
+   "px": 1121.5,
+   "py": 2716.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An Neidín"
+  },
+  {
+   "name": "Baile Chaisleáin Bhéarra",
+   "kind": "town",
+   "px": 1076,
+   "py": 2797.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Baile Chaisleáin  Bhéarra"
+  },
+  {
+   "name": "Corcaigh",
+   "kind": "city",
+   "px": 1272,
+   "py": 2709,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Corcaigh"
+  },
+  {
+   "name": "Abertawe",
+   "kind": "city",
+   "px": 1889.5,
+   "py": 2764,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Abertawe"
+  },
+  {
+   "name": "Dùn Dè",
+   "kind": "city",
+   "px": 2025.5,
+   "py": 1641,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Dùn Dè"
+  },
+  {
+   "name": "Obar Dheathain",
+   "kind": "city",
+   "px": 2143,
+   "py": 1470,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Obar Dheathain"
+  },
+  {
+   "name": "Caerdydd",
+   "kind": "city",
+   "px": 1993,
+   "py": 2799,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Caerdydd"
+  },
+  {
+   "name": "Kamulodunon",
+   "kind": "city",
+   "px": 2551,
+   "py": 2706,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kamulodunon"
+  },
+  {
+   "name": "Tig Guocobauc",
+   "kind": "city",
+   "px": 2272,
+   "py": 2473,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Tig Guocobauc"
+  },
+  {
+   "name": "Eburākon",
+   "kind": "city",
+   "px": 2282,
+   "py": 2239,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Eburākon"
+  },
+  {
+   "name": "Cair Grauth",
+   "kind": "city",
+   "px": 2446,
+   "py": 2639,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Cair Grauth"
+  },
+  {
+   "name": "Caerwysg",
+   "kind": "city",
+   "px": 1945,
+   "py": 2998,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Caerwysg"
+  },
+  {
+   "name": "Caerloyw",
+   "kind": "city",
+   "px": 2127.5,
+   "py": 2750,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Caerloyw"
+  },
+  {
+   "name": "Caer Odor",
+   "kind": "city",
+   "px": 2076.5,
+   "py": 2836,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Caer Odor"
+  },
+  {
+   "name": "Brest",
+   "kind": "city",
+   "px": 1817.5,
+   "py": 3455,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Brest"
+  },
+  {
+   "name": "Kemper",
+   "kind": "city",
+   "px": 1870,
+   "py": 3537,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kemper"
+  },
+  {
+   "name": "Roazhon",
+   "kind": "city",
+   "px": 2200,
+   "py": 3511,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Roazhon"
+  },
+  {
+   "name": "Kenabonā",
+   "kind": "city",
+   "px": 2688,
+   "py": 3554,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Kenabonā"
+  },
+  {
+   "name": "Katumagos",
+   "kind": "city",
+   "px": 2378.5,
+   "py": 3292,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Katumagos"
+  },
+  {
+   "name": "Béal Feirste",
+   "kind": "city",
+   "px": 1620.5,
+   "py": 2124,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Béal Feirste"
+  },
+  {
+   "name": "Doire",
+   "kind": "city",
+   "px": 1432.5,
+   "py": 1996,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Doire"
+  },
+  {
+   "name": "Luimneach",
+   "kind": "city",
+   "px": 1252,
+   "py": 2564,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Luimneach"
+  },
+  {
+   "name": "Gaillimh",
+   "kind": "city",
+   "px": 1192.5,
+   "py": 2431,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 20,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Gaillimh"
+  },
+  {
+   "name": "Loch Garman",
+   "kind": "town",
+   "px": 1547,
+   "py": 2613.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Loch Garman"
+  },
+  {
+   "name": "An tInbhear Mór",
+   "kind": "town",
+   "px": 1590,
+   "py": 2509.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 15,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An tInbhear Mór"
+  },
+  {
+   "name": "Éire",
+   "kind": "region",
+   "px": 1383,
+   "py": 2443.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Éire"
+  },
+  {
+   "name": "Albiion",
+   "kind": "region",
+   "px": 2177,
+   "py": 2208,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Albiion"
+  },
+  {
+   "name": "Mannin",
+   "kind": "region",
+   "px": 1808.5,
+   "py": 2190,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Mannin"
+  },
+  {
+   "name": "Ixtin",
+   "kind": "region",
+   "px": 2253.5,
+   "py": 2989,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ixtin"
+  },
+  {
+   "name": "ar Gerveur",
+   "kind": "region",
+   "px": 1993.5,
+   "py": 3686,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "ar Gerveur"
+  },
+  {
+   "name": "Jerzeneg",
+   "kind": "region",
+   "px": 2134,
+   "py": 3300.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Jerzeneg"
+  },
+  {
+   "name": "Gwernenez",
+   "kind": "region",
+   "px": 2075,
+   "py": 3247,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Gwernenez"
+  },
+  {
+   "name": "An t-Eilean Muileach",
+   "kind": "region",
+   "px": 1603,
+   "py": 1668,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An t-Eilean  Muileach"
+  },
+  {
+   "name": "Na Hearadh",
+   "kind": "region",
+   "px": 1504.5,
+   "py": 1244,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Na Hearadh"
+  },
+  {
+   "name": "Uibhist a Tuath",
+   "kind": "region",
+   "px": 1438.5,
+   "py": 1393,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Uibhist  a Tuath"
+  },
+  {
+   "name": "Uibhist a Deas",
+   "kind": "region",
+   "px": 1427,
+   "py": 1461,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Uibhist  a Deas"
+  },
+  {
+   "name": "Ìle",
+   "kind": "region",
+   "px": 1589,
+   "py": 1829.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ìle"
+  },
+  {
+   "name": "Diùra",
+   "kind": "region",
+   "px": 1625,
+   "py": 1777,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Diùra"
+  },
+  {
+   "name": "An t-Eilean Sgitheanach",
+   "kind": "region",
+   "px": 1561,
+   "py": 1448.5,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "An t-Eilean  Sgitheanach"
+  },
+  {
+   "name": "Eilean Arainn",
+   "kind": "region",
+   "px": 1715,
+   "py": 1875,
+   "style": {
+    "font": "Roboto-Italic",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Eilean  Arainn"
+  },
+  {
+   "name": "Ynys Môn",
+   "kind": "region",
+   "px": 1837,
+   "py": 2420.5,
+   "style": {
+    "font": "Roboto-Regular",
+    "size": 17,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "layer": "Ynys Môn"
+  }
+ ]
+}
