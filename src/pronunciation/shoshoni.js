@@ -198,7 +198,58 @@ const additionalSources = {
     "https://inkomcity.org/1744-2/inkom-city-history/"
 };
 
+
+const chamberlinNames = {
+  "oogwa": "Wood river. Historical Gosiute name for Ogden and the Weber River.",
+  "ooga": "Wood river. Historical variant of O'o-gwa.",
+  "kanabahonupi": "Primrose flat, according to Chamberlin's tentative etymology.",
+  "pickquanahpah": "Historical Gosiute placename. Etymology requires further verification.",
+  "paribina": "Historical Gosiute placename. Etymology requires further verification.",
+  "piapa": "Big water.",
+  "titsapa": "Bad water.",
+  "pagadit": "Historical Gosiute name for Utah Lake.",
+  "pagadidama": "Historical Gosiute name for Utah Lake.",
+  "timpaiyab": "Historical Gosiute name for Springville."
+};
+
+
+const chamberlinKey = name =>
+  name.normalize("NFD")
+    .toLowerCase()
+    .replace(/\p{M}/gu, "")
+    .replace(/[^a-z]/g, "");
+
+const chamberlinSource =
+  "Chamberlin, Ralph V. (1913). Place and Personal Names " +
+  "of the Gosiute Indians of Utah. Proceedings of the " +
+  "American Philosophical Society 52(208): 1–20. " +
+  "https://beta.biodiversitylibrary.org/part/213000";
+
+function chamberlinMetadata(name) {
+  const key = chamberlinKey(name);
+
+  if (!Object.hasOwn(chamberlinNames,key)) return null;
+
+  return {
+    language: "Sosoni' taikwappe (Shoshoni Language)",
+    dialect: "Gosiute",
+    etymology:
+      "Sosoni' taikwappe (Shoshoni Language)\n\n" +
+      chamberlinNames[key],
+    pronunciation:
+      "Historical Chamberlin orthography. " +
+      "Modern phonemic transcription pending.",
+    sources: chamberlinSource + "\n\n" +
+      "University of Utah — Shoshoni Language Project. " +
+      "Shoshoni Dictionary. " +
+      "https://shoshoniproject.utah.edu/language-materials/shoshoni-dictionary/"
+  };
+}
+
 export function shoshoniPlacePronunciation(name) {
+  const historical = chamberlinMetadata(name);
+  if (historical) return historical;
+
   const key = normalize(name);
 
   if (!Object.hasOwn(places, key)) {
