@@ -14,11 +14,7 @@ BBOX = '43.05,-71.15,43.65,-70.65'
 cache = Path("research/cache/newichawannock-osm.json")
 cache.parent.mkdir(parents=True, exist_ok=True)
 
-query = f"""
-[out:json][timeout:90];
-way["waterway"="river"]["name"="{OSM_NAME}"]({BBOX});
-out geom;
-"""
+query = '\n[out:json][timeout:90];\nrelation["type"="waterway"]["name"~"^Salmon[- ]Falls( River)?$",i](43.05,-71.15,43.75,-70.65);\nway(r)["waterway"~"^(river|stream)$"]->.members;\n(\n  .members;\n  way["waterway"~"^(river|stream)$"]["name"~"^Salmon[- ]Falls( River)?$",i](43.05,-71.15,43.75,-70.65);\n);\nout geom;\n'
 
 if cache.exists():
     data = json.loads(cache.read_text())
@@ -26,7 +22,7 @@ else:
     print("Retrieving river geometry...", flush=True)
 
     request = urllib.request.Request(
-        "https://overpass-api.de/api/interpreter",
+        "https://overpass.private.coffee/api/interpreter",
         data=urllib.parse.urlencode({
             "data": query
         }).encode(),

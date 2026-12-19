@@ -1,3 +1,4 @@
+import { shoshoniPlacePronunciation } from "./pronunciation/shoshoni.js";
 import placeEnhancements from "../data/enhancements/pilot.json";
 import * as maplibregl from 'maplibre-gl';
 // MapLibre finds its worker relative to its own module URL at runtime, which the
@@ -246,7 +247,7 @@ function showPlaceDetails(feature) {
 
   for (const [key, id] of Object.entries(fields)) {
     const enhanced = findPlaceEnhancement(feature);
-    const value = enhanced[key] ?? props[key];
+    const value = enhanced[key] ?? props[key] ?? shoshoniPlacePronunciation(props.name || "")?.[key];
 
     if (key === 'sources') {
       renderPlaceSources(value);

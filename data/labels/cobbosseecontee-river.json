@@ -1,0 +1,47 @@
+{
+  "source": "cobbosseecontee-river",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Cobbosseecontee",
+      "kind": "water",
+      "lat": 44.2618621,
+      "lon": -69.8892124,
+      "angle": -69.4,
+      "notes": "Abenaki hydronym referring to the abundance of sturgeon.\n\nSource: J. Hammond Trumbull (1870). The Composition of Indian Geographical Names. https://www.bookrags.com/ebooks/18279/18.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Cobbosseecontee",
+      "kind": "water",
+      "lat": 44.2290754,
+      "lon": -69.9146116,
+      "angle": -61.8,
+      "notes": "Abenaki hydronym referring to the abundance of sturgeon.\n\nSource: J. Hammond Trumbull (1870). The Composition of Indian Geographical Names. https://www.bookrags.com/ebooks/18279/18.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Cobbosseecontee",
+      "kind": "water",
+      "lat": 44.2005086,
+      "lon": -69.8967007,
+      "angle": 81.5,
+      "notes": "Abenaki hydronym referring to the abundance of sturgeon.\n\nSource: J. Hammond Trumbull (1870). The Composition of Indian Geographical Names. https://www.bookrags.com/ebooks/18279/18.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Cobbosseecontee",
+      "kind": "water",
+      "lat": 44.1803436,
+      "lon": -69.8633906,
+      "angle": 32.3,
+      "notes": "Abenaki hydronym referring to the abundance of sturgeon.\n\nSource: J. Hammond Trumbull (1870). The Composition of Indian Geographical Names. https://www.bookrags.com/ebooks/18279/18.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Cobbosseecontee",
+      "kind": "water",
+      "lat": 44.2198194,
+      "lon": -69.7902989,
+      "angle": -18.0,
+      "notes": "Abenaki hydronym referring to the abundance of sturgeon.\n\nSource: J. Hammond Trumbull (1870). The Composition of Indian Geographical Names. https://www.bookrags.com/ebooks/18279/18.html\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    }
+  ]
+}

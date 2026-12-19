@@ -26,7 +26,7 @@ else:
     print("Retrieving river geometry...", flush=True)
 
     request = urllib.request.Request(
-        "https://overpass-api.de/api/interpreter",
+        "https://overpass.private.coffee/api/interpreter",
         data=urllib.parse.urlencode({
             "data": query
         }).encode(),

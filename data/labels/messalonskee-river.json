@@ -1,0 +1,31 @@
+{
+  "source": "messalonskee-river",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Messalonskee",
+      "kind": "water",
+      "lat": 44.5568021,
+      "lon": -69.6981887,
+      "angle": -46.2,
+      "notes": "Indigenous hydronym preserved in the name Messalonskee Stream. Traditionally interpreted as referring to white clay; etymology uncertain.\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Messalonskee",
+      "kind": "water",
+      "lat": 44.5794306,
+      "lon": -69.6583109,
+      "angle": 33.1,
+      "notes": "Indigenous hydronym preserved in the name Messalonskee Stream. Traditionally interpreted as referring to white clay; etymology uncertain.\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    },
+    {
+      "name": "Messalonskee",
+      "kind": "water",
+      "lat": 44.5431257,
+      "lon": -69.6449864,
+      "angle": -39.9,
+      "notes": "Indigenous hydronym preserved in the name Messalonskee Stream. Traditionally interpreted as referring to white clay; etymology uncertain.\n\nRiver geometry: USGS National Hydrography Dataset, downloaded state GeoPackages. https://www.usgs.gov/national-hydrography/national-hydrography-dataset"
+    }
+  ]
+}

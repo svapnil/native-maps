@@ -320,6 +320,62 @@
       "lon": -71.29256,
       "angle": 0,
       "notes": "Indigenous placename associated with present-day Wellesley, Massachusetts. Coordinates represent an approximate modern locality, not a verified archaeological settlement location. Source: Massachusett Tribe at Ponkapoag. We Are The Massachusett. https://massachusetttribe.org/we-are-the-massachusett"
+    },
+    {
+      "name": "Mattapoisit",
+      "kind": "town",
+      "lat": 41.65844,
+      "lon": -70.81615,
+      "angle": 0,
+      "notes": "Indigenous settlement on Buzzards Bay, present-day Mattapoisett, Massachusetts. Traditionally interpreted as 'place of rest'. Recorded as MTTAPOIST by the Massachusett Tribe at Ponkapoag. Coordinates represent the modern settlement.\n\nSource: Massachusett Tribe at Ponkapoag. We Are The Massachusett. https://massachusetttribe.org/we-are-the-massachusett\n\nSource: Town of Mattapoisett. The Community. https://www.mattapoisett.gov/380/The-Community\n\nSource: USGS Geographic Names Information System. Feature 619471. https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/619471"
+    },
+    {
+      "name": "Mattacheese",
+      "kind": "town",
+      "lat": 41.705,
+      "lon": -70.228,
+      "angle": 0,
+      "notes": "Wôpanâak placename associated with Yarmouth. Historical name also applied to surrounding lands.\n\nSource: Historical Society of Old Yarmouth. A Brief History of Old Yarmouth. https://www.hsoy.org/brief-history-of-old-yarmouth"
+    },
+    {
+      "name": "Cotacheset",
+      "kind": "town",
+      "lat": 41.62833,
+      "lon": -70.38694,
+      "angle": 0,
+      "notes": "Indigenous placename associated with Osterville.\n\nSource: Osterville Village Association. https://ovatoday.com/about"
+    },
+    {
+      "name": "Sesuit",
+      "kind": "town",
+      "lat": 41.752318,
+      "lon": -70.158398,
+      "angle": 0,
+      "notes": "Wôpanâak placename associated with Sesuit Neck. Original bibliographic attribution pending."
+    },
+    {
+      "name": "Quivet",
+      "kind": "town",
+      "lat": 41.758356,
+      "lon": -70.12483,
+      "angle": 0,
+      "notes": "Wôpanâak placename associated with Quivett Neck. Original bibliographic attribution pending."
+    },
+    {
+      "name": "Nashawena",
+      "kind": "region",
+      "lat": 41.430114,
+      "lon": -70.875206,
+      "angle": 0,
+      "notes": "Nashawena Island. Interpreted as middle island in the compiled linguistic research. Etymological source attribution pending."
+    },
+    {
+      "name": "Naushon",
+      "kind": "region",
+      "lat": 41.483442,
+      "lon": -70.757808,
+      "angle": 0,
+      "notes": "Naushon Island, Elizabeth Islands.\n\nSource: USGS Geographic Names Information System. https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/615249"
     }
   ]
 }
