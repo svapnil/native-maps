@@ -1,0 +1,22 @@
+{
+  "source": "roanoke-correction",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Roanoke",
+      "kind": "region",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Roanoke",
+      "lat": 35.889,
+      "lon": -75.661
+    }
+  ]
+}

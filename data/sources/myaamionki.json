@@ -2495,7 +2495,7 @@
       "kind": "water",
       "px": 7866.5,
       "py": 12786.5,
-      "angle": -17.5,
+      "angle": 0,
       "style": {
         "font": "Roboto-Regular",
         "size": 16.7,
@@ -2504,7 +2504,9 @@
           129,
           198
         ]
-      }
+      },
+      "lat": 40.11078525,
+      "lon": -88.2346149
     },
     {
       "name": "Mahkohpina siipiiwi",

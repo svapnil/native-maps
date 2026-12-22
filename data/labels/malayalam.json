@@ -1,0 +1,351 @@
+{
+  "source": "malayalam",
+  "added": "2026-12-20",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Varkkala\nവർക്കല",
+      "kind": "town",
+      "lat": 8.7333,
+      "lon": 76.7167,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Varkala\nSource: https://www.geonames.org/1253392/"
+    },
+    {
+      "name": "Tiruvanantapuraṃ\nതിരുവനന്തപുരം",
+      "kind": "city",
+      "lat": 8.4855,
+      "lon": 76.94924,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Thiruvananthapuram\nSource: https://www.geonames.org/1254163/"
+    },
+    {
+      "name": "Tṛśśūr\nതൃശ്ശൂർ",
+      "kind": "city",
+      "lat": 10.51667,
+      "lon": 76.21667,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Thrissur\nSource: https://www.geonames.org/1254187/"
+    },
+    {
+      "name": "Tirūr\nതിരൂർ",
+      "kind": "town",
+      "lat": 10.91368,
+      "lon": 75.92118,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Tirur\nSource: https://www.geonames.org/1254346/"
+    },
+    {
+      "name": "Talaśśēri\nതലശ്ശേരി",
+      "kind": "town",
+      "lat": 11.74811,
+      "lon": 75.4929,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Tellicherry\nSource: https://www.geonames.org/1254780/"
+    },
+    {
+      "name": "Taḷippaṟamp\nതളിപ്പറമ്പ്",
+      "kind": "town",
+      "lat": 12.04161,
+      "lon": 75.35927,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Taliparamba\nSource: https://www.geonames.org/1255121/"
+    },
+    {
+      "name": "Kollaṃ\nകൊല്ലം",
+      "kind": "city",
+      "lat": 8.88113,
+      "lon": 76.58469,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Kollam\nSource: https://www.geonames.org/1259091/"
+    },
+    {
+      "name": "Koyilāṇṭi\nകൊയിലാണ്ടി",
+      "kind": "town",
+      "lat": 11.4381,
+      "lon": 75.69306,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Koyilandy\nSource: https://www.geonames.org/1259093/"
+    },
+    {
+      "name": "Perintalmaṇṇa\nപെരിന്തൽമണ്ണ",
+      "kind": "town",
+      "lat": 10.97724,
+      "lon": 76.22541,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Perintalmanna\nSource: https://www.geonames.org/1259881/"
+    },
+    {
+      "name": "Pālakkāṭ\nപാലക്കാട്",
+      "kind": "city",
+      "lat": 10.77319,
+      "lon": 76.65366,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Palakkad\nSource: https://www.geonames.org/1260728/"
+    },
+    {
+      "name": "Oṟṟappālaṃ\nഒറ്റപ്പാലം",
+      "kind": "town",
+      "lat": 10.7735,
+      "lon": 76.37758,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Ottapalam\nSource: https://www.geonames.org/1261008/"
+    },
+    {
+      "name": "Nilamēl\nനിലമേൽ",
+      "kind": "town",
+      "lat": 8.82374,
+      "lon": 76.88298,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Nilamel\nSource: https://www.geonames.org/1261397/"
+    },
+    {
+      "name": "Mañcēri\nമഞ്ചേരി",
+      "kind": "town",
+      "lat": 11.12018,
+      "lon": 76.11996,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Manjeri\nSource: https://www.geonames.org/1263694/"
+    },
+    {
+      "name": "Malappuṟaṃ\nമലപ്പുറം",
+      "kind": "city",
+      "lat": 11.04199,
+      "lon": 76.08154,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Malappuram\nSource: https://www.geonames.org/1264154/"
+    },
+    {
+      "name": "Kunnaṃkuḷaṃ\nകുന്നംകുളം",
+      "kind": "town",
+      "lat": 10.64667,
+      "lon": 76.06695,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Kunnamkulam\nSource: https://www.geonames.org/1265579/"
+    },
+    {
+      "name": "Kumarakaṃ\nകുമരകം",
+      "kind": "town",
+      "lat": 9.6,
+      "lon": 76.43333,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Kumarakom\nSource: https://www.geonames.org/1265698/"
+    },
+    {
+      "name": "Kōẓikkōṭ\nകോഴിക്കോട്‌",
+      "kind": "city",
+      "lat": 11.24802,
+      "lon": 75.7804,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Kozhikode\nSource: https://www.geonames.org/1265873/"
+    },
+    {
+      "name": "Kōṭṭayaṃ\nകോട്ടയം",
+      "kind": "town",
+      "lat": 9.58692,
+      "lon": 76.52132,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Kottayam\nSource: https://www.geonames.org/1265911/"
+    },
+    {
+      "name": "Kōṭṭakkal\nകോട്ടക്കൽ",
+      "kind": "town",
+      "lat": 11.00089,
+      "lon": 76.00618,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Kōttakkal\nSource: https://www.geonames.org/1265932/"
+    },
+    {
+      "name": "Koṇṭōṭṭi\nകൊണ്ടോട്ടി",
+      "kind": "town",
+      "lat": 11.1423,
+      "lon": 75.9657,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Kondotty\nSource: https://www.geonames.org/1266200/"
+    },
+    {
+      "name": "Kālaṭi\nകാലടി",
+      "kind": "town",
+      "lat": 10.17316,
+      "lon": 76.44277,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Kāladi\nSource: https://www.geonames.org/1268512/"
+    },
+    {
+      "name": "Kaṭaykkal\nകടയ്ക്കൽ",
+      "kind": "town",
+      "lat": 8.83326,
+      "lon": 76.92105,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Kadakkal\nSource: https://www.geonames.org/1268706/"
+    },
+    {
+      "name": "Kocci\nകൊച്ചി",
+      "kind": "city",
+      "lat": 9.93988,
+      "lon": 76.26022,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Kochi\nSource: https://www.geonames.org/1273874/"
+    },
+    {
+      "name": "Kaṇṇūr\nകണ്ണൂർ",
+      "kind": "town",
+      "lat": 11.86752,
+      "lon": 75.35763,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Kannur\nSource: https://www.geonames.org/1274987/"
+    },
+    {
+      "name": "Bēppūr\nബേപ്പൂർ",
+      "kind": "town",
+      "lat": 11.17151,
+      "lon": 75.80611,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Beypore\nSource: https://www.geonames.org/1276378/"
+    },
+    {
+      "name": "Vaṭakara\nവടകര",
+      "kind": "town",
+      "lat": 11.59776,
+      "lon": 75.58142,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Badagara\nSource: https://www.geonames.org/1278023/"
+    },
+    {
+      "name": "Āṟṟiṅṅal\nആറ്റിങ്ങൽ",
+      "kind": "town",
+      "lat": 8.69609,
+      "lon": 76.81507,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Attingal\nSource: https://www.geonames.org/1278176/"
+    },
+    {
+      "name": "Āluva\nആലുവ",
+      "kind": "town",
+      "lat": 10.10649,
+      "lon": 76.35484,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Alwaye\nSource: https://www.geonames.org/1278941/"
+    },
+    {
+      "name": "Ālappuẓa\nആലപ്പുഴ",
+      "kind": "city",
+      "lat": 9.49004,
+      "lon": 76.3264,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Alappuzha\nSource: https://www.geonames.org/1278985/"
+    },
+    {
+      "name": "Āluva\nആലുവ",
+      "kind": "town",
+      "lat": 10.10764,
+      "lon": 76.35158,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Aluva\nSource: https://www.geonames.org/7279600/"
+    },
+    {
+      "name": "Mūvāṟṟupuẓa\nമൂവാറ്റുപുഴ",
+      "kind": "town",
+      "lat": 9.97985,
+      "lon": 76.57381,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Muvattupuzha\nSource: https://www.geonames.org/7279735/"
+    },
+    {
+      "name": "Perumpāvūr\nപെരുമ്പാവൂർ",
+      "kind": "town",
+      "lat": 10.10695,
+      "lon": 76.47366,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Perumbavoor\nSource: https://www.geonames.org/7279739/"
+    },
+    {
+      "name": "Eṭakkuḷaṃ\nഎടക്കുളം",
+      "kind": "town",
+      "lat": 10.6102,
+      "lon": 76.18352,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Edakkulam\nSource: https://www.geonames.org/7283585/"
+    },
+    {
+      "name": "Phōrṭṭ kocci\nഫോർട്ട് കൊച്ചി",
+      "kind": "town",
+      "lat": 9.9653,
+      "lon": 76.24117,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Fort Kochi\nSource: https://www.geonames.org/7288503/"
+    },
+    {
+      "name": "Viẓiññaṃ\nവിഴിഞ്ഞം",
+      "kind": "town",
+      "lat": 8.38284,
+      "lon": 76.98893,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Vizhinjam\nSource: https://www.geonames.org/7303895/"
+    },
+    {
+      "name": "Vaiṟṟila\nവൈറ്റില",
+      "kind": "town",
+      "lat": 9.96702,
+      "lon": 76.31593,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Vyttila\nSource: https://www.geonames.org/7870662/"
+    },
+    {
+      "name": "Kuṭṭikkānaṃ\nകുട്ടിക്കാനം",
+      "kind": "town",
+      "lat": 9.5803,
+      "lon": 76.97167,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Kuttikkanam\nSource: https://www.geonames.org/7870720/"
+    },
+    {
+      "name": "Gavi\nഗവി",
+      "kind": "town",
+      "lat": 9.43636,
+      "lon": 77.15978,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Gavi\nSource: https://www.geonames.org/8593695/"
+    },
+    {
+      "name": "Toṭupuẓa\nതൊടുപുഴ",
+      "kind": "town",
+      "lat": 9.89394,
+      "lon": 76.72216,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Thodupuzha\nSource: https://www.geonames.org/9072827/"
+    },
+    {
+      "name": "Kumpaḷaṃ\nകുമ്പളം",
+      "kind": "town",
+      "lat": 9.9063,
+      "lon": 76.31127,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Kumbalam\nSource: https://www.geonames.org/10627510/"
+    },
+    {
+      "name": "Arūr\nഅരൂര്‍",
+      "kind": "town",
+      "lat": 9.8694,
+      "lon": 76.30498,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Aroor\nSource: https://www.geonames.org/10628607/"
+    },
+    {
+      "name": "Cērttala\nചേർത്തല",
+      "kind": "town",
+      "lat": 9.68444,
+      "lon": 76.33558,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Cherthala\nSource: https://www.geonames.org/10792588/"
+    },
+    {
+      "name": "Taikkāṭṭuśēri\nതൈക്കാട്ടുശേരി",
+      "kind": "town",
+      "lat": 9.77147,
+      "lon": 76.34385,
+      "angle": 0,
+      "notes": "Language: Malayāḷam\nModern reference: Thaikkattussery\nSource: https://www.geonames.org/12625364/"
+    }
+  ]
+}

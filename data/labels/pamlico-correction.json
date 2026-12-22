@@ -1,0 +1,22 @@
+{
+  "source": "pamlico-correction",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Pamlico",
+      "kind": "town",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Pamlico",
+      "lat": 35.3604,
+      "lon": -76.656817
+    }
+  ]
+}

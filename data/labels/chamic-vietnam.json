@@ -1,0 +1,37 @@
+{
+  "source": "chamic-vietnam",
+  "added": "2026-12-21",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Aia Trang\nꨀꨳꨩ ꨓꨴꩃ",
+      "kind": "city",
+      "lat": 12.2451,
+      "lon": 109.1943,
+      "angle": 0,
+      "notes": "Cam (Cham language).\n\nTraditional Cam name of Nha Trang, in the historical territory of Kauṭhāra. Aia means water; the conventional interpretation of the name is reed river, although the precise etymology of Trang remains debated.\n\nSource: https://nguoicham.com/cdict/"
+    },
+    {
+      "name": "Ƀuôn Ama Y Thuôt",
+      "kind": "city",
+      "lat": 12.6667,
+      "lon": 108.05,
+      "angle": 0,
+      "notes": "Êđê (Highland Chamic language).\n\nVillage of the father of Y Thuôt. ƀuôn means village, ama means father, and Y is a masculine personal-name marker. The modern Vietnamese name Buôn Ma Thuột is a shortened form of the Indigenous name."
+    },
+    {
+      "name": "Yăgrai",
+      "kind": "town",
+      "lat": 11.9833,
+      "lon": 107.7,
+      "angle": 0
+    },
+    {
+      "name": "Cri Banoi",
+      "kind": "water",
+      "lat": 13.795,
+      "lon": 109.255,
+      "angle": 0
+    }
+  ]
+}

@@ -272,7 +272,7 @@ function showPlaceDetails(feature) {
   });
 
   placeSidebar.hidden = false;
-  void loadEnhancedPlace(feature);
+  void loadEnhancedPlace(feature).then(() => loadLocalResearchPreview(feature));
   document.body.classList.add('place-sidebar-open');
 }
 
@@ -333,4 +333,146 @@ map.on('load', () => {
 
   // Handle selection made before the map finished loading.
   if (selectedPlace) showPlaceDetails(selectedPlace);
+});
+
+
+// ---- local research preview ----
+
+let localResearchPromise = null;
+
+async function loadLocalResearchPreview(feature) {
+  if (!import.meta.env.DEV) return;
+
+  try {
+    if (!localResearchPromise) {
+      localResearchPromise = fetch(
+        '/@fs/' + "/Users/abhishekkodumagulla/Documents/native-maps/research/sidebar-preview/index.json"
+      ).then(r => r.ok ? r.json() : [])
+       .catch(() => []);
+    }
+
+    // ---- semantic research preview ----
+    const rawRecords = await localResearchPromise;
+
+    const semanticRecords = await fetch(
+      '/@fs/' + "/Users/abhishekkodumagulla/Documents/native-maps/research/sidebar-preview/semantic.json",
+      { cache: 'no-store' }
+    ).then(r => r.ok ? r.json() : [])
+     .catch(() => []);
+
+    const recordsByKey = new Map();
+
+    const keyFor = r =>
+      JSON.stringify([r.name, r.kind, r.lat, r.lon]);
+
+    for (const r of rawRecords) {
+      recordsByKey.set(keyFor(r), r);
+    }
+
+    for (const r of semanticRecords) {
+      const key = keyFor(r);
+      recordsByKey.set(key, {
+        ...recordsByKey.get(key),
+        ...r
+      });
+    }
+
+    const records = [...recordsByKey.values()];
+
+    if (selectedPlace !== feature || placeSidebar.hidden) {
+      return;
+    }
+
+    const props = feature.properties || {};
+    const [lon, lat] = feature.geometry.coordinates;
+
+    const candidates = records
+      .filter(r =>
+        r.name === props.name &&
+        r.kind === props.kind
+      )
+      .map(r => ({
+        record: r,
+        distance: Math.hypot(
+          (r.lat - lat) * 111.195,
+          (r.lon - lon) * 111.195 *
+            Math.cos(lat * Math.PI / 180)
+        )
+      }))
+      .filter(r => r.distance <= 1)
+      .sort((a, b) => a.distance - b.distance);
+
+    const record = candidates.length &&
+      (candidates.length === 1 ||
+       candidates[1].distance - candidates[0].distance > 0.05)
+      ? candidates[0].record
+      : null;
+
+    if (!record) return;
+
+    const fields = {
+      pronunciation: 'place-pronunciation',
+      etymology: 'place-etymology',
+      notes: 'place-notes',
+      sources: 'place-sources'
+    };
+
+    for (const [key, id] of Object.entries(fields)) {
+
+      const value = record[key];
+      const el = document.getElementById(id);
+
+      if (!value || !el) continue;
+
+      const existing = el.textContent.trim();
+
+      // Never replace information already displayed.
+      if (
+        existing &&
+        !/^not yet available\.?$/i.test(existing)
+      ) continue;
+
+      el.textContent = value;
+    }
+
+  } catch (error) {
+    console.warn('Local research preview:', error);
+  }
+}
+
+
+/* TARIHIKA_ETYMOLOGY */
+const tarihikaSidebarObserver = new MutationObserver(() => {
+    const headings = document.querySelectorAll(
+        'h1, h2, h3, h4, strong, b, div, span'
+    );
+
+    const items = Array.from(headings).filter(
+        el => el.children.length === 0
+    );
+
+    if (!items.some(el => el.textContent.trim() === 'Tarihika')) {
+        return;
+    }
+
+    const heading = items.find(
+        el => el.textContent.trim() === 'Language & etymology'
+    );
+
+    if (!heading) return;
+
+    const field = heading.nextElementSibling ||
+                  heading.parentElement.nextElementSibling;
+
+    if (field && field.textContent.trim() === 'Not yet available') {
+        field.style.whiteSpace = 'pre-line';
+        field.textContent =
+            "Timukua (Timucua language)\n\n" +
+            "Strong town. tari ‘strong, firm’ + hika ‘town’.";
+    }
+});
+
+tarihikaSidebarObserver.observe(document.body, {
+    childList: true,
+    subtree: true
 });

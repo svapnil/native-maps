@@ -1,0 +1,1720 @@
+{
+  "source": "timukua-uti",
+  "format": "png",
+  "added": "2026-12-19",
+  "image": {
+    "file": "sources/Timukua Uti (5) (1).png",
+    "width": 12800,
+    "height": 11200,
+    "sha256": "aeebeba7bbaf3eb6b6733f21e303985438fdcd594d58a86cff0d60e456c7ec6c"
+  },
+  "controlPoints": [
+    {
+      "label": "Lake City",
+      "px": 5939.91,
+      "py": 1897.72,
+      "lat": 30.26715271754575,
+      "lon": -82.75461124828836
+    },
+    {
+      "label": "Tampa",
+      "px": 7189.38,
+      "py": 9451.29,
+      "lat": 28.00209278088483,
+      "lon": -82.32708903154571
+    },
+    {
+      "label": "Daytona",
+      "px": 10834.29,
+      "py": 5620.33,
+      "lat": 29.154356858226045,
+      "lon": -81.07890211327916
+    }
+  ],
+  "extraLabels": [
+    {
+      "name": "(Escambé)",
+      "kind": "town",
+      "px": 1505,
+      "py": 1200,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Anhaica)",
+      "kind": "city",
+      "px": 1503,
+      "py": 1331,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Patali)",
+      "kind": "town",
+      "px": 1871,
+      "py": 1212,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Ibitacoko",
+      "kind": "town",
+      "px": 2541,
+      "py": 1581,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Kačipile",
+      "kind": "town",
+      "px": 3917,
+      "py": 318,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Mačaba",
+      "kind": "town",
+      "px": 3599,
+      "py": 1115,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Usačile",
+      "kind": "town",
+      "px": 3237,
+      "py": 1236,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Čamini",
+      "kind": "town",
+      "px": 3181,
+      "py": 1367,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Čuakwín",
+      "kind": "town",
+      "px": 4608,
+      "py": 1418,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Urihika",
+      "kind": "town",
+      "px": 5072,
+      "py": 1265,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Napituka",
+      "kind": "town",
+      "px": 5555,
+      "py": 1564,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Asile",
+      "kind": "town",
+      "px": 2905,
+      "py": 1708,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Tolapatafi",
+      "kind": "town",
+      "px": 2408,
+      "py": 2496,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Potohiriba",
+      "kind": "town",
+      "px": 3723,
+      "py": 1645,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "town",
+      "px": 4676,
+      "py": 2392,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Uriutina",
+      "kind": "town",
+      "px": 5751,
+      "py": 1960,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Aguacaleycuen)",
+      "kind": "town",
+      "px": 5809,
+      "py": 2115,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Tarihika",
+      "kind": "city",
+      "px": 6032,
+      "py": 2120,
+      "anchor": "manual-raster",
+      "notes": "Timukua (Timucua language)\n\nStrong town. tari 'strong, firm' + hika (historical spelling hica) 'town'.\n\nSource: https://en.wiktionary.org/wiki/Appendix:Timucua_word_list\nGranberry, Julian (1993). A Grammar and Dictionary of the Timucua Language, 3rd edition.",
+      "angle": 0
+    },
+    {
+      "name": "Ahoika",
+      "kind": "town",
+      "px": 5933,
+      "py": 2210,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Seloy",
+      "kind": "town",
+      "px": 10150,
+      "py": 2901,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Kale",
+      "kind": "town",
+      "px": 5628,
+      "py": 3176,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Ayakuto",
+      "kind": "town",
+      "px": 5828,
+      "py": 3004,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Čolupaha",
+      "kind": "town",
+      "px": 6612,
+      "py": 3021,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Toloka",
+      "kind": "town",
+      "px": 6872,
+      "py": 3091,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "‘Mala Paz’ Village",
+      "kind": "town",
+      "px": 6814,
+      "py": 3571,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Utinamočana",
+      "kind": "city",
+      "px": 7001,
+      "py": 4027,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Utina",
+      "kind": "town",
+      "px": 9240,
+      "py": 3248,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Koya",
+      "kind": "town",
+      "px": 9337,
+      "py": 3724,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Molona",
+      "kind": "town",
+      "px": 9131,
+      "py": 3758,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Patika",
+      "kind": "town",
+      "px": 9262,
+      "py": 3898,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Čilili",
+      "kind": "town",
+      "px": 9184,
+      "py": 3973,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Kalanay",
+      "kind": "town",
+      "px": 9065,
+      "py": 4352,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Tokoy",
+      "kind": "town",
+      "px": 10256,
+      "py": 3251,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Kofa",
+      "kind": "town",
+      "px": 4848,
+      "py": 5121,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Itaraholata",
+      "kind": "town",
+      "px": 7006,
+      "py": 4588,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Potano",
+      "kind": "town",
+      "px": 7469,
+      "py": 4518,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Akwera",
+      "kind": "town",
+      "px": 8214,
+      "py": 5516,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Enakape",
+      "kind": "town",
+      "px": 9119,
+      "py": 4748,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Edelano",
+      "kind": "town",
+      "px": 9172,
+      "py": 4823,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Mayaca)",
+      "kind": "town",
+      "px": 9548,
+      "py": 5594,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Nokoroko",
+      "kind": "town",
+      "px": 10815,
+      "py": 4876,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Okale",
+      "kind": "town",
+      "px": 6989,
+      "py": 5998,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Abino",
+      "kind": "town",
+      "px": 8360,
+      "py": 5830,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Ukweten",
+      "kind": "town",
+      "px": 7262,
+      "py": 6264,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Tokaste",
+      "kind": "town",
+      "px": 7619,
+      "py": 6822,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Tukuru",
+      "kind": "town",
+      "px": 8679,
+      "py": 6562,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Surukwe",
+      "kind": "town",
+      "px": 11334,
+      "py": 5995,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Atlavata)",
+      "kind": "town",
+      "px": 11486,
+      "py": 7030,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Bisela",
+      "kind": "town",
+      "px": 7384,
+      "py": 7276,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Huriparakusi",
+      "kind": "town",
+      "px": 7828,
+      "py": 7524,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Luka",
+      "kind": "town",
+      "px": 7590,
+      "py": 7698,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Guazoco)",
+      "kind": "town",
+      "px": 7918,
+      "py": 8459,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Perru",
+      "kind": "town",
+      "px": 10740,
+      "py": 7621,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Nokose",
+      "kind": "town",
+      "px": 10356,
+      "py": 8472,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Ouathaqua)",
+      "kind": "town",
+      "px": 12084,
+      "py": 7504,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Ulumay)",
+      "kind": "town",
+      "px": 11984,
+      "py": 8227,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Tocobaga)",
+      "kind": "town",
+      "px": 6132,
+      "py": 9299,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Alafaya",
+      "kind": "town",
+      "px": 7042,
+      "py": 9396,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Pohoy",
+      "kind": "city",
+      "px": 6899,
+      "py": 9615,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Mokoso",
+      "kind": "town",
+      "px": 7054,
+      "py": 9942,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Tanpakaste",
+      "kind": "town",
+      "px": 7507,
+      "py": 9115,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Ronotosasv",
+      "kind": "town",
+      "px": 7257,
+      "py": 9244,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Suliga)",
+      "kind": "town",
+      "px": 9905,
+      "py": 8938,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Jororo)",
+      "kind": "town",
+      "px": 10832,
+      "py": 8962,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Dest)",
+      "kind": "town",
+      "px": 10065,
+      "py": 9316,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Atissimi)",
+      "kind": "town",
+      "px": 10322,
+      "py": 9750,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Pentoaya)",
+      "kind": "town",
+      "px": 12220,
+      "py": 8971,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Mocossou)",
+      "kind": "town",
+      "px": 12385,
+      "py": 9574,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Usita",
+      "kind": "town",
+      "px": 6735,
+      "py": 10539,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Oki-lakni",
+      "kind": "water",
+      "px": 401,
+      "py": 1510,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -48
+    },
+    {
+      "name": "Oki-lakni",
+      "kind": "water",
+      "px": 619,
+      "py": 1384,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -34
+    },
+    {
+      "name": "Oki-lakni",
+      "kind": "water",
+      "px": 842,
+      "py": 1263,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -27
+    },
+    {
+      "name": "Oki-lakni",
+      "kind": "water",
+      "px": 1080,
+      "py": 1224,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -27
+    },
+    {
+      "name": "Oki-lakni",
+      "kind": "water",
+      "px": 1161,
+      "py": 1059,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -55
+    },
+    {
+      "name": "Oki-lakni",
+      "kind": "water",
+      "px": 250,
+      "py": 1754,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -61
+    },
+    {
+      "name": "Oki-lakni",
+      "kind": "water",
+      "px": 282,
+      "py": 2023,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 68
+    },
+    {
+      "name": "Oki-lakni",
+      "kind": "water",
+      "px": 359,
+      "py": 2328,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 84
+    },
+    {
+      "name": "Oki-lakni",
+      "kind": "water",
+      "px": 512,
+      "py": 2571,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 30
+    },
+    {
+      "name": "Wakula",
+      "kind": "water",
+      "px": 1520,
+      "py": 2038,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 36
+    },
+    {
+      "name": "Wakula",
+      "kind": "water",
+      "px": 1682,
+      "py": 2268,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 52
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 3910,
+      "py": 116,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -78
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 3895,
+      "py": 398,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 40
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 4138,
+      "py": 562,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 34
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 4375,
+      "py": 664,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 10
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 4489,
+      "py": 953,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 60
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 4554,
+      "py": 1212,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 27
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 4666,
+      "py": 1401,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 29
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 4958,
+      "py": 1324,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -19
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 5244,
+      "py": 1345,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 30
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 5516,
+      "py": 1491,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 6052,
+      "py": 1064,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 77
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 6209,
+      "py": 1316,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 47
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 6161,
+      "py": 1576,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -38
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 4584,
+      "py": 1776,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -31
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 4501,
+      "py": 2113,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -80
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 4571,
+      "py": 2377,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -88
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 4819,
+      "py": 2450,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 22
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 5059,
+      "py": 2585,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 28
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 5339,
+      "py": 2855,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 79
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 5785,
+      "py": 1650,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 18
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 5460,
+      "py": 3088,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 64
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 5567,
+      "py": 3285,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -59
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 5402,
+      "py": 3542,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -65
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 5358,
+      "py": 3830,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -75
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 5336,
+      "py": 4143,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 65
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 5278,
+      "py": 4445,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -86
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 5186,
+      "py": 4670,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -63
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 5067,
+      "py": 4879,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -18
+    },
+    {
+      "name": "(Guacara)",
+      "kind": "water",
+      "px": 4858,
+      "py": 5075,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 25
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 6013,
+      "py": 6099,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -38
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 6188,
+      "py": 6051,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 13
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 6389,
+      "py": 6075,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -76
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 6600,
+      "py": 5990,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 6846,
+      "py": 6017,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 48
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 7032,
+      "py": 6124,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 18
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 7197,
+      "py": 6216,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 30
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 7333,
+      "py": 6444,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 64
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 7486,
+      "py": 6630,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 18
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 7609,
+      "py": 6761,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 84
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 7554,
+      "py": 6953,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -22
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 7418,
+      "py": 7113,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 89
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 7410,
+      "py": 7381,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 48
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 7529,
+      "py": 7565,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 55
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 7544,
+      "py": 7810,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 70
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 7753,
+      "py": 7904,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 68
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 7692,
+      "py": 8040,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 25
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 7765,
+      "py": 8241,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 48
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 7840,
+      "py": 8440,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 80
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 8080,
+      "py": 8401,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Uti-rakkuce",
+      "kind": "water",
+      "px": 8381,
+      "py": 8362,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -20
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9153,
+      "py": 2767,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 39
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9298,
+      "py": 3035,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -38
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9361,
+      "py": 3333,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 56
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9442,
+      "py": 3619,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -87
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9306,
+      "py": 3779,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -9
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9235,
+      "py": 3954,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 78
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9252,
+      "py": 4160,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -22
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9039,
+      "py": 4218,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -52
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9075,
+      "py": 4438,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 86
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9065,
+      "py": 4656,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 72
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9155,
+      "py": 4876,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 75
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9262,
+      "py": 5061,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 58
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9366,
+      "py": 5318,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 64
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9546,
+      "py": 5642,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 64
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9672,
+      "py": 5825,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -17
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9825,
+      "py": 6012,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 36
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9888,
+      "py": 6672,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -40
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9847,
+      "py": 6904,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -87
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9769,
+      "py": 7091,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -22
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 9994,
+      "py": 6172,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 37
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 10021,
+      "py": 6390,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 86
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 10072,
+      "py": 6659,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 32
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 10266,
+      "py": 6735,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 8
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 10504,
+      "py": 6827,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 10
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 10686,
+      "py": 6773,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -59
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 10832,
+      "py": 6752,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 22
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 10902,
+      "py": 6926,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 84
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 10990,
+      "py": 7147,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 64
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 11046,
+      "py": 7366,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 63
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 11160,
+      "py": 7562,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 61
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 11291,
+      "py": 7708,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 12
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 11356,
+      "py": 7972,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -76
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 11383,
+      "py": 8188,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 66
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 11542,
+      "py": 8338,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 15
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 11562,
+      "py": 8542,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -63
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 11521,
+      "py": 8775,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 39
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 11708,
+      "py": 8889,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 28
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 11787,
+      "py": 9117,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -87
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 11640,
+      "py": 9367,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 77
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 11724,
+      "py": 9602,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 89
+    },
+    {
+      "name": "Uē-vlakv",
+      "kind": "water",
+      "px": 11724,
+      "py": 9912,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 89
+    },
+    {
+      "name": "Uti-aklowvhv",
+      "kind": "water",
+      "px": 8542,
+      "py": 4408,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -30
+    },
+    {
+      "name": "Uti-aklowvhv",
+      "kind": "water",
+      "px": 8355,
+      "py": 4639,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -78
+    },
+    {
+      "name": "Uti-aklowvhv",
+      "kind": "water",
+      "px": 8442,
+      "py": 5044,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -87
+    },
+    {
+      "name": "Uti-aklowvhv",
+      "kind": "water",
+      "px": 8287,
+      "py": 5267,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -43
+    },
+    {
+      "name": "Uti-aklowvhv",
+      "kind": "water",
+      "px": 8158,
+      "py": 5514,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 89
+    },
+    {
+      "name": "Uti-aklowvhv",
+      "kind": "water",
+      "px": 8282,
+      "py": 5715,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 82
+    },
+    {
+      "name": "Uti-aklowvhv",
+      "kind": "water",
+      "px": 8747,
+      "py": 4520,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 38
+    },
+    {
+      "name": "Uti-aklowvhv",
+      "kind": "water",
+      "px": 8983,
+      "py": 4542,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 15
+    },
+    {
+      "name": "Uti-aklowvhv",
+      "kind": "water",
+      "px": 8493,
+      "py": 5881,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 30
+    },
+    {
+      "name": "Uti-aklowvhv",
+      "kind": "water",
+      "px": 8606,
+      "py": 6158,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 63
+    },
+    {
+      "name": "Ēkvnv-like-hvcce",
+      "kind": "water",
+      "px": 10747,
+      "py": 7211,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 10
+    },
+    {
+      "name": "Ēkvnv-like-hvcce",
+      "kind": "water",
+      "px": 10468,
+      "py": 7390,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -29
+    },
+    {
+      "name": "Ēkvnv-like-hvcce",
+      "kind": "water",
+      "px": 10290,
+      "py": 7560,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": -10
+    },
+    {
+      "name": "Vhvpapkv",
+      "kind": "water",
+      "px": 9242,
+      "py": 7385,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    },
+    {
+      "name": "Tohopkalikv",
+      "kind": "water",
+      "px": 9905,
+      "py": 8795,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 90
+    },
+    {
+      "name": "Uti-ohyvkvpkv",
+      "kind": "water",
+      "px": 9855,
+      "py": 10092,
+      "anchor": "manual-raster",
+      "notes": "Visually transcribed from original PNG",
+      "angle": 0
+    }
+  ],
+  "notes": "Regional Indigenous placename map visually transcribed from Timukua Uti PNG."
+}

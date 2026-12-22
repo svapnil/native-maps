@@ -16406,7 +16406,7 @@
     },
     {
       "name": "Tarihika",
-      "kind": "town",
+      "kind": "city",
       "px": 14399.5,
       "py": 9808,
       "style": {
@@ -16418,7 +16418,8 @@
           0
         ]
       },
-      "layer": "Tarihika"
+      "layer": "Tarihika",
+      "notes": "Timukua (Timucua language)\n\nStrong town. tari 'strong, firm' + hika (historical spelling hica) 'town'.\n\nSource: https://en.wiktionary.org/wiki/Appendix:Timucua_word_list\nGranberry, Julian (1993). A Grammar and Dictionary of the Timucua Language, 3rd edition."
     },
     {
       "name": "Asile",
@@ -18802,7 +18803,10 @@
           0
         ]
       },
-      "layer": "Cochecho"
+      "layer": "Cochecho",
+      "lat": 43.1962,
+      "lon": -70.874,
+      "notes": "Abenaki placename meaning 'rapidly foaming water', referring to Cochecho Falls. Label anchored near the historical falls in the downtown core.\n\nSource: Wells Reserve at Laudholm. Cochecho River. https://wellsreserve.org/conservation/in-your-community/rivers-and-streams/cochecho-river"
     },
     {
       "name": "Sɑkóhki",
@@ -31219,22 +31223,6 @@
         ]
       },
       "layer": "Auia"
-    },
-    {
-      "name": "Roanoke",
-      "kind": "region",
-      "px": 15359.5,
-      "py": 8880,
-      "style": {
-        "font": "Roboto-Regular",
-        "size": 17,
-        "color": [
-          0,
-          0,
-          0
-        ]
-      },
-      "layer": "Roanoke"
     },
     {
       "name": "Nôtukut",

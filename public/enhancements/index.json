@@ -1,0 +1,458 @@
+{
+  "5560dec2b8bfb934c2064c2604c99d564806cbb3c1659e97cd943f7916efee7b": [
+    "Mparntwe",
+    "town",
+    -23.70186,
+    133.89863
+  ],
+  "d256fd8324314ecc013e86db2a9df663335f06d311d723dbb5bfd1c63730a590": [
+    "Winnacunnet",
+    "town",
+    42.93759,
+    -70.83894
+  ],
+  "be9dc37e4e79125661295afe0c11d1636ae0d233ea9b3e7dc435dca53499ba09": [
+    "Šəwanháki\nMetouac",
+    "region",
+    40.81,
+    -73.02
+  ],
+  "aia-trang": [
+    "Aia Trang\nꨀꨳꨩ ꨓꨴꩃ",
+    "city",
+    12.2451,
+    109.1943
+  ],
+  "buon-ama-y-thuot": [
+    "Ƀuôn Ama Y Thuôt",
+    "city",
+    12.6667,
+    108.05
+  ],
+  "da-lac": [
+    "Dà Làc",
+    "city",
+    11.9404,
+    108.4583
+  ],
+  "viet-ha-noi": [
+    "Hà Nội",
+    "city",
+    21.0285,
+    105.8542
+  ],
+  "viet-hai-phong": [
+    "Hải Phòng",
+    "city",
+    20.8449,
+    106.6881
+  ],
+  "viet-hai-duong": [
+    "Hải Dương",
+    "town",
+    20.9373,
+    106.3146
+  ],
+  "viet-bac-ninh": [
+    "Bắc Ninh",
+    "town",
+    21.1861,
+    106.0763
+  ],
+  "viet-hung-yen": [
+    "Hưng Yên",
+    "town",
+    20.6464,
+    106.0511
+  ],
+  "viet-thai-binh": [
+    "Thái Bình",
+    "town",
+    20.4463,
+    106.3366
+  ],
+  "viet-nam-dinh": [
+    "Nam Định",
+    "town",
+    20.4388,
+    106.1621
+  ],
+  "viet-ninh-binh": [
+    "Ninh Bình",
+    "town",
+    20.2506,
+    105.9745
+  ],
+  "viet-phu-ly": [
+    "Phủ Lý",
+    "town",
+    20.5411,
+    105.9139
+  ],
+  "viet-vinh-yen": [
+    "Vĩnh Yên",
+    "town",
+    21.3089,
+    105.6049
+  ],
+  "viet-son-tay": [
+    "Sơn Tây",
+    "town",
+    21.1406,
+    105.5047
+  ],
+  "viet-tu-son": [
+    "Từ Sơn",
+    "town",
+    21.1192,
+    105.9603
+  ],
+  "sinitic-beijing": [
+    "Běijīng\n北京",
+    "city",
+    39.9042,
+    116.4074
+  ],
+  "sinitic-shanghai": [
+    "Zaon6 He3\n上海",
+    "city",
+    31.2304,
+    121.4737
+  ],
+  "korea-seoul": [
+    "Seoul\n서울",
+    "city",
+    37.5665,
+    126.978
+  ],
+  "korea-busan": [
+    "Busan\n부산",
+    "city",
+    35.1796,
+    129.0756
+  ],
+  "korea-incheon": [
+    "Incheon\n인천",
+    "city",
+    37.4563,
+    126.7052
+  ],
+  "korea-daegu": [
+    "Daegu\n대구",
+    "city",
+    35.8714,
+    128.6014
+  ],
+  "korea-daejeon": [
+    "Daejeon\n대전",
+    "city",
+    36.3504,
+    127.3845
+  ],
+  "korea-gwangju": [
+    "Gwangju\n광주",
+    "city",
+    35.1595,
+    126.8526
+  ],
+  "korea-ulsan": [
+    "Ulsan\n울산",
+    "city",
+    35.5384,
+    129.3114
+  ],
+  "korea-jeju": [
+    "Jeju\n제주",
+    "city",
+    33.4996,
+    126.5312
+  ],
+  "korea-pyeongyang": [
+    "Pyeongyang\n평양",
+    "city",
+    39.0392,
+    125.7625
+  ],
+  "korea-kaesong": [
+    "Gaeseong\n개성",
+    "town",
+    37.9714,
+    126.5544
+  ],
+  "korea-hamhung": [
+    "Hamheung\n함흥",
+    "city",
+    39.9183,
+    127.5364
+  ],
+  "korea-cheongjin": [
+    "Cheongjin\n청진",
+    "city",
+    41.7956,
+    129.7758
+  ],
+  "korea-sinuiju": [
+    "Sineuiju\n신의주",
+    "city",
+    40.1006,
+    124.3981
+  ],
+  "korea-wonsan": [
+    "Wonsan\n원산",
+    "city",
+    39.1528,
+    127.4434
+  ],
+  "korea-nampo": [
+    "Nampo\n남포",
+    "city",
+    38.7375,
+    125.4078
+  ],
+  "korea-sariwon": [
+    "Sariwon\n사리원",
+    "city",
+    38.50778,
+    125.75444
+  ],
+  "korea-haeju": [
+    "Haeju\n해주",
+    "city",
+    38.05,
+    125.717
+  ],
+  "korea-hyesan": [
+    "Hyesan\n혜산",
+    "city",
+    41.4,
+    128.183
+  ],
+  "korea-ganggye": [
+    "Ganggye\n강계",
+    "city",
+    40.9667,
+    126.6
+  ],
+  "korea-guseong": [
+    "Guseong\n구성",
+    "town",
+    39.9833,
+    125.25
+  ],
+  "korea-huicheon": [
+    "Heuicheon\n희천",
+    "town",
+    40.1707,
+    126.2761
+  ],
+  "korea-gimchaek": [
+    "Gimchaek\n김책",
+    "town",
+    40.6667,
+    129.2
+  ],
+  "korea-dancheon": [
+    "Dancheon\n단천",
+    "town",
+    40.458,
+    128.911
+  ],
+  "korea-sinpo": [
+    "Sinpo\n신포",
+    "town",
+    40.0333,
+    128.1833
+  ],
+  "korea-anju": [
+    "Anju\n안주",
+    "town",
+    39.6167,
+    125.65
+  ],
+  "korea-samjiyeon": [
+    "Samjiyeon\n삼지연",
+    "town",
+    41.8167,
+    128.3167
+  ],
+  "korea-yangdeok": [
+    "Yangdeok\n양덕",
+    "town",
+    39.1667,
+    126.8333
+  ],
+  "korea-singye": [
+    "Singye\n신계",
+    "town",
+    38.5,
+    126.5333
+  ],
+  "korea-pyeonggang": [
+    "Pyeonggang\n평강",
+    "town",
+    38.4,
+    127.3
+  ],
+  "korea-suwon": [
+    "Suwon\n수원",
+    "city",
+    37.2636,
+    127.0286
+  ],
+  "korea-jeonju": [
+    "Jeonju\n전주",
+    "city",
+    35.8242,
+    127.148
+  ],
+  "korea-cheongju": [
+    "Cheongju\n청주",
+    "city",
+    36.6424,
+    127.489
+  ],
+  "korea-chuncheon": [
+    "Chuncheon\n춘천",
+    "city",
+    37.8813,
+    127.7298
+  ],
+  "korea-gangneung": [
+    "Gangneung\n강릉",
+    "town",
+    37.7519,
+    128.8761
+  ],
+  "korea-andong": [
+    "Andong\n안동",
+    "town",
+    36.5684,
+    128.7294
+  ],
+  "korea-gyeongju": [
+    "Gyeongju\n경주",
+    "town",
+    35.8562,
+    129.2247
+  ],
+  "korea-mokpo": [
+    "Mokpo\n목포",
+    "town",
+    34.8118,
+    126.3922
+  ],
+  "korea-jinju": [
+    "Jinju\n진주",
+    "town",
+    35.1803,
+    128.1076
+  ],
+  "korea-suncheon": [
+    "Suncheon\n순천",
+    "town",
+    34.9506,
+    127.4872
+  ],
+  "korea-sokcho": [
+    "Sokcho\n속초",
+    "town",
+    38.207,
+    128.5918
+  ],
+  "korea-buyeo": [
+    "Buyeo\n부여",
+    "town",
+    36.2757,
+    126.9101
+  ],
+  "korea-danyang": [
+    "Danyang\n단양",
+    "town",
+    36.9845,
+    128.3655
+  ],
+  "korea-boseong": [
+    "Boseong\n보성",
+    "town",
+    34.7715,
+    127.0801
+  ],
+  "korea-namhae": [
+    "Namhae\n남해",
+    "town",
+    34.8376,
+    127.8925
+  ],
+  "cantonese-hong-kong": [
+    "Hoeng1 Gong2\n香港",
+    "city",
+    22.3193,
+    114.1694
+  ],
+  "cantonese-guangdong": [
+    "Gwong2 Dung1\n廣東",
+    "region",
+    23.65,
+    113.75
+  ],
+  "cantonese-guangzhou": [
+    "Gwong2 Zau1\n廣州",
+    "city",
+    23.1291,
+    113.2644
+  ],
+  "taiwan-malysyakkaw": [
+    "Malysyakkaw",
+    "city",
+    25.0339,
+    121.5645
+  ],
+  "taiwan-ki-irigan": [
+    "Ki-Irigan",
+    "neighborhood",
+    25.1209,
+    121.506
+  ],
+  "taiwan-bangka-monga": [
+    "Bangka / Monga",
+    "neighborhood",
+    25.0368,
+    121.4998
+  ],
+  "taiwan-chiron": [
+    "Chiron",
+    "town",
+    24.9994,
+    121.4989
+  ],
+  "taiwan-daiwan": [
+    "Daiwan",
+    "neighborhood",
+    25.0334,
+    121.5435
+  ],
+  "vietnam-yagrai": [
+    "Yăgrai",
+    "town",
+    11.9833,
+    107.7
+  ],
+  "vietnam-ndjreng": [
+    "N'Djrềng",
+    "town",
+    11.5778,
+    108.0751
+  ],
+  "vietnam-blao": [
+    "B'Lao",
+    "town",
+    11.5306,
+    107.778
+  ],
+  "vietnam-cri-banoi": [
+    "Cri Banoi",
+    "water",
+    13.795,
+    109.255
+  ]
+}

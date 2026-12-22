@@ -75,6 +75,11 @@ export const LABEL_LAYER_IDS = KINDS.map((k) => `places-${k.kind}`);
 // Cartographic hierarchy overrides.
 // These affect rendering only, not the research database.
 const PLACE_PRIORITY = {
+  "Beṅgaḷūru\nಬೆಂಗಳೂರು": { kind: "city", priority: -30, early: true },
+  "Tarihika": { kind: "town", priority: -20, early: true },
+  "Haidarābād\nహైదరాబాద్\nحیدرآباد": { kind: "city", priority: -30, early: true },
+  "Ceṉṉai\nசென்னை": { kind: "city", priority: -20, early: true },
+  "Niineniiniicie": { kind: "city", priority: 0, early: true },
   "Matzouka\nΜατζούκα": { kind: "city", priority: 10, early: true },
   "Trapezounta\nΤραπεζούντα": { kind: "city", priority: -100, early: true },
   "T’amt’ra\nტამტრა\nTrebizond\nΤραπεζούντα": { kind: "city", priority: -100, early: true },
@@ -232,7 +237,14 @@ export function addPlaceLabels(map, data) {
   const rankedData = {
     ...data,
     features: data.features.map((f) => {
-      const override = PLACE_PRIORITY[f.properties.name];
+      const name = f.properties.name || "";
+    const regexOverride =
+      /(?:^|\n)(Haidarābād|Hyderabad|హైదరాబాద్)(?:\n|$)/i.test(name)
+        ? { kind: "city", priority: -20, early: true }
+      : /(?:^|\n)(Sikindrābād|Secunderabad|సికింద్రాబాద్)(?:\n|$)/i.test(name)
+        ? { kind: "city", priority: 2, early: true }
+      : null;
+    const override = PLACE_PRIORITY[name] ?? regexOverride;
 
       f = {
         ...f,

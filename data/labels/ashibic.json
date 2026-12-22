@@ -1,0 +1,15 @@
+{
+  "source": "ashibic",
+  "added": "2026-12-19",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Ashibic",
+      "kind": "neighborhood",
+      "lat": 40.7114,
+      "lon": -74.0051,
+      "angle": 0,
+      "notes": "Historical Indigenous landscape name in Lower Manhattan. A former narrow ridge or cliff north of Beekman Street, overlooking a marsh. Both features were subsequently obliterated by development.\n\nApproximate location reconstructed near present-day Pace University, Park Row and Frankfort Street. The precise historical extent is uncertain.\n\nSource: https://www.academia.edu/30185591/Introduction_and_Notes_to_1845_Gowans_edition_of_Daniel_Dentons_A_Brief_Description_of_New_York_1670_"
+    }
+  ]
+}

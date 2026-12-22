@@ -3324,7 +3324,7 @@
     },
     {
       "name": "Niineniiniicie",
-      "kind": "water",
+      "kind": "city",
       "px": 5248,
       "py": 3422,
       "angle": -31.6,
@@ -5684,7 +5684,8 @@
           0
         ]
       },
-      "layer": "Tarihika"
+      "layer": "Tarihika",
+      "notes": "Timukua (Timucua language)\n\nStrong town. tari 'strong, firm' + hika (historical spelling hica) 'town'.\n\nSource: https://en.wiktionary.org/wiki/Appendix:Timucua_word_list\nGranberry, Julian (1993). A Grammar and Dictionary of the Timucua Language, 3rd edition."
     },
     {
       "name": "Oki Molki",

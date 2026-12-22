@@ -1,0 +1,15 @@
+{
+  "source": "paggank",
+  "added": "2026-12-19",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Paggank",
+      "kind": "neighborhood",
+      "lat": 40.6919,
+      "lon": -74.0158,
+      "angle": 0,
+      "notes": "Indigenous name of Governors Island, New York Harbor. Also recorded as Pagganck. Etymology unresolved."
+    }
+  ]
+}

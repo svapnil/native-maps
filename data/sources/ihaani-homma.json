@@ -1,0 +1,208 @@
+{
+  "psd": "sources/Ihaani Homma (2) (4) (1) (4) (2) (1).psd",
+  "added": "2026-12-19T23:05:03Z",
+  "kinds": [
+    {
+      "kind": "water",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        129,
+        198
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 140,
+      "examples": [
+        "Kvlvpe-hvcce @2012,5438",
+        "Kvpe-hvcce @1707,5460",
+        "<O-fuc-shee> @1616,5535",
+        "<La-cas-sau> @1282,5463",
+        "<Noo-coo-se-che-pau> @1426,5508"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 40,
+      "examples": [
+        "Oki Timtihkachi @1025,4962",
+        "Ihaani Itabatli @1266,5346",
+        "Atvse @1688,5318",
+        "Noyakv @2900,3227",
+        "Akfvske Nene @3920,3536"
+      ],
+      "suggestedFrom": "illahee"
+    },
+    {
+      "kind": "town",
+      "font": "DejaVuSans",
+      "color": [
+        77,
+        77,
+        84
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 16,
+      "examples": [
+        "⟨Sam-bel-lau⟩ @1103,5250",
+        "⟨Hook-choi-oo-chee⟩ @892,5047",
+        "⟨Mook-lau-sau⟩ @1065,5332",
+        "⟨Coo-sau-dee⟩ @635,5264",
+        "⟨We-atlo-me-ko⟩ @4514,5053"
+      ],
+      "suggestedFrom": "tsenacommacah-wobanaki"
+    },
+    {
+      "kind": "neighborhood",
+      "font": "Roboto-Bold",
+      "color": [
+        121,
+        121,
+        132
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 3,
+      "examples": [
+        "OCHA APOFA @1016,5002",
+        "REWAHLE @1403,5394",
+        "YOFALV TVLVHASSE @4247,7216"
+      ],
+      "suggestedFrom": "illahee"
+    },
+    {
+      "kind": "neighborhood",
+      "font": "DejaVuSans-Bold",
+      "color": [
+        121,
+        121,
+        132
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 3,
+      "examples": [
+        "⟨PAU-WAC-TA⟩ @641,5601",
+        "⟨TOOSEEHATCHEE⟩ @1298,5374",
+        "⟨AT-LAU-GEE⟩ @623,5721"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 29,
+      "maxSize": 31,
+      "count": 2,
+      "examples": [
+        "Ihaani Homma @747,5512",
+        "Taskēke @4577,5292"
+      ],
+      "suggestedFrom": "illahee"
+    },
+    {
+      "kind": "park",
+      "font": "Roboto-Regular",
+      "color": [
+        15,
+        77,
+        15
+      ],
+      "minSize": 24,
+      "maxSize": 26,
+      "count": 1,
+      "examples": [
+        "Hvlwē/ Chaha @2127,1641"
+      ],
+      "suggestedFrom": "myaamionki"
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [],
+  "controlPoints": [
+    {
+      "px": 1078.0,
+      "py": 672.0,
+      "lat": 33.77377704,
+      "lon": -86.19139507,
+      "note": "Automated hydrographic alignment — OpenStreetMap / Geofabrik"
+    },
+    {
+      "px": 2695.0,
+      "py": 1008.0,
+      "lat": 33.67781689,
+      "lon": -85.6361396,
+      "note": "Automated hydrographic alignment — OpenStreetMap / Geofabrik"
+    },
+    {
+      "px": 1372.0,
+      "py": 2352.0,
+      "lat": 33.29290566,
+      "lon": -86.09043953,
+      "note": "Automated hydrographic alignment — OpenStreetMap / Geofabrik"
+    },
+    {
+      "px": 2352.0,
+      "py": 3528.0,
+      "lat": 32.95470884,
+      "lon": -85.75392106,
+      "note": "Automated hydrographic alignment — OpenStreetMap / Geofabrik"
+    },
+    {
+      "px": 4018.0,
+      "py": 3360.0,
+      "lat": 33.00310237,
+      "lon": -85.18183966,
+      "note": "Automated hydrographic alignment — OpenStreetMap / Geofabrik"
+    },
+    {
+      "px": 735.0,
+      "py": 5040.0,
+      "lat": 32.51797644,
+      "lon": -86.30917654,
+      "note": "Automated hydrographic alignment — OpenStreetMap / Geofabrik"
+    },
+    {
+      "px": 2205.0,
+      "py": 5208.0,
+      "lat": 32.4693187,
+      "lon": -85.80439883,
+      "note": "Automated hydrographic alignment — OpenStreetMap / Geofabrik"
+    },
+    {
+      "px": 4312.0,
+      "py": 5460.0,
+      "lat": 32.39628276,
+      "lon": -85.08088412,
+      "note": "Automated hydrographic alignment — OpenStreetMap / Geofabrik"
+    },
+    {
+      "px": 3528.0,
+      "py": 7056.0,
+      "lat": 31.93235185,
+      "lon": -85.3500989,
+      "note": "Automated hydrographic alignment — OpenStreetMap / Geofabrik"
+    },
+    {
+      "px": 4312.0,
+      "py": 7812.0,
+      "lat": 31.71177267,
+      "lon": -85.08088412,
+      "note": "Automated hydrographic alignment — OpenStreetMap / Geofabrik"
+    }
+  ]
+}

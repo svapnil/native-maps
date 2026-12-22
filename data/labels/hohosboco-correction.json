@@ -1,0 +1,23 @@
+{
+  "source": "hohosboco-correction",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Hohosboco",
+      "kind": "water",
+      "angle": 65.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Hohosboco",
+      "lat": 40.6549,
+      "lon": -73.8581
+    }
+  ]
+}
