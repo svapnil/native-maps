@@ -454,5 +454,437 @@
     "water",
     13.795,
     109.255
+  ],
+  "iran-sinendec": [
+    "Sine\nسنە",
+    "city",
+    35.3144,
+    46.9923
+  ],
+  "iran-kirmashan": [
+    "Kirmaşan\nکرماشان",
+    "city",
+    34.3142,
+    47.065
+  ],
+  "iran-hamadan": [
+    "Hemedan\nهەمەدان",
+    "city",
+    34.7983,
+    48.5148
+  ],
+  "iran-zahedan": [
+    "Zāhedān",
+    "city",
+    29.4963,
+    60.8629
+  ],
+  "iran-chahbar": [
+    "Chahbār",
+    "town",
+    25.2919,
+    60.643
+  ],
+  "iran-jarun": [
+    "Jārūn\nجارون",
+    "city",
+    27.1832,
+    56.2666
+  ],
+  "persian-iran-arak": [
+    "Arāk\nاراک",
+    "city",
+    34.0917,
+    49.6892
+  ],
+  "persian-iran-kashan": [
+    "Kāshān\nکاشان",
+    "town",
+    33.985,
+    51.41
+  ],
+  "persian-iran-esfahan": [
+    "Esfahān\nاصفهان",
+    "city",
+    32.6546,
+    51.668
+  ],
+  "persian-iran-yazd": [
+    "Yazd\nیزد",
+    "city",
+    31.8974,
+    54.3569
+  ],
+  "persian-iran-kerman": [
+    "Kermān\nکرمان",
+    "city",
+    30.2832,
+    57.0788
+  ],
+  "persian-iran-birjand": [
+    "Bīrjand\nبیرجند",
+    "town",
+    32.8663,
+    59.2211
+  ],
+  "persian-iran-sabzevar": [
+    "Sabzevār\nسبزوار",
+    "town",
+    36.2126,
+    57.6819
+  ],
+  "persian-iran-mashhad": [
+    "Mashhad\nمشهد",
+    "city",
+    36.2972,
+    59.6067
+  ],
+  "persian-iran-shiraz": [
+    "Shīrāz\nشیراز",
+    "city",
+    29.5918,
+    52.5837
+  ],
+  "persian-iran-qom": [
+    "Qom\nقم",
+    "city",
+    34.6416,
+    50.8746
+  ],
+  "turkmen-ashgabat": [
+    "Aşgabat",
+    "city",
+    37.95,
+    58.3833
+  ],
+  "turkmen-charjew": [
+    "Çärjew",
+    "city",
+    39.0733,
+    63.5786
+  ],
+  "turkmen-dashoguz": [
+    "Daşoguz",
+    "city",
+    41.8363,
+    59.9666
+  ],
+  "turkmen-mary": [
+    "Mary",
+    "city",
+    37.5938,
+    61.8303
+  ],
+  "turkmen-nebitdag": [
+    "Nebitdag",
+    "city",
+    39.5108,
+    54.3671
+  ],
+  "turkmen-shagadam": [
+    "Şagadam",
+    "city",
+    40.0222,
+    52.9552
+  ],
+  "turkmen-bayramaly": [
+    "Baýramaly",
+    "city",
+    37.6185,
+    62.1672
+  ],
+  "turkmen-gyzylarbat": [
+    "Gyzylarbat",
+    "city",
+    38.9764,
+    56.2758
+  ],
+  "turkmen-gazanjyk": [
+    "Gazanjyk",
+    "town",
+    39.2446,
+    55.5154
+  ],
+  "turkmen-baherden": [
+    "Bäherden",
+    "town",
+    38.4362,
+    57.4316
+  ],
+  "turkmen-gokdepe": [
+    "Gökdepe",
+    "town",
+    38.1586,
+    57.9607
+  ],
+  "turkmen-kaka": [
+    "Kaka",
+    "town",
+    37.3482,
+    59.6143
+  ],
+  "turkmen-anew": [
+    "Änew",
+    "town",
+    37.8875,
+    58.516
+  ],
+  "turkmen-tejen": [
+    "Tejen",
+    "town",
+    37.3834,
+    60.5055
+  ],
+  "turkmen-sarahs": [
+    "Sarahs",
+    "town",
+    36.5237,
+    61.2152
+  ],
+  "turkmen-yoloten": [
+    "Ýolöten",
+    "town",
+    37.2989,
+    62.3598
+  ],
+  "turkmen-kerki": [
+    "Kerki",
+    "town",
+    37.8357,
+    65.2106
+  ],
+  "turkmen-danew": [
+    "Dänew",
+    "town",
+    39.2616,
+    63.1828
+  ],
+  "turkmen-darganata": [
+    "Darganata",
+    "town",
+    40.467,
+    62.283
+  ],
+  "turkmen-koneurgenc": [
+    "Köneürgenç",
+    "town",
+    42.3277,
+    59.1544
+  ],
+  "turkmen-yylanly": [
+    "Ýylanly",
+    "town",
+    41.8333,
+    59.65
+  ],
+  "turkmen-boldumsaz": [
+    "Boldumsaz",
+    "town",
+    42.1282,
+    59.671
+  ],
+  "turkmen-tazebazar": [
+    "Täzebazar",
+    "town",
+    41.827,
+    59.943
+  ],
+  "turkmen-gowurdak": [
+    "Gowurdak",
+    "town",
+    37.8124,
+    66.0466
+  ],
+  "vietnam-ploi-kodur": [
+    "Plơi Kơdưr",
+    "town",
+    13.9833,
+    108.0
+  ],
+  "vietnam-kon-tum": [
+    "Kon Tum",
+    "town",
+    14.3545,
+    108.0076
+  ],
+  "vietnam-hue": [
+    "Hue\nꨨꨶꨮ",
+    "city",
+    16.4637,
+    107.5909
+  ],
+  "vietnam-agrih": [
+    "Agrih\nꨀꨈꨴꨪꩍ",
+    "city",
+    16.0544,
+    108.2022
+  ],
+  "vietnam-kamlin": [
+    "Kamlin\nꨆꨠꨵꨪꩆ",
+    "town",
+    11.9167,
+    109.1486
+  ],
+  "vietnam-nrang": [
+    "Nrang\nꨗꨴꩃ",
+    "town",
+    11.56802,
+    108.98935
+  ],
+  "vietnam-kunyen": [
+    "Kunyen\nꨆꨭꨐꨮꩆ",
+    "city",
+    13.782,
+    109.219
+  ],
+  "khmer-phnom-penh": [
+    "Phnom Penh\nភ្នំពេញ",
+    "city",
+    11.5564,
+    104.9282
+  ],
+  "khmer-siem-reap": [
+    "Siem Reap\nសៀមរាប",
+    "city",
+    13.3633,
+    103.8564
+  ],
+  "khmer-battambang": [
+    "Battambang\nបាត់ដំបង",
+    "city",
+    13.0957,
+    103.2022
+  ],
+  "khmer-kampong-cham": [
+    "Kampong Cham\nកំពង់ចាម",
+    "city",
+    11.9934,
+    105.4635
+  ],
+  "khmer-kampong-som": [
+    "Kampong Som\nកំពង់សោម",
+    "city",
+    10.6253,
+    103.5234
+  ],
+  "khmer-serei-saophoan": [
+    "Serei Saophoan\nសិរីសោភ័ណ",
+    "town",
+    13.5859,
+    102.9737
+  ],
+  "khmer-kampong-thom": [
+    "Kampong Thom\nកំពង់ធំ",
+    "town",
+    12.7111,
+    104.8887
+  ],
+  "khmer-kampong-chhnang": [
+    "Kampong Chhnang\nកំពង់ឆ្នាំង",
+    "town",
+    12.25,
+    104.6667
+  ],
+  "khmer-kampong-speu": [
+    "Kampong Speu\nកំពង់ស្ពឺ",
+    "town",
+    11.4533,
+    104.5208
+  ],
+  "khmer-pursat": [
+    "Pursat\nពោធិ៍សាត់",
+    "town",
+    12.5388,
+    103.9192
+  ],
+  "khmer-kampot": [
+    "Kampot\nកំពត",
+    "town",
+    10.6104,
+    104.1815
+  ],
+  "khmer-kep": [
+    "Kep\nកែប",
+    "town",
+    10.4829,
+    104.3167
+  ],
+  "khmer-takeo": [
+    "Takeo\nតាកែវ",
+    "town",
+    10.9908,
+    104.785
+  ],
+  "khmer-prey-veng": [
+    "Prey Veng\nព្រៃវែង",
+    "town",
+    11.4868,
+    105.3253
+  ],
+  "khmer-svay-rieng": [
+    "Svay Rieng\nស្វាយរៀង",
+    "town",
+    11.0878,
+    105.7994
+  ],
+  "khmer-kracheh": [
+    "Kracheh\nក្រចេះ",
+    "town",
+    12.4881,
+    106.0188
+  ],
+  "khmer-samraong": [
+    "Samraong\nសំរោង",
+    "town",
+    14.1817,
+    103.5176
+  ],
+  "khmer-ta-khmau": [
+    "Ta Khmau\nតាខ្មៅ",
+    "town",
+    11.4833,
+    104.95
+  ],
+  "khmer-pailin": [
+    "Pailin\nប៉ៃលិន",
+    "town",
+    12.8489,
+    102.6093
+  ],
+  "khmer-paoy-paet": [
+    "Paoy Paet\nប៉ោយប៉ែត",
+    "town",
+    13.6581,
+    102.5639
+  ],
+  "khmer-bavet": [
+    "Bavet\nបាវិត",
+    "town",
+    11.065,
+    106.146
+  ],
+  "khmer-neak-loeang": [
+    "Neak Loeang\nអ្នកលឿង",
+    "town",
+    11.2667,
+    105.2833
+  ],
+  "khmer-suong": [
+    "Suong\nសួង",
+    "town",
+    11.9118,
+    105.6582
+  ],
+  "khmer-angkor-borei": [
+    "Angkor Borei\nអង្គរបុរី",
+    "town",
+    10.9833,
+    104.9833
+  ],
+  "khmer-tonle-sap": [
+    "Tonle Sap\nទន្លេសាប",
+    "water",
+    12.85,
+    104.05
   ]
 }

@@ -32,6 +32,48 @@
       "lat": 13.795,
       "lon": 109.255,
       "angle": 0
+    },
+    {
+      "name": "Plơi Kơdưr",
+      "kind": "town",
+      "lat": 13.9833,
+      "lon": 108.0,
+      "angle": 0
+    },
+    {
+      "name": "Hue\nꨨꨶꨮ",
+      "kind": "city",
+      "lat": 16.4637,
+      "lon": 107.5909,
+      "angle": 0
+    },
+    {
+      "name": "Agrih\nꨀꨈꨴꨪꩍ",
+      "kind": "city",
+      "lat": 16.0544,
+      "lon": 108.2022,
+      "angle": 0
+    },
+    {
+      "name": "Nrang\nꨗꨴꩃ",
+      "kind": "town",
+      "lat": 11.56802,
+      "lon": 108.98935,
+      "angle": 0
+    },
+    {
+      "name": "Kamlin\nꨆꨠꨵꨪꩆ",
+      "kind": "town",
+      "lat": 11.9167,
+      "lon": 109.1486,
+      "angle": 0
+    },
+    {
+      "name": "Kunyen\nꨆꨭꨐꨮꩆ",
+      "kind": "city",
+      "lat": 13.782,
+      "lon": 109.219,
+      "angle": 0
     }
   ]
 }

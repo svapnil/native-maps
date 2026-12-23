@@ -75,6 +75,7 @@ export const LABEL_LAYER_IDS = KINDS.map((k) => `places-${k.kind}`);
 // Cartographic hierarchy overrides.
 // These affect rendering only, not the research database.
 const PLACE_PRIORITY = {
+  "Plơi Kơdưr": { kind: "town", priority: 0 },
   "Beṅgaḷūru\nಬೆಂಗಳೂರು": { kind: "city", priority: -30, early: true },
   "Tarihika": { kind: "town", priority: -20, early: true },
   "Haidarābād\nహైదరాబాద్\nحیدرآباد": { kind: "city", priority: -30, early: true },
@@ -132,6 +133,8 @@ const PLACE_PRIORITY = {
 };
 
 const MAJOR_WATER_ZOOMS = {
+  "Tonle Sap": 5,
+  "Gola Ûrmiyeyê": 5,
   "Laudoga": 4,
   "Änižjärv": 4,
   "Baigal dalay": 4,
@@ -260,9 +263,16 @@ export function addPlaceLabels(map, data) {
         f.properties.displayKind !== 'water'
       ) return f;
 
+      // Match Pleiku's visibility tier to Kon Tum.
+      const tierReference = name === "Plơi Kơdưr"
+        ? (data.features.find(
+            x => x.properties.name === "Kon Tum"
+          ) ?? f)
+        : f;
+
       const key = JSON.stringify([
-        f.properties.name,
-        f.geometry.coordinates
+        tierReference.properties.name,
+        tierReference.geometry.coordinates
       ]);
 
       let hash = 2166136261;

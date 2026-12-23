@@ -1,0 +1,14 @@
+{
+  "source": "bahnar-vietnam",
+  "added": "2026-12-22",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Kon Tum",
+      "kind": "town",
+      "lat": 14.3545,
+      "lon": 108.0076,
+      "angle": 0
+    }
+  ]
+}

@@ -8382,7 +8382,7 @@
     },
     {
       "name": "Tóta'",
-      "kind": "town",
+      "kind": "city",
       "px": 10917.5,
       "py": 8739,
       "style": {
@@ -9522,7 +9522,7 @@
     },
     {
       "name": "Tawa",
-      "kind": "town",
+      "kind": "city",
       "px": 16536.5,
       "py": 14154,
       "style": {

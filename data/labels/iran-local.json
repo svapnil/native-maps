@@ -1,0 +1,49 @@
+{
+  "source": "iran-local",
+  "added": "2026-12-22",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Sine\nسنە",
+      "kind": "city",
+      "lat": 35.3144,
+      "lon": 46.9923,
+      "angle": 0
+    },
+    {
+      "name": "Kirmaşan\nکرماشان",
+      "kind": "city",
+      "lat": 34.3142,
+      "lon": 47.065,
+      "angle": 0
+    },
+    {
+      "name": "Hemedan\nهەمەدان",
+      "kind": "city",
+      "lat": 34.7983,
+      "lon": 48.5148,
+      "angle": 0
+    },
+    {
+      "name": "Zāhedān",
+      "kind": "city",
+      "lat": 29.4963,
+      "lon": 60.8629,
+      "angle": 0
+    },
+    {
+      "name": "Chahbār",
+      "kind": "town",
+      "lat": 25.2919,
+      "lon": 60.643,
+      "angle": 0
+    },
+    {
+      "name": "Jārūn\nجارون",
+      "kind": "city",
+      "lat": 27.1832,
+      "lon": 56.2666,
+      "angle": 0
+    }
+  ]
+}
