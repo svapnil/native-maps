@@ -1,0 +1,1896 @@
+{
+  "source": "bandaiyan-indonesia",
+  "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/bandaiyan-indonesia.json and re-run",
+  "added": "2026-12-16T16:07:41Z",
+  "image": {
+    "file": "sources/bandaiyan-indonesia (3) (10).psd",
+    "sha256": "ceb3cc16678791b4d6adf5de31fbf783e876a02e4ae9f79656ace1f1392fbd2d",
+    "width": 7500,
+    "height": 7500
+  },
+  "controlPoints": [
+    {
+      "label": "Jakarta / Jakarta",
+      "px": 1049,
+      "py": 1523.5,
+      "lat": -6.1754,
+      "lon": 106.8272
+    },
+    {
+      "label": "Cirebon / Cirebon",
+      "px": 1283,
+      "py": 1597,
+      "lat": -6.7063,
+      "lon": 108.557
+    },
+    {
+      "label": "Boorloo / Perth",
+      "px": 2294.5,
+      "py": 5279.5,
+      "lat": -31.9523,
+      "lon": 115.8613
+    },
+    {
+      "label": "Karlkurla / Kalgoorlie",
+      "px": 3060,
+      "py": 5093.5,
+      "lat": -30.7489,
+      "lon": 121.4659
+    },
+    {
+      "label": "Tarndanya / Adelaide",
+      "px": 5398.5,
+      "py": 5769.5,
+      "lat": -34.9285,
+      "lon": 138.6007
+    },
+    {
+      "label": "Narrm / Melbourne",
+      "px": 6267.5,
+      "py": 6255,
+      "lat": -37.8136,
+      "lon": 144.9631
+    },
+    {
+      "label": "Djillong / Geelong",
+      "px": 6183,
+      "py": 6320,
+      "lat": -38.1499,
+      "lon": 144.3617
+    },
+    {
+      "label": "Tocumwal / Tocumwal",
+      "px": 6351.5,
+      "py": 5918.5,
+      "lat": -35.8119,
+      "lon": 145.568
+    },
+    {
+      "label": "Nipaluna / Hobart",
+      "px": 6594,
+      "py": 7164,
+      "lat": -42.8821,
+      "lon": 147.3272
+    },
+    {
+      "label": "Kamberra / Canberra",
+      "px": 6835.5,
+      "py": 5831,
+      "lat": -35.2809,
+      "lon": 149.13
+    },
+    {
+      "label": "Warrang / Sydney",
+      "px": 7120.5,
+      "py": 5592,
+      "lat": -33.8688,
+      "lon": 151.2093
+    },
+    {
+      "label": "Mulubinba / Newcastle",
+      "px": 7199,
+      "py": 5439,
+      "lat": -32.9283,
+      "lon": 151.7817
+    },
+    {
+      "label": "Gimuy / Cairns",
+      "px": 6377.5,
+      "py": 3027.5,
+      "lat": -16.9186,
+      "lon": 145.7781
+    }
+  ],
+  "labels": [
+    {
+      "name": "Sulawesi",
+      "kind": "region",
+      "px": 2913.5,
+      "py": 949,
+      "style": {
+        "font": "Roboto-Italic",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Sulawesi"
+    },
+    {
+      "name": "Lutruwita",
+      "kind": "region",
+      "px": 6502,
+      "py": 7069,
+      "style": {
+        "font": "Roboto-Italic",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Lutruwita"
+    },
+    {
+      "name": "Polo Madhurâ",
+      "kind": "region",
+      "px": 1940,
+      "py": 1652,
+      "style": {
+        "font": "Roboto-Italic",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Polo Madhurâ"
+    },
+    {
+      "name": "Bali",
+      "kind": "region",
+      "px": 2179,
+      "py": 1834,
+      "style": {
+        "font": "Roboto-Italic",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Bali"
+    },
+    {
+      "name": "Kapoloan Kangayan",
+      "kind": "region",
+      "px": 2222,
+      "py": 1672.5,
+      "style": {
+        "font": "Roboto-Italic",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Kapoloan Kangayan"
+    },
+    {
+      "name": "Lombok",
+      "kind": "region",
+      "px": 2350,
+      "py": 1870,
+      "style": {
+        "font": "Roboto-Italic",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Lombok"
+    },
+    {
+      "name": "Samawa/Sombawa",
+      "kind": "region",
+      "px": 2568,
+      "py": 1895.5,
+      "style": {
+        "font": "Roboto-Italic",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Samawa/Sombawa"
+    },
+    {
+      "name": "Humba",
+      "kind": "region",
+      "px": 2845,
+      "py": 2023,
+      "style": {
+        "font": "Roboto-Italic",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Humba"
+    },
+    {
+      "name": "Havu",
+      "kind": "region",
+      "px": 3101,
+      "py": 2142,
+      "style": {
+        "font": "Roboto-Italic",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Havu"
+    },
+    {
+      "name": "Nusa Nipa",
+      "kind": "region",
+      "px": 2985.5,
+      "py": 1879.5,
+      "style": {
+        "font": "Roboto-Italic",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Nusa Nipa"
+    },
+    {
+      "name": "Timor",
+      "kind": "region",
+      "px": 3554.5,
+      "py": 1937,
+      "style": {
+        "font": "Roboto-Italic",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Timor"
+    },
+    {
+      "name": "Jawa",
+      "kind": "region",
+      "px": 1572.5,
+      "py": 1702,
+      "style": {
+        "font": "Roboto-Italic",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Jawa"
+    },
+    {
+      "name": "K'gari",
+      "kind": "city",
+      "px": 7379,
+      "py": 4268.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "K'gari"
+    },
+    {
+      "name": "Kamberra",
+      "kind": "city",
+      "px": 6835.5,
+      "py": 5831,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Kamberra"
+    },
+    {
+      "name": "Nipaluna",
+      "kind": "city",
+      "px": 6594,
+      "py": 7164,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Nipaluna"
+    },
+    {
+      "name": "Mulubinba",
+      "kind": "city",
+      "px": 7199,
+      "py": 5439,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Mulubinba"
+    },
+    {
+      "name": "Mosipi",
+      "kind": "city",
+      "px": 6571,
+      "py": 1975,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Mosipi"
+    },
+    {
+      "name": "Cirebon",
+      "kind": "city",
+      "px": 1283,
+      "py": 1597,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Cirebon"
+    },
+    {
+      "name": "Tulungagung",
+      "kind": "city",
+      "px": 1685.5,
+      "py": 1802,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Tulungagung"
+    },
+    {
+      "name": "Kadhiri",
+      "kind": "city",
+      "px": 1754,
+      "py": 1753,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Kadhiri"
+    },
+    {
+      "name": "Malang",
+      "kind": "city",
+      "px": 1838,
+      "py": 1775,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Malang"
+    },
+    {
+      "name": "Banyuwangi",
+      "kind": "city",
+      "px": 2076,
+      "py": 1805,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Banyuwangi"
+    },
+    {
+      "name": "Dénpasar",
+      "kind": "city",
+      "px": 2192,
+      "py": 1865,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Dénpasar"
+    },
+    {
+      "name": "Mataram",
+      "kind": "city",
+      "px": 2312.5,
+      "py": 1847,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Mataram"
+    },
+    {
+      "name": "Tegal",
+      "kind": "city",
+      "px": 1360.5,
+      "py": 1620,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Tegal"
+    },
+    {
+      "name": "Purwakerta",
+      "kind": "city",
+      "px": 1434,
+      "py": 1708,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Purwakerta"
+    },
+    {
+      "name": "Bogor",
+      "kind": "city",
+      "px": 1044.5,
+      "py": 1610,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Bogor"
+    },
+    {
+      "name": "Tasikmalaya",
+      "kind": "city",
+      "px": 1236.5,
+      "py": 1684,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Tasikmalaya"
+    },
+    {
+      "name": "Bandarlampung",
+      "kind": "city",
+      "px": 909.5,
+      "py": 1437,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Bandarlampung"
+    },
+    {
+      "name": "Díli",
+      "kind": "city",
+      "px": 3606,
+      "py": 1846.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Díli"
+    },
+    {
+      "name": "Manaro",
+      "kind": "city",
+      "px": 3507.5,
+      "py": 475,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 20,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Manaro"
+    },
+    {
+      "name": "Narrm",
+      "kind": "city",
+      "px": 6267.5,
+      "py": 6255,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Narrm"
+    },
+    {
+      "name": "Tarndanya",
+      "kind": "city",
+      "px": 5398.5,
+      "py": 5769.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Tarndanya"
+    },
+    {
+      "name": "Boorloo",
+      "kind": "city",
+      "px": 2294.5,
+      "py": 5279.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Boorloo"
+    },
+    {
+      "name": "Warrang",
+      "kind": "city",
+      "px": 7120.5,
+      "py": 5592,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Warrang"
+    },
+    {
+      "name": "Jakarta",
+      "kind": "city",
+      "px": 1049,
+      "py": 1523.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Jakarta"
+    },
+    {
+      "name": "Bandung",
+      "kind": "city",
+      "px": 1156,
+      "py": 1623.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Bandung"
+    },
+    {
+      "name": "Semarang",
+      "kind": "city",
+      "px": 1535.5,
+      "py": 1633,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Semarang"
+    },
+    {
+      "name": "Surabaya",
+      "kind": "city",
+      "px": 1855.5,
+      "py": 1669.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Surabaya"
+    },
+    {
+      "name": "Makassar",
+      "kind": "city",
+      "px": 2769,
+      "py": 1377.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Makassar"
+    },
+    {
+      "name": "Ngayogyakarta",
+      "kind": "city",
+      "px": 1532,
+      "py": 1739.5,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Ngayogyakarta"
+    },
+    {
+      "name": "Miguntyun",
+      "kind": "city",
+      "px": 7369.5,
+      "py": 4577,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 23,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Miguntyun"
+    },
+    {
+      "name": "Djillong",
+      "kind": "city",
+      "px": 6183,
+      "py": 6320,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Djillong"
+    },
+    {
+      "name": "Gimuy",
+      "kind": "city",
+      "px": 6377.5,
+      "py": 3027.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Gimuy"
+    },
+    {
+      "name": "Guruk",
+      "kind": "city",
+      "px": 7348.5,
+      "py": 5201.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Guruk"
+    },
+    {
+      "name": "Gabilgaba",
+      "kind": "city",
+      "px": 6518,
+      "py": 3357,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Gabilgaba"
+    },
+    {
+      "name": "Randu",
+      "kind": "city",
+      "px": 7024.5,
+      "py": 3984.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Randu"
+    },
+    {
+      "name": "Soren",
+      "kind": "city",
+      "px": 4384.5,
+      "py": 800,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Soren"
+    },
+    {
+      "name": "Hulontalo",
+      "kind": "city",
+      "px": 3264.5,
+      "py": 607.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Hulontalo"
+    },
+    {
+      "name": "Jepara",
+      "kind": "city",
+      "px": 1574,
+      "py": 1579.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Jepara"
+    },
+    {
+      "name": "Situbândâ",
+      "kind": "city",
+      "px": 2026,
+      "py": 1733.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Situbândâ"
+    },
+    {
+      "name": "Mbojo",
+      "kind": "city",
+      "px": 2671.5,
+      "py": 1837,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Mbojo"
+    },
+    {
+      "name": "Ende",
+      "kind": "city",
+      "px": 3099,
+      "py": 1903.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Ende"
+    },
+    {
+      "name": "Taramanu",
+      "kind": "city",
+      "px": 2879.5,
+      "py": 2002,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Taramanu"
+    },
+    {
+      "name": "Ternate",
+      "kind": "city",
+      "px": 3851,
+      "py": 574,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Ternate"
+    },
+    {
+      "name": "Garrmalang",
+      "kind": "city",
+      "px": 4339,
+      "py": 2391,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Garrmalang"
+    },
+    {
+      "name": "Balla Arat",
+      "kind": "city",
+      "px": 6114,
+      "py": 6216.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Balla Arat"
+    },
+    {
+      "name": "Echuca",
+      "kind": "city",
+      "px": 6237.5,
+      "py": 5975.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Echuca"
+    },
+    {
+      "name": "Goomburrup",
+      "kind": "city",
+      "px": 2266,
+      "py": 5538,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 18,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Goomburrup"
+    },
+    {
+      "name": "Kanny-goopna",
+      "kind": "town",
+      "px": 6327.5,
+      "py": 6017.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Kanny-goopna"
+    },
+    {
+      "name": "Tocumwal",
+      "kind": "town",
+      "px": 6351.5,
+      "py": 5918.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Tocumwal"
+    },
+    {
+      "name": "Berrin",
+      "kind": "town",
+      "px": 5697,
+      "py": 6265,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Berrin"
+    },
+    {
+      "name": "Kurdnatta",
+      "kind": "town",
+      "px": 5287,
+      "py": 5373.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Kurdnatta"
+    },
+    {
+      "name": "Karlkurla",
+      "kind": "town",
+      "px": 3060,
+      "py": 5093.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Karlkurla"
+    },
+    {
+      "name": "Marapikurrinya",
+      "kind": "town",
+      "px": 2667,
+      "py": 3523,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Marapikurrinya"
+    },
+    {
+      "name": "Rubibi",
+      "kind": "town",
+      "px": 3164,
+      "py": 3169.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Rubibi"
+    },
+    {
+      "name": "Jambinu",
+      "kind": "town",
+      "px": 2126,
+      "py": 4785.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Jambinu"
+    },
+    {
+      "name": "Kinjarling",
+      "kind": "town",
+      "px": 2567.5,
+      "py": 5792,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Kinjarling"
+    },
+    {
+      "name": "Bowrall",
+      "kind": "town",
+      "px": 7013,
+      "py": 5698.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Bowrall"
+    },
+    {
+      "name": "Moruya",
+      "kind": "town",
+      "px": 6967.5,
+      "py": 5939.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Moruya"
+    },
+    {
+      "name": "Bega",
+      "kind": "town",
+      "px": 6933.5,
+      "py": 6069.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Bega"
+    },
+    {
+      "name": "Bombala",
+      "kind": "town",
+      "px": 6853,
+      "py": 6105.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Bombala"
+    },
+    {
+      "name": "Jindabyne",
+      "kind": "town",
+      "px": 6768,
+      "py": 6024,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Jindabyne"
+    },
+    {
+      "name": "Gambirra Marra",
+      "kind": "town",
+      "px": 6734,
+      "py": 5942.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Gambirra Marra"
+    },
+    {
+      "name": "Coombah",
+      "kind": "town",
+      "px": 6838,
+      "py": 5988.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Coombah"
+    },
+    {
+      "name": "Mparntwe",
+      "kind": "town",
+      "px": 4754.5,
+      "py": 4009.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Mparntwe"
+    },
+    {
+      "name": "Baukau",
+      "kind": "town",
+      "px": 3696,
+      "py": 1852.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Baukau"
+    },
+    {
+      "name": "Lohoasupala",
+      "kind": "town",
+      "px": 3803.5,
+      "py": 1850,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Lohoasupala"
+    },
+    {
+      "name": "Cilacap",
+      "kind": "town",
+      "px": 1346.5,
+      "py": 1736,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Cilacap"
+    },
+    {
+      "name": "Madiun",
+      "kind": "town",
+      "px": 1690.5,
+      "py": 1725.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Madiun"
+    },
+    {
+      "name": "Sidaarja",
+      "kind": "town",
+      "px": 1883,
+      "py": 1714,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Sidaarja"
+    },
+    {
+      "name": "Jember",
+      "kind": "town",
+      "px": 1986,
+      "py": 1801.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Jember"
+    },
+    {
+      "name": "Umalulu",
+      "kind": "town",
+      "px": 2938.5,
+      "py": 2036.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Umalulu"
+    },
+    {
+      "name": "'Bajava",
+      "kind": "town",
+      "px": 3004.5,
+      "py": 1900,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "'Bajava"
+    },
+    {
+      "name": "Ruteng",
+      "kind": "town",
+      "px": 2909,
+      "py": 1880.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Ruteng"
+    },
+    {
+      "name": "Maumere",
+      "kind": "town",
+      "px": 3149.5,
+      "py": 1883,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Maumere"
+    },
+    {
+      "name": "Larantuka",
+      "kind": "town",
+      "px": 3254.5,
+      "py": 1844.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Larantuka"
+    },
+    {
+      "name": "Lewoléba",
+      "kind": "town",
+      "px": 3349.5,
+      "py": 1838.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Lewoléba"
+    },
+    {
+      "name": "Kore",
+      "kind": "town",
+      "px": 2611.5,
+      "py": 1826,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Kore"
+    },
+    {
+      "name": "Dompu",
+      "kind": "town",
+      "px": 2633.5,
+      "py": 1854.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Dompu"
+    },
+    {
+      "name": "Éok",
+      "kind": "town",
+      "px": 2897,
+      "py": 1826.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Éok"
+    },
+    {
+      "name": "Delegate",
+      "kind": "town",
+      "px": 6810,
+      "py": 6130,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Delegate"
+    },
+    {
+      "name": "Doo-maaht",
+      "kind": "town",
+      "px": 6715.5,
+      "py": 5838.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Doo-maaht"
+    },
+    {
+      "name": "Tumbarumba",
+      "kind": "town",
+      "px": 6682.5,
+      "py": 5912.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Tumbarumba"
+    },
+    {
+      "name": "Cootamundra",
+      "kind": "town",
+      "px": 6685,
+      "py": 5723.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Cootamundra"
+    },
+    {
+      "name": "Popondetta",
+      "kind": "town",
+      "px": 6716,
+      "py": 1884,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Popondetta"
+    },
+    {
+      "name": "Junee",
+      "kind": "town",
+      "px": 6626,
+      "py": 5762,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Junee"
+    },
+    {
+      "name": "Wagga Wagga",
+      "kind": "town",
+      "px": 6596,
+      "py": 5804.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Wagga Wagga"
+    },
+    {
+      "name": "Permageua",
+      "kind": "town",
+      "px": 7007,
+      "py": 6044.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Permageua",
+      "lat": -36.419,
+      "lon": 150.06355,
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Traralgon",
+      "kind": "town",
+      "px": 6479.5,
+      "py": 6331,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Traralgon"
+    },
+    {
+      "name": "Utnadata",
+      "kind": "town",
+      "px": 4967,
+      "py": 4588.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Utnadata"
+    },
+    {
+      "name": "Windorah",
+      "kind": "town",
+      "lat": -25.4205,
+      "lon": 142.6544,
+      "px": 5952.2,
+      "py": 4267.4,
+      "notes": "The Queensland register traces this to a billabong name associated with freshwater bream or catfish; language unrecorded. Barcoo Shire Council gives the gloss “big fish”. In Mithaka Country; the specific linguistic origin is not established. Source: https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Location/QldPlaceNames/MapServer/0/query?where=REF_NO%3D50021&outFields=*&f=pjson",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Jundah",
+      "kind": "town",
+      "lat": -24.83337,
+      "lon": 143.0618,
+      "px": 6007.9,
+      "py": 4179.0,
+      "notes": "Reported Aboriginal origin meaning “woman”; specific language unverified. Existing research note retained. Town coordinate from Mapcarta/OSM. Source: https://mapcarta.com/16669786",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Boulia",
+      "kind": "town",
+      "lat": -22.9097,
+      "lon": 139.9066,
+      "px": 5576.4,
+      "py": 3892.2,
+      "notes": "The 1882 surveyor Frederick Arthur Hartnell recorded the Pitta Pitta waterhole name “bool-yo” as the source of the town name. The waterhole form is an antecedent, not independently an attested name for the modern town. Source: https://www.boulia.qld.gov.au/Live-Work/History-of-Boulia-and-Urandangi",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Quilpie",
+      "kind": "town",
+      "lat": -26.6161,
+      "lon": 144.2675,
+      "px": 6172.8,
+      "py": 4448.8,
+      "notes": "Derived from the Margany word Quilpeta, referring to the bush stone-curlew. The lexical source is not independently established as a historical settlement name. Source: https://visitquilpieshire.com.au/places-to-go/quilpie/",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Bedourie",
+      "kind": "town",
+      "lat": -24.3594,
+      "lon": 139.4691,
+      "px": 5516.6,
+      "py": 4107.9,
+      "notes": "Reported Aboriginal meaning “dust storm”; source language unrecorded. Source: https://www.slq.qld.gov.au/blog/naidoc-week-2020",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Thargomindah",
+      "kind": "town",
+      "lat": -27.9922,
+      "lon": 143.8197,
+      "px": 6111.5,
+      "py": 4659.9,
+      "notes": "From a pastoral run name reportedly derived from an Aboriginal word for echidna; specific language not established. Source: https://statements.qld.gov.au/statements/50038",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Cunnamulla",
+      "kind": "town",
+      "lat": -28.0702,
+      "lon": 145.6825,
+      "px": 6366.3,
+      "py": 4671.9,
+      "notes": "Queensland’s community history attributes the name to Kunja, referring to a deep waterhole or long stretch of water. Source: https://www.qld.gov.au/firstnations/cultural-awareness-heritage-arts/community-histories/community-histories-c-d/community-histories-cunnamulla",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Innamincka",
+      "kind": "town",
+      "lat": -27.7456,
+      "lon": 140.7376,
+      "px": 5690.0,
+      "py": 4621.9,
+      "notes": "South Australian heritage documentation reports a possible Aboriginal derivation referring to one’s shelter or home; the precise language and derivation remain uncertain. Source: https://cdn.environment.sa.gov.au/environment/docs/her-fact-innamincka-sha.pdf",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Tibooburra",
+      "kind": "town",
+      "lat": -29.43,
+      "lon": 142.01,
+      "px": 5864.1,
+      "py": 4883.4,
+      "notes": "An early survey of Aboriginal names recorded a meaning referring to piles of granite rocks; NSW National Parks gives a similar interpretation and identifies the area as Wangkumara Country. Coordinate rounded to town vicinity. Source: https://transcripts.sl.nsw.gov.au/page/box-4-folder-4-new-south-wales-place-names-1899-1903-page-17",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    }
+  ]
+}

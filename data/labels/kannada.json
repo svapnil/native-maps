@@ -1,0 +1,615 @@
+{
+  "source": "kannada",
+  "added": "2026-12-20",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Yalahaṃka\nಯಲಹಂಕ",
+      "kind": "city",
+      "lat": 13.10073,
+      "lon": 77.59632,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Yelahanka\nSource: https://www.geonames.org/1252758/"
+    },
+    {
+      "name": "Yādagiri\nಯಾದಗಿರಿ",
+      "kind": "town",
+      "lat": 16.77007,
+      "lon": 77.13755,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Yadgir\nSource: https://www.geonames.org/1252822/"
+    },
+    {
+      "name": "Turuvēkere\nತುರುವೇಕೆರೆ",
+      "kind": "town",
+      "lat": 13.16374,
+      "lon": 76.66641,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Turuvekere\nSource: https://www.geonames.org/1254025/"
+    },
+    {
+      "name": "Tumakūru\nತುಮಕೂರು",
+      "kind": "city",
+      "lat": 13.34136,
+      "lon": 77.1022,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Tumkūr\nSource: https://www.geonames.org/1254089/"
+    },
+    {
+      "name": "Śirasi\nಶಿರಸಿ",
+      "kind": "town",
+      "lat": 14.62072,
+      "lon": 74.83554,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Sirsi\nSource: https://www.geonames.org/1256047/"
+    },
+    {
+      "name": "Śiḍlaghaṭṭa\nಶಿಡ್ಲಘಟ್ಟ",
+      "kind": "town",
+      "lat": 13.38896,
+      "lon": 77.86444,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Sidlaghatta\nSource: https://www.geonames.org/1256363/"
+    },
+    {
+      "name": "Śivamogga\nಶಿವಮೊಗ್ಗ",
+      "kind": "city",
+      "lat": 13.93157,
+      "lon": 75.56791,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Shivamogga\nSource: https://www.geonames.org/1256515/"
+    },
+    {
+      "name": "Sēḍam\nಸೇಡಮ್",
+      "kind": "town",
+      "lat": 17.17859,
+      "lon": 77.28998,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Sedam\nSource: https://www.geonames.org/1256814/"
+    },
+    {
+      "name": "Rābarṭsan pēṭe\nರಾಬರ್ಟ್ಸನ್ ಪೇಟೆ",
+      "kind": "city",
+      "lat": 12.95629,
+      "lon": 78.27539,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Robertsonpet\nSource: https://www.geonames.org/1258109/"
+    },
+    {
+      "name": "Naraguṃda\nನರಗುಂದ",
+      "kind": "town",
+      "lat": 15.72299,
+      "lon": 75.38666,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Nargund\nSource: https://www.geonames.org/1261800/"
+    },
+    {
+      "name": "Maisūru\nಮೈಸೂರು",
+      "kind": "city",
+      "lat": 12.29791,
+      "lon": 76.63925,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Mysuru\nSource: https://www.geonames.org/1262321/"
+    },
+    {
+      "name": "Muṃḍagōḍu\nಮುಂಡಗೋಡು",
+      "kind": "town",
+      "lat": 14.97144,
+      "lon": 75.03658,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Mundgod\nSource: https://www.geonames.org/1262510/"
+    },
+    {
+      "name": "Muṃḍaragi\nಮುಂಡರಗಿ",
+      "kind": "town",
+      "lat": 15.20677,
+      "lon": 75.8839,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Mundargi\nSource: https://www.geonames.org/1262516/"
+    },
+    {
+      "name": "Mudhōḷa\nಮುಧೋಳ",
+      "kind": "town",
+      "lat": 16.33354,
+      "lon": 75.28305,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Mudhol\nSource: https://www.geonames.org/1262663/"
+    },
+    {
+      "name": "Mudagal\nಮುದಗಲ್",
+      "kind": "town",
+      "lat": 16.01191,
+      "lon": 76.44203,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Mudgal\nSource: https://www.geonames.org/1262664/"
+    },
+    {
+      "name": "Maski\nಮಸ್ಕಿ",
+      "kind": "town",
+      "lat": 15.9581,
+      "lon": 76.65688,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Maski\nSource: https://www.geonames.org/1263415/"
+    },
+    {
+      "name": "Maṃḍya\nಮಂಡ್ಯ",
+      "kind": "city",
+      "lat": 12.5223,
+      "lon": 76.89746,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Mandya\nSource: https://www.geonames.org/1263814/"
+    },
+    {
+      "name": "Madhugiri\nಮಧುಗಿರಿ",
+      "kind": "town",
+      "lat": 13.66035,
+      "lon": 77.21239,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Madhugiri\nSource: https://www.geonames.org/1264553/"
+    },
+    {
+      "name": "Lakkuṃḍi\nಲಕ್ಕುಂಡಿ",
+      "kind": "town",
+      "lat": 15.38975,
+      "lon": 75.71795,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Lakkundi\nSource: https://www.geonames.org/1265214/"
+    },
+    {
+      "name": "Kuṇigal\nಕುಣಿಗಲ್",
+      "kind": "town",
+      "lat": 13.02319,
+      "lon": 77.02518,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Kunigal\nSource: https://www.geonames.org/1265591/"
+    },
+    {
+      "name": "Kuṃdagōḷa\nಕುಂದಗೋಳ",
+      "kind": "town",
+      "lat": 15.25612,
+      "lon": 75.24735,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Kundgol\nSource: https://www.geonames.org/1265607/"
+    },
+    {
+      "name": "Kumaṭā\nಕುಮಟಾ",
+      "kind": "town",
+      "lat": 14.42853,
+      "lon": 74.4189,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Kumta\nSource: https://www.geonames.org/1265645/"
+    },
+    {
+      "name": "Koraṭagere\nಕೊರಟಗೆರೆ",
+      "kind": "town",
+      "lat": 13.522,
+      "lon": 77.2373,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Koratagere\nSource: https://www.geonames.org/1266126/"
+    },
+    {
+      "name": "Koppaḷa\nಕೊಪ್ಪಳ",
+      "kind": "town",
+      "lat": 15.34522,
+      "lon": 76.15478,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Koppal\nSource: https://www.geonames.org/1266154/"
+    },
+    {
+      "name": "Keṃgēri\nಕೆಂಗೇರಿ",
+      "kind": "town",
+      "lat": 12.91218,
+      "lon": 77.4827,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Kengeri\nSource: https://www.geonames.org/1267275/"
+    },
+    {
+      "name": "Kanakapura\nಕನಕಪುರ",
+      "kind": "town",
+      "lat": 12.54654,
+      "lon": 77.42005,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Kanakapura\nSource: https://www.geonames.org/1268189/"
+    },
+    {
+      "name": "Jīvargi\nಜೀವರ್ಗಿ",
+      "kind": "town",
+      "lat": 17.01394,
+      "lon": 76.77317,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Jevargi\nSource: https://www.geonames.org/1269057/"
+    },
+    {
+      "name": "Hukkēri\nಹುಕ್ಕೇರಿ",
+      "kind": "town",
+      "lat": 16.23082,
+      "lon": 74.60244,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Hukeri\nSource: https://www.geonames.org/1269908/"
+    },
+    {
+      "name": "Hubbaḷḷi\nಹುಬ್ಬಳ್ಳಿ",
+      "kind": "city",
+      "lat": 15.34776,
+      "lon": 75.13378,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Hubballi\nSource: https://www.geonames.org/1269920/"
+    },
+    {
+      "name": "Hospēṭe\nಹೊಸ್ಪೇಟೆ",
+      "kind": "city",
+      "lat": 15.26954,
+      "lon": 76.3871,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Hosapete\nSource: https://www.geonames.org/1269935/"
+    },
+    {
+      "name": "Hosakōṭe\nಹೊಸಕೋಟೆ",
+      "kind": "town",
+      "lat": 13.0707,
+      "lon": 77.79814,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Hoskote\nSource: https://www.geonames.org/1269936/"
+    },
+    {
+      "name": "Hosadurga\nಹೊಸದುರ್ಗ",
+      "kind": "town",
+      "lat": 13.79631,
+      "lon": 76.28408,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Hosadurga\nSource: https://www.geonames.org/1269943/"
+    },
+    {
+      "name": "Hosanagara\nಹೊಸನಗರ",
+      "kind": "town",
+      "lat": 13.91387,
+      "lon": 75.06503,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Hosanagara\nSource: https://www.geonames.org/1269946/"
+    },
+    {
+      "name": "Hoḷalkere\nಹೊಳಲ್ಕೆರೆ",
+      "kind": "town",
+      "lat": 14.04295,
+      "lon": 76.18496,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Holalkere\nSource: https://www.geonames.org/1269990/"
+    },
+    {
+      "name": "Hāsana\nಹಾಸನ",
+      "kind": "city",
+      "lat": 13.00715,
+      "lon": 76.0962,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Hassan\nSource: https://www.geonames.org/1270239/"
+    },
+    {
+      "name": "Harihara\nಹರಿಹರ",
+      "kind": "town",
+      "lat": 14.51288,
+      "lon": 75.80716,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Harihar\nSource: https://www.geonames.org/1270349/"
+    },
+    {
+      "name": "Haṃpe\nಹಂಪೆ",
+      "kind": "town",
+      "lat": 15.3352,
+      "lon": 76.4603,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Hampi\nSource: https://www.geonames.org/1270448/"
+    },
+    {
+      "name": "Haḷiyāḷa\nಹಳಿಯಾಳ",
+      "kind": "town",
+      "lat": 15.32864,
+      "lon": 74.75638,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Haliyal\nSource: https://www.geonames.org/1270482/"
+    },
+    {
+      "name": "Kalaburagi\nಕಲಬುರಗಿ",
+      "kind": "city",
+      "lat": 17.33583,
+      "lon": 76.83757,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Kalaburagi\nSource: https://www.geonames.org/1270752/"
+    },
+    {
+      "name": "Gubbi\nಗುಬ್ಬಿ",
+      "kind": "town",
+      "lat": 13.31216,
+      "lon": 76.94102,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Gubbi\nSource: https://www.geonames.org/1270824/"
+    },
+    {
+      "name": "Gōkarṇa\nಗೋಕರ್ಣ",
+      "kind": "town",
+      "lat": 14.55,
+      "lon": 74.31667,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Gokarna\nSource: https://www.geonames.org/1271064/"
+    },
+    {
+      "name": "Dhāravāḍa\nಧಾರವಾಡ",
+      "kind": "town",
+      "lat": 15.46005,
+      "lon": 75.00778,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Dharwad\nSource: https://www.geonames.org/1272818/"
+    },
+    {
+      "name": "Dēvanahaḷḷi\nದೇವನಹಳ್ಳಿ",
+      "kind": "town",
+      "lat": 13.24655,
+      "lon": 77.71183,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Devanahalli\nSource: https://www.geonames.org/1273123/"
+    },
+    {
+      "name": "Dāṃḍēli\nದಾಂಡೇಲಿ",
+      "kind": "town",
+      "lat": 15.26667,
+      "lon": 74.61667,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Dandeli\nSource: https://www.geonames.org/1273574/"
+    },
+    {
+      "name": "Citradurga\nಚಿತ್ರದುರ್ಗ",
+      "kind": "city",
+      "lat": 14.22262,
+      "lon": 76.40038,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Chitradurga\nSource: https://www.geonames.org/1274056/"
+    },
+    {
+      "name": "Cikkōḍi\nಚಿಕ್ಕೋಡಿ",
+      "kind": "town",
+      "lat": 16.42898,
+      "lon": 74.58591,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Chikodi\nSource: https://www.geonames.org/1274218/"
+    },
+    {
+      "name": "Cikkamagaḷūru\nಚಿಕ್ಕಮಗಳೂರು",
+      "kind": "city",
+      "lat": 13.32231,
+      "lon": 75.774,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Chikmagalūr\nSource: https://www.geonames.org/1274220/"
+    },
+    {
+      "name": "Cannapaṭṭaṇa\nಚನ್ನಪಟ್ಟಣ",
+      "kind": "town",
+      "lat": 12.65143,
+      "lon": 77.20672,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Channapatna\nSource: https://www.geonames.org/1274641/"
+    },
+    {
+      "name": "Cannagiri\nಚನ್ನಗಿರಿ",
+      "kind": "town",
+      "lat": 14.02399,
+      "lon": 75.92577,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Channagiri\nSource: https://www.geonames.org/1274642/"
+    },
+    {
+      "name": "Caḷḷakere\nಚಳ್ಳಕೆರೆ",
+      "kind": "town",
+      "lat": 14.318,
+      "lon": 76.65165,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Challakere\nSource: https://www.geonames.org/1274862/"
+    },
+    {
+      "name": "Bijāpura\nಬಿಜಾಪುರ",
+      "kind": "city",
+      "lat": 16.82442,
+      "lon": 75.71537,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Vijayapura\nSource: https://www.geonames.org/1275701/"
+    },
+    {
+      "name": "Bīdara\nಬೀದರ",
+      "kind": "city",
+      "lat": 17.90802,
+      "lon": 77.51524,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Bidar\nSource: https://www.geonames.org/1275738/"
+    },
+    {
+      "name": "Baḷḷāri\nಬಳ್ಳಾರಿ",
+      "kind": "city",
+      "lat": 15.14205,
+      "lon": 76.92398,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Ballari\nSource: https://www.geonames.org/1276509/"
+    },
+    {
+      "name": "Beḷagāvi\nಬೆಳಗಾವಿ",
+      "kind": "city",
+      "lat": 15.85212,
+      "lon": 74.50447,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Belagavi\nSource: https://www.geonames.org/1276533/"
+    },
+    {
+      "name": "Basavakalyāṇa\nಬಸವಕಲ್ಯಾಣ",
+      "kind": "town",
+      "lat": 17.87445,
+      "lon": 76.94972,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Basavakalyan\nSource: https://www.geonames.org/1276783/"
+    },
+    {
+      "name": "Beṅgaḷūru\nಬೆಂಗಳೂರು",
+      "kind": "city",
+      "lat": 12.97194,
+      "lon": 77.59369,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Bengaluru\nSource: https://www.geonames.org/1277333/"
+    },
+    {
+      "name": "Bāgalakōṭe\nಬಾಗಲಕೋಟೆ",
+      "kind": "city",
+      "lat": 16.18673,
+      "lon": 75.69614,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Bagalkot\nSource: https://www.geonames.org/1277936/"
+    },
+    {
+      "name": "Attibele\nಅತ್ತಿಬೆಲೆ",
+      "kind": "town",
+      "lat": 12.77809,
+      "lon": 77.77259,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Attibele\nSource: https://www.geonames.org/1278181/"
+    },
+    {
+      "name": "Athaṇi\nಅಥಣಿ",
+      "kind": "town",
+      "lat": 16.72613,
+      "lon": 75.06421,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Athani\nSource: https://www.geonames.org/1278208/"
+    },
+    {
+      "name": "Arasīkere\nಅರಸೀಕೆರೆ",
+      "kind": "town",
+      "lat": 13.31446,
+      "lon": 76.25704,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Arsikere\nSource: https://www.geonames.org/1278354/"
+    },
+    {
+      "name": "Ānēkal\nಆನೇಕಲ್",
+      "kind": "town",
+      "lat": 12.7111,
+      "lon": 77.69557,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Anekal\nSource: https://www.geonames.org/1278609/"
+    },
+    {
+      "name": "Āḷaṃd\nಆಳಂದ್",
+      "kind": "town",
+      "lat": 17.56425,
+      "lon": 76.56854,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Aland\nSource: https://www.geonames.org/1279068/"
+    },
+    {
+      "name": "Vijayapura\nವಿಜಯಪುರ",
+      "kind": "town",
+      "lat": 13.29724,
+      "lon": 77.80184,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Vijayapura\nSource: https://www.geonames.org/1462711/"
+    },
+    {
+      "name": "Girinagara\nಗಿರಿನಗರ",
+      "kind": "town",
+      "lat": 12.93957,
+      "lon": 77.54519,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: GiriNagar\nSource: https://www.geonames.org/6619378/"
+    },
+    {
+      "name": "Sadāśivanagara\nಸದಾಶಿವನಗರ",
+      "kind": "town",
+      "lat": 13.01041,
+      "lon": 77.58064,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: SadashivaNagar\nSource: https://www.geonames.org/6692770/"
+    },
+    {
+      "name": "Hebbāḷa\nಹೆಬ್ಬಾಳ",
+      "kind": "town",
+      "lat": 13.04022,
+      "lon": 77.5888,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Hebbal\nSource: https://www.geonames.org/6692786/"
+    },
+    {
+      "name": "Dommalūru\nದೊಮ್ಮಲೂರು",
+      "kind": "town",
+      "lat": 12.96171,
+      "lon": 77.63914,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Domlur\nSource: https://www.geonames.org/6692875/"
+    },
+    {
+      "name": "Kumārasvāmi baḍāvaṇe\nಕುಮಾರಸ್ವಾಮಿ ಬಡಾವಣೆ",
+      "kind": "town",
+      "lat": 12.90573,
+      "lon": 77.56174,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Kumaraswamy Layout\nSource: https://www.geonames.org/6692880/"
+    },
+    {
+      "name": "Byūgal rāk\nಬ್ಯೂಗಲ್ ರಾಕ್",
+      "kind": "town",
+      "lat": 12.94411,
+      "lon": 77.5683,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Bugle Rock\nSource: https://www.geonames.org/6692899/"
+    },
+    {
+      "name": "Vidyāraṇyapura\nವಿದ್ಯಾರಣ್ಯಪುರ",
+      "kind": "town",
+      "lat": 13.0814,
+      "lon": 77.55661,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: VidyaranyaPura\nSource: https://www.geonames.org/6692975/"
+    },
+    {
+      "name": "Arakere\nಅರಕೆರೆ",
+      "kind": "town",
+      "lat": 12.88906,
+      "lon": 77.59729,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: AreKere\nSource: https://www.geonames.org/6693090/"
+    },
+    {
+      "name": "Huṇasa mārana haḷḷi\nಹುಣಸ ಮಾರನ ಹಳ್ಳಿ",
+      "kind": "town",
+      "lat": 13.14384,
+      "lon": 77.61695,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Hunasamaranahalli\nSource: https://www.geonames.org/6695224/"
+    },
+    {
+      "name": "Kōramaṃgaḷa\nಕೋರಮಂಗಳ",
+      "kind": "town",
+      "lat": 12.93204,
+      "lon": 77.6227,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Koramangala\nSource: https://www.geonames.org/6695463/"
+    },
+    {
+      "name": "Dēvadurga\nದೇವದುರ್ಗ",
+      "kind": "town",
+      "lat": 16.42314,
+      "lon": 76.93577,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Devadurga\nSource: https://www.geonames.org/7909857/"
+    },
+    {
+      "name": "Āguṃbe\nಆಗುಂಬೆ",
+      "kind": "town",
+      "lat": 13.51794,
+      "lon": 75.03299,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Agumbe\nSource: https://www.geonames.org/8441256/"
+    },
+    {
+      "name": "Māḍagiri\nಮಾಡಗಿರಿ",
+      "kind": "town",
+      "lat": 16.09359,
+      "lon": 77.07535,
+      "angle": 0,
+      "notes": "Language: Kannaḍa\nModern reference: Mādgiri\nSource: https://www.geonames.org/10458882/"
+    }
+  ]
+}

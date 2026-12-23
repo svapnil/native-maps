@@ -1,0 +1,1147 @@
+{
+  "title": "lietuva",
+  "source": "GeoNames.org",
+  "license": "CC BY 4.0",
+  "records": [
+    {
+      "name": "Vilnius",
+      "kind": "city",
+      "lat": 54.68916,
+      "lon": 25.2798,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 542366,
+      "feature": "PPLC",
+      "country": "LT",
+      "geonames_id": "593116",
+      "identification": "Vilnius",
+      "forms": [
+        "Vilnius"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Klaipėda",
+      "kind": "city",
+      "lat": 55.7068,
+      "lon": 21.13912,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 172292,
+      "feature": "PPLA",
+      "country": "LT",
+      "geonames_id": "598098",
+      "identification": "Klaipėda",
+      "forms": [
+        "Klaipėda"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Šiauliai",
+      "kind": "city",
+      "lat": 55.93333,
+      "lon": 23.31667,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 99462,
+      "feature": "PPLA",
+      "country": "LT",
+      "geonames_id": "594739",
+      "identification": "Šiauliai",
+      "forms": [
+        "Šiauliai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Panevėžys",
+      "kind": "city",
+      "lat": 55.73186,
+      "lon": 24.35983,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 85885,
+      "feature": "PPLA",
+      "country": "LT",
+      "geonames_id": "596128",
+      "identification": "Panevėžys",
+      "forms": [
+        "Panevėžys"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Alytus",
+      "kind": "city",
+      "lat": 54.39574,
+      "lon": 24.03885,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 49195,
+      "feature": "PPLA",
+      "country": "LT",
+      "geonames_id": "601084",
+      "identification": "Alytus",
+      "forms": [
+        "Alytus"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Marijampolė",
+      "kind": "city",
+      "lat": 54.55787,
+      "lon": 23.35004,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 34975,
+      "feature": "PPLA",
+      "country": "LT",
+      "geonames_id": "597231",
+      "identification": "Marijampolė",
+      "forms": [
+        "Marijampolė"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Mažeikiai",
+      "kind": "town",
+      "lat": 56.31667,
+      "lon": 22.33333,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 32470,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "597188",
+      "identification": "Mazeikiai",
+      "forms": [
+        "Mažeikiai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Utena",
+      "kind": "city",
+      "lat": 55.4978,
+      "lon": 25.60462,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 25397,
+      "feature": "PPLA",
+      "country": "LT",
+      "geonames_id": "593672",
+      "identification": "Utena",
+      "forms": [
+        "Utena"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Kėdainiai",
+      "kind": "town",
+      "lat": 55.28782,
+      "lon": 23.97275,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 22677,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "598272",
+      "identification": "Kėdainiai",
+      "forms": [
+        "Kėdainiai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Telšiai",
+      "kind": "city",
+      "lat": 55.98139,
+      "lon": 22.24722,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 21294,
+      "feature": "PPLA",
+      "country": "LT",
+      "geonames_id": "593926",
+      "identification": "Telsiai",
+      "forms": [
+        "Telšiai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Tauragė",
+      "kind": "city",
+      "lat": 55.25222,
+      "lon": 22.28972,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 21203,
+      "feature": "PPLA",
+      "country": "LT",
+      "geonames_id": "593959",
+      "identification": "Taurage",
+      "forms": [
+        "Tauragė"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Ukmergė",
+      "kind": "town",
+      "lat": 55.25,
+      "lon": 24.75,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 20154,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "593733",
+      "identification": "Ukmerge",
+      "forms": [
+        "Ukmergė"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Palanga",
+      "kind": "town",
+      "lat": 55.9175,
+      "lon": 21.06861,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 18207,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "596238",
+      "identification": "Palanga",
+      "forms": [
+        "Palanga"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Visaginas",
+      "kind": "town",
+      "lat": 55.59678,
+      "lon": 26.43984,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 18024,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "593063",
+      "identification": "Visaginas",
+      "forms": [
+        "Visaginas"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Kretinga",
+      "kind": "town",
+      "lat": 55.8888,
+      "lon": 21.24448,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 17249,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "597989",
+      "identification": "Kretinga",
+      "forms": [
+        "Kretinga"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Gargždai",
+      "kind": "town",
+      "lat": 55.70951,
+      "lon": 21.39441,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 16433,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "599506",
+      "identification": "Gargždai",
+      "forms": [
+        "Gargždai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Radviliškis",
+      "kind": "town",
+      "lat": 55.81667,
+      "lon": 23.53333,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 16344,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "595449",
+      "identification": "Radviliskis",
+      "forms": [
+        "Radviliškis"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Šilutė",
+      "kind": "town",
+      "lat": 55.34889,
+      "lon": 21.48306,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 14968,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "594656",
+      "identification": "Silute",
+      "forms": [
+        "Šilutė"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Biržai",
+      "kind": "town",
+      "lat": 56.2,
+      "lon": 24.75,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 14911,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "600438",
+      "identification": "Birzai",
+      "forms": [
+        "Biržai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Elektrėnai",
+      "kind": "town",
+      "lat": 54.78544,
+      "lon": 24.66302,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 13501,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "599602",
+      "identification": "Elektrėnai",
+      "forms": [
+        "Elektrėnai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Druskininkai",
+      "kind": "town",
+      "lat": 54.01573,
+      "lon": 23.98703,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 12055,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "599757",
+      "identification": "Druskininkai",
+      "forms": [
+        "Druskininkai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Naujoji Akmenė",
+      "kind": "town",
+      "lat": 56.31667,
+      "lon": 22.9,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 11922,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "596719",
+      "identification": "Naujoji Akmene",
+      "forms": [
+        "Naujoji Akmenė"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Rokiškis",
+      "kind": "town",
+      "lat": 55.95867,
+      "lon": 25.59466,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 11765,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "595213",
+      "identification": "Rokiškis",
+      "forms": [
+        "Rokiškis"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Joniškis",
+      "kind": "town",
+      "lat": 56.23939,
+      "lon": 23.61541,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 11113,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "598796",
+      "identification": "Joniškis",
+      "forms": [
+        "Joniškis"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Kuršėnai",
+      "kind": "town",
+      "lat": 56.00318,
+      "lon": 22.93662,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10829,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "597769",
+      "identification": "Kuršėnai",
+      "forms": [
+        "Kuršėnai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Anykščiai",
+      "kind": "town",
+      "lat": 55.52557,
+      "lon": 25.10264,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10575,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "600994",
+      "identification": "Anykščiai",
+      "forms": [
+        "Anykščiai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Jurbarkas",
+      "kind": "town",
+      "lat": 55.07556,
+      "lon": 22.76416,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10186,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "598655",
+      "identification": "Jurbarkas",
+      "forms": [
+        "Jurbarkas"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Garliava",
+      "kind": "town",
+      "lat": 54.82139,
+      "lon": 23.8713,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9873,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "599504",
+      "identification": "Garliava",
+      "forms": [
+        "Garliava"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Kaišiadorys",
+      "kind": "town",
+      "lat": 54.86528,
+      "lon": 24.46815,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9867,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "598567",
+      "identification": "Kaišiadorys",
+      "forms": [
+        "Kaišiadorys"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Raseiniai",
+      "kind": "town",
+      "lat": 55.37973,
+      "lon": 23.12386,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9686,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "595378",
+      "identification": "Raseiniai",
+      "forms": [
+        "Raseiniai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Vilkaviškis",
+      "kind": "town",
+      "lat": 54.65167,
+      "lon": 23.03222,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9444,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "593153",
+      "identification": "Vilkaviskis",
+      "forms": [
+        "Vilkaviškis"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Prienai",
+      "kind": "town",
+      "lat": 54.636,
+      "lon": 23.94585,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8610,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "595596",
+      "identification": "Prienai",
+      "forms": [
+        "Prienai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Kupiškis",
+      "kind": "town",
+      "lat": 55.84027,
+      "lon": 24.97976,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8263,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "597806",
+      "identification": "Kupiskis",
+      "forms": [
+        "Kupiškis"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Kelmė",
+      "kind": "town",
+      "lat": 55.63009,
+      "lon": 22.9349,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8245,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "598257",
+      "identification": "Kelmė",
+      "forms": [
+        "Kelmė"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Pabradė",
+      "kind": "town",
+      "lat": 54.981,
+      "lon": 25.761,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6375,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "596473",
+      "identification": "Pabradė",
+      "forms": [
+        "Pabradė"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Kazlų Rūda",
+      "kind": "town",
+      "lat": 54.749,
+      "lon": 23.49,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5666,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "598286",
+      "identification": "Kazlų Rūda",
+      "forms": [
+        "Kazlų Rūda"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Kybartai",
+      "kind": "town",
+      "lat": 54.63858,
+      "lon": 22.76316,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5631,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "597729",
+      "identification": "Kybartai",
+      "forms": [
+        "Kybartai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Trakai",
+      "kind": "town",
+      "lat": 54.63783,
+      "lon": 24.93433,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5530,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "593871",
+      "identification": "Trakai",
+      "forms": [
+        "Trakai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Skuodas",
+      "kind": "town",
+      "lat": 56.27057,
+      "lon": 21.53208,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5508,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "594488",
+      "identification": "Skuodas",
+      "forms": [
+        "Skuodas"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Ignalina",
+      "kind": "town",
+      "lat": 55.34063,
+      "lon": 26.16049,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5106,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "598998",
+      "identification": "Ignalina",
+      "forms": [
+        "Ignalina"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Švenčionėliai",
+      "kind": "town",
+      "lat": 55.16163,
+      "lon": 26.00177,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4726,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "594067",
+      "identification": "Švenčionėliai",
+      "forms": [
+        "Švenčionėliai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Kalvarija",
+      "kind": "town",
+      "lat": 54.417,
+      "lon": 23.223,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4457,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "598512",
+      "identification": "Kalvarija",
+      "forms": [
+        "Kalvarija"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Ariogala",
+      "kind": "town",
+      "lat": 55.262,
+      "lon": 23.477,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3653,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "600962",
+      "identification": "Ariogala",
+      "forms": [
+        "Ariogala"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Lazdijai",
+      "kind": "town",
+      "lat": 54.23326,
+      "lon": 23.51466,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3629,
+      "feature": "PPLA2",
+      "country": "LT",
+      "geonames_id": "597596",
+      "identification": "Lazdijai",
+      "forms": [
+        "Lazdijai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Venta",
+      "kind": "town",
+      "lat": 56.19162,
+      "lon": 22.69528,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3270,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "593303",
+      "identification": "Venta",
+      "forms": [
+        "Venta"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Rusnė",
+      "kind": "town",
+      "lat": 55.2982,
+      "lon": 21.3712,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2484,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "595087",
+      "identification": "Rusnė",
+      "forms": [
+        "Rusnė"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Neringa",
+      "kind": "town",
+      "lat": 55.37194,
+      "lon": 21.06472,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2380,
+      "feature": "PPLL",
+      "country": "LT",
+      "geonames_id": "596643",
+      "identification": "Neringa",
+      "forms": [
+        "Neringa"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Birštonas",
+      "kind": "town",
+      "lat": 54.608,
+      "lon": 24.034,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2331,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "600443",
+      "identification": "Birštonas",
+      "forms": [
+        "Birštonas"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Ežerėlis",
+      "kind": "town",
+      "lat": 54.88315,
+      "lon": 23.60396,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2051,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "599579",
+      "identification": "Ežerėlis",
+      "forms": [
+        "Ežerėlis"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Juodupė",
+      "kind": "town",
+      "lat": 56.087,
+      "lon": 25.607,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1989,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "598690",
+      "identification": "Juodupė",
+      "forms": [
+        "Juodupė"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Kudirkos Naumiestis",
+      "kind": "town",
+      "lat": 54.77353,
+      "lon": 22.86138,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1961,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "597904",
+      "identification": "Kudirkos Naumiestis",
+      "forms": [
+        "Kudirkos Naumiestis"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Viekšniai",
+      "kind": "town",
+      "lat": 56.23598,
+      "lon": 22.51667,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1938,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "593218",
+      "identification": "Viekšniai",
+      "forms": [
+        "Viekšniai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Simnas",
+      "kind": "town",
+      "lat": 54.382,
+      "lon": 23.646,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1864,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "594639",
+      "identification": "Simnas",
+      "forms": [
+        "Simnas"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Gelgaudiškis",
+      "kind": "town",
+      "lat": 55.07688,
+      "lon": 22.97699,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1839,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "599420",
+      "identification": "Gelgaudiškis",
+      "forms": [
+        "Gelgaudiškis"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Salantai",
+      "kind": "town",
+      "lat": 56.0565,
+      "lon": 21.5689,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1829,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "595020",
+      "identification": "Salantai",
+      "forms": [
+        "Salantai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Tytuvėnai",
+      "kind": "town",
+      "lat": 55.59791,
+      "lon": 23.20212,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1805,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "593748",
+      "identification": "Tytuvėnai",
+      "forms": [
+        "Tytuvėnai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Linkuva",
+      "kind": "town",
+      "lat": 56.08596,
+      "lon": 23.97061,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1719,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "597440",
+      "identification": "Linkuva",
+      "forms": [
+        "Linkuva"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Priekulė",
+      "kind": "town",
+      "lat": 55.55427,
+      "lon": 21.31903,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1710,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "595598",
+      "identification": "Priekulė",
+      "forms": [
+        "Priekulė"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Senieji Trakai",
+      "kind": "town",
+      "lat": 54.609,
+      "lon": 24.98,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1501,
+      "feature": "PPL",
+      "country": "LT",
+      "geonames_id": "594814",
+      "identification": "Senieji Trakai",
+      "forms": [
+        "Senieji Trakai"
+      ],
+      "language": "lt",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Kaunas",
+      "kind": "city",
+      "lat": 54.90156,
+      "lon": 23.90909,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 289380,
+      "feature": "PPLA",
+      "country": "LT",
+      "geonames_id": "598316",
+      "identification": "Kaunas",
+      "forms": [
+        "Kaunas"
+      ],
+      "language": "lt",
+      "notes": "Lithuanian endonym; GeoNames country dataset."
+    }
+  ]
+}

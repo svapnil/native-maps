@@ -1,0 +1,202 @@
+{
+  "psd": "sources/Trapezounta-Paypert (4).psd",
+  "added": "2026-12-16T16:07:41Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 12,
+      "maxSize": 14,
+      "count": 209,
+      "examples": [
+        "Kitharaina Κιθάραινα @3010,1085",
+        "Genikioi Γενίκιοϊ @2985,1119",
+        "Argali Αργαλή @2921,1072",
+        "Platana Πλάτανα @2671,898",
+        "Akhantia Αχάντια @2538,903"
+      ]
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 4,
+      "examples": [
+        "Trapezounta Τραπεζούντα T'amt'ra (ტამტრა) @3097,984",
+        "Rizounta @5428,880",
+        "Ριζούντα @5429,898",
+        "Rizini (რიზინი) @5428,865"
+      ]
+    },
+    {
+      "kind": "neighborhood",
+      "font": "Roboto-Medium",
+      "color": [
+        64,
+        64,
+        64
+      ],
+      "minSize": 11,
+      "maxSize": 13,
+      "count": 1,
+      "examples": [
+        "AKROTIR ΑΚΡΟΤΉΡ' @5393,831"
+      ],
+      "suggestedFrom": "constantinople-regional"
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [
+    {
+      "name": "Rizounta\nΡιζούντα\nRizini (რიზინი)",
+      "kind": "city",
+      "px": 5428,
+      "py": 880,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 17,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Matzouka\nΜατζούκα",
+      "kind": "town",
+      "px": 2787.5,
+      "py": 1698.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Gemoura\nΓέμουρα",
+      "kind": "town",
+      "px": 3532,
+      "py": 1160.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 13,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "controlPoints": [
+    {
+      "px": 469,
+      "py": 954.5,
+      "lat": 41.0069,
+      "lon": 38.8139,
+      "note": "Tripoli"
+    },
+    {
+      "px": 1014,
+      "py": 854.5,
+      "lat": 41.0308,
+      "lon": 39.0031,
+      "note": "Kiorele"
+    },
+    {
+      "px": 3097,
+      "py": 983.5,
+      "lat": 41.005,
+      "lon": 39.7269,
+      "note": "Trapezounta"
+    },
+    {
+      "px": 4265.5,
+      "py": 1325.5,
+      "lat": 40.90588,
+      "lon": 40.12792,
+      "note": "Sourmena"
+    },
+    {
+      "px": 4686.5,
+      "py": 1200,
+      "lat": 40.9446,
+      "lon": 40.2675,
+      "note": "Ofi"
+    },
+    {
+      "px": 5428,
+      "py": 880,
+      "lat": 41.0255,
+      "lon": 40.5177,
+      "note": "Rizounta"
+    },
+    {
+      "px": 2408.5,
+      "py": 3055.5,
+      "lat": 40.46,
+      "lon": 39.4814,
+      "note": "Argyroupoli"
+    },
+    {
+      "px": 1863,
+      "py": 2684.5,
+      "lat": 40.556,
+      "lon": 39.291,
+      "note": "Ardassa"
+    },
+    {
+      "px": 4585.5,
+      "py": 3820.5,
+      "lat": 40.2552,
+      "lon": 40.2249,
+      "note": "Paypert"
+    },
+    {
+      "px": 2745,
+      "py": 4716.5,
+      "lat": 40.02611,
+      "lon": 39.59472,
+      "note": "Satala"
+    },
+    {
+      "px": 2909.5,
+      "py": 4013.5,
+      "lat": 40.2128,
+      "lon": 39.6463,
+      "note": "Kyose"
+    },
+    {
+      "px": 2930,
+      "py": 2171.5,
+      "lat": 40.69,
+      "lon": 39.65833,
+      "note": "Soumela Monastery"
+    }
+  ],
+  "exclude": [
+    "Rizounta",
+    "Ριζούντα",
+    "Rizini (რიზინი)",
+    "Matzouka\nΜατζούκα",
+    "Matzouka Ματζούκα",
+    "Gemoura\nΓέμουρα",
+    "Gemoura Γέμουρα"
+  ]
+}

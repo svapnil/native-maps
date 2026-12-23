@@ -1,0 +1,372 @@
+{
+  "source": "northern-eurasia-gazetteer",
+  "coordinateMode": "geographic",
+  "added": "2026-12-15",
+  "controlPoints": [],
+  "labels": [
+    {
+      "name": "Pihkeva",
+      "kind": "city",
+      "lat": 57.81922,
+      "lon": 28.33181,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 504341; original Afro-Eurasian notes: Pskov"
+    },
+    {
+      "name": "Tvinksta",
+      "kind": "city",
+      "lat": 54.70639,
+      "lon": 20.51102,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 554234; original Afro-Eurasian notes: Kaliningrad"
+    },
+    {
+      "name": "Petteri",
+      "kind": "city",
+      "lat": 59.93863,
+      "lon": 30.31413,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 498817; original Afro-Eurasian notes: Saint Petersburg"
+    },
+    {
+      "name": "Sur’ Uz’lidn",
+      "kind": "city",
+      "lat": 58.52131,
+      "lon": 31.27104,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 519336; original Afro-Eurasian notes: Velikiy Novgorod"
+    },
+    {
+      "name": "Murman lannʲ\nМурман ланнҍ",
+      "kind": "city",
+      "lat": 68.96778,
+      "lon": 33.09922,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 524305; original Afro-Eurasian notes: Murmansk"
+    },
+    {
+      "name": "Šuomua",
+      "kind": "town",
+      "lat": 64.53,
+      "lon": 34.76292,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 577922; original Afro-Eurasian notes: Belomorsk"
+    },
+    {
+      "name": "Kardor\nКардор",
+      "kind": "city",
+      "lat": 64.5461,
+      "lon": 40.55183,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 581049; original Afro-Eurasian notes: Arkhangelsk"
+    },
+    {
+      "name": "Völögda\nВӧлӧгда",
+      "kind": "city",
+      "lat": 59.2239,
+      "lon": 39.88398,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 472459; original Afro-Eurasian notes: Vologda; Added editorial Latin transliteration"
+    },
+    {
+      "name": "Pyras\nПырас",
+      "kind": "town",
+      "lat": 61.25663,
+      "lon": 46.6537,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 543704; original Afro-Eurasian notes: Kotlas; Added editorial Latin transliteration"
+    },
+    {
+      "name": "Syktyvkar\nСыктывкар",
+      "kind": "city",
+      "lat": 61.66393,
+      "lon": 50.8163,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 485239; original Afro-Eurasian notes: Syktyvkar; Added editorial Latin transliteration"
+    },
+    {
+      "name": "Kylna\nКылна",
+      "kind": "city",
+      "lat": 58.59809,
+      "lon": 49.65783,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 548408; original Afro-Eurasian notes: Kirov; Added editorial Latin transliteration"
+    },
+    {
+      "name": "Pechöra\nПечӧра",
+      "kind": "town",
+      "lat": 65.14717,
+      "lon": 57.22439,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 511794; original Afro-Eurasian notes: Pechora"
+    },
+    {
+      "name": "Vörkuta\nВӧркута",
+      "kind": "town",
+      "lat": 67.50867,
+      "lon": 64.0667,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1486910; original Afro-Eurasian notes: Vorkuta"
+    },
+    {
+      "name": "Saljaꜧ harad\nСаля’ харад",
+      "kind": "town",
+      "lat": 66.53373,
+      "lon": 66.60955,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1493197; original Afro-Eurasian notes: Salekhard"
+    },
+    {
+      "name": "Nadym\nНадым",
+      "kind": "town",
+      "lat": 65.53333,
+      "lon": 72.51667,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1498087; original Afro-Eurasian notes: Nadym"
+    },
+    {
+      "name": "Abga / Jomvoćś\nАбга / Ёмвоҷ",
+      "kind": "town",
+      "lat": 61.00187,
+      "lon": 69.02728,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1503772; original Afro-Eurasian notes: Khanty-Mansiysk"
+    },
+    {
+      "name": "Sərhanł\nСәрханӆ",
+      "kind": "city",
+      "lat": 61.25757,
+      "lon": 73.41775,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1490624; original Afro-Eurasian notes: Surgut"
+    },
+    {
+      "name": "Tsɤbar-Tora\nЦыбар-Тора",
+      "kind": "city",
+      "lat": 56.85733,
+      "lon": 60.61529,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1486209; original Afro-Eurasian notes: Yekaterinburg"
+    },
+    {
+      "name": "Tsimke-Tora\nЦимке-Тора",
+      "kind": "city",
+      "lat": 57.15222,
+      "lon": 65.52722,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1488754; original Afro-Eurasian notes: Tyumen"
+    },
+    {
+      "name": "Tubɤl\nТубыл",
+      "kind": "town",
+      "lat": 58.19807,
+      "lon": 68.25457,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1489530; original Afro-Eurasian notes: Tobolsk"
+    },
+    {
+      "name": "Tarlan-Tora\nТарлан-Тора",
+      "kind": "city",
+      "lat": 55.02259,
+      "lon": 82.93175,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1496747; original Afro-Eurasian notes: Novosibirsk"
+    },
+    {
+      "name": "Qara-Tora\nҠара-Тора",
+      "kind": "city",
+      "lat": 54.99244,
+      "lon": 73.36859,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1496153; original Afro-Eurasian notes: Omsk"
+    },
+    {
+      "name": "Tüng-Tora\nТүң-тора",
+      "kind": "city",
+      "lat": 56.50049,
+      "lon": 84.98216,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1489425; original Afro-Eurasian notes: Tomsk"
+    },
+    {
+      "name": "Aba-Tura\nАба-Тура",
+      "kind": "city",
+      "lat": 53.75752,
+      "lon": 87.13599,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1496990; original Afro-Eurasian notes: Novokuznetsk"
+    },
+    {
+      "name": "Barnaul\nБарнаул",
+      "kind": "city",
+      "lat": 53.36199,
+      "lon": 83.72786,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1510853; original Afro-Eurasian notes: Barnaul"
+    },
+    {
+      "name": "Aghban\nАғбан",
+      "kind": "town",
+      "lat": 53.7154,
+      "lon": 91.42593,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1512236; original Afro-Eurasian notes: Abakan"
+    },
+    {
+      "name": "Kızıl\nКызыл",
+      "kind": "town",
+      "lat": 51.71108,
+      "lon": 94.43776,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1500973; original Afro-Eurasian notes: Kyzyl"
+    },
+    {
+      "name": "Erxüü\nЭрхүү",
+      "kind": "city",
+      "lat": 52.29566,
+      "lon": 104.29076,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2023469; original Afro-Eurasian notes: Irkutsk"
+    },
+    {
+      "name": "Ulaan-Üde\nУлаан-Үдэ",
+      "kind": "city",
+      "lat": 51.82648,
+      "lon": 107.59979,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2014407; original Afro-Eurasian notes: Ulan-Ude"
+    },
+    {
+      "name": "Shete\nШэтэ",
+      "kind": "city",
+      "lat": 52.04311,
+      "lon": 113.49171,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2025339; original Afro-Eurasian notes: Chita"
+    },
+    {
+      "name": "Nerunŋa\nНерунӈа",
+      "kind": "town",
+      "lat": 56.65836,
+      "lon": 124.72499,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2019309; original Afro-Eurasian notes: Neryungri"
+    },
+    {
+      "name": "Aldan\nАлдан",
+      "kind": "town",
+      "lat": 58.61232,
+      "lon": 125.40002,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2027968; original Afro-Eurasian notes: Aldan"
+    },
+    {
+      "name": "Bülüü\nБүлүү",
+      "kind": "town",
+      "lat": 63.75136,
+      "lon": 121.63292,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2013392; original Afro-Eurasian notes: Vilyuysk"
+    },
+    {
+      "name": "D’okuuskay\nДьокуускай",
+      "kind": "city",
+      "lat": 62.03114,
+      "lon": 129.72288,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2013159; original Afro-Eurasian notes: Yakutsk; Added editorial Latin transliteration"
+    },
+    {
+      "name": "Tiksii\nТиксии",
+      "kind": "town",
+      "lat": 71.69075,
+      "lon": 128.86524,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 2015306; original Afro-Eurasian notes: Tiksi"
+    },
+    {
+      "name": "Ižkar\nИжкар",
+      "kind": "city",
+      "lat": 56.85225,
+      "lon": 53.19862,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 554840; original Afro-Eurasian notes: Izhevsk"
+    },
+    {
+      "name": "Öfö\nӨфө",
+      "kind": "city",
+      "lat": 54.74306,
+      "lon": 55.96779,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 479561; original Afro-Eurasian notes: Ufa; Added editorial Latin transliteration"
+    },
+    {
+      "name": "Perem\nПерем",
+      "kind": "city",
+      "lat": 58.01046,
+      "lon": 56.25017,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 511196; original Afro-Eurasian notes: Perm"
+    },
+    {
+      "name": "Siläbe\nСиләбе",
+      "kind": "city",
+      "lat": 55.1611,
+      "lon": 61.42877,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1508291; original Afro-Eurasian notes: Chelyabinsk"
+    },
+    {
+      "name": "Qatɤr-Tora\nҠатыр-Тора",
+      "kind": "city",
+      "lat": 55.44905,
+      "lon": 65.34344,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 1501321; original Afro-Eurasian notes: Kurgan"
+    },
+    {
+      "name": "Orynbor\nОрынбор",
+      "kind": "city",
+      "lat": 51.76712,
+      "lon": 55.09883,
+      "anchor": "manual-geographic",
+      "notes": "Qazaq name of Orenburg. GeoNames ID 515003."
+    },
+    {
+      "name": "Smaliensk\nСмаленск",
+      "kind": "city",
+      "lat": 54.77826,
+      "lon": 32.05088,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 491687; original Afro-Eurasian notes: Smolensk; Added editorial Latin transliteration"
+    },
+    {
+      "name": "šûra šêtpaŋ",
+      "kind": "city",
+      "lat": 56.03742,
+      "lon": 92.93136,
+      "anchor": "manual-geographic",
+      "notes": "Kott; user reconstruction following Vajda, meaning red riverbank; calqued from Khakas Qyzyl-char Къызылчар. Not independently attested. Coordinates: GeoNames 1502026."
+    },
+    {
+      "name": "Haišenwai",
+      "kind": "city",
+      "lat": 43.10562,
+      "lon": 131.87353,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "notes": "Manchu name of Vladivostok."
+    },
+    {
+      "name": "Jamanqala\nЖаманқала",
+      "kind": "city",
+      "lat": 51.2,
+      "lon": 58.567,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "notes": "Documented Qazaq name of Orsk."
+    }
+  ]
+}

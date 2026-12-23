@@ -1,0 +1,737 @@
+{
+  "title": "Northern Eurasia",
+  "source": "User Afro-Eurasian notes; selected settlement supplement",
+  "exclusions": [
+    "Xonka-Maura",
+    "Tulaj",
+    "Moscow",
+    "Tula"
+  ],
+  "records": [
+    {
+      "name": "Pihkeva",
+      "forms": [
+        "Pihkeva"
+      ],
+      "identification": "Pskov",
+      "approx_lat": 57.82,
+      "approx_lon": 28.33,
+      "notes_source": "Pihkeva (Pskov, Pskov oblast) in Eesti",
+      "status": "note-derived candidate",
+      "lat": 57.81922,
+      "lon": 28.33181,
+      "kind": "city",
+      "geonames_id": "504341"
+    },
+    {
+      "name": "Tvinksta",
+      "forms": [
+        "Tvinksta"
+      ],
+      "identification": "Kaliningrad",
+      "approx_lat": 54.71,
+      "approx_lon": 20.51,
+      "notes_source": "Tvinksta (Kaliningrad, Kaliningrad oblast) in Prūsiskai (Prussian)",
+      "status": "note-derived candidate",
+      "lat": 54.70639,
+      "lon": 20.51102,
+      "kind": "city",
+      "geonames_id": "554234"
+    },
+    {
+      "name": "Petteri",
+      "forms": [
+        "Petteri"
+      ],
+      "identification": "Saint Petersburg",
+      "approx_lat": 59.94,
+      "approx_lon": 30.31,
+      "notes_source": "Petteri (St. Petersburg, Leningrad oblast) in Ižoran keel",
+      "status": "note-derived candidate",
+      "lat": 59.93863,
+      "lon": 30.31413,
+      "kind": "city",
+      "geonames_id": "498817"
+    },
+    {
+      "name": "Sur’ Uz’lidn",
+      "forms": [
+        "Sur’ Uz’lidn"
+      ],
+      "identification": "Velikiy Novgorod",
+      "approx_lat": 58.52,
+      "approx_lon": 31.28,
+      "notes_source": "Sur’ Uz’lidn (Velikiy Novgorod, Novgorod oblast) in Vepsän kel’",
+      "status": "note-derived candidate",
+      "lat": 58.52131,
+      "lon": 31.27104,
+      "kind": "city",
+      "geonames_id": "519336"
+    },
+    {
+      "name": "Murman lannʲ\nМурман ланнҍ",
+      "forms": [
+        "Murman lannʲ",
+        "Мурман ланнҍ"
+      ],
+      "identification": "Murmansk",
+      "approx_lat": 68.97,
+      "approx_lon": 33.08,
+      "notes_source": "Мурман ланнҍ Murman lannʲ (Murmansk, Murmansk oblast) in Kildin Sami, Muurman in Skolt Sami. [Kildin Sami is more native to that part of Sápmi where Murman lannʲ is]",
+      "status": "note-derived candidate",
+      "lat": 68.96778,
+      "lon": 33.09922,
+      "kind": "city",
+      "geonames_id": "524305"
+    },
+    {
+      "name": "Šuomua",
+      "forms": [
+        "Šuomua"
+      ],
+      "identification": "Belomorsk",
+      "approx_lat": 64.53,
+      "approx_lon": 34.77,
+      "notes_source": "Šuomua (Belomorsk, Karelia) in Karelian",
+      "status": "note-derived candidate",
+      "lat": 64.53,
+      "lon": 34.76292,
+      "kind": "town",
+      "geonames_id": "577922"
+    },
+    {
+      "name": "Kardor\nКардор",
+      "forms": [
+        "Kardor",
+        "Кардор"
+      ],
+      "identification": "Arkhangelsk",
+      "approx_lat": 64.54,
+      "approx_lon": 40.54,
+      "notes_source": "Кардор Kardor (Arkhangelsk, Arkhangelsk oblast) in Komi",
+      "status": "note-derived candidate",
+      "lat": 64.5461,
+      "lon": 40.55183,
+      "kind": "city",
+      "geonames_id": "581049"
+    },
+    {
+      "name": "Völögda\nВӧлӧгда",
+      "forms": [
+        "Völögda",
+        "Вӧлӧгда"
+      ],
+      "identification": "Vologda",
+      "approx_lat": 59.22,
+      "approx_lon": 39.89,
+      "notes_source": "Вӧлӧгда (Vologda, Vologda oblast) in Komi",
+      "status": "note-derived candidate",
+      "lat": 59.2239,
+      "lon": 39.88398,
+      "kind": "city",
+      "geonames_id": "472459",
+      "romanization_status": "editorial"
+    },
+    {
+      "name": "Pyras\nПырас",
+      "forms": [
+        "Pyras",
+        "Пырас"
+      ],
+      "identification": "Kotlas",
+      "approx_lat": 61.25,
+      "approx_lon": 46.65,
+      "notes_source": "Пырас (Kotlas, Arkhangelsk oblast) in Komi",
+      "status": "note-derived candidate",
+      "lat": 61.25663,
+      "lon": 46.6537,
+      "kind": "town",
+      "geonames_id": "543704",
+      "romanization_status": "editorial"
+    },
+    {
+      "name": "Syktyvkar\nСыктывкар",
+      "forms": [
+        "Syktyvkar",
+        "Сыктывкар"
+      ],
+      "identification": "Syktyvkar",
+      "approx_lat": 61.67,
+      "approx_lon": 50.82,
+      "notes_source": "Сыктывкар (Syktyvkar, Komi Republic) in Komi – Syktyv + kar ‘city’",
+      "status": "note-derived candidate",
+      "lat": 61.66393,
+      "lon": 50.8163,
+      "kind": "city",
+      "geonames_id": "485239",
+      "romanization_status": "editorial"
+    },
+    {
+      "name": "Kylna\nКылна",
+      "forms": [
+        "Kylna",
+        "Кылна"
+      ],
+      "identification": "Kirov",
+      "approx_lat": 58.6,
+      "approx_lon": 49.66,
+      "notes_source": "Кылна (Kirov, Kirov oblast) in Komi",
+      "status": "note-derived candidate",
+      "lat": 58.59809,
+      "lon": 49.65783,
+      "kind": "city",
+      "geonames_id": "548408",
+      "romanization_status": "editorial"
+    },
+    {
+      "name": "Pechöra\nПечӧра",
+      "forms": [
+        "Pechöra",
+        "Печӧра"
+      ],
+      "identification": "Pechora",
+      "approx_lat": 65.15,
+      "approx_lon": 57.22,
+      "notes_source": "Печӧра (Pechora River, Khantia-Mansia, Komi Republic, Nenets Autonomous Okrug) in Komi. In Nenets, Санэроˮ яха",
+      "status": "note-derived candidate",
+      "lat": 65.14717,
+      "lon": 57.22439,
+      "kind": "town",
+      "geonames_id": "511794"
+    },
+    {
+      "name": "Vörkuta\nВӧркута",
+      "forms": [
+        "Vörkuta",
+        "Вӧркута"
+      ],
+      "identification": "Vorkuta",
+      "approx_lat": 67.5,
+      "approx_lon": 64.05,
+      "notes_source": "Вӧркута Vörkuta (Vorkuta, Komi Republic) in Komi",
+      "status": "note-derived candidate",
+      "lat": 67.50867,
+      "lon": 64.0667,
+      "kind": "town",
+      "geonames_id": "1486910"
+    },
+    {
+      "name": "Saljaꜧ harad\nСаля’ харад",
+      "forms": [
+        "Saljaꜧ harad",
+        "Саля’ харад"
+      ],
+      "identification": "Salekhard",
+      "approx_lat": 66.53,
+      "approx_lon": 66.6,
+      "notes_source": "Саля’ харад Saljaꜧ harad (Salekhard, Yamalo-Nenets Autonomous Okrug) in Nenets",
+      "status": "note-derived candidate",
+      "lat": 66.53373,
+      "lon": 66.60955,
+      "kind": "town",
+      "geonames_id": "1493197"
+    },
+    {
+      "name": "Nadym\nНадым",
+      "forms": [
+        "Nadym",
+        "Надым"
+      ],
+      "identification": "Nadym",
+      "approx_lat": 65.53,
+      "approx_lon": 72.52,
+      "notes_source": "Надым Nadym (Nadym, Yamalo-Nenets Autonomous Okrug) in Nenets",
+      "status": "note-derived candidate",
+      "lat": 65.53333,
+      "lon": 72.51667,
+      "kind": "town",
+      "geonames_id": "1498087"
+    },
+    {
+      "name": "Abga / Jomvoćś\nАбга / Ёмвоҷ",
+      "forms": [
+        "Abga / Jomvoćś",
+        "Абга / Ёмвоҷ"
+      ],
+      "identification": "Khanty-Mansiysk",
+      "approx_lat": 61.0,
+      "approx_lon": 69.0,
+      "notes_source": "Абга Abga in Mansi, Ёмвоҷ Jomvoćś in Khanty (Khanty-Mansiysk, Khanty-Mansi Autonomous Okrug–Yugra)",
+      "status": "note-derived candidate",
+      "lat": 61.00187,
+      "lon": 69.02728,
+      "kind": "town",
+      "geonames_id": "1503772"
+    },
+    {
+      "name": "Sərhanł\nСәрханӆ",
+      "forms": [
+        "Sərhanł",
+        "Сәрханӆ"
+      ],
+      "identification": "Surgut",
+      "approx_lat": 61.25,
+      "approx_lon": 73.4,
+      "notes_source": "Сәрханӆ Sərhanł (Surgut, Khanty-Mansi Autonomous Okrug–Yugra) in Khanty",
+      "status": "note-derived candidate",
+      "lat": 61.25757,
+      "lon": 73.41775,
+      "kind": "city",
+      "geonames_id": "1490624"
+    },
+    {
+      "name": "Tsɤbar-Tora\nЦыбар-Тора",
+      "forms": [
+        "Tsɤbar-Tora",
+        "Цыбар-Тора"
+      ],
+      "identification": "Yekaterinburg",
+      "approx_lat": 56.84,
+      "approx_lon": 60.61,
+      "notes_source": "Цыбар-Тора Tsɤbar-Tora (Yekaterinburg, Sverdlovsk oblast) in Sɤbɤr Tatartsa (Siberian Tatar)",
+      "status": "note-derived candidate",
+      "lat": 56.85733,
+      "lon": 60.61529,
+      "kind": "city",
+      "geonames_id": "1486209"
+    },
+    {
+      "name": "Tsimke-Tora\nЦимке-Тора",
+      "forms": [
+        "Tsimke-Tora",
+        "Цимке-Тора"
+      ],
+      "identification": "Tyumen",
+      "approx_lat": 57.15,
+      "approx_lon": 65.53,
+      "notes_source": "Цимке-Тора Tsimke-Tora (Tyumen, Tyumen oblast) in Sɤbɤr Tatartsa (Siberian Tatar)",
+      "status": "note-derived candidate",
+      "lat": 57.15222,
+      "lon": 65.52722,
+      "kind": "city",
+      "geonames_id": "1488754"
+    },
+    {
+      "name": "Tubɤl\nТубыл",
+      "forms": [
+        "Tubɤl",
+        "Тубыл"
+      ],
+      "identification": "Tobolsk",
+      "approx_lat": 58.2,
+      "approx_lon": 68.25,
+      "notes_source": "Тубыл Tubɤl (Tobolsk, Tyumen oblast) in Sɤbɤr Tatartsa (Siberian Tatar)",
+      "status": "note-derived candidate",
+      "lat": 58.19807,
+      "lon": 68.25457,
+      "kind": "town",
+      "geonames_id": "1489530"
+    },
+    {
+      "name": "Tarlan-Tora\nТарлан-Тора",
+      "forms": [
+        "Tarlan-Tora",
+        "Тарлан-Тора"
+      ],
+      "identification": "Novosibirsk",
+      "approx_lat": 55.04,
+      "approx_lon": 82.92,
+      "notes_source": "Тарлан-Тора Tarlan-Tora (Novosibirsk, Novosibirsk oblast) in Sɤbɤr Tatartsa (Siberian Tatar)",
+      "status": "note-derived candidate",
+      "lat": 55.02259,
+      "lon": 82.93175,
+      "kind": "city",
+      "geonames_id": "1496747"
+    },
+    {
+      "name": "Qara-Tora\nҠара-Тора",
+      "forms": [
+        "Qara-Tora",
+        "Ҡара-Тора"
+      ],
+      "identification": "Omsk",
+      "approx_lat": 54.99,
+      "approx_lon": 73.37,
+      "notes_source": "Ҡара-Тора Qara-Tora (Omsk, Omsk oblast) in Sɤbɤr Tatartsa (Siberian Tatar)",
+      "status": "note-derived candidate",
+      "lat": 54.99244,
+      "lon": 73.36859,
+      "kind": "city",
+      "geonames_id": "1496153"
+    },
+    {
+      "name": "Tüng-Tora\nТүң-тора",
+      "forms": [
+        "Tüng-Tora",
+        "Түң-тора"
+      ],
+      "identification": "Tomsk",
+      "approx_lat": 56.5,
+      "approx_lon": 84.97,
+      "notes_source": "Түң-тора Tüng-Tora (Tomsk, Tomsk oblast) in Sɤbɤr Tatartsa (Siberian Tatar)",
+      "status": "note-derived candidate",
+      "lat": 56.50049,
+      "lon": 84.98216,
+      "kind": "city",
+      "geonames_id": "1489425"
+    },
+    {
+      "name": "Aba-Tura\nАба-Тура",
+      "forms": [
+        "Aba-Tura",
+        "Аба-Тура"
+      ],
+      "identification": "Novokuznetsk",
+      "approx_lat": 53.76,
+      "approx_lon": 87.11,
+      "notes_source": "Аба-Тура Aba-Tura (Novokuznetsk, Kemerovo oblast) in Shor",
+      "status": "note-derived candidate",
+      "lat": 53.75752,
+      "lon": 87.13599,
+      "kind": "city",
+      "geonames_id": "1496990"
+    },
+    {
+      "name": "Barnaul\nБарнаул",
+      "forms": [
+        "Barnaul",
+        "Барнаул"
+      ],
+      "identification": "Barnaul",
+      "approx_lat": 53.35,
+      "approx_lon": 83.78,
+      "notes_source": "Барнаул Barnaul (Barnaul, Altai Krai) in Altai",
+      "status": "note-derived candidate",
+      "lat": 53.36199,
+      "lon": 83.72786,
+      "kind": "city",
+      "geonames_id": "1510853"
+    },
+    {
+      "name": "Aghban\nАғбан",
+      "forms": [
+        "Aghban",
+        "Ағбан"
+      ],
+      "identification": "Abakan",
+      "approx_lat": 53.72,
+      "approx_lon": 91.44,
+      "notes_source": "Ағбан Aghban (Abakan, Khakassia) in Khakas, also Абахан Abaxan",
+      "status": "note-derived candidate",
+      "lat": 53.7154,
+      "lon": 91.42593,
+      "kind": "town",
+      "geonames_id": "1512236"
+    },
+    {
+      "name": "Kızıl\nКызыл",
+      "forms": [
+        "Kızıl",
+        "Кызыл"
+      ],
+      "identification": "Kyzyl",
+      "approx_lat": 51.72,
+      "approx_lon": 94.44,
+      "notes_source": "Кызыл Kızıl (Kyzyl, Tuva) in Tuvan",
+      "status": "note-derived candidate",
+      "lat": 51.71108,
+      "lon": 94.43776,
+      "kind": "town",
+      "geonames_id": "1500973"
+    },
+    {
+      "name": "Erxüü\nЭрхүү",
+      "forms": [
+        "Erxüü",
+        "Эрхүү"
+      ],
+      "identification": "Irkutsk",
+      "approx_lat": 52.29,
+      "approx_lon": 104.28,
+      "notes_source": "Эрхүү Erxüü (Irkutsk, Irkutsk oblast) in Buryat",
+      "status": "note-derived candidate",
+      "lat": 52.29566,
+      "lon": 104.29076,
+      "kind": "city",
+      "geonames_id": "2023469"
+    },
+    {
+      "name": "Ulaan-Üde\nУлаан-Үдэ",
+      "forms": [
+        "Ulaan-Üde",
+        "Улаан-Үдэ"
+      ],
+      "identification": "Ulan-Ude",
+      "approx_lat": 51.83,
+      "approx_lon": 107.6,
+      "notes_source": "Улаан-Үдэ Ulaan-Üde (Ulan-Ude, Buryatia) in Buryat",
+      "status": "note-derived candidate",
+      "lat": 51.82648,
+      "lon": 107.59979,
+      "kind": "city",
+      "geonames_id": "2014407"
+    },
+    {
+      "name": "Shete\nШэтэ",
+      "forms": [
+        "Shete",
+        "Шэтэ"
+      ],
+      "identification": "Chita",
+      "approx_lat": 52.03,
+      "approx_lon": 113.5,
+      "notes_source": "Шэтэ Shete (Chita, Zabaykalskiy krai) in Buryat",
+      "status": "note-derived candidate",
+      "lat": 52.04311,
+      "lon": 113.49171,
+      "kind": "city",
+      "geonames_id": "2025339"
+    },
+    {
+      "name": "Nerunŋa\nНерунӈа",
+      "forms": [
+        "Nerunŋa",
+        "Нерунӈа"
+      ],
+      "identification": "Neryungri",
+      "approx_lat": 56.66,
+      "approx_lon": 124.72,
+      "notes_source": "Нерунӈа Nerunŋa (Neryungri, Sakha Republic) in Evenki",
+      "status": "note-derived candidate",
+      "lat": 56.65836,
+      "lon": 124.72499,
+      "kind": "town",
+      "geonames_id": "2019309"
+    },
+    {
+      "name": "Aldan\nАлдан",
+      "forms": [
+        "Aldan",
+        "Алдан"
+      ],
+      "identification": "Aldan",
+      "approx_lat": 58.61,
+      "approx_lon": 125.39,
+      "notes_source": "Алдан Aldan (Aldan, Sakha Republic) in Sakha",
+      "status": "note-derived candidate",
+      "lat": 58.61232,
+      "lon": 125.40002,
+      "kind": "town",
+      "geonames_id": "2027968"
+    },
+    {
+      "name": "Bülüü\nБүлүү",
+      "forms": [
+        "Bülüü",
+        "Бүлүү"
+      ],
+      "identification": "Vilyuysk",
+      "approx_lat": 63.75,
+      "approx_lon": 121.63,
+      "notes_source": "Бүлүү Bülüü (Vilyuysk, Sakha Republic) in Sakha",
+      "status": "note-derived candidate",
+      "lat": 63.75136,
+      "lon": 121.63292,
+      "kind": "town",
+      "geonames_id": "2013392"
+    },
+    {
+      "name": "D’okuuskay\nДьокуускай",
+      "forms": [
+        "D’okuuskay",
+        "Дьокуускай"
+      ],
+      "identification": "Yakutsk",
+      "approx_lat": 62.03,
+      "approx_lon": 129.73,
+      "notes_source": "Дьокуускай (Yakutsk, Sakha Republic) in Sakha",
+      "status": "note-derived candidate",
+      "lat": 62.03114,
+      "lon": 129.72288,
+      "kind": "city",
+      "geonames_id": "2013159",
+      "romanization_status": "editorial"
+    },
+    {
+      "name": "Tiksii\nТиксии",
+      "forms": [
+        "Tiksii",
+        "Тиксии"
+      ],
+      "identification": "Tiksi",
+      "approx_lat": 71.64,
+      "approx_lon": 128.87,
+      "notes_source": "Тиксии Tiksii ‘moorage place’ (Tiksi, Sakha Republic) in Sakha",
+      "status": "note-derived candidate",
+      "lat": 71.69075,
+      "lon": 128.86524,
+      "kind": "town",
+      "geonames_id": "2015306"
+    },
+    {
+      "name": "Ižkar\nИжкар",
+      "forms": [
+        "Ižkar",
+        "Ижкар"
+      ],
+      "identification": "Izhevsk",
+      "approx_lat": 56.85,
+      "approx_lon": 53.2,
+      "notes_source": "Ижкар Ižkar (Izhevsk, Udmurtia) in Udmurt",
+      "status": "note-derived candidate",
+      "lat": 56.85225,
+      "lon": 53.19862,
+      "kind": "city",
+      "geonames_id": "554840"
+    },
+    {
+      "name": "Öfö\nӨфө",
+      "forms": [
+        "Öfö",
+        "Өфө"
+      ],
+      "identification": "Ufa",
+      "approx_lat": 54.74,
+      "approx_lon": 55.96,
+      "notes_source": "Өфө (Ufa, Bashkortostan) in Bashqort (Bashkir)",
+      "status": "note-derived candidate",
+      "lat": 54.74306,
+      "lon": 55.96779,
+      "kind": "city",
+      "geonames_id": "479561",
+      "romanization_status": "editorial"
+    },
+    {
+      "name": "Perem\nПерем",
+      "forms": [
+        "Perem",
+        "Перем"
+      ],
+      "identification": "Perm",
+      "approx_lat": 58.01,
+      "approx_lon": 56.25,
+      "notes_source": "Перем Perem (Perm, Perm oblast) in Komi-Permyak",
+      "status": "note-derived candidate",
+      "lat": 58.01046,
+      "lon": 56.25017,
+      "kind": "city",
+      "geonames_id": "511196"
+    },
+    {
+      "name": "Siläbe\nСиләбе",
+      "forms": [
+        "Siläbe",
+        "Силәбе"
+      ],
+      "identification": "Chelyabinsk",
+      "approx_lat": 55.16,
+      "approx_lon": 61.4,
+      "notes_source": "Силәбе Siläbe (Chelyabinsk, Chelyabinsk oblast) in Bashqort (Bashkir)",
+      "status": "note-derived candidate",
+      "lat": 55.1611,
+      "lon": 61.42877,
+      "kind": "city",
+      "geonames_id": "1508291"
+    },
+    {
+      "name": "Qatɤr-Tora\nҠатыр-Тора",
+      "forms": [
+        "Qatɤr-Tora",
+        "Ҡатыр-Тора"
+      ],
+      "identification": "Kurgan",
+      "approx_lat": 55.44,
+      "approx_lon": 65.34,
+      "notes_source": "Ҡатыр-Тора Qatɤr-Tora (Kurgan, Kurgan oblast) in Sɤbɤr Tatartsa (Siberian Tatar)",
+      "status": "note-derived candidate",
+      "lat": 55.44905,
+      "lon": 65.34344,
+      "kind": "city",
+      "geonames_id": "1501321"
+    },
+    {
+      "name": "Orynbor\nОрынбор",
+      "forms": [
+        "Orynbor",
+        "Орынбор"
+      ],
+      "identification": "Orenburg",
+      "approx_lat": 51.77,
+      "approx_lon": 55.1,
+      "notes_source": "Актүбә (Orenburg Orenburg oblast) in Tatar",
+      "status": "note-derived candidate",
+      "lat": 51.76712,
+      "lon": 55.09883,
+      "kind": "city",
+      "geonames_id": "515003",
+      "romanization_status": "editorial",
+      "notes": "Qazaq name of Orenburg. GeoNames ID 515003.",
+      "language": "Kazakh"
+    },
+    {
+      "name": "Smaliensk\nСмаленск",
+      "forms": [
+        "Smaliensk",
+        "Смаленск"
+      ],
+      "identification": "Smolensk",
+      "approx_lat": 54.78,
+      "approx_lon": 32.05,
+      "notes_source": "Смаленск (Smolensk, Smolesnk oblast) in Belarusian",
+      "status": "note-derived candidate",
+      "lat": 54.77826,
+      "lon": 32.05088,
+      "kind": "city",
+      "geonames_id": "491687",
+      "romanization_status": "editorial"
+    },
+    {
+      "name": "šûra šêtpaŋ",
+      "kind": "city",
+      "lat": 56.03742,
+      "lon": 92.93136,
+      "anchor": "manual-geographic",
+      "notes": "Kott; user reconstruction following Vajda, meaning red riverbank; calqued from Khakas Qyzyl-char Къызылчар. Not independently attested. Coordinates: GeoNames 1502026.",
+      "forms": [
+        "šûra šêtpaŋ"
+      ],
+      "identification": "Krasnoyarsk",
+      "language": "Kott",
+      "status": "user-reconstructed toponym",
+      "geonames_id": "1502026"
+    },
+    {
+      "name": "Haišenwai",
+      "kind": "city",
+      "lat": 43.10562,
+      "lon": 131.87353,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "notes": "Manchu name of Vladivostok.",
+      "identification": "Vladivostok",
+      "language": "Manchu",
+      "forms": [
+        "Haišenwai"
+      ]
+    },
+    {
+      "name": "Jamanqala\nЖаманқала",
+      "kind": "city",
+      "lat": 51.2,
+      "lon": 58.567,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "notes": "Documented Qazaq name of Orsk.",
+      "identification": "Orsk",
+      "language": "Kazakh",
+      "forms": [
+        "Jamanqala",
+        "Жаманқала"
+      ]
+    }
+  ],
+  "coordinate_source": "GeoNames.org",
+  "license": "CC BY 4.0"
+}

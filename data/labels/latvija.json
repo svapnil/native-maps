@@ -1,0 +1,521 @@
+{
+  "source": "latvija",
+  "coordinateMode": "geographic",
+  "added": "2026-12-15",
+  "controlPoints": [],
+  "labels": [
+    {
+      "name": "Rīga",
+      "kind": "city",
+      "lat": 56.946,
+      "lon": 24.10589,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 742572,
+      "feature": "PPLC",
+      "country": "LV",
+      "geonames_id": "456172",
+      "identification": "Riga",
+      "forms": [
+        "Rīga"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Daugavpils",
+      "kind": "city",
+      "lat": 55.88333,
+      "lon": 26.53333,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 78126,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "460413",
+      "identification": "Daugavpils",
+      "forms": [
+        "Daugavpils"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Liepāja",
+      "kind": "city",
+      "lat": 56.50474,
+      "lon": 21.01085,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 67421,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "457954",
+      "identification": "Liepāja",
+      "forms": [
+        "Liepāja"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Jelgava",
+      "kind": "city",
+      "lat": 56.65,
+      "lon": 23.71278,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 54834,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "459279",
+      "identification": "Jelgava",
+      "forms": [
+        "Jelgava"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Jūrmala",
+      "kind": "city",
+      "lat": 56.968,
+      "lon": 23.77038,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 52001,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "459201",
+      "identification": "Jūrmala",
+      "forms": [
+        "Jūrmala"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Rēzekne",
+      "kind": "city",
+      "lat": 56.51028,
+      "lon": 27.34,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 26429,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "456202",
+      "identification": "Rēzekne",
+      "forms": [
+        "Rēzekne"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Valmiera",
+      "kind": "city",
+      "lat": 57.54108,
+      "lon": 25.42751,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 22812,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "453754",
+      "identification": "Valmiera",
+      "forms": [
+        "Valmiera"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Ogre",
+      "kind": "city",
+      "lat": 56.8162,
+      "lon": 24.61401,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 22767,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "457065",
+      "identification": "Ogre",
+      "forms": [
+        "Ogre"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Jēkabpils",
+      "kind": "city",
+      "lat": 56.49903,
+      "lon": 25.85735,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 21014,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "459283",
+      "identification": "Jēkabpils",
+      "forms": [
+        "Jēkabpils"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Salaspils",
+      "kind": "city",
+      "lat": 56.86014,
+      "lon": 24.36544,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 17826,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "455898",
+      "identification": "Salaspils",
+      "forms": [
+        "Salaspils"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Tukums",
+      "kind": "city",
+      "lat": 56.96764,
+      "lon": 23.15554,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 16182,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "454768",
+      "identification": "Tukums",
+      "forms": [
+        "Tukums"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Cēsis",
+      "kind": "city",
+      "lat": 57.31188,
+      "lon": 25.27456,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 15020,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "460570",
+      "identification": "Cēsis",
+      "forms": [
+        "Cēsis"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Sigulda",
+      "kind": "city",
+      "lat": 57.15375,
+      "lon": 24.85953,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 14757,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "455718",
+      "identification": "Sigulda",
+      "forms": [
+        "Sigulda"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Kuldīga",
+      "kind": "city",
+      "lat": 56.97399,
+      "lon": 21.95721,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9863,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "458460",
+      "identification": "Kuldīga",
+      "forms": [
+        "Kuldīga"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Bauska",
+      "kind": "city",
+      "lat": 56.4071,
+      "lon": 24.18733,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9709,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "461114",
+      "identification": "Bauska",
+      "forms": [
+        "Bauska"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Talsi",
+      "kind": "city",
+      "lat": 57.24562,
+      "lon": 22.58137,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8673,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "454970",
+      "identification": "Talsi",
+      "forms": [
+        "Talsi"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Dobele",
+      "kind": "city",
+      "lat": 56.62372,
+      "lon": 23.2751,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8536,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "460312",
+      "identification": "Dobele",
+      "forms": [
+        "Dobele"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Aizpute",
+      "kind": "town",
+      "lat": 56.72108,
+      "lon": 21.60156,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8083,
+      "feature": "PPLA2",
+      "country": "LV",
+      "geonames_id": "461602",
+      "identification": "Aizpute",
+      "forms": [
+        "Aizpute"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Ikšķile",
+      "kind": "town",
+      "lat": 56.83399,
+      "lon": 24.49679,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7448,
+      "feature": "PPL",
+      "country": "LV",
+      "geonames_id": "459598",
+      "identification": "Ikšķile",
+      "forms": [
+        "Ikšķile"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Ludza",
+      "kind": "city",
+      "lat": 56.53373,
+      "lon": 27.72155,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7332,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "457776",
+      "identification": "Ludza",
+      "forms": [
+        "Ludza"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Gulbene",
+      "kind": "city",
+      "lat": 57.17767,
+      "lon": 26.75291,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6722,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "459668",
+      "identification": "Gulbene",
+      "forms": [
+        "Gulbene"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Limbaži",
+      "kind": "city",
+      "lat": 57.51287,
+      "lon": 24.71941,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6517,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "457890",
+      "identification": "Limbaži",
+      "forms": [
+        "Limbaži"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Alūksne",
+      "kind": "city",
+      "lat": 57.4215,
+      "lon": 27.04672,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6188,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "461528",
+      "identification": "Alūksne",
+      "forms": [
+        "Alūksne"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Valka",
+      "kind": "city",
+      "lat": 57.7752,
+      "lon": 26.01013,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4615,
+      "feature": "PPLA",
+      "country": "LV",
+      "geonames_id": "454572",
+      "identification": "Valka",
+      "forms": [
+        "Valka"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Koknese",
+      "kind": "town",
+      "lat": 56.65163,
+      "lon": 25.43637,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2906,
+      "feature": "PPL",
+      "country": "LV",
+      "geonames_id": "458687",
+      "identification": "Koknese",
+      "forms": [
+        "Koknese"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Auce",
+      "kind": "town",
+      "lat": 56.45981,
+      "lon": 22.90169,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2154,
+      "feature": "PPLA2",
+      "country": "LV",
+      "geonames_id": "461336",
+      "identification": "Auce",
+      "forms": [
+        "Auce"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    },
+    {
+      "name": "Riebiņi",
+      "kind": "town",
+      "lat": 56.3428,
+      "lon": 26.79995,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPLA2",
+      "country": "LV",
+      "geonames_id": "456185",
+      "identification": "Riebiņi",
+      "forms": [
+        "Riebiņi"
+      ],
+      "language": "lv",
+      "notes": "GeoNames native-language alternate."
+    }
+  ]
+}

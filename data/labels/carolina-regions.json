@@ -1,0 +1,23 @@
+{
+  "source": "carolina-regions",
+  "added": "2026-12-19",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "ČIKHÓ:RE:",
+      "kind": "region",
+      "lat": 34.0,
+      "lon": -78.78,
+      "angle": -50,
+      "notes": "Historical province recorded as Chicora. Identified by John R. Swanton with the Waccamaw people, although this identification is not universally accepted. Associated here with the Waccamaw River corridor between Lake Waccamaw and Winyah Bay. Regional extent is approximate.\n\nSource: NCpedia. Waccamaw Indians. https://www.ncpedia.org/waccamaw-indians"
+    },
+    {
+      "name": "DUHARE",
+      "kind": "region",
+      "lat": 34.32,
+      "lon": -78.16,
+      "angle": 50,
+      "notes": "Historical province recorded in early Spanish accounts. Tentatively identified with the Cape Fear Indians, also associated with the recorded name Daw-hee. Placed along the lower Cape Fear River corridor. The language and precise territorial boundaries remain uncertain.\n\nSource: National Park Service. Southeast Chronicles: Moores Creek National Battlefield Park. https://www.nps.gov/orgs/1539/the-southeast-chronicles-moores-creek-national-battlefield-park.htm"
+    }
+  ]
+}

@@ -8032,23 +8032,6 @@
       "layer": "Mexsi·pəw"
     },
     {
-      "name": "Hohosboco",
-      "kind": "water",
-      "px": 12822,
-      "py": 5253.5,
-      "angle": 65.2,
-      "style": {
-        "font": "Roboto-Regular",
-        "size": 16.7,
-        "color": [
-          77,
-          129,
-          198
-        ]
-      },
-      "layer": "Hohosboco"
-    },
-    {
       "name": "Sacut",
       "kind": "water",
       "px": 13255,
@@ -8062,7 +8045,10 @@
           198
         ]
       },
-      "layer": "Sacut"
+      "layer": "Sacut",
+      "lat": 40.7637153,
+      "lon": -73.7085432,
+      "angle": 0
     },
     {
       "name": "Mahikanihtək",

@@ -1,0 +1,544 @@
+{
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Sisimiut",
+      "kind": "city",
+      "lat": 66.9389,
+      "lon": -53.6722,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Ilulissat",
+      "kind": "city",
+      "lat": 69.2167,
+      "lon": -51.1,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Aasiaat",
+      "kind": "city",
+      "lat": 68.7097,
+      "lon": -52.8694,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Qaqortoq",
+      "kind": "city",
+      "lat": 60.7222,
+      "lon": -46.0403,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Maniitsoq",
+      "kind": "town",
+      "lat": 65.4167,
+      "lon": -52.9,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Tasiilaq",
+      "kind": "town",
+      "lat": 65.6136,
+      "lon": -37.6311,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Uummannaq",
+      "kind": "town",
+      "lat": 70.6747,
+      "lon": -52.1264,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Narsaq",
+      "kind": "town",
+      "lat": 60.9122,
+      "lon": -46.0486,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Paamiut",
+      "kind": "town",
+      "lat": 61.9944,
+      "lon": -49.6667,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Nanortalik",
+      "kind": "town",
+      "lat": 60.1419,
+      "lon": -45.2433,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Upernavik",
+      "kind": "town",
+      "lat": 72.7869,
+      "lon": -56.1472,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Qasigiannguit",
+      "kind": "town",
+      "lat": 68.8201,
+      "lon": -51.1932,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Qeqertarsuaq",
+      "kind": "town",
+      "lat": 69.2472,
+      "lon": -53.5333,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Kangaatsiaq",
+      "kind": "town",
+      "lat": 68.3069,
+      "lon": -53.4636,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Kullorsuaq",
+      "kind": "town",
+      "lat": 74.5792,
+      "lon": -57.2181,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Ittoqqortoormiit",
+      "kind": "town",
+      "lat": 70.4853,
+      "lon": -21.9667,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Kangaamiut",
+      "kind": "town",
+      "lat": 65.825,
+      "lon": -53.3375,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Tasiusaq",
+      "kind": "town",
+      "lat": 73.3689,
+      "lon": -56.0556,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Niaqornaarsuk",
+      "kind": "town",
+      "lat": 68.2322,
+      "lon": -52.8583,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Kuummiit",
+      "kind": "town",
+      "lat": 65.8653,
+      "lon": -37.0083,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Kulusuk",
+      "kind": "town",
+      "lat": 65.5753,
+      "lon": -37.1833,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Ikerasak",
+      "kind": "town",
+      "lat": 70.5028,
+      "lon": -51.3028,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Saattut",
+      "kind": "town",
+      "lat": 70.8117,
+      "lon": -51.6333,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Attu",
+      "kind": "town",
+      "lat": 67.9406,
+      "lon": -53.6228,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Alluitsup Paa",
+      "kind": "town",
+      "lat": 60.4625,
+      "lon": -45.5694,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Upernavik Kujalleq",
+      "kind": "town",
+      "lat": 72.1544,
+      "lon": -55.5247,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Atammik",
+      "kind": "town",
+      "lat": 64.8036,
+      "lon": -52.1764,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Nuussuaq",
+      "kind": "town",
+      "lat": 74.1111,
+      "lon": -57.0611,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Qaarsut",
+      "kind": "town",
+      "lat": 70.7319,
+      "lon": -52.6375,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Qeqertarsuatsiaat",
+      "kind": "town",
+      "lat": 63.0889,
+      "lon": -50.6778,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Ukkusissat",
+      "kind": "town",
+      "lat": 71.0492,
+      "lon": -51.8875,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Aappilattoq",
+      "kind": "town",
+      "lat": 72.8833,
+      "lon": -55.6,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Saqqaq",
+      "kind": "town",
+      "lat": 70.0097,
+      "lon": -51.9458,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Kangersuatsiaq",
+      "kind": "town",
+      "lat": 72.3797,
+      "lon": -55.55,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Narsarsuaq",
+      "kind": "town",
+      "lat": 61.1458,
+      "lon": -45.4347,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Aappilattoq",
+      "kind": "town",
+      "lat": 60.1503,
+      "lon": -44.285,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Ikerasaarsuk",
+      "kind": "town",
+      "lat": 68.1403,
+      "lon": -53.4444,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Sarfannguit",
+      "kind": "town",
+      "lat": 66.8972,
+      "lon": -52.8611,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Tiilerilaaq",
+      "kind": "town",
+      "lat": 65.8889,
+      "lon": -37.7792,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Ikamiut",
+      "kind": "town",
+      "lat": 68.6333,
+      "lon": -51.8328,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Napasoq",
+      "kind": "town",
+      "lat": 65.0472,
+      "lon": -52.3806,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Iginniarfik",
+      "kind": "town",
+      "lat": 68.1481,
+      "lon": -53.1722,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Arsuk",
+      "kind": "town",
+      "lat": 61.175,
+      "lon": -48.45,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Itilleq",
+      "kind": "town",
+      "lat": 66.5778,
+      "lon": -53.5,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Akunnaaq",
+      "kind": "town",
+      "lat": 68.7436,
+      "lon": -52.3286,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Narsarmijit",
+      "kind": "town",
+      "lat": 60.0047,
+      "lon": -44.6653,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Isertoq",
+      "kind": "town",
+      "lat": 65.5486,
+      "lon": -38.975,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Tasiusaq",
+      "kind": "town",
+      "lat": 60.1931,
+      "lon": -44.8197,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Ilimanaq",
+      "kind": "town",
+      "lat": 69.0811,
+      "lon": -51.1153,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Kapisillit",
+      "kind": "town",
+      "lat": 64.4361,
+      "lon": -50.2694,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Kitsissuarsuit",
+      "kind": "town",
+      "lat": 68.8569,
+      "lon": -53.1208,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Eqalugaarsuit",
+      "kind": "town",
+      "lat": 60.6222,
+      "lon": -45.9097,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Naajaat",
+      "kind": "town",
+      "lat": 73.1431,
+      "lon": -55.8069,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Siorapaluk",
+      "kind": "town",
+      "lat": 77.7856,
+      "lon": -70.6333,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Qassiarsuk",
+      "kind": "town",
+      "lat": 61.15,
+      "lon": -45.5167,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Niaqornat",
+      "kind": "town",
+      "lat": 70.7889,
+      "lon": -53.6639,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Ammassivik",
+      "kind": "town",
+      "lat": 60.5967,
+      "lon": -45.3861,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Oqaatsut",
+      "kind": "town",
+      "lat": 69.3444,
+      "lon": -51.0028,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Qeqertat",
+      "kind": "town",
+      "lat": 77.4942,
+      "lon": -66.6847,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Saarloq",
+      "kind": "town",
+      "lat": 60.5375,
+      "lon": -46.0258,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Qassimiut",
+      "kind": "town",
+      "lat": 60.7814,
+      "lon": -47.1597,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Sermiligaaq",
+      "kind": "town",
+      "lat": 65.9,
+      "lon": -36.3667,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Kangerluk",
+      "kind": "town",
+      "lat": 69.4833,
+      "lon": -53.95,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality coordinate from secondary table, review before publication; geographic reference: https://www.scribd.com/document/804233073/gl"
+    },
+    {
+      "name": "Kangerlussuaq",
+      "kind": "town",
+      "lat": 67.00876,
+      "lon": -50.68937,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality point; geographic reference: https://www.geonames.org/advanced-search.html?country=GL&q=Kalaallit+Nunaat&startRow=50"
+    },
+    {
+      "name": "Igaliku",
+      "kind": "town",
+      "lat": 60.9908,
+      "lon": -45.4192,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality point; geographic reference: https://www.mdpi.com/2073-445X/6/4/87"
+    },
+    {
+      "name": "Innaarsuit",
+      "kind": "town",
+      "lat": 73.2,
+      "lon": -56.0111,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality point; geographic reference: https://en.wikipedia.org/wiki/Upernavik_Archipelago"
+    },
+    {
+      "name": "Nutaarmiut",
+      "kind": "town",
+      "lat": 73.51889,
+      "lon": -56.42639,
+      "anchor": "manual-geographic",
+      "notes": "New research; authorized spelling reference: https://oqaasileriffik.gl/en/authorized-greenlandic-city-and-settlementnames/; approximate locality point; geographic reference: https://en.wikipedia.org/wiki/Upernavik_Archipelago"
+    }
+  ],
+  "controlPoints": [],
+  "added": "2026-12-15",
+  "source": "kalaallit-nunaat-supplement"
+}

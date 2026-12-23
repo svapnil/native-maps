@@ -1,0 +1,165 @@
+{
+  "title": "nunavik",
+  "records": [
+    {
+      "name": "Kuujjuaq\nᑰᔾᔪᐊᖅ",
+      "kind": "town",
+      "lat": 58.11,
+      "lon": -68.4,
+      "anchor": "manual-geographic",
+      "identification": "Kuujjuaq",
+      "coordinate_source": "https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177",
+      "notes": "User notes paragraph 7032; approximate village anchor; geographic reference: https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177"
+    },
+    {
+      "name": "Kangiqsualujjuaq\nᑲᖏᖅᓱᐊᓗᔾᔪᐊᖅ",
+      "kind": "town",
+      "lat": 58.695316,
+      "lon": -65.9563,
+      "anchor": "manual-geographic",
+      "identification": "Kangiqsualujjuaq",
+      "coordinate_source": "https://geogratis.gc.ca/services/geoname/en/geonames.html?skip=400",
+      "notes": "User notes paragraph 7033; approximate village anchor; geographic reference: https://geogratis.gc.ca/services/geoname/en/geonames.html?skip=400"
+    },
+    {
+      "name": "Tasiujaq\nᑕᓯᐅᔭᖅ",
+      "kind": "town",
+      "lat": 58.7,
+      "lon": -69.93,
+      "anchor": "manual-geographic",
+      "identification": "Tasiujaq",
+      "coordinate_source": "https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177",
+      "notes": "User notes paragraph 7034; approximate village anchor; geographic reference: https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177"
+    },
+    {
+      "name": "Aupaluk\nᐊᐅᐸᓗᒃ",
+      "kind": "town",
+      "lat": 59.31,
+      "lon": -69.61,
+      "anchor": "manual-geographic",
+      "identification": "Aupaluk",
+      "coordinate_source": "https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177",
+      "notes": "User notes paragraph 7035; approximate village anchor; geographic reference: https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177"
+    },
+    {
+      "name": "Umiujaq\nᐅᒥᐅᔭᖅ",
+      "kind": "town",
+      "lat": 56.55,
+      "lon": -76.55,
+      "anchor": "manual-geographic",
+      "identification": "Umiujaq",
+      "coordinate_source": "https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177",
+      "notes": "User notes paragraph 7036; approximate village anchor; geographic reference: https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177"
+    },
+    {
+      "name": "Inukjuak\nᐃᓄᒃᔪᐊᒃ",
+      "kind": "town",
+      "lat": 58.45,
+      "lon": -78.1,
+      "anchor": "manual-geographic",
+      "identification": "Inukjuak",
+      "coordinate_source": "https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177",
+      "notes": "User notes paragraph 7041; approximate village anchor; geographic reference: https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177"
+    },
+    {
+      "name": "Puvirnituq\nᐳᕕᕐᓂᑐᖅ",
+      "kind": "town",
+      "lat": 60.04,
+      "lon": -77.27,
+      "anchor": "manual-geographic",
+      "identification": "Puvirnituq",
+      "coordinate_source": "https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177",
+      "notes": "User notes paragraph 7094; approximate village anchor; geographic reference: https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177"
+    },
+    {
+      "name": "Akulivik\nᐊᑯᓕᕕᒃ",
+      "kind": "town",
+      "lat": 60.82,
+      "lon": -78.14,
+      "anchor": "manual-geographic",
+      "identification": "Akulivik",
+      "coordinate_source": "https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177",
+      "notes": "User notes paragraph 7095; approximate village anchor; geographic reference: https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177"
+    },
+    {
+      "name": "Salluit\nᓴᓪᓗᐃᑦ",
+      "kind": "town",
+      "lat": 62.23,
+      "lon": -75.68,
+      "anchor": "manual-geographic",
+      "identification": "Salluit",
+      "coordinate_source": "https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177",
+      "notes": "User notes paragraph 7097; approximate village anchor; geographic reference: https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177"
+    },
+    {
+      "name": "Ivujivik\nᐃᕗᔨᕕᒃ",
+      "kind": "town",
+      "lat": 62.42,
+      "lon": -77.9,
+      "anchor": "manual-geographic",
+      "identification": "Ivujivik",
+      "coordinate_source": "https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177",
+      "notes": "User notes paragraph 7098; approximate village anchor; geographic reference: https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177"
+    },
+    {
+      "name": "Kangiqsujuaq\nᑲᖏᕐᓱᔪᐊᖅ",
+      "kind": "town",
+      "lat": 61.6,
+      "lon": -71.95,
+      "anchor": "manual-geographic",
+      "identification": "Kangiqsujuaq",
+      "coordinate_source": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=EMAVE",
+      "notes": "User notes paragraph 7099; approximate village anchor; geographic reference: https://geonames.nrcan.gc.ca/search-place-names/unique?id=EMAVE"
+    },
+    {
+      "name": "Quaqtaq\nᖁᐊᖅᑕᖅ",
+      "kind": "town",
+      "lat": 61.04,
+      "lon": -69.64,
+      "anchor": "manual-geographic",
+      "identification": "Quaqtaq",
+      "coordinate_source": "https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177",
+      "notes": "User notes paragraph 7100; approximate village anchor; geographic reference: https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177"
+    },
+    {
+      "name": "Kangirsuq\nᑲᖏᕐᓱᖅ",
+      "kind": "town",
+      "lat": 60.03,
+      "lon": -70.04,
+      "anchor": "manual-geographic",
+      "identification": "Kangirsuk",
+      "coordinate_source": "https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177",
+      "notes": "User notes paragraph 7112; approximate village anchor; geographic reference: https://mrnf.gouv.qc.ca/documents/forets/inventaire/Portrait_bioclimatique_Nunavik_Tome_2.pdf#page=177"
+    },
+    {
+      "name": "Kuujjuarapik",
+      "kind": "town",
+      "lat": 55.28,
+      "lon": -77.75,
+      "anchor": "manual-geographic",
+      "identification": "Kuujjuarapik",
+      "coordinate_source": "https://geogratis.gc.ca/services/geoname/en/geonames.html?skip=400",
+      "notes": "New research; community name reference https://tusaalanga.ca/index.php/node/2503; approximate village anchor; geographic reference: https://geogratis.gc.ca/services/geoname/en/geonames.html?skip=400"
+    },
+    {
+      "name": "Tuvaaluk",
+      "kind": "water",
+      "lat": 60.93139,
+      "lon": -69.86667,
+      "anchor": "manual-geographic",
+      "identification": "Diana Bay",
+      "coordinate_source": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=184961",
+      "notes": "User notes paragraph 7111; geographic reference: https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=184961"
+    },
+    {
+      "name": "Nunavik\nᓄᓇᕕᒃ",
+      "kind": "region",
+      "lat": 58,
+      "lon": -73,
+      "anchor": "manual-geographic",
+      "identification": "Nunavik",
+      "coordinate_source": "https://tusaalanga.ca/index.php/node/2503",
+      "notes": "User notes paragraph 7053; approximate display anchor; geographic reference: https://tusaalanga.ca/index.php/node/2503"
+    }
+  ]
+}

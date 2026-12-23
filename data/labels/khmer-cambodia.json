@@ -1,0 +1,182 @@
+{
+  "source": "khmer-cambodia",
+  "added": "2026-12-23",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Phnom Penh\nភ្នំពេញ",
+      "kind": "city",
+      "lat": 11.5564,
+      "lon": 104.9282,
+      "angle": 0
+    },
+    {
+      "name": "Siem Reap\nសៀមរាប",
+      "kind": "city",
+      "lat": 13.3633,
+      "lon": 103.8564,
+      "angle": 0
+    },
+    {
+      "name": "Battambang\nបាត់ដំបង",
+      "kind": "city",
+      "lat": 13.0957,
+      "lon": 103.2022,
+      "angle": 0
+    },
+    {
+      "name": "Kampong Cham\nកំពង់ចាម",
+      "kind": "city",
+      "lat": 11.9934,
+      "lon": 105.4635,
+      "angle": 0
+    },
+    {
+      "name": "Kampong Som\nកំពង់សោម",
+      "kind": "city",
+      "lat": 10.6253,
+      "lon": 103.5234,
+      "angle": 0
+    },
+    {
+      "name": "Serei Saophoan\nសិរីសោភ័ណ",
+      "kind": "town",
+      "lat": 13.5859,
+      "lon": 102.9737,
+      "angle": 0
+    },
+    {
+      "name": "Kampong Thom\nកំពង់ធំ",
+      "kind": "town",
+      "lat": 12.7111,
+      "lon": 104.8887,
+      "angle": 0
+    },
+    {
+      "name": "Kampong Chhnang\nកំពង់ឆ្នាំង",
+      "kind": "town",
+      "lat": 12.25,
+      "lon": 104.6667,
+      "angle": 0
+    },
+    {
+      "name": "Kampong Speu\nកំពង់ស្ពឺ",
+      "kind": "town",
+      "lat": 11.4533,
+      "lon": 104.5208,
+      "angle": 0
+    },
+    {
+      "name": "Pursat\nពោធិ៍សាត់",
+      "kind": "town",
+      "lat": 12.5388,
+      "lon": 103.9192,
+      "angle": 0
+    },
+    {
+      "name": "Kampot\nកំពត",
+      "kind": "town",
+      "lat": 10.6104,
+      "lon": 104.1815,
+      "angle": 0
+    },
+    {
+      "name": "Kep\nកែប",
+      "kind": "town",
+      "lat": 10.4829,
+      "lon": 104.3167,
+      "angle": 0
+    },
+    {
+      "name": "Takeo\nតាកែវ",
+      "kind": "town",
+      "lat": 10.9908,
+      "lon": 104.785,
+      "angle": 0
+    },
+    {
+      "name": "Prey Veng\nព្រៃវែង",
+      "kind": "town",
+      "lat": 11.4868,
+      "lon": 105.3253,
+      "angle": 0
+    },
+    {
+      "name": "Svay Rieng\nស្វាយរៀង",
+      "kind": "town",
+      "lat": 11.0878,
+      "lon": 105.7994,
+      "angle": 0
+    },
+    {
+      "name": "Kracheh\nក្រចេះ",
+      "kind": "town",
+      "lat": 12.4881,
+      "lon": 106.0188,
+      "angle": 0
+    },
+    {
+      "name": "Samraong\nសំរោង",
+      "kind": "town",
+      "lat": 14.1817,
+      "lon": 103.5176,
+      "angle": 0
+    },
+    {
+      "name": "Ta Khmau\nតាខ្មៅ",
+      "kind": "town",
+      "lat": 11.4833,
+      "lon": 104.95,
+      "angle": 0
+    },
+    {
+      "name": "Pailin\nប៉ៃលិន",
+      "kind": "town",
+      "lat": 12.8489,
+      "lon": 102.6093,
+      "angle": 0
+    },
+    {
+      "name": "Paoy Paet\nប៉ោយប៉ែត",
+      "kind": "town",
+      "lat": 13.6581,
+      "lon": 102.5639,
+      "angle": 0
+    },
+    {
+      "name": "Bavet\nបាវិត",
+      "kind": "town",
+      "lat": 11.065,
+      "lon": 106.146,
+      "angle": 0
+    },
+    {
+      "name": "Neak Loeang\nអ្នកលឿង",
+      "kind": "town",
+      "lat": 11.2667,
+      "lon": 105.2833,
+      "angle": 0
+    },
+    {
+      "name": "Suong\nសួង",
+      "kind": "town",
+      "lat": 11.9118,
+      "lon": 105.6582,
+      "angle": 0
+    },
+    {
+      "name": "Angkor Borei\nអង្គរបុរី",
+      "kind": "town",
+      "lat": 10.9833,
+      "lon": 104.9833,
+      "angle": 0
+    },
+    {
+      "name": "Tonle Sap\nទន្លេសាប",
+      "kind": "water",
+      "lat": 12.85,
+      "lon": 104.05,
+      "angle": 0
+    }
+  ]
+}

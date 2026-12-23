@@ -1,0 +1,192 @@
+{
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Paţikmǭ",
+      "kind": "town",
+      "lat": 57.57029,
+      "lon": 21.72004,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Oviši. Locality anchor: https://mapcarta.com/13259668"
+    },
+    {
+      "name": "Lūž",
+      "kind": "town",
+      "lat": 57.5934,
+      "lon": 21.87312,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Lūžņa. Locality anchor: https://mapcarta.com/13261130"
+    },
+    {
+      "name": "Pizā",
+      "kind": "town",
+      "lat": 57.59996,
+      "lon": 21.97541,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Miķeļtornis. Locality anchor: https://mapcarta.com/13260298"
+    },
+    {
+      "name": "Īra",
+      "kind": "town",
+      "lat": 57.61778,
+      "lon": 22.10361,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Lielirbe. Locality anchor: https://mapcarta.com/13261692"
+    },
+    {
+      "name": "Ūžkilā",
+      "kind": "town",
+      "lat": 57.64616,
+      "lon": 22.17531,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Jaunciems. Locality anchor: https://mapcarta.com/13264512"
+    },
+    {
+      "name": "Sīkrõg",
+      "kind": "town",
+      "lat": 57.66056,
+      "lon": 22.22639,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Sīkrags. Locality anchor: https://en.wikipedia.org/wiki/S%C4%ABkrags"
+    },
+    {
+      "name": "Irē",
+      "kind": "town",
+      "lat": 57.68331,
+      "lon": 22.31724,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Mazirbe. Locality anchor: https://mapcarta.com/13260792"
+    },
+    {
+      "name": "Kuoštrõg",
+      "kind": "town",
+      "lat": 57.69778,
+      "lon": 22.3592,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Košrags. Locality anchor: https://mapcarta.com/13262970"
+    },
+    {
+      "name": "Pitrõg",
+      "kind": "town",
+      "lat": 57.70464,
+      "lon": 22.38739,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Pitrags. Locality anchor: https://mapcarta.com/13259018"
+    },
+    {
+      "name": "Sǟnag",
+      "kind": "town",
+      "lat": 57.71843,
+      "lon": 22.43278,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Saunags. Locality anchor: https://mapcarta.com/13257296"
+    },
+    {
+      "name": "Vaid",
+      "kind": "town",
+      "lat": 57.72725,
+      "lon": 22.46141,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Vaide. Locality anchor: https://mapcarta.com/13254898"
+    },
+    {
+      "name": "Kūolka",
+      "kind": "town",
+      "lat": 57.7425,
+      "lon": 22.58444,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Kolka. Locality anchor: https://en.wikipedia.org/wiki/Kolka%2C_Latvia"
+    },
+    {
+      "name": "Mustānum",
+      "kind": "town",
+      "lat": 57.652611,
+      "lon": 22.573611,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Melnsils. Locality anchor: https://en.wikipedia.org/wiki/Melnsils"
+    },
+    {
+      "name": "Gipkõ",
+      "kind": "town",
+      "lat": 57.56982,
+      "lon": 22.65241,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Ģipka. Locality anchor: https://mapcarta.com/13265280"
+    },
+    {
+      "name": "Žuokkilā",
+      "kind": "town",
+      "lat": 57.54059,
+      "lon": 22.70973,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Žocene. Locality anchor: https://mapcarta.com/13253338"
+    },
+    {
+      "name": "Šlītōr",
+      "kind": "town",
+      "lat": 57.62529,
+      "lon": 22.29598,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Slītere. Locality anchor: https://mapcarta.com/13256580"
+    },
+    {
+      "name": "Vīdōl",
+      "kind": "town",
+      "lat": 57.60758,
+      "lon": 22.44996,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Vīdale. Locality anchor: https://www.geonames.org/454247/vidale.html"
+    },
+    {
+      "name": "Dūoņig",
+      "kind": "town",
+      "lat": 57.50597,
+      "lon": 22.35591,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Dundaga. Locality anchor: https://mapcarta.com/13266052"
+    },
+    {
+      "name": "Ants",
+      "kind": "town",
+      "lat": 57.51558,
+      "lon": 22.0174,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Ance. Locality anchor: https://mapcarta.com/13268690"
+    },
+    {
+      "name": "Rinda",
+      "kind": "town",
+      "lat": 57.51836,
+      "lon": 21.88696,
+      "anchor": "manual-geographic",
+      "notes": "Uploaded bilingual map; Livonian orthography checked against published references where available. Latvian identification: Rinda. Locality anchor: https://mapcarta.com/13257978"
+    },
+    {
+      "name": "Sūr mer",
+      "kind": "water",
+      "lat": 57.81,
+      "lon": 21.95,
+      "anchor": "manual-geographic",
+      "notes": "Approximate cartographic label anchor, not a boundary or geographic centroid."
+    },
+    {
+      "name": "Piški mer",
+      "kind": "water",
+      "lat": 57.61,
+      "lon": 23.03,
+      "anchor": "manual-geographic",
+      "notes": "Approximate cartographic label anchor, not a boundary or geographic centroid."
+    },
+    {
+      "name": "Līvõd Rānda",
+      "kind": "region",
+      "lat": 57.67,
+      "lon": 22.14,
+      "anchor": "manual-geographic",
+      "notes": "Approximate cartographic label anchor, not a boundary or geographic centroid."
+    }
+  ],
+  "controlPoints": [],
+  "added": "2026-12-15",
+  "source": "livon-randa"
+}

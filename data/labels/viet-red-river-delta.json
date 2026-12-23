@@ -1,0 +1,91 @@
+{
+  "source": "viet-red-river-delta",
+  "added": "2026-12-21",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Hà Nội",
+      "kind": "city",
+      "lat": 21.0285,
+      "lon": 105.8542,
+      "angle": 0
+    },
+    {
+      "name": "Hải Phòng",
+      "kind": "city",
+      "lat": 20.8449,
+      "lon": 106.6881,
+      "angle": 0
+    },
+    {
+      "name": "Hải Dương",
+      "kind": "town",
+      "lat": 20.9373,
+      "lon": 106.3146,
+      "angle": 0
+    },
+    {
+      "name": "Bắc Ninh",
+      "kind": "town",
+      "lat": 21.1861,
+      "lon": 106.0763,
+      "angle": 0
+    },
+    {
+      "name": "Hưng Yên",
+      "kind": "town",
+      "lat": 20.6464,
+      "lon": 106.0511,
+      "angle": 0
+    },
+    {
+      "name": "Thái Bình",
+      "kind": "town",
+      "lat": 20.4463,
+      "lon": 106.3366,
+      "angle": 0
+    },
+    {
+      "name": "Nam Định",
+      "kind": "town",
+      "lat": 20.4388,
+      "lon": 106.1621,
+      "angle": 0
+    },
+    {
+      "name": "Ninh Bình",
+      "kind": "town",
+      "lat": 20.2506,
+      "lon": 105.9745,
+      "angle": 0
+    },
+    {
+      "name": "Phủ Lý",
+      "kind": "town",
+      "lat": 20.5411,
+      "lon": 105.9139,
+      "angle": 0
+    },
+    {
+      "name": "Vĩnh Yên",
+      "kind": "town",
+      "lat": 21.3089,
+      "lon": 105.6049,
+      "angle": 0
+    },
+    {
+      "name": "Sơn Tây",
+      "kind": "town",
+      "lat": 21.1406,
+      "lon": 105.5047,
+      "angle": 0
+    },
+    {
+      "name": "Từ Sơn",
+      "kind": "town",
+      "lat": 21.1192,
+      "lon": 105.9603,
+      "angle": 0
+    }
+  ]
+}

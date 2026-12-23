@@ -1,0 +1,439 @@
+{
+  "source": "arabic-ae",
+  "added": "2026-12-20",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Abū Ẓabī\nأبوظبي",
+      "kind": "city",
+      "lat": 24.45118,
+      "lon": 54.39696,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292968/"
+    },
+    {
+      "name": "Dubayy\nدبي",
+      "kind": "city",
+      "lat": 25.07725,
+      "lon": 55.30927,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292223/"
+    },
+    {
+      "name": "Aš-Šāriqa\nالشارقة",
+      "kind": "city",
+      "lat": 25.3342,
+      "lon": 55.41221,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292672/"
+    },
+    {
+      "name": "Al-ʿAyn\nالعين",
+      "kind": "city",
+      "lat": 24.19167,
+      "lon": 55.76056,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292913/"
+    },
+    {
+      "name": "Jebel Ali\nجبل علي",
+      "kind": "city",
+      "lat": 25.00255,
+      "lon": 55.10811,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/11524601/"
+    },
+    {
+      "name": "ʿAjmān\nعجمان",
+      "kind": "city",
+      "lat": 25.40177,
+      "lon": 55.47878,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292932/"
+    },
+    {
+      "name": "Ras Al Khaimah\nرأس الخیمه",
+      "kind": "city",
+      "lat": 25.78953,
+      "lon": 55.9432,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/291074/"
+    },
+    {
+      "name": "Musaffah\nمصفح",
+      "kind": "city",
+      "lat": 24.35893,
+      "lon": 54.48267,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/12042053/"
+    },
+    {
+      "name": "Al-Fujayra\nالفجيرة",
+      "kind": "city",
+      "lat": 25.11641,
+      "lon": 56.34141,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292878/"
+    },
+    {
+      "name": "Warīsān\nورسان",
+      "kind": "city",
+      "lat": 25.16744,
+      "lon": 55.40708,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/290503/"
+    },
+    {
+      "name": "Umm al-Qaywayn\nأم القيوين",
+      "kind": "city",
+      "lat": 25.56473,
+      "lon": 55.55517,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/290594/"
+    },
+    {
+      "name": "Khalifah A City\nمدينة خليفة أ",
+      "kind": "town",
+      "lat": 24.42588,
+      "lon": 54.605,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/8057551/"
+    },
+    {
+      "name": "Reef Al Fujairah City\nريف الفجيرة",
+      "kind": "town",
+      "lat": 25.14479,
+      "lon": 56.24764,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/12047417/"
+    },
+    {
+      "name": "Bani Yas City\nمدينة بني ياس",
+      "kind": "town",
+      "lat": 24.30978,
+      "lon": 54.62944,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/12042052/"
+    },
+    {
+      "name": "Zayed City\nمدينة زايد",
+      "kind": "town",
+      "lat": 23.65416,
+      "lon": 53.70522,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/291580/"
+    },
+    {
+      "name": "Al Shamkhah City\nمدينة الشامخة",
+      "kind": "town",
+      "lat": 24.39268,
+      "lon": 54.70779,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/12047416/"
+    },
+    {
+      "name": "Lahbab\nلهباب",
+      "kind": "town",
+      "lat": 25.03763,
+      "lon": 55.59135,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/13118439/"
+    },
+    {
+      "name": "Khawr Fakkān\nمدينة خور فكان",
+      "kind": "town",
+      "lat": 25.33132,
+      "lon": 56.34199,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/291696/"
+    },
+    {
+      "name": "Dibba Al-Fujairah\nدبا الفجيرة",
+      "kind": "town",
+      "lat": 25.59246,
+      "lon": 56.26176,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292231/"
+    },
+    {
+      "name": "The Palm Jumeirah\nنخلة الجميرة",
+      "kind": "town",
+      "lat": 25.11607,
+      "lon": 55.13506,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/6691113/"
+    },
+    {
+      "name": "Ar Ruways\nالرويس",
+      "kind": "town",
+      "lat": 24.11028,
+      "lon": 52.73056,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292688/"
+    },
+    {
+      "name": "Adh Dhayd\nالذيد",
+      "kind": "town",
+      "lat": 25.28812,
+      "lon": 55.88157,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292953/"
+    },
+    {
+      "name": "Bur Dubai\nبر دبي",
+      "kind": "town",
+      "lat": 25.26038,
+      "lon": 55.29891,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/7289825/"
+    },
+    {
+      "name": "Ḩattā\nحتا",
+      "kind": "town",
+      "lat": 24.80073,
+      "lon": 56.12726,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292862/"
+    },
+    {
+      "name": "Al Madam\nٱلْمَدَام",
+      "kind": "town",
+      "lat": 24.97355,
+      "lon": 55.77781,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/13118445/"
+    },
+    {
+      "name": "Suwayḩān\nسُوَيْحَان",
+      "kind": "town",
+      "lat": 24.46235,
+      "lon": 55.33715,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/413256/"
+    },
+    {
+      "name": "Abū Mūsá\nابو موسیٰ",
+      "kind": "town",
+      "lat": 25.86698,
+      "lon": 55.02363,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/400747/"
+    },
+    {
+      "name": "Al Ḩamrīyah\nالحمرية",
+      "kind": "town",
+      "lat": 25.47819,
+      "lon": 55.53377,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292856/"
+    },
+    {
+      "name": "Al'Arad\nالعراد",
+      "kind": "town",
+      "lat": 23.8472,
+      "lon": 55.52719,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/12470175/"
+    },
+    {
+      "name": "Azhabat\nعزابات",
+      "kind": "town",
+      "lat": 25.73003,
+      "lon": 56.13369,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/290462/"
+    },
+    {
+      "name": "Shawkah\nشوكه",
+      "kind": "town",
+      "lat": 25.1,
+      "lon": 56.03333,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/290812/"
+    },
+    {
+      "name": "Rafaq\nرافاق",
+      "kind": "town",
+      "lat": 24.87471,
+      "lon": 56.24559,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/291107/"
+    },
+    {
+      "name": "Qurm\nالقرم",
+      "kind": "town",
+      "lat": 25.91139,
+      "lon": 56.06417,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/291129/"
+    },
+    {
+      "name": "Al Muhtarqah\nالمحترقة",
+      "kind": "town",
+      "lat": 25.54092,
+      "lon": 56.13066,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/291374/"
+    },
+    {
+      "name": "Sha'biyyat Al Qilē'ī\nوادى الحلو",
+      "kind": "town",
+      "lat": 24.94256,
+      "lon": 56.21074,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/291434/"
+    },
+    {
+      "name": "Mamdūḩ\nشعبية ممدوح",
+      "kind": "town",
+      "lat": 25.16667,
+      "lon": 56.13333,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/291539/"
+    },
+    {
+      "name": "Maghribīyah\nمغربية",
+      "kind": "town",
+      "lat": 25.2,
+      "lon": 56.05,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/291569/"
+    },
+    {
+      "name": "Maydaq\nمیداق",
+      "kind": "town",
+      "lat": 25.33912,
+      "lon": 56.10494,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/291588/"
+    },
+    {
+      "name": "Khatt\nخات",
+      "kind": "town",
+      "lat": 25.61729,
+      "lon": 56.01113,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/291708/"
+    },
+    {
+      "name": "Daftah\nدفتا",
+      "kind": "town",
+      "lat": 25.27226,
+      "lon": 56.18353,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292301/"
+    },
+    {
+      "name": "Ḑadnā\nضدنا",
+      "kind": "town",
+      "lat": 25.52422,
+      "lon": 56.35868,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292309/"
+    },
+    {
+      "name": "‘Ashashah\nعشاصة",
+      "kind": "town",
+      "lat": 25.4598,
+      "lon": 56.16718,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292677/"
+    },
+    {
+      "name": "Al Qurayyah\nال قریاه",
+      "kind": "town",
+      "lat": 25.23779,
+      "lon": 56.36128,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/292761/"
+    },
+    {
+      "name": "Ash Shahāmah\nالشهامة",
+      "kind": "town",
+      "lat": 24.54977,
+      "lon": 54.68091,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/389388/"
+    },
+    {
+      "name": "Yinainir\nينينير",
+      "kind": "town",
+      "lat": 25.90806,
+      "lon": 56.17,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/390005/"
+    },
+    {
+      "name": "Ar Rā‘fah\nالراعفة",
+      "kind": "town",
+      "lat": 25.61633,
+      "lon": 55.7026,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/412514/"
+    },
+    {
+      "name": "Al Barsha\nالبرشاء",
+      "kind": "town",
+      "lat": 25.08972,
+      "lon": 55.22465,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/6691106/"
+    },
+    {
+      "name": "Al Ḩazaywah\nالحزيوة",
+      "kind": "town",
+      "lat": 25.52584,
+      "lon": 55.66266,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/8051665/"
+    },
+    {
+      "name": "As Surrah\nالسرة",
+      "kind": "town",
+      "lat": 25.44573,
+      "lon": 55.63109,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/8052070/"
+    },
+    {
+      "name": "Al Labsah\nاللبسة",
+      "kind": "town",
+      "lat": 25.42762,
+      "lon": 55.73,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/8052073/"
+    },
+    {
+      "name": "Ar Rāshidīyah\nالراشدية",
+      "kind": "town",
+      "lat": 25.39017,
+      "lon": 55.84118,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/8052075/"
+    },
+    {
+      "name": "Ghayathi\nغَـيَـاثِي",
+      "kind": "town",
+      "lat": 23.8425,
+      "lon": 52.81,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/11048854/"
+    },
+    {
+      "name": "Sidfah\nشِدفة",
+      "kind": "town",
+      "lat": 25.62523,
+      "lon": 56.1805,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/12750300/"
+    },
+    {
+      "name": "Al Hayilah\nحييله",
+      "kind": "town",
+      "lat": 25.79806,
+      "lon": 56.10242,
+      "angle": 0,
+      "notes": "Al-ʿarabiyya (Arabic language).\nSource: https://www.geonames.org/13118265/"
+    }
+  ]
+}

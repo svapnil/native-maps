@@ -1,0 +1,63 @@
+{
+  "source": "chesapeake-research",
+  "added": "2026-12-19",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Chechotanke",
+      "kind": "neighborhood",
+      "lat": 37.0225,
+      "lon": -76.3367,
+      "angle": 0,
+      "notes": "Historical Indigenous settlement shown on Robert Tindall's 1608 map, associated with Kecoughtan. Approximate anchor near Hampton University.\n\nSource: Robert Tindall (1608). Chart of James River. https://www.she-philosopher.com/gallery/1608Tindall.html"
+    },
+    {
+      "name": "Chuckatuck",
+      "kind": "town",
+      "lat": 36.861,
+      "lon": -76.5735,
+      "angle": 0,
+      "notes": "Historical Indigenous placename in Nansemond country, preserved in the modern Chuckatuck community of Suffolk, Virginia.\n\nSource: USGS Geographic Names Information System. https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1492766"
+    },
+    {
+      "name": "Poquoson",
+      "kind": "town",
+      "lat": 37.1224,
+      "lon": -76.3458,
+      "angle": 0,
+      "notes": "Virginia Algonquian placename traditionally interpreted as 'great marsh'.\n\nSource: USGS Geographic Names Information System. https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/1479363"
+    },
+    {
+      "name": "Machipongo",
+      "kind": "region",
+      "lat": 37.403,
+      "lon": -75.7,
+      "angle": -65,
+      "notes": "Indigenous name of Hog Island on the Virginia Eastern Shore. Historically interpreted as referring to fine sand and insects.\n\nSource: University of Virginia. The Countryside Transformed: Hog Island, Virginia. https://eshore.iath.virginia.edu/node/2106"
+    },
+    {
+      "name": "ACCAWMACKE",
+      "kind": "region",
+      "lat": 37.735,
+      "lon": -75.68,
+      "angle": -55,
+      "notes": "Historical Indigenous kingdom on Virginia's Eastern Shore. Regional label does not represent precise territorial boundaries.\n\nSource: Northampton County. Native Americans. https://www.co.northampton.va.us/visitors/tourism/free_things_to_see_and_do/free_history_lessons/memorials/native_americans"
+    },
+    {
+      "name": "Mattica",
+      "kind": "town",
+      "lat": 37.345,
+      "lon": -77.275,
+      "angle": 0,
+      "notes": "Appomattoc village recorded on Robert Tindall's 1608 map, near Bermuda Hundred. Approximate historical location.\n\nSource: Robert Tindall (1608). Chart of James River. https://www.she-philosopher.com/gallery/1608Tindall.html"
+    },
+    {
+      "name": "TSENACOMMACAH",
+      "kind": "region",
+      "lat": 37.55,
+      "lon": -76.95,
+      "angle": 0,
+      "notes": "Powhatan homeland in Tidewater Virginia. Traditionally interpreted as 'densely inhabited land'. Historical variants include Tscenocomoco, Tenakomakah, Attanoughkomouck and Attan-Akamik. Regional anchor does not define territorial boundaries."
+    }
+  ]
+}

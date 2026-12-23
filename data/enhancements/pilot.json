@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Šəwanháki\nMetouac",
+    "kind": "region",
+    "lat": 40.81,
+    "lon": -73.02,
+    "pronunciation": "shoe-an-HUCK-ee\nApproximate American English pronunciation.",
+    "etymology": "Ləná:p:e: li:xsəwák:ən (Lenape language)\n\nŠəwanháki (Shëwànhaki)\n‘Salty place’\nDialect: Wənā́mi (Unami)\nSource: Talking Lenape Dictionary.\n\nSēwanháki (Sḗwan-háki)\n‘Place of shells’\nDialect: Munsee or Unami, uncertain.\nAlternative source attribution pending.",
+    "notes": "Indigenous names for Long Island include Šəwanháki, Paumanok, Metouac and Kawehnohkwésne.\n\nThe Dutch name Lange Eylandt is recorded by 1616 according to the research notes.",
+    "sources": "Indigenous place names part 1.odt",
+    "status": "pilot"
+  },
+  {
+    "name": "Mparntwe",
+    "kind": "town",
+    "lat": -23.701859,
+    "lon": 133.898631,
+    "etymology": "Language: Eastern Arrernte.",
+    "notes": "Indigenous name for Alice Springs, Northern Territory, Australia.",
+    "sources": "Indigenous place names part 2.odt",
+    "status": "pilot"
+  }
+]

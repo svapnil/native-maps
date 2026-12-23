@@ -1,0 +1,3560 @@
+{
+  "source": "ukrajina-polissia",
+  "coordinateMode": "geographic",
+  "controlPoints": [],
+  "labels": [
+    {
+      "name": "Vyshneve\nВишневе",
+      "kind": "town",
+      "lat": 50.38834,
+      "lon": 30.36809,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 42983,
+      "geonames_id": "689487",
+      "identification": "Vyshneve",
+      "forms": [
+        "Vyshneve",
+        "Вишневе"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Bucha\nБуча",
+      "kind": "town",
+      "lat": 50.54741,
+      "lon": 30.20879,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 42279,
+      "geonames_id": "711350",
+      "identification": "Bucha",
+      "forms": [
+        "Bucha",
+        "Буча"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Bilychi\nБіличі",
+      "kind": "town",
+      "lat": 50.46544,
+      "lon": 30.34654,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 40200,
+      "geonames_id": "712631",
+      "identification": "Bilychi",
+      "forms": [
+        "Bilychi",
+        "Біличі"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Boyarka\nБоярка",
+      "kind": "town",
+      "lat": 50.31911,
+      "lon": 30.29728,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 34394,
+      "geonames_id": "711515",
+      "identification": "Boyarka",
+      "forms": [
+        "Boyarka",
+        "Боярка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Vyshhorod\nВишгород",
+      "kind": "town",
+      "lat": 50.58312,
+      "lon": 30.48566,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 33109,
+      "geonames_id": "688723",
+      "identification": "Vyshhorod",
+      "forms": [
+        "Vyshhorod",
+        "Вишгород"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Masany\nМасани",
+      "kind": "town",
+      "lat": 51.53316,
+      "lon": 31.2313,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 30000,
+      "geonames_id": "701643",
+      "identification": "Masany",
+      "forms": [
+        "Masany",
+        "Масани"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Sofiyivs'ka Borshchahivka\nСофіївська Борщагівка",
+      "kind": "town",
+      "lat": 50.40931,
+      "lon": 30.35908,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 25882,
+      "geonames_id": "13513215",
+      "identification": "Sofiivska Borschahivka",
+      "forms": [
+        "Sofiyivs'ka Borshchahivka",
+        "Софіївська Борщагівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Slavutych\nСлавутич",
+      "kind": "town",
+      "lat": 51.5225,
+      "lon": 30.71806,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 24464,
+      "geonames_id": "6930327",
+      "identification": "Slavutych",
+      "forms": [
+        "Slavutych",
+        "Славутич"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Saperna Slobidka\nСаперна Слобідка",
+      "kind": "town",
+      "lat": 50.40077,
+      "lon": 30.5349,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 20200,
+      "geonames_id": "13589474",
+      "identification": "Saperna Slobidka",
+      "forms": [
+        "Saperna Slobidka",
+        "Саперна Слобідка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Hostomel'\nГостомель",
+      "kind": "town",
+      "lat": 50.56841,
+      "lon": 30.2651,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 18466,
+      "geonames_id": "708251",
+      "identification": "Hostomel",
+      "forms": [
+        "Hostomel'",
+        "Гостомель"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kotsyubyns'ke\nКоцюбинське",
+      "kind": "town",
+      "lat": 50.48836,
+      "lon": 30.32957,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 17623,
+      "geonames_id": "704670",
+      "identification": "Kotsyubynske",
+      "forms": [
+        "Kotsyubyns'ke",
+        "Коцюбинське"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Svyatopetrivs'ke\nСвятопетрівське",
+      "kind": "town",
+      "lat": 50.38214,
+      "lon": 30.32278,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 16200,
+      "geonames_id": "8354605",
+      "identification": "Svyatopetrivske",
+      "forms": [
+        "Svyatopetrivs'ke",
+        "Святопетрівське"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Bortnychi\nБортничі",
+      "kind": "town",
+      "lat": 50.38489,
+      "lon": 30.69542,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 15500,
+      "geonames_id": "711562",
+      "identification": "Bortnychi",
+      "forms": [
+        "Bortnychi",
+        "Бортничі"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Ukrayinka\nУкраїнка",
+      "kind": "town",
+      "lat": 50.14317,
+      "lon": 30.74612,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 13636,
+      "geonames_id": "690773",
+      "identification": "Ukrayinka",
+      "forms": [
+        "Ukrayinka",
+        "Українка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Nosivka\nНосівка",
+      "kind": "town",
+      "lat": 50.93799,
+      "lon": 31.58031,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 12908,
+      "geonames_id": "699917",
+      "identification": "Nosivka",
+      "forms": [
+        "Nosivka",
+        "Носівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Hatne\nГатне",
+      "kind": "town",
+      "lat": 50.35444,
+      "lon": 30.37497,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 12500,
+      "geonames_id": "8354606",
+      "identification": "Hatne",
+      "forms": [
+        "Hatne",
+        "Гатне"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Chayky\nЧайки",
+      "kind": "town",
+      "lat": 50.43034,
+      "lon": 30.28385,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 12000,
+      "geonames_id": "8519820",
+      "identification": "Chaiky",
+      "forms": [
+        "Chayky",
+        "Чайки"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Mena\nМена",
+      "kind": "town",
+      "lat": 51.52205,
+      "lon": 32.21364,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10935,
+      "geonames_id": "701372",
+      "identification": "Mena",
+      "forms": [
+        "Mena",
+        "Мена"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Bobrovytsya\nБобровиця",
+      "kind": "town",
+      "lat": 50.74559,
+      "lon": 31.38205,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10541,
+      "geonames_id": "711999",
+      "identification": "Bobrovytsia",
+      "forms": [
+        "Bobrovytsya",
+        "Бобровиця"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Baryshivka\nБаришівка",
+      "kind": "town",
+      "lat": 50.35925,
+      "lon": 31.32005,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10294,
+      "geonames_id": "712787",
+      "identification": "Baryshivka",
+      "forms": [
+        "Baryshivka",
+        "Баришівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Ivankiv\nІванків",
+      "kind": "town",
+      "lat": 50.93953,
+      "lon": 29.90205,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9993,
+      "geonames_id": "707489",
+      "identification": "Ivankiv",
+      "forms": [
+        "Ivankiv",
+        "Іванків"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Velyka Dymerka\nВелика Димерка",
+      "kind": "town",
+      "lat": 50.59107,
+      "lon": 30.901,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9606,
+      "geonames_id": "690266",
+      "identification": "Velyka Dymerka",
+      "forms": [
+        "Velyka Dymerka",
+        "Велика Димерка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Makariv\nМакарів",
+      "kind": "town",
+      "lat": 50.45735,
+      "lon": 29.81455,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9589,
+      "geonames_id": "702337",
+      "identification": "Makariv",
+      "forms": [
+        "Makariv",
+        "Макарів"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Hlevakha\nГлеваха",
+      "kind": "town",
+      "lat": 50.2743,
+      "lon": 30.32531,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 8742,
+      "geonames_id": "708784",
+      "identification": "Hlevakha",
+      "forms": [
+        "Hlevakha",
+        "Глеваха"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Sosnytsya\nСосниця",
+      "kind": "town",
+      "lat": 51.52387,
+      "lon": 32.49985,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7825,
+      "geonames_id": "693100",
+      "identification": "Sosnytsia",
+      "forms": [
+        "Sosnytsya",
+        "Сосниця"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Novi Petrivtsi\nНові Петрівці",
+      "kind": "town",
+      "lat": 50.62677,
+      "lon": 30.44281,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7700,
+      "geonames_id": "698929",
+      "identification": "Novi Petrivtsi",
+      "forms": [
+        "Novi Petrivtsi",
+        "Нові Петрівці"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kozelets'\nКозелець",
+      "kind": "town",
+      "lat": 50.91211,
+      "lon": 31.11664,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7646,
+      "geonames_id": "704573",
+      "identification": "Kozelets",
+      "forms": [
+        "Kozelets'",
+        "Козелець"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Borova\nБорова",
+      "kind": "town",
+      "lat": 50.17625,
+      "lon": 30.10429,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7241,
+      "geonames_id": "711621",
+      "identification": "Borova",
+      "forms": [
+        "Borova",
+        "Борова"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Desna\nДесна",
+      "kind": "town",
+      "lat": 50.92744,
+      "lon": 30.76678,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6906,
+      "geonames_id": "710071",
+      "identification": "Desna",
+      "forms": [
+        "Desna",
+        "Десна"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Piskivka\nПісківка",
+      "kind": "town",
+      "lat": 50.69415,
+      "lon": 29.62175,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6889,
+      "geonames_id": "697489",
+      "identification": "Piskivka",
+      "forms": [
+        "Piskivka",
+        "Пісківка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Vorzel'\nВорзель",
+      "kind": "town",
+      "lat": 50.5444,
+      "lon": 30.15305,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6859,
+      "geonames_id": "688956",
+      "identification": "Vorzel",
+      "forms": [
+        "Vorzel'",
+        "Ворзель"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Shchaslyve\nЩасливе",
+      "kind": "town",
+      "lat": 50.3784,
+      "lon": 30.79108,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6800,
+      "geonames_id": "8524552",
+      "identification": "Shchaslyve",
+      "forms": [
+        "Shchaslyve",
+        "Щасливе"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Ladan\nЛадан",
+      "kind": "town",
+      "lat": 50.51826,
+      "lon": 32.58417,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6719,
+      "geonames_id": "703438",
+      "identification": "Ladan",
+      "forms": [
+        "Ladan",
+        "Ладан"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Petropavlivs'ka Borshchahivka\nПетропавлівська Борщагівка",
+      "kind": "town",
+      "lat": 50.43379,
+      "lon": 30.32871,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6485,
+      "geonames_id": "697418",
+      "identification": "Petropavlivska Borshchahivka",
+      "forms": [
+        "Petropavlivs'ka Borshchahivka",
+        "Петропавлівська Борщагівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Zhulyany\nЖуляни",
+      "kind": "town",
+      "lat": 50.39428,
+      "lon": 30.44057,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6400,
+      "geonames_id": "13546522",
+      "identification": "Zhulyany",
+      "forms": [
+        "Zhulyany",
+        "Жуляни"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Trebukhiv\nТребухів",
+      "kind": "town",
+      "lat": 50.48432,
+      "lon": 30.90304,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6207,
+      "geonames_id": "691336",
+      "identification": "Trebukhiv",
+      "forms": [
+        "Trebukhiv",
+        "Требухів"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Nemishayeve\nНемішаєве",
+      "kind": "town",
+      "lat": 50.55939,
+      "lon": 30.08665,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6178,
+      "geonames_id": "700335",
+      "identification": "Nemishayeve",
+      "forms": [
+        "Nemishayeve",
+        "Немішаєве"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Dymer\nДимер",
+      "kind": "town",
+      "lat": 50.78579,
+      "lon": 30.30357,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5624,
+      "geonames_id": "709373",
+      "identification": "Dymer",
+      "forms": [
+        "Dymer",
+        "Димер"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Semenivka\nСеменівка",
+      "kind": "town",
+      "lat": 52.1786,
+      "lon": 32.58181,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5600,
+      "geonames_id": "694590",
+      "identification": "Semenivka",
+      "forms": [
+        "Semenivka",
+        "Семенівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Oster\nОстер",
+      "kind": "town",
+      "lat": 50.94966,
+      "lon": 30.87735,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5564,
+      "geonames_id": "698247",
+      "identification": "Oster",
+      "forms": [
+        "Oster",
+        "Остер"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Hnidyn\nГнідин",
+      "kind": "town",
+      "lat": 50.32571,
+      "lon": 30.71474,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5400,
+      "geonames_id": "708695",
+      "identification": "Hnidyn",
+      "forms": [
+        "Hnidyn",
+        "Гнідин"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Horenka\nГоренка",
+      "kind": "town",
+      "lat": 50.55731,
+      "lon": 30.33217,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5358,
+      "geonames_id": "8516167",
+      "identification": "Horenka",
+      "forms": [
+        "Horenka",
+        "Горенка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Novosilky\nНовосілки",
+      "kind": "town",
+      "lat": 50.31219,
+      "lon": 30.07539,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5316,
+      "geonames_id": "699238",
+      "identification": "Novosilky",
+      "forms": [
+        "Novosilky",
+        "Новосілки"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Knyazhychi\nКняжичі",
+      "kind": "town",
+      "lat": 50.46275,
+      "lon": 30.78369,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5207,
+      "geonames_id": "705560",
+      "identification": "Knyazhichi",
+      "forms": [
+        "Knyazhychi",
+        "Княжичі"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Berezna\nБерезна",
+      "kind": "town",
+      "lat": 51.57817,
+      "lon": 31.78738,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5172,
+      "geonames_id": "712343",
+      "identification": "Berezna",
+      "forms": [
+        "Berezna",
+        "Березна"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Chabany\nЧабани",
+      "kind": "town",
+      "lat": 50.34128,
+      "lon": 30.42856,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5100,
+      "geonames_id": "8519952",
+      "identification": "Chabany",
+      "forms": [
+        "Chabany",
+        "Чабани"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Talalayivka\nТалалаївка",
+      "kind": "town",
+      "lat": 50.95783,
+      "lon": 31.92085,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5054,
+      "geonames_id": "691942",
+      "identification": "Talalaivka",
+      "forms": [
+        "Talalayivka",
+        "Талалаївка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kulykivka\nКуликівка",
+      "kind": "town",
+      "lat": 51.3729,
+      "lon": 31.64604,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4928,
+      "geonames_id": "703713",
+      "identification": "Kulykivka",
+      "forms": [
+        "Kulykivka",
+        "Куликівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Klavdiэvo-Tarasove\nКлавдіэво-Тарасове",
+      "kind": "town",
+      "lat": 50.58416,
+      "lon": 30.01134,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4685,
+      "geonames_id": "705689",
+      "identification": "Klavdiievo-Tarasove",
+      "forms": [
+        "Klavdiэvo-Tarasove",
+        "Клавдіэво-Тарасове"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Khotiv\nХотів",
+      "kind": "town",
+      "lat": 50.33069,
+      "lon": 30.46836,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4569,
+      "geonames_id": "706232",
+      "identification": "Khotiv",
+      "forms": [
+        "Khotiv",
+        "Хотів"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Hoholiv\nГоголів",
+      "kind": "town",
+      "lat": 50.51864,
+      "lon": 31.02241,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4357,
+      "geonames_id": "708638",
+      "identification": "Hoholiv",
+      "forms": [
+        "Hoholiv",
+        "Гоголів"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kobyzhcha\nКобижча",
+      "kind": "town",
+      "lat": 50.82854,
+      "lon": 31.50439,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4332,
+      "geonames_id": "705524",
+      "identification": "Kobyzhcha",
+      "forms": [
+        "Kobyzhcha",
+        "Кобижча"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Katyuzhanka\nКатюжанка",
+      "kind": "town",
+      "lat": 50.80595,
+      "lon": 30.13763,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4046,
+      "geonames_id": "706612",
+      "identification": "Katiuzhanka",
+      "forms": [
+        "Katyuzhanka",
+        "Катюжанка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Voron'kiv\nВороньків",
+      "kind": "town",
+      "lat": 50.22247,
+      "lon": 30.9001,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4000,
+      "geonames_id": "689017",
+      "identification": "Voronkiv",
+      "forms": [
+        "Voron'kiv",
+        "Вороньків"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Vertiyivka\nВертіївка",
+      "kind": "town",
+      "lat": 51.16553,
+      "lon": 31.85957,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3849,
+      "geonames_id": "689779",
+      "identification": "Vertiyivka",
+      "forms": [
+        "Vertiyivka",
+        "Вертіївка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Danylivka\nДанилівка",
+      "kind": "town",
+      "lat": 50.25124,
+      "lon": 30.21973,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3600,
+      "geonames_id": "8516348",
+      "identification": "Danylivka",
+      "forms": [
+        "Danylivka",
+        "Данилівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Losynivka\nЛосинівка",
+      "kind": "town",
+      "lat": 50.84436,
+      "lon": 31.91776,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3583,
+      "geonames_id": "702809",
+      "identification": "Losynivka",
+      "forms": [
+        "Losynivka",
+        "Лосинівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kryukivshchyna\nКрюківщина",
+      "kind": "town",
+      "lat": 50.37153,
+      "lon": 30.36861,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3509,
+      "geonames_id": "8504779",
+      "identification": "Kryukivschina",
+      "forms": [
+        "Kryukivshchyna",
+        "Крюківщина"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Motovylivka\nМотовилівка",
+      "kind": "town",
+      "lat": 50.15821,
+      "lon": 30.07421,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3499,
+      "geonames_id": "8504665",
+      "identification": "Motovylivka",
+      "forms": [
+        "Motovylivka",
+        "Мотовилівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Hora\nГора",
+      "kind": "town",
+      "lat": 50.3712,
+      "lon": 30.85991,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3461,
+      "geonames_id": "8129116",
+      "identification": "Hora",
+      "forms": [
+        "Hora",
+        "Гора"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Pushcha-Vodytsya\nПуща-Водиця",
+      "kind": "town",
+      "lat": 50.53858,
+      "lon": 30.35565,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3400,
+      "geonames_id": "696050",
+      "identification": "Pushcha-Vodytsya",
+      "forms": [
+        "Pushcha-Vodytsya",
+        "Пуща-Водиця"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Honcharivs'ke\nГончарівське",
+      "kind": "town",
+      "lat": 51.29892,
+      "lon": 30.91984,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3289,
+      "geonames_id": "708501",
+      "identification": "Honcharivske",
+      "forms": [
+        "Honcharivs'ke",
+        "Гончарівське"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Novi Bilokorovychi\nНові Білокоровичі",
+      "kind": "town",
+      "lat": 51.11548,
+      "lon": 28.05463,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3251,
+      "geonames_id": "698943",
+      "identification": "Novi Bilokorovychi",
+      "forms": [
+        "Novi Bilokorovychi",
+        "Нові Білокоровичі"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Dobryanka\nДобрянка",
+      "kind": "town",
+      "lat": 52.06238,
+      "lon": 31.18264,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3250,
+      "geonames_id": "709856",
+      "identification": "Dobrianka",
+      "forms": [
+        "Dobryanka",
+        "Добрянка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Hlynne\nГлинне",
+      "kind": "town",
+      "lat": 51.52638,
+      "lon": 27.41285,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3215,
+      "geonames_id": "708767",
+      "identification": "Hlynne",
+      "forms": [
+        "Hlynne",
+        "Глинне"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Dudarkiv\nДударків",
+      "kind": "town",
+      "lat": 50.44503,
+      "lon": 30.94938,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3081,
+      "geonames_id": "709466",
+      "identification": "Dudarkiv",
+      "forms": [
+        "Dudarkiv",
+        "Дударків"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Zhuravka\nЖуравка",
+      "kind": "town",
+      "lat": 50.48108,
+      "lon": 32.5949,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3012,
+      "geonames_id": "687009",
+      "identification": "Zhuravka",
+      "forms": [
+        "Zhuravka",
+        "Журавка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Trypillya\nТрипілля",
+      "kind": "town",
+      "lat": 50.11802,
+      "lon": 30.78141,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3000,
+      "geonames_id": "691305",
+      "identification": "Trypillia",
+      "forms": [
+        "Trypillya",
+        "Трипілля"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Vyshen'ky\nВишеньки",
+      "kind": "town",
+      "lat": 50.2994,
+      "lon": 30.71952,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2992,
+      "geonames_id": "689510",
+      "identification": "Vyshenky",
+      "forms": [
+        "Vyshen'ky",
+        "Вишеньки"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Semypolky\nСемиполки",
+      "kind": "town",
+      "lat": 50.72627,
+      "lon": 30.93441,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2939,
+      "geonames_id": "694558",
+      "identification": "Semypolky",
+      "forms": [
+        "Semypolky",
+        "Семиполки"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Nova Basan'\nНова Басань",
+      "kind": "town",
+      "lat": 50.56777,
+      "lon": 31.51122,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2869,
+      "geonames_id": "699887",
+      "identification": "Nova Basan",
+      "forms": [
+        "Nova Basan'",
+        "Нова Басань"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Horodok\nГородок",
+      "kind": "town",
+      "lat": 50.59483,
+      "lon": 29.4607,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2801,
+      "geonames_id": "11876529",
+      "identification": "Horodok",
+      "forms": [
+        "Horodok",
+        "Городок"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Mykhaylo-Kotsyubyns'ke\nМихайло-Коцюбинське",
+      "kind": "town",
+      "lat": 51.4512,
+      "lon": 31.07822,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2797,
+      "geonames_id": "701248",
+      "identification": "Mykhailo-Kotsiubynske",
+      "forms": [
+        "Mykhaylo-Kotsyubyns'ke",
+        "Михайло-Коцюбинське"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Hlybochytsya\nГлибочиця",
+      "kind": "town",
+      "lat": 50.27985,
+      "lon": 28.77789,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2726,
+      "geonames_id": "708741",
+      "identification": "Hlybochytsya",
+      "forms": [
+        "Hlybochytsya",
+        "Глибочиця"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Shramkivka\nШрамківка",
+      "kind": "town",
+      "lat": 50.13754,
+      "lon": 32.12572,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2709,
+      "geonames_id": "693913",
+      "identification": "Shramkivka",
+      "forms": [
+        "Shramkivka",
+        "Шрамківка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Bykivnya\nБиківня",
+      "kind": "town",
+      "lat": 50.47292,
+      "lon": 30.67139,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2700,
+      "geonames_id": "8519915",
+      "identification": "Bykivnia",
+      "forms": [
+        "Bykivnya",
+        "Биківня"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Bohdanivka\nБогданівка",
+      "kind": "town",
+      "lat": 50.62719,
+      "lon": 30.91374,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2585,
+      "geonames_id": "711919",
+      "identification": "Bohdanivka",
+      "forms": [
+        "Bohdanivka",
+        "Богданівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kyyinka\nКиїнка",
+      "kind": "town",
+      "lat": 51.45329,
+      "lon": 31.19371,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2552,
+      "geonames_id": "705720",
+      "identification": "Kyinka",
+      "forms": [
+        "Kyyinka",
+        "Киїнка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Staryy Bilous\nСтарий Білоус",
+      "kind": "town",
+      "lat": 51.49179,
+      "lon": 31.21249,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2502,
+      "geonames_id": "692758",
+      "identification": "Staryi Bilous",
+      "forms": [
+        "Staryy Bilous",
+        "Старий Білоус"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Teterivka\nТетерівка",
+      "kind": "town",
+      "lat": 50.23568,
+      "lon": 28.5672,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2498,
+      "geonames_id": "12435968",
+      "identification": "Teterivka",
+      "forms": [
+        "Teterivka",
+        "Тетерівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kam’yanyy Brid\nКам’яний Брід",
+      "kind": "town",
+      "lat": 50.41596,
+      "lon": 27.83966,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2355,
+      "geonames_id": "706992",
+      "identification": "Kamyanyi Brid",
+      "forms": [
+        "Kam’yanyy Brid",
+        "Кам’яний Брід"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Pershotravneve\nПершотравневе",
+      "kind": "town",
+      "lat": 51.39313,
+      "lon": 28.87106,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2350,
+      "geonames_id": "697608",
+      "identification": "Kvartsytne",
+      "forms": [
+        "Pershotravneve",
+        "Першотравневе"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Vita-Lytovs'ka\nВіта-Литовська",
+      "kind": "town",
+      "lat": 50.32629,
+      "lon": 30.55079,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2300,
+      "geonames_id": "12233194",
+      "identification": "Vita-Lytovska",
+      "forms": [
+        "Vita-Lytovs'ka",
+        "Віта-Литовська"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Lyutizh\nЛютіж",
+      "kind": "town",
+      "lat": 50.6835,
+      "lon": 30.39324,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2282,
+      "geonames_id": "702379",
+      "identification": "Liutizh",
+      "forms": [
+        "Lyutizh",
+        "Лютіж"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Zavorychi\nЗаворичі",
+      "kind": "town",
+      "lat": 50.70587,
+      "lon": 31.14122,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2241,
+      "geonames_id": "687495",
+      "identification": "Zavorychi",
+      "forms": [
+        "Zavorychi",
+        "Заворичі"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Parafiyivka\nПарафіївка",
+      "kind": "town",
+      "lat": 50.87841,
+      "lon": 32.64848,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2212,
+      "geonames_id": "697999",
+      "identification": "Parafiivka",
+      "forms": [
+        "Parafiyivka",
+        "Парафіївка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Litky\nЛітки",
+      "kind": "town",
+      "lat": 50.70897,
+      "lon": 30.74867,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2149,
+      "geonames_id": "703140",
+      "identification": "Litky",
+      "forms": [
+        "Litky",
+        "Літки"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Tupychiv\nТупичів",
+      "kind": "town",
+      "lat": 51.77001,
+      "lon": 31.43271,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2142,
+      "geonames_id": "690997",
+      "identification": "Tupychiv",
+      "forms": [
+        "Tupychiv",
+        "Тупичів"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Pohreby\nПогреби",
+      "kind": "town",
+      "lat": 50.55453,
+      "lon": 30.64455,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2087,
+      "geonames_id": "696760",
+      "identification": "Pohreby",
+      "forms": [
+        "Pohreby",
+        "Погреби"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Ivanopil'\nІванопіль",
+      "kind": "town",
+      "lat": 50.91685,
+      "lon": 28.21203,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2027,
+      "geonames_id": "8377209",
+      "identification": "Ivanopil",
+      "forms": [
+        "Ivanopil'",
+        "Іванопіль"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Novyy Bykiv\nНовий Биків",
+      "kind": "town",
+      "lat": 50.6006,
+      "lon": 31.67231,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2024,
+      "geonames_id": "698950",
+      "identification": "Novyi Bykiv",
+      "forms": [
+        "Novyy Bykiv",
+        "Новий Биків"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Avdiyivka\nАвдіївка",
+      "kind": "town",
+      "lat": 51.7766,
+      "lon": 32.79988,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2012,
+      "geonames_id": "713120",
+      "identification": "Avdiyivka",
+      "forms": [
+        "Avdiyivka",
+        "Авдіївка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Pukhivka\nПухівка",
+      "kind": "town",
+      "lat": 50.6097,
+      "lon": 30.7177,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1996,
+      "geonames_id": "696063",
+      "identification": "Pukhivka",
+      "forms": [
+        "Pukhivka",
+        "Пухівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Berezova Rudka\nБерезова Рудка",
+      "kind": "town",
+      "lat": 50.3162,
+      "lon": 32.23264,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1971,
+      "geonames_id": "712319",
+      "identification": "Berezova Rudka",
+      "forms": [
+        "Berezova Rudka",
+        "Березова Рудка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Bykivka\nБиківка",
+      "kind": "town",
+      "lat": 50.29285,
+      "lon": 27.98314,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1911,
+      "geonames_id": "711024",
+      "identification": "Bykivka",
+      "forms": [
+        "Bykivka",
+        "Биківка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Lyubech\nЛюбеч",
+      "kind": "town",
+      "lat": 51.70219,
+      "lon": 30.66018,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1890,
+      "geonames_id": "702477",
+      "identification": "Liubech",
+      "forms": [
+        "Lyubech",
+        "Любеч"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Velyka Krucha\nВелика Круча",
+      "kind": "town",
+      "lat": 50.19282,
+      "lon": 32.56459,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1886,
+      "geonames_id": "690249",
+      "identification": "Velyka Krucha",
+      "forms": [
+        "Velyka Krucha",
+        "Велика Круча"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Prolisky\nПроліски",
+      "kind": "town",
+      "lat": 50.39118,
+      "lon": 30.78,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1852,
+      "geonames_id": "8524551",
+      "identification": "Prolisky",
+      "forms": [
+        "Prolisky",
+        "Проліски"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Borove\nБорове",
+      "kind": "town",
+      "lat": 51.11667,
+      "lon": 27.3,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1822,
+      "geonames_id": "711279",
+      "identification": "Borove",
+      "forms": [
+        "Borove",
+        "Борове"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Lub’yanka\nЛуб’янка",
+      "kind": "town",
+      "lat": 50.65406,
+      "lon": 30.17013,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1812,
+      "geonames_id": "702716",
+      "identification": "Lubyanka",
+      "forms": [
+        "Lub’yanka",
+        "Луб’янка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Olyshivka\nОлишівка",
+      "kind": "town",
+      "lat": 51.21862,
+      "lon": 31.33582,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1794,
+      "geonames_id": "698570",
+      "identification": "Olyshivka",
+      "forms": [
+        "Olyshivka",
+        "Олишівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Holovyne\nГоловине",
+      "kind": "town",
+      "lat": 50.47118,
+      "lon": 28.8253,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1785,
+      "geonames_id": "708569",
+      "identification": "Holovyne",
+      "forms": [
+        "Holovyne",
+        "Головине"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Polyanka\nПолянка",
+      "kind": "town",
+      "lat": 50.25836,
+      "lon": 27.68809,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1693,
+      "geonames_id": "696602",
+      "identification": "Polianka",
+      "forms": [
+        "Polyanka",
+        "Полянка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Vita-Poshtova\nВіта-Поштова",
+      "kind": "town",
+      "lat": 50.319,
+      "lon": 30.38084,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1584,
+      "geonames_id": "689456",
+      "identification": "Vita-Poshtova",
+      "forms": [
+        "Vita-Poshtova",
+        "Віта-Поштова"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Chornobyl'\nЧорнобиль",
+      "kind": "town",
+      "lat": 51.27013,
+      "lon": 30.21968,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1575,
+      "geonames_id": "710403",
+      "identification": "Chornobyl",
+      "forms": [
+        "Chornobyl'",
+        "Чорнобиль"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Lisnyky\nЛісники",
+      "kind": "town",
+      "lat": 50.30445,
+      "lon": 30.52016,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1513,
+      "geonames_id": "703160",
+      "identification": "Lisnyky",
+      "forms": [
+        "Lisnyky",
+        "Лісники"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Markivtsi\nМарківці",
+      "kind": "town",
+      "lat": 50.73298,
+      "lon": 31.25101,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1504,
+      "geonames_id": "701779",
+      "identification": "Markivtsi",
+      "forms": [
+        "Markivtsi",
+        "Марківці"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Berkovets'\nБерковець",
+      "kind": "town",
+      "lat": 50.49449,
+      "lon": 30.37008,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1500,
+      "geonames_id": "12324213",
+      "identification": "Berkovets",
+      "forms": [
+        "Berkovets'",
+        "Берковець"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Ivanivka\nІванівка",
+      "kind": "town",
+      "lat": 51.37572,
+      "lon": 31.29013,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1487,
+      "geonames_id": "707364",
+      "identification": "Ivanivka",
+      "forms": [
+        "Ivanivka",
+        "Іванівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Revne\nРевне",
+      "kind": "town",
+      "lat": 50.28801,
+      "lon": 30.83452,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1471,
+      "geonames_id": "695623",
+      "identification": "Revne",
+      "forms": [
+        "Revne",
+        "Ревне"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kolychivka\nКоличівка",
+      "kind": "town",
+      "lat": 51.41558,
+      "lon": 31.30298,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1468,
+      "geonames_id": "705275",
+      "identification": "Kolychivka",
+      "forms": [
+        "Kolychivka",
+        "Количівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Veselynivka\nВеселинівка",
+      "kind": "town",
+      "lat": 50.24237,
+      "lon": 31.27365,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1399,
+      "geonames_id": "689752",
+      "identification": "Veselynivka",
+      "forms": [
+        "Veselynivka",
+        "Веселинівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kodra\nКодра",
+      "kind": "town",
+      "lat": 50.59488,
+      "lon": 29.55873,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1399,
+      "geonames_id": "705494",
+      "identification": "Kodra",
+      "forms": [
+        "Kodra",
+        "Кодра"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Novyy Bilous\nНовий Білоус",
+      "kind": "town",
+      "lat": 51.53564,
+      "lon": 31.18894,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1394,
+      "geonames_id": "698957",
+      "identification": "Novyi Bilous",
+      "forms": [
+        "Novyy Bilous",
+        "Новий Білоус"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Poznan'\nПознань",
+      "kind": "town",
+      "lat": 51.59314,
+      "lon": 27.47151,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1375,
+      "geonames_id": "696381",
+      "identification": "Poznan",
+      "forms": [
+        "Poznan'",
+        "Познань"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Tsentral'ne\nЦентральне",
+      "kind": "town",
+      "lat": 51.47552,
+      "lon": 30.6851,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1362,
+      "geonames_id": "8163637",
+      "identification": "Tsentralne",
+      "forms": [
+        "Tsentral'ne",
+        "Центральне"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Khodosivka\nХодосівка",
+      "kind": "town",
+      "lat": 50.27239,
+      "lon": 30.52281,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1354,
+      "geonames_id": "706347",
+      "identification": "Khodosivka",
+      "forms": [
+        "Khodosivka",
+        "Ходосівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Fenevychi\nФеневичі",
+      "kind": "town",
+      "lat": 50.85347,
+      "lon": 30.07082,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1350,
+      "geonames_id": "709164",
+      "identification": "Fenevychi",
+      "forms": [
+        "Fenevychi",
+        "Феневичі"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Knyazhychi\nКняжичі",
+      "kind": "town",
+      "lat": 50.32753,
+      "lon": 30.14053,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1347,
+      "geonames_id": "8516326",
+      "identification": "Kniazhychi",
+      "forms": [
+        "Knyazhychi",
+        "Княжичі"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Natalivka\nНаталівка",
+      "kind": "town",
+      "lat": 50.61444,
+      "lon": 27.58532,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1344,
+      "geonames_id": "8463941",
+      "identification": "Natalivka",
+      "forms": [
+        "Natalivka",
+        "Наталівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Zdorivka\nЗдорівка",
+      "kind": "town",
+      "lat": 50.19857,
+      "lon": 30.25303,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1340,
+      "geonames_id": "11822749",
+      "identification": "Zdorivka",
+      "forms": [
+        "Zdorivka",
+        "Здорівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kruty\nКрути",
+      "kind": "town",
+      "lat": 51.05974,
+      "lon": 32.10634,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1330,
+      "geonames_id": "703903",
+      "identification": "Kruty",
+      "forms": [
+        "Kruty",
+        "Крути"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Nedra\nНедра",
+      "kind": "town",
+      "lat": 50.36114,
+      "lon": 31.51248,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1317,
+      "geonames_id": "700372",
+      "identification": "Nedra",
+      "forms": [
+        "Nedra",
+        "Недра"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kodaky\nКодаки",
+      "kind": "town",
+      "lat": 50.10022,
+      "lon": 30.27053,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1313,
+      "geonames_id": "705498",
+      "identification": "Kodaky",
+      "forms": [
+        "Kodaky",
+        "Кодаки"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kyselivka\nКиселівка",
+      "kind": "town",
+      "lat": 51.53852,
+      "lon": 31.44845,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1306,
+      "geonames_id": "8196024",
+      "identification": "Kyselivka",
+      "forms": [
+        "Kyselivka",
+        "Киселівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Dihtyari\nДігтярі",
+      "kind": "town",
+      "lat": 50.58264,
+      "lon": 32.77012,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1289,
+      "geonames_id": "710214",
+      "identification": "Dihtiari",
+      "forms": [
+        "Dihtyari",
+        "Дігтярі"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Zhadove\nЖадове",
+      "kind": "town",
+      "lat": 52.05257,
+      "lon": 32.69178,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1246,
+      "geonames_id": "687251",
+      "identification": "Zhadove",
+      "forms": [
+        "Zhadove",
+        "Жадове"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Stavky\nСтавки",
+      "kind": "town",
+      "lat": 50.41649,
+      "lon": 29.22344,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1170,
+      "geonames_id": "707645",
+      "identification": "Stavky",
+      "forms": [
+        "Stavky",
+        "Ставки"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Denyshi\nДениші",
+      "kind": "town",
+      "lat": 50.21415,
+      "lon": 28.40395,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1164,
+      "geonames_id": "7280677",
+      "identification": "Denyshi",
+      "forms": [
+        "Denyshi",
+        "Дениші"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Korniyivka\nКорніївка",
+      "kind": "town",
+      "lat": 50.41661,
+      "lon": 31.46261,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1137,
+      "geonames_id": "704952",
+      "identification": "Korniyivka",
+      "forms": [
+        "Korniyivka",
+        "Корніївка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Khalyavyn\nХалявин",
+      "kind": "town",
+      "lat": 51.59734,
+      "lon": 31.29718,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1109,
+      "geonames_id": "706492",
+      "identification": "Khaliavyn",
+      "forms": [
+        "Khalyavyn",
+        "Халявин"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Teplivka\nТеплівка",
+      "kind": "town",
+      "lat": 50.25728,
+      "lon": 32.14922,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1071,
+      "geonames_id": "691702",
+      "identification": "Teplivka",
+      "forms": [
+        "Teplivka",
+        "Теплівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Sen'kivka\nСеньківка",
+      "kind": "town",
+      "lat": 50.43857,
+      "lon": 31.08694,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1068,
+      "geonames_id": "694538",
+      "identification": "Senkivka",
+      "forms": [
+        "Sen'kivka",
+        "Сеньківка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Sedniv\nСеднів",
+      "kind": "town",
+      "lat": 51.64184,
+      "lon": 31.56225,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1063,
+      "geonames_id": "694715",
+      "identification": "Sedniv",
+      "forms": [
+        "Sedniv",
+        "Седнів"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Khoroshe Ozero\nХороше Озеро",
+      "kind": "town",
+      "lat": 51.09764,
+      "lon": 32.24204,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1061,
+      "geonames_id": "706278",
+      "identification": "Khoroshe Ozero",
+      "forms": [
+        "Khoroshe Ozero",
+        "Хороше Озеро"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Viktoriya\nВікторія",
+      "kind": "town",
+      "lat": 50.24131,
+      "lon": 32.28416,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1042,
+      "geonames_id": "9072953",
+      "identification": "Viktoriia",
+      "forms": [
+        "Viktoriya",
+        "Вікторія"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Hornostaypil'\nГорностайпіль",
+      "kind": "town",
+      "lat": 51.06899,
+      "lon": 30.25149,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1033,
+      "geonames_id": "708399",
+      "identification": "Hornostaypil",
+      "forms": [
+        "Hornostaypil'",
+        "Горностайпіль"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Bila Krynytsya\nБіла Криниця",
+      "kind": "town",
+      "lat": 50.63982,
+      "lon": 29.47041,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1029,
+      "geonames_id": "712656",
+      "identification": "Bila Krynytsia",
+      "forms": [
+        "Bila Krynytsya",
+        "Біла Криниця"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Motyzhyn\nМотижин",
+      "kind": "town",
+      "lat": 50.38776,
+      "lon": 29.92359,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1011,
+      "geonames_id": "700671",
+      "identification": "Motyzhyn",
+      "forms": [
+        "Motyzhyn",
+        "Мотижин"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Novi Martynovychi\nНові Мартиновичі",
+      "kind": "town",
+      "lat": 50.37679,
+      "lon": 32.4371,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1005,
+      "geonames_id": "8531243",
+      "identification": "Novi Martynovychi",
+      "forms": [
+        "Novi Martynovychi",
+        "Нові Мартиновичі"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Tarasivka\nТарасівка",
+      "kind": "town",
+      "lat": 50.19464,
+      "lon": 32.486,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1001,
+      "geonames_id": "691858",
+      "identification": "Tarasivka",
+      "forms": [
+        "Tarasivka",
+        "Тарасівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Novi Borovychi\nНові Боровичі",
+      "kind": "town",
+      "lat": 51.93466,
+      "lon": 31.86465,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1001,
+      "geonames_id": "698940",
+      "identification": "Novi Borovychi",
+      "forms": [
+        "Novi Borovychi",
+        "Нові Боровичі"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Stepanivka\nСтепанівка",
+      "kind": "town",
+      "lat": 50.11919,
+      "lon": 32.24892,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 988,
+      "geonames_id": "9290099",
+      "identification": "Stepanivka",
+      "forms": [
+        "Stepanivka",
+        "Степанівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Khotyanivka\nХотянівка",
+      "kind": "town",
+      "lat": 50.59718,
+      "lon": 30.57139,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 982,
+      "geonames_id": "8519882",
+      "identification": "Khotianivka",
+      "forms": [
+        "Khotyanivka",
+        "Хотянівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Smotryky\nСмотрики",
+      "kind": "town",
+      "lat": 50.27913,
+      "lon": 32.13812,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 953,
+      "geonames_id": "693400",
+      "identification": "Smotryky",
+      "forms": [
+        "Smotryky",
+        "Смотрики"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kolonshchyna\nКолонщина",
+      "kind": "town",
+      "lat": 50.4519,
+      "lon": 29.94825,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 941,
+      "geonames_id": "705303",
+      "identification": "Kolonshchyna",
+      "forms": [
+        "Kolonshchyna",
+        "Колонщина"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Novosilky\nНовосілки",
+      "kind": "town",
+      "lat": 50.35606,
+      "lon": 30.46442,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 941,
+      "geonames_id": "8519950",
+      "identification": "Novosilky",
+      "forms": [
+        "Novosilky",
+        "Новосілки"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Lozovyy Yar\nЛозовий Яр",
+      "kind": "town",
+      "lat": 50.3219,
+      "lon": 31.99673,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 930,
+      "geonames_id": "702730",
+      "identification": "Lozovyi Yar",
+      "forms": [
+        "Lozovyy Yar",
+        "Лозовий Яр"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Ul'yanovka\nУльяновка",
+      "kind": "town",
+      "lat": 50.13177,
+      "lon": 32.55896,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 886,
+      "geonames_id": "690702",
+      "identification": "Pochaivka",
+      "forms": [
+        "Ul'yanovka",
+        "Ульяновка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Mayorshchyna\nМайорщина",
+      "kind": "town",
+      "lat": 50.19829,
+      "lon": 32.40554,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 886,
+      "geonames_id": "701498",
+      "identification": "Maiorshchyna",
+      "forms": [
+        "Mayorshchyna",
+        "Майорщина"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Polis'ke\nПоліське",
+      "kind": "town",
+      "lat": 50.9044,
+      "lon": 28.53761,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 884,
+      "geonames_id": "696706",
+      "identification": "Poliske",
+      "forms": [
+        "Polis'ke",
+        "Поліське"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Korovayi\nКороваї",
+      "kind": "town",
+      "lat": 50.15553,
+      "lon": 32.34731,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 856,
+      "geonames_id": "704879",
+      "identification": "Korovai",
+      "forms": [
+        "Korovayi",
+        "Короваї"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kononivka\nКононівка",
+      "kind": "town",
+      "lat": 50.19217,
+      "lon": 32.0897,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 841,
+      "geonames_id": "705142",
+      "identification": "Kononivka",
+      "forms": [
+        "Kononivka",
+        "Кононівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kudrivka\nКудрівка",
+      "kind": "town",
+      "lat": 51.64851,
+      "lon": 32.63385,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 838,
+      "geonames_id": "703772",
+      "identification": "Kudrivka",
+      "forms": [
+        "Kudrivka",
+        "Кудрівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Bziv\nБзів",
+      "kind": "town",
+      "lat": 50.31699,
+      "lon": 31.21372,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 819,
+      "geonames_id": "12360846",
+      "identification": "Bziv",
+      "forms": [
+        "Bziv",
+        "Бзів"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Vytachiv\nВитачів",
+      "kind": "town",
+      "lat": 50.11436,
+      "lon": 30.8698,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 816,
+      "geonames_id": "689457",
+      "identification": "Vytachiv",
+      "forms": [
+        "Vytachiv",
+        "Витачів"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Pakul'\nПакуль",
+      "kind": "town",
+      "lat": 51.4081,
+      "lon": 30.80279,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 800,
+      "geonames_id": "698056",
+      "identification": "Pakul",
+      "forms": [
+        "Pakul'",
+        "Пакуль"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Makiyivka\nМакіївка",
+      "kind": "town",
+      "lat": 50.66679,
+      "lon": 31.8277,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 794,
+      "geonames_id": "702314",
+      "identification": "Makiyivka",
+      "forms": [
+        "Makiyivka",
+        "Макіївка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Krasyatychi\nКрасятичі",
+      "kind": "town",
+      "lat": 51.07822,
+      "lon": 29.6374,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 648,
+      "geonames_id": "704166",
+      "identification": "Krasiatychi",
+      "forms": [
+        "Krasyatychi",
+        "Красятичі"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Tomashivka\nТомашівка",
+      "kind": "town",
+      "lat": 50.1978,
+      "lon": 29.82653,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 455,
+      "geonames_id": "691424",
+      "identification": "Tomashivka",
+      "forms": [
+        "Tomashivka",
+        "Томашівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Polis'ke\nПоліське",
+      "kind": "town",
+      "lat": 51.24141,
+      "lon": 29.38618,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 20,
+      "geonames_id": "696705",
+      "identification": "Poliske",
+      "forms": [
+        "Polis'ke",
+        "Поліське"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Yablunivka\nЯблунівка",
+      "kind": "town",
+      "lat": 50.45924,
+      "lon": 32.18394,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "688608",
+      "identification": "Yablunivka",
+      "forms": [
+        "Yablunivka",
+        "Яблунівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Vysoke\nВисоке",
+      "kind": "town",
+      "lat": 51.33185,
+      "lon": 32.55581,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "688673",
+      "identification": "Vysoke",
+      "forms": [
+        "Vysoke",
+        "Високе"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Studenyky\nСтуденики",
+      "kind": "town",
+      "lat": 50.20193,
+      "lon": 31.61576,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "692358",
+      "identification": "Studenyky",
+      "forms": [
+        "Studenyky",
+        "Студеники"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Pryp'yat'\nПрип’ять",
+      "kind": "town",
+      "lat": 51.40541,
+      "lon": 30.05803,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "696269",
+      "identification": "Prypyat",
+      "forms": [
+        "Pryp'yat'",
+        "Прип’ять"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Polis'ke\nПоліське",
+      "kind": "town",
+      "lat": 51.35535,
+      "lon": 28.65082,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "696704",
+      "identification": "Poliske",
+      "forms": [
+        "Polis'ke",
+        "Поліське"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Plysky\nПлиски",
+      "kind": "town",
+      "lat": 51.11592,
+      "lon": 32.43102,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "697084",
+      "identification": "Plysky",
+      "forms": [
+        "Plysky",
+        "Плиски"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Mryn\nМрин",
+      "kind": "town",
+      "lat": 51.05269,
+      "lon": 31.54802,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "700659",
+      "identification": "Mryn",
+      "forms": [
+        "Mryn",
+        "Мрин"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Mala Divytsya\nМала Дівиця",
+      "kind": "town",
+      "lat": 50.68648,
+      "lon": 32.18242,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "702230",
+      "identification": "Mala Divytsia",
+      "forms": [
+        "Mala Divytsya",
+        "Мала Дівиця"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Lynovytsya\nЛиновиця",
+      "kind": "town",
+      "lat": 50.46815,
+      "lon": 32.39038,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "703049",
+      "identification": "Lynovytsia",
+      "forms": [
+        "Lynovytsya",
+        "Линовиця"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kipti\nКіпті",
+      "kind": "town",
+      "lat": 51.05656,
+      "lon": 31.15338,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "705018",
+      "identification": "Kipti",
+      "forms": [
+        "Kipti",
+        "Кіпті"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Komarivka\nКомарівка",
+      "kind": "town",
+      "lat": 51.23513,
+      "lon": 32.1436,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "705243",
+      "identification": "Komarivka",
+      "forms": [
+        "Komarivka",
+        "Комарівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Polis'ke\nПоліське",
+      "kind": "town",
+      "lat": 51.08756,
+      "lon": 29.20366,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "705366",
+      "identification": "Poliske",
+      "forms": [
+        "Polis'ke",
+        "Поліське"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kalynivka\nКалинівка",
+      "kind": "town",
+      "lat": 50.5635,
+      "lon": 30.82165,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "706081",
+      "identification": "Kalynivka",
+      "forms": [
+        "Kalynivka",
+        "Калинівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kalyta\nКалита",
+      "kind": "town",
+      "lat": 50.75217,
+      "lon": 31.02264,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "707123",
+      "identification": "Kalyta",
+      "forms": [
+        "Kalyta",
+        "Калита"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Kalynivka\nКалинівка",
+      "kind": "town",
+      "lat": 50.22526,
+      "lon": 30.22637,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "707148",
+      "identification": "Kalynivka",
+      "forms": [
+        "Kalynivka",
+        "Калинівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Ivankiv\nІванків",
+      "kind": "town",
+      "lat": 50.39694,
+      "lon": 28.56537,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "707490",
+      "identification": "Ivankiv",
+      "forms": [
+        "Ivankiv",
+        "Іванків"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Ivankiv\nІванків",
+      "kind": "town",
+      "lat": 50.31999,
+      "lon": 31.06284,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "707491",
+      "identification": "Ivankiv",
+      "forms": [
+        "Ivankiv",
+        "Іванків"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Ivankiv\nІванків",
+      "kind": "town",
+      "lat": 50.13963,
+      "lon": 28.87741,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "707492",
+      "identification": "Ivankiv",
+      "forms": [
+        "Ivankiv",
+        "Іванків"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Horodnya\nГородня",
+      "kind": "town",
+      "lat": 50.76468,
+      "lon": 32.53401,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "708321",
+      "identification": "Horodnia",
+      "forms": [
+        "Horodnya",
+        "Городня"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Hatne\nГатне",
+      "kind": "town",
+      "lat": 50.35579,
+      "lon": 30.40582,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "708946",
+      "identification": "Hatne",
+      "forms": [
+        "Hatne",
+        "Гатне"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Byshiv\nБишів",
+      "kind": "town",
+      "lat": 50.26611,
+      "lon": 29.88337,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "711013",
+      "identification": "Byshiv",
+      "forms": [
+        "Byshiv",
+        "Бишів"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Polis'ke\nПоліське",
+      "kind": "town",
+      "lat": 50.91167,
+      "lon": 30.87317,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "8393717",
+      "identification": "Poliske",
+      "forms": [
+        "Polis'ke",
+        "Поліське"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Oster\nОстер",
+      "kind": "town",
+      "lat": 51.07434,
+      "lon": 32.24307,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "8402672",
+      "identification": "Oster",
+      "forms": [
+        "Oster",
+        "Остер"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Dmytrivka\nДмитрівка",
+      "kind": "town",
+      "lat": 50.45914,
+      "lon": 30.17027,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "8516247",
+      "identification": "Dmytrivka",
+      "forms": [
+        "Dmytrivka",
+        "Дмитрівка"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Ivankiv\nІванків",
+      "kind": "town",
+      "lat": 50.27904,
+      "lon": 30.29148,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "8519815",
+      "identification": "Ivankiv",
+      "forms": [
+        "Ivankiv",
+        "Іванків"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    },
+    {
+      "name": "Sukhopolova\nСухополова",
+      "kind": "town",
+      "lat": 50.63151,
+      "lon": 32.3797,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "geonames_id": "8530507",
+      "identification": "Sukhopolova",
+      "forms": [
+        "Sukhopolova",
+        "Сухополова"
+      ],
+      "language": "uk",
+      "country": "UA",
+      "notes": "GeoNames; Ukrainian name and editorial romanization."
+    }
+  ]
+}

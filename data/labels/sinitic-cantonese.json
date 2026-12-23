@@ -1,0 +1,28 @@
+{
+  "source": "sinitic-cantonese",
+  "added": "2026-12-21",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Hoeng1 Gong2\n香港",
+      "kind": "city",
+      "lat": 22.3193,
+      "lon": 114.1694,
+      "angle": 0
+    },
+    {
+      "name": "Gwong2 Dung1\n廣東",
+      "kind": "region",
+      "lat": 23.65,
+      "lon": 113.75,
+      "angle": 0
+    },
+    {
+      "name": "Gwong2 Zau1\n廣州",
+      "kind": "city",
+      "lat": 23.1291,
+      "lon": 113.2644,
+      "angle": 0
+    }
+  ]
+}

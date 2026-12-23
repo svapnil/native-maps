@@ -1,0 +1,1754 @@
+[
+  {
+    "name": "Kīẓakkarai\nகீழக்கரை",
+    "kind": "town",
+    "lat": 9.23183,
+    "lon": 78.78545,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கீழக்கரை\nModern geographical reference: Kilakarai\nName attestation: https://www.geonames.org/1252646/"
+  },
+  {
+    "name": "Ēṟkāṭu\nஏற்காடு",
+    "kind": "town",
+    "lat": 11.77599,
+    "lon": 78.20927,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஏற்காடு\nModern geographical reference: Yercaud\nName attestation: https://www.geonames.org/1252734/"
+  },
+  {
+    "name": "Viẓuppuram\nவிழுப்புரம்",
+    "kind": "town",
+    "lat": 11.93975,
+    "lon": 79.49244,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: விழுப்புரம்\nModern geographical reference: Villupuram\nName attestation: https://www.geonames.org/1253166/"
+  },
+  {
+    "name": "Villiyaṉūr\nவில்லியனூர்",
+    "kind": "town",
+    "lat": 11.91393,
+    "lon": 79.75568,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வில்லியனூர்\nModern geographical reference: Villianur\nName attestation: https://www.geonames.org/1253169/"
+  },
+  {
+    "name": "Vēppēri\nவேப்பேரி",
+    "kind": "town",
+    "lat": 13.08472,
+    "lon": 80.2675,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வேப்பேரி\nModern geographical reference: Vepery\nName attestation: https://www.geonames.org/1253240/"
+  },
+  {
+    "name": "Vēlūr\nவேலூர்",
+    "kind": "city",
+    "lat": 12.9184,
+    "lon": 79.13255,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வேலூர்\nModern geographical reference: Vellore\nName attestation: https://www.geonames.org/1253286/"
+  },
+  {
+    "name": "Vēḷāṅkaṇṇi\nவேளாங்கண்ணி",
+    "kind": "town",
+    "lat": 10.68333,
+    "lon": 79.83333,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வேளாங்கண்ணி\nModern geographical reference: Velankanni\nName attestation: https://www.geonames.org/1253308/"
+  },
+  {
+    "name": "Vāṇiyampāṭi\nவாணியம்பாடி",
+    "kind": "town",
+    "lat": 12.68162,
+    "lon": 78.62014,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வாணியம்பாடி\nModern geographical reference: Vaniyambadi\nName attestation: https://www.geonames.org/1253437/"
+  },
+  {
+    "name": "Vaḷavaṉūr\nவளவனூர்",
+    "kind": "town",
+    "lat": 11.92094,
+    "lon": 79.58239,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வளவனூர்\nModern geographical reference: Valavanur\nName attestation: https://www.geonames.org/1253490/"
+  },
+  {
+    "name": "Vāṭippaṭṭi\nவாடிப்பட்டி",
+    "kind": "town",
+    "lat": 10.08481,
+    "lon": 77.96113,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வாடிப்பட்டி\nModern geographical reference: Vadipatti\nName attestation: https://www.geonames.org/1253579/"
+  },
+  {
+    "name": "Vaṭamaturai\nவடமதுரை",
+    "kind": "town",
+    "lat": 10.44081,
+    "lon": 78.09784,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வடமதுரை\nModern geographical reference: Vadamadurai\nName attestation: https://www.geonames.org/1253595/"
+  },
+  {
+    "name": "Utakamaṇṭalam\nஉதகமண்டலம்",
+    "kind": "city",
+    "lat": 11.4134,
+    "lon": 76.69521,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: உதகமண்டலம்\nModern geographical reference: Ooty\nName attestation: https://www.geonames.org/1253993/"
+  },
+  {
+    "name": "Tiruvaṇṇāmalai\nதிருவண்ணாமலை",
+    "kind": "city",
+    "lat": 12.22662,
+    "lon": 79.07461,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: திருவண்ணாமலை\nModern geographical reference: Tiruvannamalai\nName attestation: https://www.geonames.org/1254327/"
+  },
+  {
+    "name": "Tiruvaḷḷūr\nதிருவள்ளூர்",
+    "kind": "town",
+    "lat": 13.14376,
+    "lon": 79.90889,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: திருவள்ளூர்\nModern geographical reference: Tiruvallur\nName attestation: https://www.geonames.org/1254331/"
+  },
+  {
+    "name": "Tiruppūr\nதிருப்பூர்",
+    "kind": "city",
+    "lat": 11.11541,
+    "lon": 77.35456,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: திருப்பூர்\nModern geographical reference: Tiruppur\nName attestation: https://www.geonames.org/1254348/"
+  },
+  {
+    "name": "Tirunelvēli\nதிருநெல்வேலி",
+    "kind": "city",
+    "lat": 8.72742,
+    "lon": 77.6838,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: திருநெல்வேலி\nModern geographical reference: Tirunelveli\nName attestation: https://www.geonames.org/1254361/"
+  },
+  {
+    "name": "Tirucceṅkōṭu\nதிருச்செங்கோடு",
+    "kind": "town",
+    "lat": 11.38016,
+    "lon": 77.89444,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: திருச்செங்கோடு\nModern geographical reference: Tiruchengode\nName attestation: https://www.geonames.org/1254385/"
+  },
+  {
+    "name": "Tiruccirāppaḷḷi\nதிருச்சிராப்பள்ளி",
+    "kind": "city",
+    "lat": 10.8155,
+    "lon": 78.69651,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: திருச்சிராப்பள்ளி\nModern geographical reference: Tiruchirappalli\nName attestation: https://www.geonames.org/1254388/"
+  },
+  {
+    "name": "Tiṇṭivaṉam\nதிண்டிவனம்",
+    "kind": "town",
+    "lat": 12.234,
+    "lon": 79.65551,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: திண்டிவனம்\nModern geographical reference: Tindivanam\nName attestation: https://www.geonames.org/1254444/"
+  },
+  {
+    "name": "Tiruvārūr\nதிருவாரூர்",
+    "kind": "town",
+    "lat": 10.77269,
+    "lon": 79.6368,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: திருவாரூர்\nModern geographical reference: Thiruvarur\nName attestation: https://www.geonames.org/1254589/"
+  },
+  {
+    "name": "Tañcāvūr\nதஞ்சாவூர்",
+    "kind": "city",
+    "lat": 10.78523,
+    "lon": 79.13909,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தஞ்சாவூர்\nModern geographical reference: Thanjavur\nName attestation: https://www.geonames.org/1254649/"
+  },
+  {
+    "name": "Taraṅkampāṭi\nதரங்கம்பாடி",
+    "kind": "town",
+    "lat": 11.02764,
+    "lon": 79.85425,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தரங்கம்பாடி\nModern geographical reference: Tharangambadi\nName attestation: https://www.geonames.org/1254904/"
+  },
+  {
+    "name": "Tāmparam\nதாம்பரம்",
+    "kind": "city",
+    "lat": 12.9246,
+    "lon": 80.12707,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தாம்பரம்\nModern geographical reference: Tambaram\nName attestation: https://www.geonames.org/1255062/"
+  },
+  {
+    "name": "Cūlūr\nசூலூர்",
+    "kind": "town",
+    "lat": 11.02427,
+    "lon": 77.12565,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சூலூர்\nModern geographical reference: Sulur\nName attestation: https://www.geonames.org/1255484/"
+  },
+  {
+    "name": "Tiruvilliputtūr\nதிருவில்லிபுத்தூர்",
+    "kind": "town",
+    "lat": 9.51272,
+    "lon": 77.63369,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: திருவில்லிபுத்தூர்\nModern geographical reference: Srivilliputhur\nName attestation: https://www.geonames.org/1255616/"
+  },
+  {
+    "name": "Tiruvaraṅkam vaṭṭam\nதிருவரங்கம் வட்டம்",
+    "kind": "town",
+    "lat": 10.85733,
+    "lon": 78.69713,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: திருவரங்கம் வட்டம்\nModern geographical reference: Srirangam\nName attestation: https://www.geonames.org/1255624/"
+  },
+  {
+    "name": "Civakāci\nசிவகாசி",
+    "kind": "city",
+    "lat": 9.44999,
+    "lon": 77.79797,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சிவகாசி\nModern geographical reference: Sivakasi\nName attestation: https://www.geonames.org/1255947/"
+  },
+  {
+    "name": "Civakaṅkai\nசிவகங்கை",
+    "kind": "town",
+    "lat": 9.84701,
+    "lon": 78.48358,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சிவகங்கை\nModern geographical reference: Sivaganga\nName attestation: https://www.geonames.org/1255953/"
+  },
+  {
+    "name": "Ciṟumukai\nசிறுமுகை",
+    "kind": "town",
+    "lat": 11.32137,
+    "lon": 77.00521,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சிறுமுகை\nModern geographical reference: Sirumugai\nName attestation: https://www.geonames.org/1256027/"
+  },
+  {
+    "name": "Ceṅkōṭṭai\nசெங்கோட்டை",
+    "kind": "town",
+    "lat": 8.97741,
+    "lon": 77.24633,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: செங்கோட்டை\nModern geographical reference: Shenkottai\nName attestation: https://www.geonames.org/1256608/"
+  },
+  {
+    "name": "Cāyarpuram\nசாயர்புரம்",
+    "kind": "town",
+    "lat": 8.68216,
+    "lon": 78.02651,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சாயர்புரம்\nModern geographical reference: Sawyerpuram\nName attestation: https://www.geonames.org/1256931/"
+  },
+  {
+    "name": "Cāyalkuṭi\nசாயல்குடி",
+    "kind": "town",
+    "lat": 9.16925,
+    "lon": 78.44702,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சாயல்குடி\nModern geographical reference: Sayalgudi\nName attestation: https://www.geonames.org/1256934/"
+  },
+  {
+    "name": "Cattimaṅkalam\nசத்திமங்கலம்",
+    "kind": "town",
+    "lat": 11.50526,
+    "lon": 77.23826,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சத்திமங்கலம்\nModern geographical reference: Sathyamangalam\nName attestation: https://www.geonames.org/1256989/"
+  },
+  {
+    "name": "Cēlam\nசேலம்",
+    "kind": "city",
+    "lat": 11.65376,
+    "lon": 78.15538,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சேலம்\nModern geographical reference: Salem\nName attestation: https://www.geonames.org/1257629/"
+  },
+  {
+    "name": "Caitāppēṭṭai\nசைதாப்பேட்டை",
+    "kind": "town",
+    "lat": 13.02243,
+    "lon": 80.22039,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சைதாப்பேட்டை\nModern geographical reference: Saidapet\nName attestation: https://www.geonames.org/1257779/"
+  },
+  {
+    "name": "Irāmēcuvaram\nஇராமேசுவரம்",
+    "kind": "town",
+    "lat": 9.2885,
+    "lon": 79.31271,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: இராமேசுவரம்\nModern geographical reference: Rameswaram\nName attestation: https://www.geonames.org/1258698/"
+  },
+  {
+    "name": "Irāmanātapuram\nஇராமநாதபுரம்",
+    "kind": "town",
+    "lat": 9.37158,
+    "lon": 78.83077,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: இராமநாதபுரம்\nModern geographical reference: Ramanathapuram\nName attestation: https://www.geonames.org/1258740/"
+  },
+  {
+    "name": "Putukkōṭṭai\nபுதுக்கோட்டை",
+    "kind": "city",
+    "lat": 10.38128,
+    "lon": 78.82141,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: புதுக்கோட்டை\nModern geographical reference: Pudukkottai\nName attestation: https://www.geonames.org/1259297/"
+  },
+  {
+    "name": "Poṉṉēri\nபொன்னேரி",
+    "kind": "town",
+    "lat": 13.33868,
+    "lon": 80.19487,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பொன்னேரி\nModern geographical reference: Ponneri\nName attestation: https://www.geonames.org/1259409/"
+  },
+  {
+    "name": "Pāṇṭiccēri\nபாண்டிச்சேரி",
+    "kind": "city",
+    "lat": 11.93381,
+    "lon": 79.82979,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பாண்டிச்சேரி\nModern geographical reference: Puducherry\nName attestation: https://www.geonames.org/1259425/"
+  },
+  {
+    "name": "Poḷḷācci\nபொள்ளாச்சி",
+    "kind": "town",
+    "lat": 10.65825,
+    "lon": 77.0085,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பொள்ளாச்சி\nModern geographical reference: Pollachi\nName attestation: https://www.geonames.org/1259440/"
+  },
+  {
+    "name": "Periyappaṭṭi\nபெரியப்பட்டி",
+    "kind": "town",
+    "lat": 10.75812,
+    "lon": 77.27087,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பெரியப்பட்டி\nModern geographical reference: Periyapatti\nName attestation: https://www.geonames.org/1259875/"
+  },
+  {
+    "name": "Periyanāyakkaṉpāḷaiyam\nபெரியநாயக்கன்பாளையம்",
+    "kind": "town",
+    "lat": 11.15255,
+    "lon": 76.95159,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பெரியநாயக்கன்பாளையம்\nModern geographical reference: Periyanayakkanpalaiyam\nName attestation: https://www.geonames.org/1259878/"
+  },
+  {
+    "name": "Perampalūr\nபெரம்பலூர்",
+    "kind": "town",
+    "lat": 11.23333,
+    "lon": 78.88333,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பெரம்பலூர்\nModern geographical reference: Perambalur\nName attestation: https://www.geonames.org/1259896/"
+  },
+  {
+    "name": "Paṭṭukkōṭṭai\nபட்டுக்கோட்டை",
+    "kind": "town",
+    "lat": 10.42358,
+    "lon": 79.31949,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பட்டுக்கோட்டை\nModern geographical reference: Pattukkottai\nName attestation: https://www.geonames.org/1260040/"
+  },
+  {
+    "name": "Pāppārappaṭṭi\nபாப்பாரப்பட்டி",
+    "kind": "town",
+    "lat": 12.22086,
+    "lon": 78.0592,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பாப்பாரப்பட்டி\nModern geographical reference: Papparapatti\nName attestation: https://www.geonames.org/1260407/"
+  },
+  {
+    "name": "Pāpanācam\nபாபநாசம்",
+    "kind": "town",
+    "lat": 10.92687,
+    "lon": 79.27056,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பாபநாசம்\nModern geographical reference: Papanasam\nName attestation: https://www.geonames.org/1260417/"
+  },
+  {
+    "name": "Paṇṇuruṭṭi\nபண்ணுருட்டி",
+    "kind": "town",
+    "lat": 11.77662,
+    "lon": 79.55269,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பண்ணுருட்டி\nModern geographical reference: Panruti\nName attestation: https://www.geonames.org/1260448/"
+  },
+  {
+    "name": "Paẓaṉi\nபழனி",
+    "kind": "town",
+    "lat": 10.45034,
+    "lon": 77.5209,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பழனி\nModern geographical reference: Palani\nName attestation: https://www.geonames.org/1260671/"
+  },
+  {
+    "name": "Patmaṉāpapuram\nபத்மனாபபுரம்",
+    "kind": "town",
+    "lat": 8.24462,
+    "lon": 77.32581,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பத்மனாபபுரம்\nModern geographical reference: Padmanābhapuram\nName attestation: https://www.geonames.org/1260918/"
+  },
+  {
+    "name": "Olakkūr\nஒலக்கூர்",
+    "kind": "town",
+    "lat": 12.31168,
+    "lon": 79.71674,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஒலக்கூர்\nModern geographical reference: Olakkūr\nName attestation: https://www.geonames.org/1261059/"
+  },
+  {
+    "name": "Nīṭāmaṅkalam\nநீடாமங்கலம்",
+    "kind": "town",
+    "lat": 10.77378,
+    "lon": 79.41875,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: நீடாமங்கலம்\nModern geographical reference: Needamangalam\nName attestation: https://www.geonames.org/1261444/"
+  },
+  {
+    "name": "Neyvēli\nநெய்வேலி",
+    "kind": "city",
+    "lat": 11.60877,
+    "lon": 79.4994,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: நெய்வேலி\nModern geographical reference: Neyveli\nName attestation: https://www.geonames.org/1261473/"
+  },
+  {
+    "name": "Nākarkōvil\nநாகர்கோவில்",
+    "kind": "city",
+    "lat": 8.17899,
+    "lon": 77.43227,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: நாகர்கோவில்\nModern geographical reference: Nāgercoil\nName attestation: https://www.geonames.org/1262204/"
+  },
+  {
+    "name": "Nākappaṭṭiṉam\nநாகப்பட்டினம்",
+    "kind": "city",
+    "lat": 10.76377,
+    "lon": 79.84313,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: நாகப்பட்டினம்\nModern geographical reference: Nagapattinam\nName attestation: https://www.geonames.org/1262260/"
+  },
+  {
+    "name": "Mutukuḷattūr\nமுதுகுளத்தூர்",
+    "kind": "town",
+    "lat": 9.34169,
+    "lon": 78.51388,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: முதுகுளத்தூர்\nModern geographical reference: Mudukulathur\nName attestation: https://www.geonames.org/1262648/"
+  },
+  {
+    "name": "Mēṭṭuppāḷaiyam\nமேட்டுப்பாளையம்",
+    "kind": "town",
+    "lat": 11.29971,
+    "lon": 76.93485,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மேட்டுப்பாளையம்\nModern geographical reference: Mettupalayam\nName attestation: https://www.geonames.org/1263103/"
+  },
+  {
+    "name": "Mayilāṭutuṟai\nமயிலாடுதுறை",
+    "kind": "town",
+    "lat": 11.10354,
+    "lon": 79.655,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மயிலாடுதுறை\nModern geographical reference: Mayiladuthurai\nName attestation: https://www.geonames.org/1263247/"
+  },
+  {
+    "name": "Maṉṉārkuṭi\nமன்னார்குடி",
+    "kind": "town",
+    "lat": 10.66626,
+    "lon": 79.45064,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மன்னார்குடி\nModern geographical reference: Mannargudi\nName attestation: https://www.geonames.org/1263659/"
+  },
+  {
+    "name": "Māṉāmaturai\nமானாமதுரை",
+    "kind": "town",
+    "lat": 9.67318,
+    "lon": 78.47096,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மானாமதுரை\nModern geographical reference: Manamadurai\nName attestation: https://www.geonames.org/1263965/"
+  },
+  {
+    "name": "Maṇali\nமணலி",
+    "kind": "town",
+    "lat": 13.16667,
+    "lon": 80.26667,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மணலி\nModern geographical reference: Manali\nName attestation: https://www.geonames.org/1263968/"
+  },
+  {
+    "name": "Māmallapuram\nமாமல்லபுரம்",
+    "kind": "town",
+    "lat": 12.62091,
+    "lon": 80.19331,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மாமல்லபுரம்\nModern geographical reference: Mahabalipuram\nName attestation: https://www.geonames.org/1263997/"
+  },
+  {
+    "name": "Maturai\nமதுரை",
+    "kind": "city",
+    "lat": 9.919,
+    "lon": 78.11953,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மதுரை\nModern geographical reference: Madurai\nName attestation: https://www.geonames.org/1264521/"
+  },
+  {
+    "name": "Matukkarai\nமதுக்கரை",
+    "kind": "town",
+    "lat": 10.90568,
+    "lon": 76.96344,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மதுக்கரை\nModern geographical reference: Madukkarai\nName attestation: https://www.geonames.org/1264524/"
+  },
+  {
+    "name": "Ceṉṉai\nசென்னை",
+    "kind": "city",
+    "lat": 13.08784,
+    "lon": 80.27847,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சென்னை\nModern geographical reference: Chennai\nName attestation: https://www.geonames.org/1264527/"
+  },
+  {
+    "name": "Ilālkuṭi\nஇலால்குடி",
+    "kind": "town",
+    "lat": 10.87419,
+    "lon": 78.81935,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: இலால்குடி\nModern geographical reference: Lalgudi\nName attestation: https://www.geonames.org/1265163/"
+  },
+  {
+    "name": "Kūttānallūr\nகூத்தாநல்லூர்",
+    "kind": "town",
+    "lat": 10.7199,
+    "lon": 79.5157,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கூத்தாநல்லூர்\nModern geographical reference: Koothanallur\nName attestation: https://www.geonames.org/1265400/"
+  },
+  {
+    "name": "Kuṉṉattūr\nகுன்னத்தூர்",
+    "kind": "town",
+    "lat": 11.27275,
+    "lon": 77.41074,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: குன்னத்தூர்\nModern geographical reference: Kunnattūr\nName attestation: https://www.geonames.org/1265578/"
+  },
+  {
+    "name": "Kumpakōṇam\nகும்பகோணம்",
+    "kind": "city",
+    "lat": 10.96209,
+    "lon": 79.39124,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கும்பகோணம்\nModern geographical reference: Kumbakonam\nName attestation: https://www.geonames.org/1265683/"
+  },
+  {
+    "name": "Kiruṭṭiṉakiri\nகிருட்டினகிரி",
+    "kind": "town",
+    "lat": 12.51921,
+    "lon": 78.21382,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கிருட்டினகிரி\nModern geographical reference: Krishnagiri\nName attestation: https://www.geonames.org/1265863/"
+  },
+  {
+    "name": "Kōvilpaṭṭi\nகோவில்பட்டி",
+    "kind": "town",
+    "lat": 9.17167,
+    "lon": 77.86989,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கோவில்பட்டி\nModern geographical reference: Kovilpatti\nName attestation: https://www.geonames.org/1265891/"
+  },
+  {
+    "name": "Kōttakiri\nகோத்தகிரி",
+    "kind": "town",
+    "lat": 11.42072,
+    "lon": 76.86035,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கோத்தகிரி\nModern geographical reference: Kotagiri\nName attestation: https://www.geonames.org/1266038/"
+  },
+  {
+    "name": "Koraṭāccēri\nகொரடாச்சேரி",
+    "kind": "town",
+    "lat": 10.77019,
+    "lon": 79.49158,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கொரடாச்சேரி\nModern geographical reference: Koradacheri\nName attestation: https://www.geonames.org/1266144/"
+  },
+  {
+    "name": "Koṭumuṭi\nகொடுமுடி",
+    "kind": "town",
+    "lat": 11.07751,
+    "lon": 77.88363,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கொடுமுடி\nModern geographical reference: Kodumudi\nName attestation: https://www.geonames.org/1266387/"
+  },
+  {
+    "name": "Kīẓvēḷūr\nகீழ்வேளூர்",
+    "kind": "town",
+    "lat": 10.76721,
+    "lon": 79.74186,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கீழ்வேளூர்\nModern geographical reference: Kilvelur\nName attestation: https://www.geonames.org/1266540/"
+  },
+  {
+    "name": "Kelamaṅkalam\nகெலமங்கலம்",
+    "kind": "town",
+    "lat": 12.60307,
+    "lon": 77.85193,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கெலமங்கலம்\nModern geographical reference: Kelamangalam\nName attestation: https://www.geonames.org/1267331/"
+  },
+  {
+    "name": "Kāyalpaṭṭiṉam\nகாயல்பட்டினம்",
+    "kind": "town",
+    "lat": 8.57143,
+    "lon": 78.11992,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: காயல்பட்டினம்\nModern geographical reference: Kayalpattinam\nName attestation: https://www.geonames.org/1267361/"
+  },
+  {
+    "name": "Karūr\nகரூர்",
+    "kind": "city",
+    "lat": 10.95771,
+    "lon": 78.08095,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கரூர்\nModern geographical reference: Karur\nName attestation: https://www.geonames.org/1267648/"
+  },
+  {
+    "name": "Kāramaṭai\nகாரமடை",
+    "kind": "town",
+    "lat": 11.24058,
+    "lon": 76.96009,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: காரமடை\nModern geographical reference: Kāramadai\nName attestation: https://www.geonames.org/1267869/"
+  },
+  {
+    "name": "Kāñcipuram\nகாஞ்சிபுரம்",
+    "kind": "city",
+    "lat": 12.83515,
+    "lon": 79.70006,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: காஞ்சிபுரம்\nModern geographical reference: Kanchipuram\nName attestation: https://www.geonames.org/1268159/"
+  },
+  {
+    "name": "Jalakaṇṭāpuram\nஜலகண்டாபுரம்",
+    "kind": "town",
+    "lat": 11.69779,
+    "lon": 77.87298,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஜலகண்டாபுரம்\nModern geographical reference: Jalakandapuram\nName attestation: https://www.geonames.org/1269449/"
+  },
+  {
+    "name": "Kōpicceṭṭippāḷaiyam\nகோபிச்செட்டிப்பாளையம்",
+    "kind": "town",
+    "lat": 11.45496,
+    "lon": 77.4422,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கோபிச்செட்டிப்பாளையம்\nModern geographical reference: Gobichettipalayam\nName attestation: https://www.geonames.org/1270947/"
+  },
+  {
+    "name": "Ceñci\nசெஞ்சி",
+    "kind": "town",
+    "lat": 12.25282,
+    "lon": 79.41727,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: செஞ்சி\nModern geographical reference: Gingee\nName attestation: https://www.geonames.org/1271199/"
+  },
+  {
+    "name": "Īrōṭu\nஈரோடு",
+    "kind": "city",
+    "lat": 11.3428,
+    "lon": 77.72741,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஈரோடு\nModern geographical reference: Erode\nName attestation: https://www.geonames.org/1272013/"
+  },
+  {
+    "name": "Ēral\nஏரல்",
+    "kind": "town",
+    "lat": 8.62584,
+    "lon": 78.02282,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஏரல்\nModern geographical reference: Eral\nName attestation: https://www.geonames.org/1272027/"
+  },
+  {
+    "name": "Eẓumalai\nஎழுமலை",
+    "kind": "town",
+    "lat": 9.86501,
+    "lon": 77.69923,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: எழுமலை\nModern geographical reference: Elumalai\nName attestation: https://www.geonames.org/1272053/"
+  },
+  {
+    "name": "Tiṇṭukkal\nதிண்டுக்கல்",
+    "kind": "city",
+    "lat": 10.36896,
+    "lon": 77.98036,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: திண்டுக்கல்\nModern geographical reference: Dindigul\nName attestation: https://www.geonames.org/1272543/"
+  },
+  {
+    "name": "Tarmapuri\nதர்மபுரி",
+    "kind": "town",
+    "lat": 12.1277,
+    "lon": 78.15794,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தர்மபுரி\nModern geographical reference: Dharmapuri\nName attestation: https://www.geonames.org/1272847/"
+  },
+  {
+    "name": "Tārāpuram\nதாராபுரம்",
+    "kind": "town",
+    "lat": 10.73828,
+    "lon": 77.53223,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தாராபுரம்\nModern geographical reference: Dharapuram\nName attestation: https://www.geonames.org/1272873/"
+  },
+  {
+    "name": "Taṉuṣkōṭi\nதனுஷ்கோடி",
+    "kind": "town",
+    "lat": 9.18268,
+    "lon": 79.41012,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தனுஷ்கோடி\nModern geographical reference: Dhanushkodi\nName attestation: https://www.geonames.org/1272906/"
+  },
+  {
+    "name": "Tēvakōṭṭai\nதேவகோட்டை",
+    "kind": "town",
+    "lat": 9.94704,
+    "lon": 78.8233,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தேவகோட்டை\nModern geographical reference: Devakottai\nName attestation: https://www.geonames.org/1273128/"
+  },
+  {
+    "name": "Tēvatāṉappaṭṭi\nதேவதானப்பட்டி",
+    "kind": "town",
+    "lat": 10.14673,
+    "lon": 77.6439,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தேவதானப்பட்டி\nModern geographical reference: Devadanapatti\nName attestation: https://www.geonames.org/1273132/"
+  },
+  {
+    "name": "Kaṭalūr\nகடலூர்",
+    "kind": "city",
+    "lat": 11.75617,
+    "lon": 79.76693,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கடலூர்\nModern geographical reference: Cuddalore\nName attestation: https://www.geonames.org/1273802/"
+  },
+  {
+    "name": "Kuṉṉūr\nகுன்னூர்",
+    "kind": "town",
+    "lat": 11.34979,
+    "lon": 76.79375,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: குன்னூர்\nModern geographical reference: Coonoor\nName attestation: https://www.geonames.org/1273833/"
+  },
+  {
+    "name": "Kōyampattūr\nகோயம்பத்தூர்",
+    "kind": "city",
+    "lat": 11.00555,
+    "lon": 76.96612,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கோயம்பத்தூர்\nModern geographical reference: Coimbatore\nName attestation: https://www.geonames.org/1273865/"
+  },
+  {
+    "name": "Kurōmpēṭṭai\nகுரோம்பேட்டை",
+    "kind": "town",
+    "lat": 12.94768,
+    "lon": 80.13538,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: குரோம்பேட்டை\nModern geographical reference: Chromepet\nName attestation: https://www.geonames.org/1273955/"
+  },
+  {
+    "name": "Cōẓavantāṉ\nசோழவந்தான்",
+    "kind": "town",
+    "lat": 10.0216,
+    "lon": 77.96087,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சோழவந்தான்\nModern geographical reference: Sholavandan\nName attestation: https://www.geonames.org/1274005/"
+  },
+  {
+    "name": "Citamparam\nசிதம்பரம்",
+    "kind": "town",
+    "lat": 11.39933,
+    "lon": 79.69144,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சிதம்பரம்\nModern geographical reference: Chidambaram\nName attestation: https://www.geonames.org/1274256/"
+  },
+  {
+    "name": "Ceyyūr\nசெய்யூர்",
+    "kind": "town",
+    "lat": 12.34948,
+    "lon": 80.00304,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: செய்யூர்\nModern geographical reference: Cheyyur\nName attestation: https://www.geonames.org/1274383/"
+  },
+  {
+    "name": "Ceṭṭikuḷam\nசெட்டிகுளம்",
+    "kind": "town",
+    "lat": 8.15981,
+    "lon": 77.61569,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: செட்டிகுளம்\nModern geographical reference: Chettikulam\nName attestation: https://www.geonames.org/1274391/"
+  },
+  {
+    "name": "Ceṅkalpaṭṭu\nசெங்கல்பட்டு",
+    "kind": "town",
+    "lat": 12.69184,
+    "lon": 79.97661,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: செங்கல்பட்டு\nModern geographical reference: Chengalpattu\nName attestation: https://www.geonames.org/1274430/"
+  },
+  {
+    "name": "Pākūr\nபாகூர்",
+    "kind": "town",
+    "lat": 11.8065,
+    "lon": 79.74421,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பாகூர்\nModern geographical reference: Bahūr\nName attestation: https://www.geonames.org/1277789/"
+  },
+  {
+    "name": "Āttūr\nஆத்தூர்",
+    "kind": "town",
+    "lat": 11.59414,
+    "lon": 78.60143,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஆத்தூர்\nModern geographical reference: Attur\nName attestation: https://www.geonames.org/1278173/"
+  },
+  {
+    "name": "Āṭṭaiyāmpaṭṭi\nஆட்டையாம்பட்டி",
+    "kind": "town",
+    "lat": 11.53272,
+    "lon": 78.05363,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஆட்டையாம்பட்டி\nModern geographical reference: Attayampatti\nName attestation: https://www.geonames.org/1278182/"
+  },
+  {
+    "name": "Aṉṉūr\nஅன்னூர்",
+    "kind": "town",
+    "lat": 11.23616,
+    "lon": 77.10514,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: அன்னூர்\nModern geographical reference: Annur\nName attestation: https://www.geonames.org/1278539/"
+  },
+  {
+    "name": "Āṉaimalai\nஆனைமலை",
+    "kind": "town",
+    "lat": 10.58303,
+    "lon": 76.93441,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஆனைமலை\nModern geographical reference: Anaimalai\nName attestation: https://www.geonames.org/1278692/"
+  },
+  {
+    "name": "Āmpūr\nஆம்பூர்",
+    "kind": "city",
+    "lat": 12.79163,
+    "lon": 78.71644,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஆம்பூர்\nModern geographical reference: Ambur\nName attestation: https://www.geonames.org/1278815/"
+  },
+  {
+    "name": "Ampācamuttiram\nஅம்பாசமுத்திரம்",
+    "kind": "town",
+    "lat": 8.71068,
+    "lon": 77.4519,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: அம்பாசமுத்திரம்\nModern geographical reference: Ambasamudram\nName attestation: https://www.geonames.org/1278841/"
+  },
+  {
+    "name": "Mātavaram\nமாதவரம்",
+    "kind": "city",
+    "lat": 13.14819,
+    "lon": 80.2314,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மாதவரம்\nModern geographical reference: Madhavaram\nName attestation: https://www.geonames.org/1465594/"
+  },
+  {
+    "name": "Pōrūr\nபோரூர்",
+    "kind": "town",
+    "lat": 13.03565,
+    "lon": 80.15821,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: போரூர்\nModern geographical reference: Porur\nName attestation: https://www.geonames.org/1465622/"
+  },
+  {
+    "name": "Poṉṉiyammaṉmēṭu\nபொன்னியம்மன்மேடு",
+    "kind": "town",
+    "lat": 13.13,
+    "lon": 80.23111,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பொன்னியம்மன்மேடு\nModern geographical reference: Ponniammanmedu\nName attestation: https://www.geonames.org/1465707/"
+  },
+  {
+    "name": "Aṇṇā nakar\nஅண்ணா நகர்",
+    "kind": "town",
+    "lat": 13.08278,
+    "lon": 80.21917,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: அண்ணா நகர்\nModern geographical reference: Anna Nagar\nName attestation: https://www.geonames.org/1465802/"
+  },
+  {
+    "name": "Maṭippākkam\nமடிப்பாக்கம்",
+    "kind": "town",
+    "lat": 12.96226,
+    "lon": 80.19864,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மடிப்பாக்கம்\nModern geographical reference: Madipakkam\nName attestation: https://www.geonames.org/1465825/"
+  },
+  {
+    "name": "Karacaṅkāl\nகரசங்கால்",
+    "kind": "town",
+    "lat": 12.89786,
+    "lon": 80.0446,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கரசங்கால்\nModern geographical reference: Karasangal\nName attestation: https://www.geonames.org/1465902/"
+  },
+  {
+    "name": "Orakaṭam\nஒரகடம்",
+    "kind": "town",
+    "lat": 12.843,
+    "lon": 79.94677,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஒரகடம்\nModern geographical reference: Oragadam\nName attestation: https://www.geonames.org/1465914/"
+  },
+  {
+    "name": "Vallakkōṭṭai\nவல்லக்கோட்டை",
+    "kind": "town",
+    "lat": 12.8833,
+    "lon": 79.935,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வல்லக்கோட்டை\nModern geographical reference: Vallakottai\nName attestation: https://www.geonames.org/1465917/"
+  },
+  {
+    "name": "Ārōvil\nஆரோவில்",
+    "kind": "town",
+    "lat": 12.00549,
+    "lon": 79.80885,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஆரோவில்\nModern geographical reference: Auroville\nName attestation: https://www.geonames.org/6620455/"
+  },
+  {
+    "name": "Periyapaṭṭiṉam\nபெரியபட்டினம்",
+    "kind": "town",
+    "lat": 9.27263,
+    "lon": 78.90232,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பெரியபட்டினம்\nModern geographical reference: Periyapattinam\nName attestation: https://www.geonames.org/7290222/"
+  },
+  {
+    "name": "Kempaṉūr\nகெம்பனூர்",
+    "kind": "town",
+    "lat": 11.24285,
+    "lon": 76.90037,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கெம்பனூர்\nModern geographical reference: kembanur\nName attestation: https://www.geonames.org/7648914/"
+  },
+  {
+    "name": "Taramaṇi\nதரமணி",
+    "kind": "town",
+    "lat": 12.9786,
+    "lon": 80.2409,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தரமணி\nModern geographical reference: Tharamani\nName attestation: https://www.geonames.org/7732817/"
+  },
+  {
+    "name": "Cemmaṇcēri\nசெம்மண்சேரி",
+    "kind": "town",
+    "lat": 12.86296,
+    "lon": 80.22886,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: செம்மண்சேரி\nModern geographical reference: Semmencherry\nName attestation: https://www.geonames.org/8128803/"
+  },
+  {
+    "name": "Ciṅkampuṇari\nசிங்கம்புணரி",
+    "kind": "town",
+    "lat": 10.1862,
+    "lon": 78.415,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சிங்கம்புணரி\nModern geographical reference: Singampunari\nName attestation: https://www.geonames.org/8199699/"
+  },
+  {
+    "name": "Toṭṭiyam\nதொட்டியம்",
+    "kind": "town",
+    "lat": 10.98998,
+    "lon": 78.33411,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தொட்டியம்\nModern geographical reference: Thottiyam\nName attestation: https://www.geonames.org/8223937/"
+  },
+  {
+    "name": "Viruttāccalam\nவிருத்தாச்சலம்",
+    "kind": "town",
+    "lat": 11.51497,
+    "lon": 79.32824,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: விருத்தாச்சலம்\nModern geographical reference: Virudhachalam\nName attestation: https://www.geonames.org/8223970/"
+  },
+  {
+    "name": "Kāṭṭumaṉṉārkōyil\nகாட்டுமன்னார்கோயில்",
+    "kind": "town",
+    "lat": 11.27631,
+    "lon": 79.55784,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: காட்டுமன்னார்கோயில்\nModern geographical reference: Kattumannarkoil\nName attestation: https://www.geonames.org/8223971/"
+  },
+  {
+    "name": "Vīrakaṉūr\nவீரகனூர்",
+    "kind": "town",
+    "lat": 11.47685,
+    "lon": 78.73522,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வீரகனூர்\nModern geographical reference: Veeraganur\nName attestation: https://www.geonames.org/8347660/"
+  },
+  {
+    "name": "Veḷḷiyaṅkāṭu\nவெள்ளியங்காடு",
+    "kind": "town",
+    "lat": 11.2131,
+    "lon": 76.82148,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வெள்ளியங்காடு\nModern geographical reference: Velingkod\nName attestation: https://www.geonames.org/8442040/"
+  },
+  {
+    "name": "Putuvayal\nபுதுவயல்",
+    "kind": "town",
+    "lat": 10.10338,
+    "lon": 78.84624,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: புதுவயல்\nModern geographical reference: Puduvayal\nName attestation: https://www.geonames.org/8442575/"
+  },
+  {
+    "name": "Rāmakkal mēṭu\nராமக்கல் மேடு",
+    "kind": "town",
+    "lat": 9.80058,
+    "lon": 77.23801,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ராமக்கல் மேடு\nModern geographical reference: Ramakkalmedu\nName attestation: https://www.geonames.org/8556387/"
+  },
+  {
+    "name": "Nemili\nநெமிலி",
+    "kind": "town",
+    "lat": 12.59578,
+    "lon": 78.51534,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: நெமிலி\nModern geographical reference: Nemili\nName attestation: https://www.geonames.org/8629601/"
+  },
+  {
+    "name": "Tūttukkuṭi\nதூத்துக்குடி",
+    "kind": "city",
+    "lat": 8.76735,
+    "lon": 78.13425,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தூத்துக்குடி\nModern geographical reference: Thoothukudi\nName attestation: https://www.geonames.org/8629640/"
+  },
+  {
+    "name": "Nīlāṅkarai\nநீலாங்கரை",
+    "kind": "town",
+    "lat": 12.9495,
+    "lon": 80.2592,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: நீலாங்கரை\nModern geographical reference: Neelankarai\nName attestation: https://www.geonames.org/9212568/"
+  },
+  {
+    "name": "Īñcampākkam\nஈஞ்சம்பாக்கம்",
+    "kind": "town",
+    "lat": 12.9162,
+    "lon": 80.2488,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஈஞ்சம்பாக்கம்\nModern geographical reference: Injambakkam\nName attestation: https://www.geonames.org/9212569/"
+  },
+  {
+    "name": "Maturavāyal\nமதுரவாயல்",
+    "kind": "town",
+    "lat": 13.0675,
+    "lon": 80.1632,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மதுரவாயல்\nModern geographical reference: Maduravoyal\nName attestation: https://www.geonames.org/9972727/"
+  },
+  {
+    "name": "Paḷḷikkaraṇai\nபள்ளிக்கரணை",
+    "kind": "town",
+    "lat": 12.9377,
+    "lon": 80.2153,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பள்ளிக்கரணை\nModern geographical reference: Pallikaranai\nName attestation: https://www.geonames.org/9972729/"
+  },
+  {
+    "name": "Taṇṭēkuppam\nதண்டேகுப்பம்",
+    "kind": "town",
+    "lat": 12.52615,
+    "lon": 78.23449,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தண்டேகுப்பம்\nModern geographical reference: Dhandakuppam\nName attestation: https://www.geonames.org/11341330/"
+  },
+  {
+    "name": "Potaṭṭūrpēṭṭai\nபொதட்டூர்பேட்டை",
+    "kind": "town",
+    "lat": 13.28169,
+    "lon": 79.48538,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பொதட்டூர்பேட்டை\nModern geographical reference: Podaturpet\nName attestation: https://www.geonames.org/11421465/"
+  },
+  {
+    "name": "Poṉṉaṉviṭuti\nபொன்னன்விடுதி",
+    "kind": "town",
+    "lat": 10.40134,
+    "lon": 79.03398,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பொன்னன்விடுதி\nModern geographical reference: Ponnanviduthy\nName attestation: https://www.geonames.org/11681699/"
+  },
+  {
+    "name": "Viṭattal tīvu\nவிடத்தல் தீவு",
+    "kind": "town",
+    "lat": 9.02153,
+    "lon": 80.05162,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: விடத்தல் தீவு\nModern geographical reference: Vidattaltivu\nName attestation: https://www.geonames.org/1224798/"
+  },
+  {
+    "name": "Vēravil\nவேரவில்",
+    "kind": "town",
+    "lat": 9.3476,
+    "lon": 80.0796,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வேரவில்\nModern geographical reference: Veravil\nName attestation: https://www.geonames.org/1224841/"
+  },
+  {
+    "name": "Veḷḷai\nவெள்ளை",
+    "kind": "town",
+    "lat": 8.25,
+    "lon": 81.25,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வெள்ளை\nModern geographical reference: Vellai\nName attestation: https://www.geonames.org/1224916/"
+  },
+  {
+    "name": "Vīramuṉai\nவீரமுனை",
+    "kind": "town",
+    "lat": 7.36667,
+    "lon": 81.8,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வீரமுனை\nModern geographical reference: Veeramunai\nName attestation: https://www.geonames.org/1224974/"
+  },
+  {
+    "name": "Vavuṉiyā\nவவுனியா",
+    "kind": "town",
+    "lat": 8.7514,
+    "lon": 80.4971,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வவுனியா\nModern geographical reference: Vavuniya\nName attestation: https://www.geonames.org/1225018/"
+  },
+  {
+    "name": "Vaṟṟāppaḷai\nவற்றாப்பளை",
+    "kind": "town",
+    "lat": 9.25,
+    "lon": 80.76667,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வற்றாப்பளை\nModern geographical reference: Vattappalai\nName attestation: https://www.geonames.org/1225032/"
+  },
+  {
+    "name": "Vacāviḷāṉ\nவசாவிளான்",
+    "kind": "town",
+    "lat": 9.78333,
+    "lon": 80.06667,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வசாவிளான்\nModern geographical reference: Vasavilan\nName attestation: https://www.geonames.org/1225042/"
+  },
+  {
+    "name": "Vāraṇi\nவாரணி",
+    "kind": "town",
+    "lat": 9.75,
+    "lon": 80.21667,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வாரணி\nModern geographical reference: Varani North\nName attestation: https://www.geonames.org/1225053/"
+  },
+  {
+    "name": "Vaṉṉivilāṅkuḷam\nவன்னிவிலாங்குளம்",
+    "kind": "town",
+    "lat": 9.13333,
+    "lon": 80.38333,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வன்னிவிலாங்குளம்\nModern geographical reference: Vannivilankulam\nName attestation: https://www.geonames.org/1225065/"
+  },
+  {
+    "name": "Valveṭṭittuṟai\nவல்வெட்டித்துறை",
+    "kind": "town",
+    "lat": 9.81667,
+    "lon": 80.16667,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வல்வெட்டித்துறை\nModern geographical reference: Valvedditturai\nName attestation: https://www.geonames.org/1225142/"
+  },
+  {
+    "name": "Vallipuram\nவல்லிபுரம்",
+    "kind": "town",
+    "lat": 9.78333,
+    "lon": 80.23333,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வல்லிபுரம்\nModern geographical reference: Vallipuram\nName attestation: https://www.geonames.org/1225150/"
+  },
+  {
+    "name": "Vāẓālai\nவாழாலை",
+    "kind": "town",
+    "lat": 9.81667,
+    "lon": 80.11667,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வாழாலை\nModern geographical reference: Valalai\nName attestation: https://www.geonames.org/1225173/"
+  },
+  {
+    "name": "Vāẓaiccēṉai\nவாழைச்சேனை",
+    "kind": "town",
+    "lat": 7.91667,
+    "lon": 81.53333,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வாழைச்சேனை\nModern geographical reference: Valaichchenai\nName attestation: https://www.geonames.org/1225182/"
+  },
+  {
+    "name": "Vākarai\nவாகரை",
+    "kind": "town",
+    "lat": 8.13333,
+    "lon": 81.43333,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வாகரை\nModern geographical reference: Vakarai\nName attestation: https://www.geonames.org/1225187/"
+  },
+  {
+    "name": "Vaṭṭakkacci\nவட்டக்கச்சி",
+    "kind": "town",
+    "lat": 9.4,
+    "lon": 80.46667,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: வட்டக்கச்சி\nModern geographical reference: Vaddakkachchi\nName attestation: https://www.geonames.org/1225227/"
+  },
+  {
+    "name": "Ūṟṟuvāyiṉkuḷam\nஊற்றுவாயின்குளம்",
+    "kind": "town",
+    "lat": 8.86879,
+    "lon": 80.00984,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஊற்றுவாயின்குளம்\nModern geographical reference: Uthuvayankulam\nName attestation: https://www.geonames.org/1225283/"
+  },
+  {
+    "name": "Urumpirāy\nஉரும்பிராய்",
+    "kind": "town",
+    "lat": 9.71667,
+    "lon": 80.03333,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: உரும்பிராய்\nModern geographical reference: Urumpirai\nName attestation: https://www.geonames.org/1225343/"
+  },
+  {
+    "name": "Ūreẓu\nஊரெழு",
+    "kind": "town",
+    "lat": 9.73333,
+    "lon": 80.05,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஊரெழு\nModern geographical reference: Urelu\nName attestation: https://www.geonames.org/1225380/"
+  },
+  {
+    "name": "Apkoṭ\nஅப்கொட்",
+    "kind": "town",
+    "lat": 6.7821,
+    "lon": 80.6255,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: அப்கொட்\nModern geographical reference: Upcot\nName attestation: https://www.geonames.org/1225482/"
+  },
+  {
+    "name": "Tirukkōṇamalai\nதிருக்கோணமலை",
+    "kind": "city",
+    "lat": 8.5778,
+    "lon": 81.2289,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: திருக்கோணமலை\nModern geographical reference: Trincomalee\nName attestation: https://www.geonames.org/1226260/"
+  },
+  {
+    "name": "Toṇṭaimāṉāṟu\nதொண்டைமானாறு",
+    "kind": "town",
+    "lat": 9.81667,
+    "lon": 80.13333,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தொண்டைமானாறு\nModern geographical reference: Tondaimanar\nName attestation: https://www.geonames.org/1226317/"
+  },
+  {
+    "name": "Tellippaẓai\nதெல்லிப்பழை",
+    "kind": "town",
+    "lat": 9.7875,
+    "lon": 80.0304,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தெல்லிப்பழை\nModern geographical reference: Tellippalai\nName attestation: https://www.geonames.org/1226862/"
+  },
+  {
+    "name": "Tampiluvil\nதம்பிலுவில்",
+    "kind": "town",
+    "lat": 7.1326,
+    "lon": 81.8514,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தம்பிலுவில்\nModern geographical reference: Tambiluvil\nName attestation: https://www.geonames.org/1227140/"
+  },
+  {
+    "name": "Talavākkalai\nதலவாக்கலை",
+    "kind": "town",
+    "lat": 6.9371,
+    "lon": 80.6581,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: தலவாக்கலை\nModern geographical reference: Talawakele\nName attestation: https://www.geonames.org/1227300/"
+  },
+  {
+    "name": "Cutumalai\nசுதுமலை",
+    "kind": "town",
+    "lat": 9.7175,
+    "lon": 80.0055,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சுதுமலை\nModern geographical reference: Suthumalai\nName attestation: https://www.geonames.org/1227490/"
+  },
+  {
+    "name": "Cūriyakaṭṭaikkāṭu\nசூரியகட்டைக்காடு",
+    "kind": "town",
+    "lat": 8.85319,
+    "lon": 79.97944,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சூரியகட்டைக்காடு\nModern geographical reference: Suriyatevarkaddaikkadu\nName attestation: https://www.geonames.org/1227507/"
+  },
+  {
+    "name": "Putukkāṭu\nபுதுக்காடு",
+    "kind": "town",
+    "lat": 8.92755,
+    "lon": 79.98849,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: புதுக்காடு\nModern geographical reference: Puthukkaadu\nName attestation: https://www.geonames.org/1229286/"
+  },
+  {
+    "name": "Puṉāṉai\nபுனானை",
+    "kind": "town",
+    "lat": 7.96667,
+    "lon": 81.38333,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: புனானை\nModern geographical reference: Punanai\nName attestation: https://www.geonames.org/1229436/"
+  },
+  {
+    "name": "Pūnakari\nபூநகரி",
+    "kind": "town",
+    "lat": 9.5,
+    "lon": 80.2,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பூநகரி\nModern geographical reference: Pooneryn\nName attestation: https://www.geonames.org/1229821/"
+  },
+  {
+    "name": "Paruttittuṟai\nபருத்தித்துறை",
+    "kind": "town",
+    "lat": 9.81667,
+    "lon": 80.23333,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பருத்தித்துறை\nModern geographical reference: Point Pedro\nName attestation: https://www.geonames.org/1229989/"
+  },
+  {
+    "name": "Parappukkaṭantāṉ\nபரப்புக்கடந்தான்",
+    "kind": "town",
+    "lat": 8.91967,
+    "lon": 80.05772,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பரப்புக்கடந்தான்\nModern geographical reference: Parappukkadanthan\nName attestation: https://www.geonames.org/1230937/"
+  },
+  {
+    "name": "Paḷḷaṅkōṭṭai\nபள்ளங்கோட்டை",
+    "kind": "town",
+    "lat": 8.82984,
+    "lon": 79.98205,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பள்ளங்கோட்டை\nModern geographical reference: Pallankoddai\nName attestation: https://www.geonames.org/1231818/"
+  },
+  {
+    "name": "Paḷḷamaṭu\nபள்ளமடு",
+    "kind": "town",
+    "lat": 9.00911,
+    "lon": 80.06441,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பள்ளமடு\nModern geographical reference: Pallamadu\nName attestation: https://www.geonames.org/1231825/"
+  },
+  {
+    "name": "Ukantai\nஉகந்தை",
+    "kind": "town",
+    "lat": 6.6509,
+    "lon": 81.7666,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: உகந்தை\nModern geographical reference: Okanda\nName attestation: https://www.geonames.org/1232712/"
+  },
+  {
+    "name": "Oṭṭucuṭṭāṉ\nஒட்டுசுட்டான்",
+    "kind": "town",
+    "lat": 9.1513,
+    "lon": 80.6526,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஒட்டுசுட்டான்\nModern geographical reference: Oddusuddan\nName attestation: https://www.geonames.org/1232725/"
+  },
+  {
+    "name": "Nuvareliyā\nநுவரெலியா",
+    "kind": "town",
+    "lat": 6.97078,
+    "lon": 80.78286,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: நுவரெலியா\nModern geographical reference: Nuwara Eliya\nName attestation: https://www.geonames.org/1232783/"
+  },
+  {
+    "name": "Nelliyaṭi\nநெல்லியடி",
+    "kind": "town",
+    "lat": 9.8,
+    "lon": 80.2,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: நெல்லியடி\nModern geographical reference: Nelliady\nName attestation: https://www.geonames.org/1233310/"
+  },
+  {
+    "name": "Navāli\nநவாலி",
+    "kind": "town",
+    "lat": 9.7106,
+    "lon": 79.9829,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: நவாலி\nModern geographical reference: Navaly\nName attestation: https://www.geonames.org/1233567/"
+  },
+  {
+    "name": "Nāṉaṭṭaṉ\nநானட்டன்",
+    "kind": "town",
+    "lat": 8.83635,
+    "lon": 79.97171,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: நானட்டன்\nModern geographical reference: Nanaddan\nName attestation: https://www.geonames.org/1233774/"
+  },
+  {
+    "name": "Mayiliṭṭi\nமயிலிட்டி",
+    "kind": "town",
+    "lat": 9.8,
+    "lon": 80.05,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மயிலிட்டி\nModern geographical reference: Mayiliddi North\nName attestation: https://www.geonames.org/1235652/"
+  },
+  {
+    "name": "Maskeliyā\nமஸ்கெலியா",
+    "kind": "town",
+    "lat": 6.8343,
+    "lon": 80.5676,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மஸ்கெலியா\nModern geographical reference: Maskeliya\nName attestation: https://www.geonames.org/1235879/"
+  },
+  {
+    "name": "Maṉṉār\nமன்னார்",
+    "kind": "town",
+    "lat": 8.98945,
+    "lon": 79.87842,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மன்னார்\nModern geographical reference: Mannar\nName attestation: https://www.geonames.org/1236150/"
+  },
+  {
+    "name": "Mallāvi\nமல்லாவி",
+    "kind": "town",
+    "lat": 9.13333,
+    "lon": 80.28333,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மல்லாவி\nModern geographical reference: Mallavi\nName attestation: https://www.geonames.org/1236424/"
+  },
+  {
+    "name": "Kumārapuram\nகுமாரபுரம்",
+    "kind": "town",
+    "lat": 9.21667,
+    "lon": 80.8,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: குமாரபுரம்\nModern geographical reference: Kumarapuram\nName attestation: https://www.geonames.org/1238399/"
+  },
+  {
+    "name": "Kuccaveḷi kirāma aluvalar pirivu\nகுச்சவெளி கிராம அலுவலர் பிரிவு",
+    "kind": "town",
+    "lat": 8.8146,
+    "lon": 81.099,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: குச்சவெளி கிராம அலுவலர் பிரிவு\nModern geographical reference: Kuchchaveli\nName attestation: https://www.geonames.org/1238902/"
+  },
+  {
+    "name": "Kotmalai\nகொத்மலை",
+    "kind": "town",
+    "lat": 7.0142,
+    "lon": 80.5897,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கொத்மலை\nModern geographical reference: Kotmale\nName attestation: https://www.geonames.org/1239040/"
+  },
+  {
+    "name": "Kōṇṭāvil\nகோண்டாவில்",
+    "kind": "town",
+    "lat": 9.7049,
+    "lon": 80.0233,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கோண்டாவில்\nModern geographical reference: Kondavil\nName attestation: https://www.geonames.org/1239518/"
+  },
+  {
+    "name": "Kokkuvil\nகொக்குவில்",
+    "kind": "town",
+    "lat": 9.6959,
+    "lon": 80.023,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கொக்குவில்\nModern geographical reference: Kokkuvil\nName attestation: https://www.geonames.org/1239705/"
+  },
+  {
+    "name": "Kokkaṭṭiccōlai\nகொக்கட்டிச்சோலை",
+    "kind": "town",
+    "lat": 7.61667,
+    "lon": 81.71667,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கொக்கட்டிச்சோலை\nModern geographical reference: Kokkaddicholai\nName attestation: https://www.geonames.org/1239734/"
+  },
+  {
+    "name": "Kiḷinocci\nகிளிநொச்சி",
+    "kind": "town",
+    "lat": 9.3961,
+    "lon": 80.3982,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கிளிநொச்சி\nModern geographical reference: Kilinochchi\nName attestation: https://www.geonames.org/1240372/"
+  },
+  {
+    "name": "Keruṭāvil\nகெருடாவில்",
+    "kind": "town",
+    "lat": 9.81667,
+    "lon": 80.15,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கெருடாவில்\nModern geographical reference: Kerudavil\nName attestation: https://www.geonames.org/1240466/"
+  },
+  {
+    "name": "Katiraveḷi\nகதிரவெளி",
+    "kind": "town",
+    "lat": 8.21667,
+    "lon": 81.4,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கதிரவெளி\nModern geographical reference: Kathiraveli\nName attestation: https://www.geonames.org/1241063/"
+  },
+  {
+    "name": "Kalmuṉai\nகல்முனை",
+    "kind": "city",
+    "lat": 7.40902,
+    "lon": 81.83472,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கல்முனை\nModern geographical reference: Kalmunai\nName attestation: https://www.geonames.org/1242110/"
+  },
+  {
+    "name": "Kaccāy\nகச்சாய்",
+    "kind": "town",
+    "lat": 9.6525,
+    "lon": 80.2047,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கச்சாய்\nModern geographical reference: Kachchai\nName attestation: https://www.geonames.org/1242742/"
+  },
+  {
+    "name": "Yāẓppāṇam\nயாழ்ப்பாணம்",
+    "kind": "city",
+    "lat": 9.66845,
+    "lon": 80.00742,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: யாழ்ப்பாணம்\nModern geographical reference: Jaffna\nName attestation: https://www.geonames.org/1242833/"
+  },
+  {
+    "name": "Ittikkaṇṭal\nஇத்திக்கண்டல்",
+    "kind": "town",
+    "lat": 8.91912,
+    "lon": 80.00343,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: இத்திக்கண்டல்\nModern geographical reference: Iththikkandal\nName attestation: https://www.geonames.org/1242863/"
+  },
+  {
+    "name": "Icaimalaittāẓvu\nஇசைமலைத்தாழ்வு",
+    "kind": "town",
+    "lat": 8.81146,
+    "lon": 80.07656,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: இசைமலைத்தாழ்வு\nModern geographical reference: Isaimalaithalvu\nName attestation: https://www.geonames.org/1242908/"
+  },
+  {
+    "name": "Iṟakkāmam\nஇறக்காமம்",
+    "kind": "town",
+    "lat": 7.25,
+    "lon": 81.71667,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: இறக்காமம்\nModern geographical reference: Irakkamam\nName attestation: https://www.geonames.org/1242974/"
+  },
+  {
+    "name": "Iḷavālai\nஇளவாலை",
+    "kind": "town",
+    "lat": 9.7937,
+    "lon": 79.9872,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: இளவாலை\nModern geographical reference: Ilavalai\nName attestation: https://www.geonames.org/1243151/"
+  },
+  {
+    "name": "Haṭṭaṉ\nஹட்டன்",
+    "kind": "town",
+    "lat": 6.8916,
+    "lon": 80.5955,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஹட்டன்\nModern geographical reference: Hatton\nName attestation: https://www.geonames.org/1244596/"
+  },
+  {
+    "name": "Kiṉikattaṉai\nகினிகத்தனை",
+    "kind": "town",
+    "lat": 6.9903,
+    "lon": 80.4877,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கினிகத்தனை\nModern geographical reference: Ginigathhena\nName attestation: https://www.geonames.org/1245709/"
+  },
+  {
+    "name": "Ēṟāvūr\nஏறாவூர்",
+    "kind": "town",
+    "lat": 7.7782,
+    "lon": 81.6038,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஏறாவூர்\nModern geographical reference: Eravur Town\nName attestation: https://www.geonames.org/1246924/"
+  },
+  {
+    "name": "Ṭikkōyā\nடிக்கோயா",
+    "kind": "town",
+    "lat": 6.8713,
+    "lon": 80.6,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: டிக்கோயா\nModern geographical reference: Dikoya\nName attestation: https://www.geonames.org/1247985/"
+  },
+  {
+    "name": "Cuṉṉākam\nசுன்னாகம்",
+    "kind": "town",
+    "lat": 9.7456,
+    "lon": 80.0271,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சுன்னாகம்\nModern geographical reference: Chunnakam\nName attestation: https://www.geonames.org/1249037/"
+  },
+  {
+    "name": "Caṅkāṉai\nசங்கானை",
+    "kind": "town",
+    "lat": 9.75,
+    "lon": 79.96667,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: சங்கானை\nModern geographical reference: Chankanai\nName attestation: https://www.geonames.org/1249240/"
+  },
+  {
+    "name": "Maṭṭakkaḷappu\nமட்டக்களப்பு",
+    "kind": "town",
+    "lat": 7.7102,
+    "lon": 81.6924,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மட்டக்களப்பு\nModern geographical reference: Batticaloa\nName attestation: https://www.geonames.org/1250161/"
+  },
+  {
+    "name": "Ampāṟai\nஅம்பாறை",
+    "kind": "town",
+    "lat": 7.29754,
+    "lon": 81.68202,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: அம்பாறை\nModern geographical reference: Ampara\nName attestation: https://www.geonames.org/1251459/"
+  },
+  {
+    "name": "Allaippiṭṭi\nஅல்லைப்பிட்டி",
+    "kind": "town",
+    "lat": 9.6224,
+    "lon": 79.9649,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: அல்லைப்பிட்டி\nModern geographical reference: Allaippiddy\nName attestation: https://www.geonames.org/1251918/"
+  },
+  {
+    "name": "Āṭkāṭṭiveḷi\nஆட்காட்டிவெளி",
+    "kind": "town",
+    "lat": 8.92323,
+    "lon": 80.04458,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: ஆட்காட்டிவெளி\nModern geographical reference: Aadkaddiveli\nName attestation: https://www.geonames.org/1251930/"
+  },
+  {
+    "name": "Aḷampil\nஅளம்பில்",
+    "kind": "town",
+    "lat": 9.15,
+    "lon": 80.85,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: அளம்பில்\nModern geographical reference: Alampil\nName attestation: https://www.geonames.org/1252058/"
+  },
+  {
+    "name": "Akkaraippaṟṟu\nஅக்கரைப்பற்று",
+    "kind": "town",
+    "lat": 7.2165,
+    "lon": 81.8538,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: அக்கரைப்பற்று\nModern geographical reference: Akkaraipattu\nName attestation: https://www.geonames.org/1252160/"
+  },
+  {
+    "name": "Akkarappattaṉai\nஅக்கரப்பத்தனை",
+    "kind": "town",
+    "lat": 6.8633,
+    "lon": 80.7029,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: அக்கரப்பத்தனை\nModern geographical reference: Agrapatana\nName attestation: https://www.geonames.org/1252219/"
+  },
+  {
+    "name": "Aṭampaṉ\nஅடம்பன்",
+    "kind": "town",
+    "lat": 8.94044,
+    "lon": 80.00055,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: அடம்பன்\nModern geographical reference: Adampan\nName attestation: https://www.geonames.org/1252313/"
+  },
+  {
+    "name": "Accuvēli\nஅச்சுவேலி",
+    "kind": "town",
+    "lat": 9.76667,
+    "lon": 80.1,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: அச்சுவேலி\nModern geographical reference: Achchuveli\nName attestation: https://www.geonames.org/1252329/"
+  },
+  {
+    "name": "Accaṅkuḷam\nஅச்சங்குளம்",
+    "kind": "town",
+    "lat": 8.83068,
+    "lon": 79.93516,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: அச்சங்குளம்\nModern geographical reference: Achchankulam\nName attestation: https://www.geonames.org/1252335/"
+  },
+  {
+    "name": "Iṟampoṭai\nஇறம்பொடை",
+    "kind": "town",
+    "lat": 7.0581,
+    "lon": 80.7011,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: இறம்பொடை\nModern geographical reference: Ramboda\nName attestation: https://www.geonames.org/8302933/"
+  },
+  {
+    "name": "Ilantaivāṉ\nஇலந்தைவான்",
+    "kind": "town",
+    "lat": 8.92645,
+    "lon": 79.99509,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: இலந்தைவான்\nModern geographical reference: Ielanthaiwan\nName attestation: https://www.geonames.org/8436352/"
+  },
+  {
+    "name": "Mūṅkilmuṟiccāṉ\nமூங்கில்முறிச்சான்",
+    "kind": "town",
+    "lat": 8.92011,
+    "lon": 79.99607,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: மூங்கில்முறிச்சான்\nModern geographical reference: Moonkilmurichchan\nName attestation: https://www.geonames.org/8436353/"
+  },
+  {
+    "name": "Pālaikkuḷi\nபாலைக்குளி",
+    "kind": "town",
+    "lat": 8.92026,
+    "lon": 79.98854,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பாலைக்குளி\nModern geographical reference: Paalaikkuly\nName attestation: https://www.geonames.org/8436355/"
+  },
+  {
+    "name": "Periyamaṭu\nபெரியமடு",
+    "kind": "town",
+    "lat": 8.97995,
+    "lon": 80.17118,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: பெரியமடு\nModern geographical reference: Pariyamadu\nName attestation: https://www.geonames.org/8436412/"
+  },
+  {
+    "name": "Kiṇṇiyā\nகிண்ணியா",
+    "kind": "town",
+    "lat": 8.48333,
+    "lon": 81.18333,
+    "etymology": "Tamiẓ (தமிழ்) — Tamil language",
+    "notes": "Tamil script: கிண்ணியா\nModern geographical reference: Kinniya\nName attestation: https://www.geonames.org/8714516/"
+  }
+]

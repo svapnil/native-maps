@@ -1,0 +1,71 @@
+{
+  "source": "poco-hanne",
+  "added": "2026-12-19",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Poco-hanne",
+      "kind": "water",
+      "lat": 41.0610113,
+      "lon": -75.3527216,
+      "angle": 67.4,
+      "notes": "Lenape name for Pocono Creek. Reported meaning: stream between two mountains. Origin of the name Poconos. Exact morphological analysis unresolved.\nRiver geometry: https://www.openstreetmap.org/"
+    },
+    {
+      "name": "Poco-hanne",
+      "kind": "water",
+      "lat": 41.0510475,
+      "lon": -75.3246399,
+      "angle": 24.9,
+      "notes": "Lenape name for Pocono Creek. Reported meaning: stream between two mountains. Origin of the name Poconos. Exact morphological analysis unresolved.\nRiver geometry: https://www.openstreetmap.org/"
+    },
+    {
+      "name": "Poco-hanne",
+      "kind": "water",
+      "lat": 41.0348164,
+      "lon": -75.306098,
+      "angle": 54.3,
+      "notes": "Lenape name for Pocono Creek. Reported meaning: stream between two mountains. Origin of the name Poconos. Exact morphological analysis unresolved.\nRiver geometry: https://www.openstreetmap.org/"
+    },
+    {
+      "name": "Poco-hanne",
+      "kind": "water",
+      "lat": 41.0134703,
+      "lon": -75.2974218,
+      "angle": 67.3,
+      "notes": "Lenape name for Pocono Creek. Reported meaning: stream between two mountains. Origin of the name Poconos. Exact morphological analysis unresolved.\nRiver geometry: https://www.openstreetmap.org/"
+    },
+    {
+      "name": "Poco-hanne",
+      "kind": "water",
+      "lat": 40.999002,
+      "lon": -75.274595,
+      "angle": 80.7,
+      "notes": "Lenape name for Pocono Creek. Reported meaning: stream between two mountains. Origin of the name Poconos. Exact morphological analysis unresolved.\nRiver geometry: https://www.openstreetmap.org/"
+    },
+    {
+      "name": "Poco-hanne",
+      "kind": "water",
+      "lat": 40.9948151,
+      "lon": -75.2627979,
+      "angle": 19.9,
+      "notes": "Lenape name for Pocono Creek. Reported meaning: stream between two mountains. Origin of the name Poconos. Exact morphological analysis unresolved.\nRiver geometry: https://www.openstreetmap.org/"
+    },
+    {
+      "name": "Poco-hanne",
+      "kind": "water",
+      "lat": 40.9872264,
+      "lon": -75.2419705,
+      "angle": -40.8,
+      "notes": "Lenape name for Pocono Creek. Reported meaning: stream between two mountains. Origin of the name Poconos. Exact morphological analysis unresolved.\nRiver geometry: https://www.openstreetmap.org/"
+    },
+    {
+      "name": "Poco-hanne",
+      "kind": "water",
+      "lat": 40.9868395,
+      "lon": -75.209542,
+      "angle": -21.2,
+      "notes": "Lenape name for Pocono Creek. Reported meaning: stream between two mountains. Origin of the name Poconos. Exact morphological analysis unresolved.\nRiver geometry: https://www.openstreetmap.org/"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "koho-vietnam",
+  "added": "2026-12-21",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Dà Làc",
+      "kind": "city",
+      "lat": 11.9404,
+      "lon": 108.4583,
+      "angle": 0,
+      "notes": "Kơho (Southern Bahnaric, Austroasiatic).\n\nStream of the Làc people. Dà means water or stream, and Làc is the name of an Indigenous Kơho subgroup of the Lang Biang Plateau. Originally the name of the stream between present-day Hồ Than Thở and Cam Ly Falls, from which the modern Vietnamese city name Đà Lạt derives.\n\nSource: [Lâm Đồng provincial historical records](https://lamdong.gov.vn/sites/book/dalatxua/bai3.htm)"
+    },
+    {
+      "name": "N'Djrềng",
+      "kind": "town",
+      "lat": 11.5778,
+      "lon": 108.0751,
+      "angle": 0
+    },
+    {
+      "name": "B'Lao",
+      "kind": "town",
+      "lat": 11.5306,
+      "lon": 107.778,
+      "angle": 0
+    }
+  ]
+}

@@ -203,7 +203,7 @@
     },
     {
       "name": "ܦܪܬ",
-      "kind": "water",
+      "kind": "city",
       "px": 10403,
       "py": 5932.5,
       "angle": 29.5,
@@ -246,54 +246,6 @@
           "name": "Deqlāṯ",
           "px": 11180,
           "py": 5732
-        }
-      ]
-    },
-    {
-      "name": "Gola Ûrmiyeyê",
-      "kind": "water",
-      "px": 11675,
-      "py": 5490,
-      "angle": 61.2,
-      "style": {
-        "font": "Roboto-Regular",
-        "size": 11,
-        "color": [
-          16,
-          77,
-          170
-        ]
-      },
-      "layer": "Gola Ûrmiyeyê",
-      "parts": [
-        {
-          "name": "Gola Ûrmiyeyê",
-          "px": 11675,
-          "py": 5490
-        }
-      ]
-    },
-    {
-      "name": "دەریاچەی ورمێ",
-      "kind": "water",
-      "px": 11710.5,
-      "py": 5554.5,
-      "angle": 61.2,
-      "style": {
-        "font": "NotoSansArabic-Regular",
-        "size": 11,
-        "color": [
-          16,
-          77,
-          170
-        ]
-      },
-      "layer": "دەریاچەی ورمێ",
-      "parts": [
-        {
-          "name": "دەریاچەی ورمێ",
-          "px": 11710.5,
-          "py": 5554.5
         }
       ]
     },
@@ -423,7 +375,7 @@
     },
     {
       "name": "ܦܪܬ",
-      "kind": "water",
+      "kind": "city",
       "px": 10397.5,
       "py": 5809,
       "angle": 51.2,
@@ -447,7 +399,7 @@
     },
     {
       "name": "Τάττα",
-      "kind": "water",
+      "kind": "city",
       "px": 9503.5,
       "py": 5286,
       "angle": 51.2,
@@ -471,7 +423,7 @@
     },
     {
       "name": "Κάραλλις",
-      "kind": "water",
+      "kind": "city",
       "px": 9168.5,
       "py": 5510.5,
       "angle": 60.9,
@@ -495,7 +447,7 @@
     },
     {
       "name": "ܕܩܠܬ",
-      "kind": "water",
+      "kind": "city",
       "px": 11243,
       "py": 5768,
       "angle": 51.2,
@@ -543,7 +495,7 @@
     },
     {
       "name": "Ⲫⲓⲁⲣⲟ",
-      "kind": "water",
+      "kind": "city",
       "px": 9116,
       "py": 7350,
       "angle": 84,
@@ -567,7 +519,7 @@
     },
     {
       "name": "Ⲫⲓⲁⲣⲟ",
-      "kind": "water",
+      "kind": "city",
       "px": 9030,
       "py": 7578,
       "angle": 84,
@@ -617,7 +569,7 @@
     },
     {
       "name": "Ⲫⲓⲁⲣⲟ",
-      "kind": "water",
+      "kind": "city",
       "px": 9174.5,
       "py": 7884.5,
       "angle": 56.5,
@@ -641,7 +593,7 @@
     },
     {
       "name": "Ⲫⲓⲁⲣⲟ",
-      "kind": "water",
+      "kind": "city",
       "px": 9355,
       "py": 8022,
       "angle": -3.5,
@@ -2264,7 +2216,7 @@
       "anchor": "embedded-dot-proposed"
     },
     {
-      "name": "Ardavil\nاردویل",
+      "name": "Ərdəbil\nArdavil\nاردویل",
       "kind": "city",
       "px": 12225,
       "py": 5406,
@@ -2368,7 +2320,7 @@
       "anchor": "embedded-dot-proposed"
     },
     {
-      "name": "'Urmī ܐܘܼܪܡܝܼ",
+      "name": "Urmiyə\n'Urmī ܐܘܼܪܡܝܼ",
       "kind": "city",
       "px": 11639,
       "py": 5566,
@@ -3013,7 +2965,9 @@
       ],
       "textPx": 11583,
       "textPy": 5161,
-      "anchor": "embedded-dot-proposed"
+      "anchor": "embedded-dot-proposed",
+      "lat": 39.2192,
+      "lon": 44.77
     },
     {
       "name": "Gharēin\nՂարէին",
@@ -3091,7 +3045,9 @@
       ],
       "textPx": 11583,
       "textPy": 5399,
-      "anchor": "embedded-dot-proposed"
+      "anchor": "embedded-dot-proposed",
+      "lat": 38.1973,
+      "lon": 44.7653
     },
     {
       "name": "Apagha\nԱբաղա",
@@ -3277,7 +3233,7 @@
     },
     {
       "name": "Ալավերդի",
-      "kind": "town",
+      "kind": "city",
       "px": 11562,
       "py": 4731,
       "style": {
@@ -3693,7 +3649,7 @@
     },
     {
       "name": "ɢaχ\nКъах",
-      "kind": "town",
+      "kind": "city",
       "px": 11977,
       "py": 4651,
       "style": {
@@ -4643,7 +4599,9 @@
           "py": 5317
         }
       ],
-      "anchor": "text-centre-fallback"
+      "anchor": "text-centre-fallback",
+      "lat": 38.5503,
+      "lon": 44.9521
     },
     {
       "name": "Dilijan\nԴիլիջան",
@@ -5941,7 +5899,7 @@
     },
     {
       "name": "تنکابن",
-      "kind": "town",
+      "kind": "city",
       "px": 12694,
       "py": 5734,
       "style": {
@@ -6063,7 +6021,9 @@
           "py": 5245
         }
       ],
-      "anchor": "text-centre-fallback"
+      "anchor": "text-centre-fallback",
+      "lat": 38.93861,
+      "lon": 45.62528
     },
     {
       "name": "Ordovar\nՈւրդովար",
@@ -6089,7 +6049,9 @@
       ],
       "textPx": 11777.5,
       "textPy": 5251,
-      "anchor": "embedded-dot-proposed"
+      "anchor": "embedded-dot-proposed",
+      "lat": 38.90961,
+      "lon": 46.02274
     },
     {
       "name": "Meghri\nՄեըրի",
@@ -6141,7 +6103,9 @@
       ],
       "textPx": 11766.5,
       "textPy": 5343,
-      "anchor": "embedded-dot-proposed"
+      "anchor": "embedded-dot-proposed",
+      "lat": 38.43083,
+      "lon": 45.77417
     },
     {
       "name": "Maragha\nՄարաղա",
@@ -7387,7 +7351,7 @@
     },
     {
       "name": "Кушкă\nKuşkɤ",
-      "kind": "town",
+      "kind": "city",
       "px": 12620,
       "py": 1161,
       "style": {
@@ -7413,7 +7377,7 @@
     },
     {
       "name": "Буғарыҫлан\nBuğarıślan",
-      "kind": "town",
+      "kind": "city",
       "px": 12977,
       "py": 1340,
       "style": {
@@ -7439,7 +7403,7 @@
     },
     {
       "name": "Кенәл\nKenäl",
-      "kind": "town",
+      "kind": "city",
       "px": 12651,
       "py": 1464,
       "style": {
@@ -7465,7 +7429,7 @@
     },
     {
       "name": "Яңа Куйбышев\nYaña Kuybışev",
-      "kind": "town",
+      "kind": "city",
       "px": 12514,
       "py": 1500,
       "style": {
@@ -8657,7 +8621,7 @@
     },
     {
       "name": "Дніпро",
-      "kind": "water",
+      "kind": "city",
       "px": 9605.5,
       "py": 3177,
       "angle": -49.8,
@@ -8681,7 +8645,7 @@
     },
     {
       "name": "Дніпро",
-      "kind": "water",
+      "kind": "city",
       "px": 9838.5,
       "py": 2910,
       "angle": -83.6,
@@ -8705,7 +8669,7 @@
     },
     {
       "name": "Дніпро",
-      "kind": "water",
+      "kind": "city",
       "px": 9498,
       "py": 2585,
       "angle": 31.4,
@@ -8729,7 +8693,7 @@
     },
     {
       "name": "Дніпро",
-      "kind": "water",
+      "kind": "city",
       "px": 9072.5,
       "py": 2397,
       "angle": 48.8,
@@ -8753,7 +8717,7 @@
     },
     {
       "name": "Дніпро",
-      "kind": "water",
+      "kind": "city",
       "px": 8987.5,
       "py": 2095,
       "angle": 89.5,
@@ -8777,7 +8741,7 @@
     },
     {
       "name": "Дніпро",
-      "kind": "water",
+      "kind": "city",
       "px": 9017,
       "py": 1882,
       "angle": -75.4,
@@ -8801,7 +8765,7 @@
     },
     {
       "name": "Дніпро",
-      "kind": "water",
+      "kind": "city",
       "px": 9004,
       "py": 1776.5,
       "angle": 49.6,
@@ -8825,7 +8789,7 @@
     },
     {
       "name": "Προποντίδα",
-      "kind": "water",
+      "kind": "city",
       "px": 8581,
       "py": 4816,
       "angle": -6.2,
@@ -8849,7 +8813,7 @@
     },
     {
       "name": "ⴰⵙⵉⴼ ⵏ ⴷⵔⴰ",
-      "kind": "water",
+      "kind": "city",
       "px": 1595,
       "py": 7572,
       "angle": -11.3,
@@ -8945,7 +8909,7 @@
     },
     {
       "name": "ⴰⵙⵉⴼ ⵏ ⴷⵔⴰ",
-      "kind": "water",
+      "kind": "city",
       "px": 1967.5,
       "py": 7411.5,
       "angle": -32.3,
@@ -8969,7 +8933,7 @@
     },
     {
       "name": "Ασκανία",
-      "kind": "water",
+      "kind": "city",
       "px": 8801.5,
       "py": 4886.5,
       "angle": 7,
@@ -8993,7 +8957,7 @@
     },
     {
       "name": "Εύξεινος Πόντος /\nQara deñiz\nАмшын Еиқәа /\nშავი ზღვა",
-      "kind": "water",
+      "kind": "city",
       "px": 9649,
       "py": 4167.5,
       "style": {
@@ -9016,7 +8980,7 @@
     },
     {
       "name": "البحر الأحمر / Ⲫⲓⲟⲙ\nⲚ̀ϩⲁϩ",
-      "kind": "water",
+      "kind": "city",
       "px": 9852.5,
       "py": 7979.5,
       "angle": 61.8,
@@ -9040,7 +9004,7 @@
     },
     {
       "name": "Хы мыутӏэ",
-      "kind": "water",
+      "kind": "city",
       "px": 10055.5,
       "py": 3475.5,
       "angle": -3.2,
@@ -9064,7 +9028,7 @@
     },
     {
       "name": "Лабэжъ",
-      "kind": "water",
+      "kind": "city",
       "px": 10846,
       "py": 3875,
       "angle": 71.1,
@@ -9088,7 +9052,7 @@
     },
     {
       "name": "Лабэшхуэ",
-      "kind": "water",
+      "kind": "city",
       "px": 10890.5,
       "py": 3952.5,
       "angle": 56.3,
@@ -9112,7 +9076,7 @@
     },
     {
       "name": "Тэрч",
-      "kind": "water",
+      "kind": "city",
       "px": 11511,
       "py": 4093,
       "angle": -7.6,
@@ -9136,7 +9100,7 @@
     },
     {
       "name": "Терк",
-      "kind": "water",
+      "kind": "city",
       "px": 11749.5,
       "py": 4126.5,
       "angle": 16,
@@ -9184,7 +9148,7 @@
     },
     {
       "name": "Дон",
-      "kind": "water",
+      "kind": "city",
       "px": 10736.5,
       "py": 3167.5,
       "angle": -3.2,
@@ -9208,7 +9172,7 @@
     },
     {
       "name": "Тын",
-      "kind": "water",
+      "kind": "city",
       "px": 11017.5,
       "py": 3073.5,
       "angle": -3.2,
@@ -9232,7 +9196,7 @@
     },
     {
       "name": "Тын",
-      "kind": "water",
+      "kind": "city",
       "px": 11238,
       "py": 3002.5,
       "angle": -35.2,
@@ -9256,7 +9220,7 @@
     },
     {
       "name": "Тын",
-      "kind": "water",
+      "kind": "city",
       "px": 11338.5,
       "py": 2816,
       "angle": -83.2,
@@ -9280,7 +9244,7 @@
     },
     {
       "name": "Тын",
-      "kind": "water",
+      "kind": "city",
       "px": 11412.5,
       "py": 2630,
       "angle": -28.8,
@@ -9304,7 +9268,7 @@
     },
     {
       "name": "Тын",
-      "kind": "water",
+      "kind": "city",
       "px": 11221.5,
       "py": 2536.5,
       "angle": 87.2,
@@ -9328,7 +9292,7 @@
     },
     {
       "name": "Тын",
-      "kind": "water",
+      "kind": "city",
       "px": 11004.5,
       "py": 2515.5,
       "angle": -2.8,
@@ -9352,7 +9316,7 @@
     },
     {
       "name": "Москва",
-      "kind": "water",
+      "kind": "city",
       "px": 10377,
       "py": 757.5,
       "angle": 31.1,
@@ -9376,7 +9340,7 @@
     },
     {
       "name": "Нёро",
-      "kind": "water",
+      "kind": "city",
       "px": 10611,
       "py": 207,
       "angle": 2.4,
@@ -9400,7 +9364,7 @@
     },
     {
       "name": "Тын",
-      "kind": "water",
+      "kind": "city",
       "px": 10863.5,
       "py": 2421,
       "angle": 23.9,
@@ -9424,7 +9388,7 @@
     },
     {
       "name": "Тын",
-      "kind": "water",
+      "kind": "city",
       "px": 10744.5,
       "py": 2381,
       "angle": -11.7,
@@ -9448,7 +9412,7 @@
     },
     {
       "name": "Тын",
-      "kind": "water",
+      "kind": "city",
       "px": 10719.5,
       "py": 2306,
       "angle": -59.7,
@@ -9472,7 +9436,7 @@
     },
     {
       "name": "Тын",
-      "kind": "water",
+      "kind": "city",
       "px": 10683,
       "py": 2217.5,
       "angle": 30.3,
@@ -9496,7 +9460,7 @@
     },
     {
       "name": "Дон",
-      "kind": "water",
+      "kind": "city",
       "px": 10649.5,
       "py": 2135.5,
       "angle": -2.3,
@@ -9520,7 +9484,7 @@
     },
     {
       "name": "Дон",
-      "kind": "water",
+      "kind": "city",
       "px": 10568.5,
       "py": 2089,
       "angle": -40.5,
@@ -9544,7 +9508,7 @@
     },
     {
       "name": "Дон",
-      "kind": "water",
+      "kind": "city",
       "px": 10551.5,
       "py": 1834,
       "angle": 69.6,
@@ -9568,7 +9532,7 @@
     },
     {
       "name": "Дон",
-      "kind": "water",
+      "kind": "city",
       "px": 10515,
       "py": 1678,
       "angle": 59.6,
@@ -9592,7 +9556,7 @@
     },
     {
       "name": "Дон",
-      "kind": "water",
+      "kind": "city",
       "px": 10542.5,
       "py": 1553,
       "angle": -63.8,
@@ -9616,7 +9580,7 @@
     },
     {
       "name": "Дон",
-      "kind": "water",
+      "kind": "city",
       "px": 10540.5,
       "py": 1979.5,
       "angle": -59.1,
@@ -9640,7 +9604,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 11597,
       "py": 2831,
       "angle": 16.3,
@@ -9664,7 +9628,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 11618,
       "py": 2627.5,
       "angle": -84.3,
@@ -9688,7 +9652,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 11735,
       "py": 2352,
       "angle": -46.1,
@@ -9712,7 +9676,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 11805.5,
       "py": 2121,
       "angle": 64.1,
@@ -9736,7 +9700,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 11907.5,
       "py": 1899.5,
       "angle": 31.1,
@@ -9760,7 +9724,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 12058,
       "py": 1824,
       "angle": -29.5,
@@ -9784,7 +9748,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 12199,
       "py": 1698,
       "angle": -94.9,
@@ -9808,7 +9772,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 12352.5,
       "py": 1464,
       "angle": -26.5,
@@ -9832,7 +9796,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 12523.5,
       "py": 1395,
       "angle": 14.1,
@@ -9856,7 +9820,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 12350.5,
       "py": 1295,
       "angle": -79.9,
@@ -9880,7 +9844,7 @@
     },
     {
       "name": "Сура",
-      "kind": "water",
+      "kind": "city",
       "px": 11649,
       "py": 1510.5,
       "angle": 42.3,
@@ -9904,7 +9868,7 @@
     },
     {
       "name": "Сура",
-      "kind": "water",
+      "kind": "city",
       "px": 11669.5,
       "py": 1367,
       "angle": -47.7,
@@ -9928,7 +9892,7 @@
     },
     {
       "name": "Сура",
-      "kind": "water",
+      "kind": "city",
       "px": 11790.5,
       "py": 1187.5,
       "angle": -57.7,
@@ -9952,7 +9916,7 @@
     },
     {
       "name": "Сăр",
-      "kind": "water",
+      "kind": "city",
       "px": 11935.5,
       "py": 1121.5,
       "angle": -65.7,
@@ -9976,7 +9940,7 @@
     },
     {
       "name": "Сăр",
-      "kind": "water",
+      "kind": "city",
       "px": 11887.5,
       "py": 883,
       "angle": 54.9,
@@ -10000,7 +9964,7 @@
     },
     {
       "name": "Сăр",
-      "kind": "water",
+      "kind": "city",
       "px": 11797,
       "py": 685.5,
       "angle": -75,
@@ -10024,7 +9988,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 12336,
       "py": 992,
       "angle": -84.9,
@@ -10048,7 +10012,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 12351.5,
       "py": 721.5,
       "angle": 75.5,
@@ -10072,7 +10036,7 @@
     },
     {
       "name": "Чулман",
-      "kind": "water",
+      "kind": "city",
       "px": 12468,
       "py": 823.5,
       "angle": -25,
@@ -10096,7 +10060,7 @@
     },
     {
       "name": "Чулман",
-      "kind": "water",
+      "kind": "city",
       "px": 12714,
       "py": 757.5,
       "angle": 14,
@@ -10120,7 +10084,7 @@
     },
     {
       "name": "Чулман",
-      "kind": "water",
+      "kind": "city",
       "px": 12989,
       "py": 626,
       "angle": 4.8,
@@ -10144,7 +10108,7 @@
     },
     {
       "name": "Нократ",
-      "kind": "water",
+      "kind": "city",
       "px": 12783.5,
       "py": 578.5,
       "angle": 53.3,
@@ -10168,7 +10132,7 @@
     },
     {
       "name": "Атӑл",
-      "kind": "water",
+      "kind": "city",
       "px": 12152,
       "py": 561,
       "angle": 69.9,
@@ -10192,7 +10156,7 @@
     },
     {
       "name": "Атӑл",
-      "kind": "water",
+      "kind": "city",
       "px": 11938,
       "py": 493,
       "angle": 60.2,
@@ -10216,7 +10180,7 @@
     },
     {
       "name": "Рав",
-      "kind": "water",
+      "kind": "city",
       "px": 11680,
       "py": 552.5,
       "angle": 52.1,
@@ -10240,7 +10204,7 @@
     },
     {
       "name": "Рав",
-      "kind": "water",
+      "kind": "city",
       "px": 11514.5,
       "py": 547,
       "angle": 56.1,
@@ -10264,7 +10228,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 11271.5,
       "py": 541.5,
       "angle": 34.9,
@@ -10288,7 +10252,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 11184,
       "py": 615.5,
       "angle": -27.8,
@@ -10312,7 +10276,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 11066,
       "py": 820.5,
       "angle": -31.5,
@@ -10336,7 +10300,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 11036.5,
       "py": 980.5,
       "angle": 28.5,
@@ -10360,7 +10324,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 10895,
       "py": 1012.5,
       "angle": -76.5,
@@ -10384,7 +10348,7 @@
     },
     {
       "name": "Йов",
-      "kind": "water",
+      "kind": "city",
       "px": 11073.5,
       "py": 1025,
       "angle": 64.2,
@@ -10408,7 +10372,7 @@
     },
     {
       "name": "Йов",
-      "kind": "water",
+      "kind": "city",
       "px": 11131,
       "py": 1090.5,
       "style": {
@@ -10431,7 +10395,7 @@
     },
     {
       "name": "Йов",
-      "kind": "water",
+      "kind": "city",
       "px": 11234,
       "py": 984.5,
       "style": {
@@ -10454,7 +10418,7 @@
     },
     {
       "name": "Йов",
-      "kind": "water",
+      "kind": "city",
       "px": 11359,
       "py": 1016.5,
       "angle": -14.5,
@@ -10478,7 +10442,7 @@
     },
     {
       "name": "Йов",
-      "kind": "water",
+      "kind": "city",
       "px": 11410,
       "py": 1128.5,
       "angle": 70.5,
@@ -10502,7 +10466,7 @@
     },
     {
       "name": "Йов",
-      "kind": "water",
+      "kind": "city",
       "px": 11447,
       "py": 1304.5,
       "angle": 29.2,
@@ -10526,7 +10490,7 @@
     },
     {
       "name": "Йов",
-      "kind": "water",
+      "kind": "city",
       "px": 11551,
       "py": 1417,
       "angle": 98.2,
@@ -10550,7 +10514,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 10656.5,
       "py": 987.5,
       "angle": 88.5,
@@ -10574,7 +10538,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 10588,
       "py": 943.5,
       "angle": 53.5,
@@ -10598,7 +10562,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 10488,
       "py": 928.5,
       "angle": -83.5,
@@ -10622,7 +10586,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 10344.5,
       "py": 960.5,
       "angle": 1.5,
@@ -10646,7 +10610,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 10197.5,
       "py": 1033,
       "angle": -65.9,
@@ -10670,7 +10634,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 10067.5,
       "py": 1084.5,
       "style": {
@@ -10693,7 +10657,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 10037.5,
       "py": 1193,
       "angle": 77.4,
@@ -10717,7 +10681,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 10028.5,
       "py": 1327,
       "angle": 77.4,
@@ -10741,7 +10705,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 10035,
       "py": 1491.5,
       "angle": -53.3,
@@ -10765,7 +10729,7 @@
     },
     {
       "name": "Ока",
-      "kind": "water",
+      "kind": "city",
       "px": 9974.5,
       "py": 1654,
       "angle": -93.5,
@@ -10789,7 +10753,7 @@
     },
     {
       "name": "Рав",
-      "kind": "water",
+      "kind": "city",
       "px": 11319.5,
       "py": 354,
       "angle": 66.1,
@@ -10813,7 +10777,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 11906,
       "py": 3049,
       "angle": 16.3,
@@ -10837,7 +10801,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 12038,
       "py": 3196,
       "angle": 36.3,
@@ -10861,7 +10825,7 @@
     },
     {
       "name": "Идел",
-      "kind": "water",
+      "kind": "city",
       "px": 12167,
       "py": 3352,
       "angle": 36.3,
@@ -12518,30 +12482,6 @@
       "anchor": "embedded-dot-proposed"
     },
     {
-      "name": "Γέμουρα",
-      "kind": "town",
-      "px": 10691.5,
-      "py": 4773.5,
-      "style": {
-        "font": "Roboto-Regular",
-        "size": 12,
-        "color": [
-          0,
-          0,
-          0
-        ]
-      },
-      "layer": "Γέμουρα",
-      "parts": [
-        {
-          "name": "Γέμουρα",
-          "px": 10691.5,
-          "py": 4773.5
-        }
-      ],
-      "anchor": "text-centre-fallback"
-    },
-    {
       "name": "Sourmena\nΣούρμενα",
       "kind": "town",
       "px": 10736,
@@ -12567,7 +12507,7 @@
     },
     {
       "name": "Ηράκλεια",
-      "kind": "town",
+      "kind": "city",
       "px": 10725,
       "py": 4768,
       "style": {
@@ -12615,32 +12555,6 @@
       ],
       "textPx": 10777,
       "textPy": 4767,
-      "anchor": "embedded-dot-proposed"
-    },
-    {
-      "name": "Ματζούκα",
-      "kind": "town",
-      "px": 10645,
-      "py": 4799,
-      "style": {
-        "font": "Roboto-Regular",
-        "size": 12,
-        "color": [
-          0,
-          0,
-          0
-        ]
-      },
-      "layer": "Ματζούκα",
-      "parts": [
-        {
-          "name": "Ματζούκα",
-          "px": 10643.5,
-          "py": 4788.5
-        }
-      ],
-      "textPx": 10643.5,
-      "textPy": 4788.5,
       "anchor": "embedded-dot-proposed"
     },
     {
@@ -12697,7 +12611,7 @@
     },
     {
       "name": "Πουλαντζάκι",
-      "kind": "town",
+      "kind": "city",
       "px": 10378,
       "py": 4777.5,
       "style": {
@@ -14837,7 +14751,10 @@
           "py": 6076
         }
       ],
-      "anchor": "text-centre-fallback"
+      "anchor": "manual-geographic",
+      "lat": 35.29369,
+      "lon": -2.93833,
+      "notes": "Corrected Melilla city-centre coordinates."
     },
     {
       "name": "Tizi Wezzu ⵜⵉⵣⵉ ⵓⵣⵣⵓ",
@@ -17797,7 +17714,7 @@
     },
     {
       "name": "Ṭaɛ ⵟⴰⵄ",
-      "kind": "town",
+      "kind": "city",
       "px": 1074,
       "py": 7704,
       "style": {
@@ -20109,7 +20026,7 @@
     },
     {
       "name": "ˇ",
-      "kind": "town",
+      "kind": "city",
       "px": 1643,
       "py": 11868.5,
       "style": {
@@ -23421,7 +23338,10 @@
       ],
       "textPx": 685.5,
       "textPy": 9873,
-      "anchor": "embedded-dot-proposed"
+      "anchor": "manual-geographic",
+      "lat": 16.64892,
+      "lon": -14.96073,
+      "notes": "Corrected Podor town-centre coordinates."
     },
     {
       "name": "Rooso",
@@ -23471,7 +23391,10 @@
           "py": 9960.5
         }
       ],
-      "anchor": "text-centre-fallback"
+      "anchor": "manual-geographic",
+      "lat": 16.15071,
+      "lon": -13.50582,
+      "notes": "Corrected Kaédi city-centre coordinates."
     },
     {
       "name": "Teekaan",
@@ -26542,7 +26465,10 @@
       ],
       "textPx": 3478,
       "textPy": 9948,
-      "anchor": "embedded-dot-proposed"
+      "anchor": "manual-geographic",
+      "lat": 16.27167,
+      "lon": -0.04472,
+      "notes": "Corrected Gao city-centre coordinates."
     },
     {
       "name": "Tumbutu\nTin Bukt\nⵜⴾⴱⵏⵜ",
@@ -30933,7 +30859,10 @@
       ],
       "textPx": 5026,
       "textPy": 6314,
-      "anchor": "embedded-dot-proposed"
+      "anchor": "manual-geographic",
+      "lat": 34.28688,
+      "lon": 8.74803,
+      "notes": "Corrected Mdhilla town centre; OSM node 2177279829."
     },
     {
       "name": "Negrin ⵏⴻⴳⵔⵉⵏ",
@@ -38283,7 +38212,7 @@
     },
     {
       "name": "Kɔ́",
-      "kind": "town",
+      "kind": "city",
       "px": 9163,
       "py": 11006,
       "style": {
@@ -38619,7 +38548,7 @@
     },
     {
       "name": "القويرة",
-      "kind": "town",
+      "kind": "city",
       "px": 9862,
       "py": 7263,
       "style": {
@@ -40123,7 +40052,7 @@
     },
     {
       "name": "Гида\nΓιδάς",
-      "kind": "town",
+      "kind": "city",
       "px": 7519,
       "py": 4843,
       "style": {
@@ -40381,7 +40310,7 @@
     },
     {
       "name": "Λάμψακος",
-      "kind": "town",
+      "kind": "city",
       "px": 8292,
       "py": 4911,
       "style": {
@@ -40665,7 +40594,7 @@
     },
     {
       "name": "Βασιλικό",
-      "kind": "town",
+      "kind": "city",
       "px": 8502,
       "py": 4500.5,
       "style": {
@@ -41179,7 +41108,7 @@
     },
     {
       "name": "Μουδανιά",
-      "kind": "town",
+      "kind": "city",
       "px": 8691,
       "py": 4902,
       "style": {
@@ -42319,7 +42248,7 @@
     },
     {
       "name": "Καλόλιμνος",
-      "kind": "region",
+      "kind": "city",
       "px": 8593,
       "py": 4857.5,
       "style": {
@@ -42664,7 +42593,7 @@
     },
     {
       "name": "Σαμοθράκη",
-      "kind": "region",
+      "kind": "city",
       "px": 8089,
       "py": 4883.5,
       "style": {
@@ -42687,7 +42616,7 @@
     },
     {
       "name": "Ικαρία",
-      "kind": "region",
+      "kind": "city",
       "px": 8199,
       "py": 5553.5,
       "style": {
@@ -42710,7 +42639,7 @@
     },
     {
       "name": "Κέα",
-      "kind": "region",
+      "kind": "city",
       "px": 7862.5,
       "py": 5549.5,
       "style": {
@@ -42733,7 +42662,7 @@
     },
     {
       "name": "Κύθνος",
-      "kind": "region",
+      "kind": "city",
       "px": 7878,
       "py": 5603.5,
       "style": {
@@ -42756,7 +42685,7 @@
     },
     {
       "name": "Τήνος",
-      "kind": "region",
+      "kind": "city",
       "px": 8010.5,
       "py": 5551.5,
       "style": {
@@ -42779,7 +42708,7 @@
     },
     {
       "name": "Άνδρος",
-      "kind": "region",
+      "kind": "city",
       "px": 7967.5,
       "py": 5508.5,
       "style": {
@@ -42802,7 +42731,7 @@
     },
     {
       "name": "Σκύρος",
-      "kind": "region",
+      "kind": "city",
       "px": 7893.5,
       "py": 5248.5,
       "style": {
@@ -42825,7 +42754,7 @@
     },
     {
       "name": "Σέριφος",
-      "kind": "region",
+      "kind": "city",
       "px": 7887.5,
       "py": 5652.5,
       "style": {
@@ -42848,7 +42777,7 @@
     },
     {
       "name": "Κύθηρα",
-      "kind": "region",
+      "kind": "city",
       "px": 7612,
       "py": 5857.5,
       "style": {
@@ -42871,7 +42800,7 @@
     },
     {
       "name": "Σίφνος",
-      "kind": "region",
+      "kind": "city",
       "px": 7929,
       "py": 5695.5,
       "style": {
@@ -42894,7 +42823,7 @@
     },
     {
       "name": "Πάρος",
-      "kind": "region",
+      "kind": "city",
       "px": 8011,
       "py": 5671.5,
       "style": {
@@ -42917,7 +42846,7 @@
     },
     {
       "name": "Μύκονος",
-      "kind": "region",
+      "kind": "city",
       "px": 8058,
       "py": 5570.5,
       "style": {
@@ -42940,7 +42869,7 @@
     },
     {
       "name": "Πάτμος",
-      "kind": "region",
+      "kind": "city",
       "px": 8266,
       "py": 5615.5,
       "style": {
@@ -42963,7 +42892,7 @@
     },
     {
       "name": "Λέρος",
-      "kind": "region",
+      "kind": "city",
       "px": 8315,
       "py": 5656.5,
       "style": {
@@ -42986,7 +42915,7 @@
     },
     {
       "name": "Κάλυμνος",
-      "kind": "region",
+      "kind": "city",
       "px": 8342.5,
       "py": 5691.5,
       "style": {
@@ -43009,7 +42938,7 @@
     },
     {
       "name": "Κως",
-      "kind": "region",
+      "kind": "city",
       "px": 8370.5,
       "py": 5732,
       "style": {
@@ -43032,7 +42961,7 @@
     },
     {
       "name": "Αμοργός",
-      "kind": "region",
+      "kind": "city",
       "px": 8147.5,
       "py": 5722.5,
       "style": {
@@ -43055,7 +42984,7 @@
     },
     {
       "name": "Αστυπάλαια",
-      "kind": "region",
+      "kind": "city",
       "px": 8221.5,
       "py": 5790.5,
       "style": {
@@ -43078,7 +43007,7 @@
     },
     {
       "name": "Τήλος",
-      "kind": "region",
+      "kind": "city",
       "px": 8415,
       "py": 5821.5,
       "style": {
@@ -43101,7 +43030,7 @@
     },
     {
       "name": "Νίσυρος",
-      "kind": "region",
+      "kind": "city",
       "px": 8378,
       "py": 5783.5,
       "style": {
@@ -43124,7 +43053,7 @@
     },
     {
       "name": "Σύμη",
-      "kind": "region",
+      "kind": "city",
       "px": 8498.5,
       "py": 5783.5,
       "style": {
@@ -43147,7 +43076,7 @@
     },
     {
       "name": "Ρόδος",
-      "kind": "region",
+      "kind": "city",
       "px": 8519.5,
       "py": 5866.5,
       "style": {
@@ -43170,7 +43099,7 @@
     },
     {
       "name": "Λήμνος",
-      "kind": "region",
+      "kind": "city",
       "px": 8008,
       "py": 5000.5,
       "style": {
@@ -43193,7 +43122,7 @@
     },
     {
       "name": "Λέσβος",
-      "kind": "region",
+      "kind": "city",
       "px": 8215.5,
       "py": 5177.5,
       "style": {
@@ -43216,7 +43145,7 @@
     },
     {
       "name": "Νάξος",
-      "kind": "region",
+      "kind": "city",
       "px": 8051.5,
       "py": 5678.5,
       "style": {
@@ -43239,7 +43168,7 @@
     },
     {
       "name": "Κρήτη",
-      "kind": "town",
+      "kind": "city",
       "px": 7950,
       "py": 6099.5,
       "style": {
@@ -48300,7 +48229,7 @@
       "anchor": "embedded-dot-proposed"
     },
     {
-      "name": "Zangān\nزنگان",
+      "name": "Zəncan\nZangān\nزنگان",
       "kind": "city",
       "px": 12264,
       "py": 5762,
@@ -57317,7 +57246,7 @@
     },
     {
       "name": "Нороньшашть\nNorońšašt’",
-      "kind": "town",
+      "kind": "city",
       "px": 11395,
       "py": 1272,
       "style": {
@@ -61162,7 +61091,7 @@
       "anchor": "embedded-dot-proposed"
     },
     {
-      "name": "T'avrezh\nԹաւրէժ\nTavriz\nتوریز",
+      "name": "Təbriz\nT'avrezh\nԹաւրէժ\nTavriz\nتوریز",
       "kind": "city",
       "px": 11859,
       "py": 5443,
@@ -61324,10 +61253,12 @@
       "kind": "city",
       "px": 9958.5,
       "py": 6337,
-      "notes": "Recovered rasterized label; provisional position",
-      "anchor": "manual-provisional",
+      "notes": "Beirut city centre — GeoNames 276781",
+      "anchor": "manual-geographic",
       "layer": null,
-      "manual": true
+      "manual": true,
+      "lat": 33.89332,
+      "lon": 35.50157
     },
     {
       "name": "Al-Mudawwara\nالمدورة",
@@ -61779,7 +61710,7 @@
       "manual": true
     },
     {
-      "name": "Qazvin\nقزوین",
+      "name": "Qəzvin\nQazvin\nقزوین",
       "kind": "city",
       "px": 12536,
       "py": 5854,
@@ -68811,7 +68742,7 @@
     },
     {
       "name": "Кукуш\nKilkis\nΚιλκίς",
-      "kind": "town",
+      "kind": "city",
       "px": 7597,
       "py": 4756,
       "anchor": "gazetteer-reconciled",
@@ -68828,7 +68759,7 @@
     },
     {
       "name": "Пазар\nGiannitsa\nΓιαννιτσά",
-      "kind": "town",
+      "kind": "city",
       "px": 7514,
       "py": 4800,
       "anchor": "gazetteer-reconciled",
@@ -68845,7 +68776,7 @@
     },
     {
       "name": "Воден\nEdessa\nΈδεσσα",
-      "kind": "town",
+      "kind": "city",
       "px": 7444,
       "py": 4802,
       "anchor": "gazetteer-reconciled",
@@ -68896,7 +68827,7 @@
     },
     {
       "name": "Суровичево\nAmyntaio\nΑμύνταιο",
-      "kind": "town",
+      "kind": "city",
       "px": 7409,
       "py": 4845,
       "anchor": "gazetteer-reconciled",
@@ -68947,7 +68878,7 @@
     },
     {
       "name": "Бер\nVeria\nΒέροια",
-      "kind": "town",
+      "kind": "city",
       "px": 7475,
       "py": 4868,
       "anchor": "gazetteer-reconciled",
@@ -68964,7 +68895,7 @@
     },
     {
       "name": "Катерина\nKaterini\nΚατερίνη",
-      "kind": "town",
+      "kind": "city",
       "px": 7531,
       "py": 4928,
       "anchor": "gazetteer-reconciled",
@@ -68981,7 +68912,7 @@
     },
     {
       "name": "Никит\nNikiti\nΝικήτη",
-      "kind": "town",
+      "kind": "city",
       "px": 7742,
       "py": 4936,
       "anchor": "gazetteer-reconciled",
@@ -68998,7 +68929,7 @@
     },
     {
       "name": "Нова Мудања\nNea Moudania\nΝέα Μουδανιά",
-      "kind": "town",
+      "kind": "city",
       "px": 7672,
       "py": 4935,
       "anchor": "gazetteer-reconciled",
@@ -69015,7 +68946,7 @@
     },
     {
       "name": "Валта\nKassandreia\nΚασσάνδρεια",
-      "kind": "town",
+      "kind": "city",
       "px": 7697,
       "py": 4978,
       "anchor": "gazetteer-reconciled",
@@ -69132,7 +69063,7 @@
     },
     {
       "name": "Κέρκυρα\nCorfu\nKorfuz",
-      "kind": "town",
+      "kind": "city",
       "px": 7060,
       "py": 5082,
       "style": {
@@ -74889,6 +74820,42 @@
       "lat": 41.18019,
       "lon": 40.88663,
       "anchor": "manual-geographic"
+    },
+    {
+      "name": "Izmail\nІзмаїл",
+      "kind": "city",
+      "lat": 45.35058,
+      "lon": 28.83751,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "notes": "Ukrainian endonym; GeoNames ID 707308."
+    },
+    {
+      "name": "Gola Ûrmiyeyê\nدەریاچەی ورمێ",
+      "kind": "water",
+      "px": 11675,
+      "py": 5490,
+      "angle": 0,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 11,
+        "color": [
+          16,
+          77,
+          170
+        ]
+      },
+      "layer": "Gola Ûrmiyeyê",
+      "parts": [
+        {
+          "name": "Gola Ûrmiyeyê",
+          "px": 11675,
+          "py": 5490
+        }
+      ],
+      "lat": 37.65,
+      "lon": 45.37
     }
   ]
 }

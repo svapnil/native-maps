@@ -1,0 +1,3085 @@
+{
+  "title": "Eesti",
+  "source": "GeoNames.org",
+  "license": "CC BY 4.0",
+  "records": [
+    {
+      "name": "Tallinn",
+      "kind": "city",
+      "lat": 59.43696,
+      "lon": 24.75353,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 394024,
+      "feature": "PPLC",
+      "country": "EE",
+      "geonames_id": "588409",
+      "identification": "Tallinn",
+      "forms": [
+        "Tallinn"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Tartu",
+      "kind": "city",
+      "lat": 58.38062,
+      "lon": 26.72509,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 91407,
+      "feature": "PPLA",
+      "country": "EE",
+      "geonames_id": "588335",
+      "identification": "Tartu",
+      "forms": [
+        "Tartu"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Narva",
+      "kind": "city",
+      "lat": 59.37722,
+      "lon": 28.19028,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 54409,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "590031",
+      "identification": "Narva",
+      "forms": [
+        "Narva"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Pärnu",
+      "kind": "city",
+      "lat": 58.38588,
+      "lon": 24.49711,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 40228,
+      "feature": "PPLA",
+      "country": "EE",
+      "geonames_id": "589580",
+      "identification": "Pärnu",
+      "forms": [
+        "Pärnu"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kohtla-Järve",
+      "kind": "city",
+      "lat": 59.39861,
+      "lon": 27.27306,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 35395,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "591260",
+      "identification": "Kohtla-Järve",
+      "forms": [
+        "Kohtla-Järve"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Viljandi",
+      "kind": "city",
+      "lat": 58.36319,
+      "lon": 25.59159,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 17407,
+      "feature": "PPLA",
+      "country": "EE",
+      "geonames_id": "587577",
+      "identification": "Viljandi",
+      "forms": [
+        "Viljandi"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Maardu",
+      "kind": "town",
+      "lat": 59.46529,
+      "lon": 24.98215,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 16630,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "590447",
+      "identification": "Maardu",
+      "forms": [
+        "Maardu"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Rakvere",
+      "kind": "city",
+      "lat": 59.34808,
+      "lon": 26.35784,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 14984,
+      "feature": "PPLA",
+      "country": "EE",
+      "geonames_id": "589165",
+      "identification": "Rakvere",
+      "forms": [
+        "Rakvere"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kuressaare",
+      "kind": "city",
+      "lat": 58.25382,
+      "lon": 22.49217,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 12698,
+      "feature": "PPLA",
+      "country": "EE",
+      "geonames_id": "590939",
+      "identification": "Kuressaare",
+      "forms": [
+        "Kuressaare"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Sillamäe",
+      "kind": "town",
+      "lat": 59.39697,
+      "lon": 27.76331,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 12480,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "588686",
+      "identification": "Sillamäe",
+      "forms": [
+        "Sillamäe"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Võru",
+      "kind": "city",
+      "lat": 57.83389,
+      "lon": 27.01944,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 12367,
+      "feature": "PPLA",
+      "country": "EE",
+      "geonames_id": "587450",
+      "identification": "Võru",
+      "forms": [
+        "Võru"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Tori vald",
+      "kind": "town",
+      "lat": 58.47889,
+      "lon": 24.82417,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 11879,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "588215",
+      "identification": "Tori",
+      "forms": [
+        "Tori vald"
+      ],
+      "language": "et",
+      "notes": "GeoNames Estonian-language alternate."
+    },
+    {
+      "name": "Valga",
+      "kind": "city",
+      "lat": 57.77781,
+      "lon": 26.0473,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 11792,
+      "feature": "PPLA",
+      "country": "EE",
+      "geonames_id": "587876",
+      "identification": "Valga",
+      "forms": [
+        "Valga"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Jõhvi",
+      "kind": "city",
+      "lat": 59.35917,
+      "lon": 27.42111,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10130,
+      "feature": "PPLA",
+      "country": "EE",
+      "geonames_id": "591893",
+      "identification": "Jõhvi",
+      "forms": [
+        "Jõhvi"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Keila",
+      "kind": "town",
+      "lat": 59.30361,
+      "lon": 24.41306,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 10068,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "591472",
+      "identification": "Keila",
+      "forms": [
+        "Keila"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Haapsalu",
+      "kind": "city",
+      "lat": 58.93937,
+      "lon": 23.54127,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 9595,
+      "feature": "PPLA",
+      "country": "EE",
+      "geonames_id": "592225",
+      "identification": "Haapsalu",
+      "forms": [
+        "Haapsalu"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Paide",
+      "kind": "city",
+      "lat": 58.88768,
+      "lon": 25.54042,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 7793,
+      "feature": "PPLA",
+      "country": "EE",
+      "geonames_id": "589709",
+      "identification": "Paide",
+      "forms": [
+        "Paide"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kuusalu",
+      "kind": "town",
+      "lat": 59.44389,
+      "lon": 25.44139,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6464,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "590888",
+      "identification": "Kuusalu",
+      "forms": [
+        "Kuusalu"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Jõgeva",
+      "kind": "city",
+      "lat": 58.74667,
+      "lon": 26.39389,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 6396,
+      "feature": "PPLA",
+      "country": "EE",
+      "geonames_id": "591902",
+      "identification": "Jõgeva",
+      "forms": [
+        "Jõgeva"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Saue",
+      "kind": "town",
+      "lat": 59.32258,
+      "lon": 24.54967,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5810,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "588780",
+      "identification": "Saue",
+      "forms": [
+        "Saue"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Elva",
+      "kind": "town",
+      "lat": 58.2225,
+      "lon": 26.42111,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5616,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "592279",
+      "identification": "Elva",
+      "forms": [
+        "Elva"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Tapa",
+      "kind": "town",
+      "lat": 59.26056,
+      "lon": 25.95861,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5168,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "588348",
+      "identification": "Tapa",
+      "forms": [
+        "Tapa"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Raasiku",
+      "kind": "town",
+      "lat": 59.36639,
+      "lon": 25.18306,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5161,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "589223",
+      "identification": "Raasiku",
+      "forms": [
+        "Raasiku"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Rapla",
+      "kind": "city",
+      "lat": 59.00759,
+      "lon": 24.79386,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5132,
+      "feature": "PPLA",
+      "country": "EE",
+      "geonames_id": "589116",
+      "identification": "Rapla",
+      "forms": [
+        "Rapla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Põlva",
+      "kind": "city",
+      "lat": 58.06028,
+      "lon": 27.06944,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5115,
+      "feature": "PPLA",
+      "country": "EE",
+      "geonames_id": "589375",
+      "identification": "Põlva",
+      "forms": [
+        "Põlva"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Türi",
+      "kind": "town",
+      "lat": 58.80861,
+      "lon": 25.4325,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 5064,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "588153",
+      "identification": "Türi",
+      "forms": [
+        "Türi"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Toila",
+      "kind": "town",
+      "lat": 59.42127,
+      "lon": 27.50807,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4735,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "588264",
+      "identification": "Toila",
+      "forms": [
+        "Toila"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kiviõli",
+      "kind": "town",
+      "lat": 59.35306,
+      "lon": 26.97111,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4725,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "591313",
+      "identification": "Kiviõli",
+      "forms": [
+        "Kiviõli"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Saku",
+      "kind": "town",
+      "lat": 59.30354,
+      "lon": 24.66382,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 4548,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "588831",
+      "identification": "Saku",
+      "forms": [
+        "Saku"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kunda",
+      "kind": "town",
+      "lat": 59.48333,
+      "lon": 26.53333,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3996,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590977",
+      "identification": "Kunda",
+      "forms": [
+        "Kunda"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Tabasalu",
+      "kind": "town",
+      "lat": 59.42607,
+      "lon": 24.5533,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3938,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "588454",
+      "identification": "Tabasalu",
+      "forms": [
+        "Tabasalu"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Põltsamaa",
+      "kind": "town",
+      "lat": 58.6525,
+      "lon": 25.97056,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3933,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "589379",
+      "identification": "Põltsamaa",
+      "forms": [
+        "Põltsamaa"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Sindi",
+      "kind": "town",
+      "lat": 58.40056,
+      "lon": 24.6675,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3906,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "588673",
+      "identification": "Sindi",
+      "forms": [
+        "Sindi"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Jüri",
+      "kind": "town",
+      "lat": 59.35738,
+      "lon": 24.89714,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3719,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "591876",
+      "identification": "Jüri",
+      "forms": [
+        "Jüri"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Paldiski",
+      "kind": "town",
+      "lat": 59.35667,
+      "lon": 24.05306,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3542,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "589663",
+      "identification": "Paldiski",
+      "forms": [
+        "Paldiski"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Loksa",
+      "kind": "town",
+      "lat": 59.57639,
+      "lon": 25.72139,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3463,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "590552",
+      "identification": "Loksa",
+      "forms": [
+        "Loksa"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kohila",
+      "kind": "town",
+      "lat": 59.16806,
+      "lon": 24.7575,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3355,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "591265",
+      "identification": "Kohila",
+      "forms": [
+        "Kohila"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Ridala vald",
+      "kind": "town",
+      "lat": 58.87667,
+      "lon": 23.61528,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3245,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "794886",
+      "identification": "Ridala",
+      "forms": [
+        "Ridala vald"
+      ],
+      "language": "et",
+      "notes": "GeoNames Estonian-language alternate."
+    },
+    {
+      "name": "Kärdla",
+      "kind": "city",
+      "lat": 58.99778,
+      "lon": 22.74917,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 3160,
+      "feature": "PPLA",
+      "country": "EE",
+      "geonames_id": "591632",
+      "identification": "Kärdla",
+      "forms": [
+        "Kärdla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kunda",
+      "kind": "town",
+      "lat": 59.49861,
+      "lon": 26.52611,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2865,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "590975",
+      "identification": "Kunda",
+      "forms": [
+        "Kunda"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Viimsi",
+      "kind": "town",
+      "lat": 59.50502,
+      "lon": 24.84807,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2703,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "587629",
+      "identification": "Viimsi",
+      "forms": [
+        "Viimsi"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kehra",
+      "kind": "town",
+      "lat": 59.33611,
+      "lon": 25.32111,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2694,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "591476",
+      "identification": "Kehra",
+      "forms": [
+        "Kehra"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Tõrva",
+      "kind": "town",
+      "lat": 58.00278,
+      "lon": 25.935,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2690,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "588204",
+      "identification": "Tõrva",
+      "forms": [
+        "Tõrva"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Narva-Jõesuu",
+      "kind": "town",
+      "lat": 59.45889,
+      "lon": 28.04083,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2681,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "590030",
+      "identification": "Narva-Jõesuu",
+      "forms": [
+        "Narva-Jõesuu"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Vändra",
+      "kind": "town",
+      "lat": 58.64806,
+      "lon": 25.03611,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2544,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "587440",
+      "identification": "Vändra",
+      "forms": [
+        "Vändra"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Otepää",
+      "kind": "town",
+      "lat": 58.05833,
+      "lon": 26.49667,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2167,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "589782",
+      "identification": "Otepää",
+      "forms": [
+        "Otepää"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 59.36686,
+      "lon": 25.07618,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2113,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "592396",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Loo",
+      "kind": "town",
+      "lat": 59.43123,
+      "lon": 24.94949,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2093,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590537",
+      "identification": "Loo",
+      "forms": [
+        "Loo"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Räpina",
+      "kind": "town",
+      "lat": 58.09806,
+      "lon": 27.46361,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 2066,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "589117",
+      "identification": "Räpina",
+      "forms": [
+        "Räpina"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Paikuse",
+      "kind": "town",
+      "lat": 58.37917,
+      "lon": 24.63444,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1996,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "589703",
+      "identification": "Paikuse",
+      "forms": [
+        "Paikuse"
+      ],
+      "language": "et",
+      "notes": "GeoNames Estonian-language alternate."
+    },
+    {
+      "name": "Kilingi-Nõmme",
+      "kind": "town",
+      "lat": 58.15028,
+      "lon": 24.96417,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1671,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "591381",
+      "identification": "Kilingi-Nõmme",
+      "forms": [
+        "Kilingi-Nõmme"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mustvee",
+      "kind": "town",
+      "lat": 58.84861,
+      "lon": 26.93972,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1662,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "590067",
+      "identification": "Mustvee",
+      "forms": [
+        "Mustvee"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kiili",
+      "kind": "town",
+      "lat": 59.30775,
+      "lon": 24.83776,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1584,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "591403",
+      "identification": "Kiili",
+      "forms": [
+        "Kiili"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Karksi-Nuia",
+      "kind": "town",
+      "lat": 58.10333,
+      "lon": 25.56278,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1554,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "589922",
+      "identification": "Karksi-Nuia",
+      "forms": [
+        "Karksi-Nuia"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Rae vald",
+      "kind": "town",
+      "lat": 59.38723,
+      "lon": 24.85003,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1496,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "589205",
+      "identification": "Rae",
+      "forms": [
+        "Rae vald"
+      ],
+      "language": "et",
+      "notes": "GeoNames Estonian-language alternate."
+    },
+    {
+      "name": "Lihula",
+      "kind": "town",
+      "lat": 58.68139,
+      "lon": 23.84528,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1457,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "590657",
+      "identification": "Lihula",
+      "forms": [
+        "Lihula"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aseri",
+      "kind": "town",
+      "lat": 59.45256,
+      "lon": 26.87163,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1439,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592379",
+      "identification": "Aseri",
+      "forms": [
+        "Aseri"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Iisaku",
+      "kind": "town",
+      "lat": 59.10139,
+      "lon": 27.30806,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1425,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "592062",
+      "identification": "Iisaku",
+      "forms": [
+        "Iisaku"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Pärnu-Jaagupi",
+      "kind": "town",
+      "lat": 58.61052,
+      "lon": 24.50689,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1341,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "589578",
+      "identification": "Pärnu-Jaagupi",
+      "forms": [
+        "Pärnu-Jaagupi"
+      ],
+      "language": "et",
+      "notes": "GeoNames Estonian-language alternate."
+    },
+    {
+      "name": "Võhma",
+      "kind": "town",
+      "lat": 58.62833,
+      "lon": 25.54833,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1280,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "587517",
+      "identification": "Võhma",
+      "forms": [
+        "Võhma"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Suure-Jaani",
+      "kind": "town",
+      "lat": 58.53611,
+      "lon": 25.47056,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1173,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "588532",
+      "identification": "Suure-Jaani",
+      "forms": [
+        "Suure-Jaani"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Orissaare",
+      "kind": "town",
+      "lat": 58.55917,
+      "lon": 23.08262,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1065,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "589796",
+      "identification": "Orissaare",
+      "forms": [
+        "Orissaare"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Abja-Paluoja",
+      "kind": "town",
+      "lat": 58.12528,
+      "lon": 25.34972,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 1057,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "592626",
+      "identification": "Abja-Paluoja",
+      "forms": [
+        "Abja-Paluoja"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Püssi",
+      "kind": "town",
+      "lat": 59.36,
+      "lon": 27.04972,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 917,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "589253",
+      "identification": "Püssi",
+      "forms": [
+        "Püssi"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Käina",
+      "kind": "town",
+      "lat": 58.82848,
+      "lon": 22.77711,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 854,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "591746",
+      "identification": "Käina",
+      "forms": [
+        "Käina"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Vastseliina",
+      "kind": "town",
+      "lat": 57.72972,
+      "lon": 27.29361,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 773,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "587711",
+      "identification": "Vastseliina",
+      "forms": [
+        "Vastseliina"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 58.09222,
+      "lon": 25.18639,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 745,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590186",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kallaste",
+      "kind": "town",
+      "lat": 58.66312,
+      "lon": 27.16164,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 714,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "591703",
+      "identification": "Kallaste",
+      "forms": [
+        "Kallaste"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kose",
+      "kind": "town",
+      "lat": 57.81278,
+      "lon": 27.03694,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 549,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "794296",
+      "identification": "Kose",
+      "forms": [
+        "Kose"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kihelkonna",
+      "kind": "town",
+      "lat": 58.35222,
+      "lon": 22.04694,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 476,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "591421",
+      "identification": "Kihelkonna",
+      "forms": [
+        "Kihelkonna"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Rõuge",
+      "kind": "town",
+      "lat": 57.72778,
+      "lon": 26.90972,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 442,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "588944",
+      "identification": "Rõuge",
+      "forms": [
+        "Rõuge"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Alatskivi",
+      "kind": "town",
+      "lat": 58.59806,
+      "lon": 27.13361,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 430,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "592557",
+      "identification": "Alatskivi",
+      "forms": [
+        "Alatskivi"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Värska",
+      "kind": "town",
+      "lat": 57.95806,
+      "lon": 27.63806,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 414,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "587739",
+      "identification": "Värska",
+      "forms": [
+        "Värska"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kõrgessaare",
+      "kind": "town",
+      "lat": 58.98166,
+      "lon": 22.46781,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 353,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "591110",
+      "identification": "Kõrgessaare",
+      "forms": [
+        "Kõrgessaare"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Leisi",
+      "kind": "town",
+      "lat": 58.57056,
+      "lon": 22.69694,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 329,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590704",
+      "identification": "Leisi",
+      "forms": [
+        "Leisi"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kose",
+      "kind": "town",
+      "lat": 59.32528,
+      "lon": 27.48639,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 192,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "591077",
+      "identification": "Kose",
+      "forms": [
+        "Kose"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 59.01972,
+      "lon": 23.72167,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 21,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590176",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Võhma",
+      "kind": "town",
+      "lat": 59.53111,
+      "lon": 25.8625,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "587514",
+      "identification": "Võhma",
+      "forms": [
+        "Võhma"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Võhma",
+      "kind": "town",
+      "lat": 59.37111,
+      "lon": 26.55111,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "587515",
+      "identification": "Võhma",
+      "forms": [
+        "Võhma"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Võhma",
+      "kind": "town",
+      "lat": 58.72222,
+      "lon": 24.10528,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "587516",
+      "identification": "Võhma",
+      "forms": [
+        "Võhma"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Võhma",
+      "kind": "town",
+      "lat": 58.58222,
+      "lon": 22.85722,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "587518",
+      "identification": "Võhma",
+      "forms": [
+        "Võhma"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Võhma",
+      "kind": "town",
+      "lat": 58.53056,
+      "lon": 22.34778,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "587519",
+      "identification": "Võhma",
+      "forms": [
+        "Võhma"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Võhma",
+      "kind": "town",
+      "lat": 58.4875,
+      "lon": 25.60083,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "587520",
+      "identification": "Võhma",
+      "forms": [
+        "Võhma"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Võhma",
+      "kind": "town",
+      "lat": 58.32667,
+      "lon": 24.1275,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "587521",
+      "identification": "Võhma",
+      "forms": [
+        "Võhma"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Tapa",
+      "kind": "town",
+      "lat": 59.22472,
+      "lon": 25.91889,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "588349",
+      "identification": "Tapa",
+      "forms": [
+        "Tapa"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Rummu",
+      "kind": "town",
+      "lat": 59.23389,
+      "lon": 24.19778,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "588923",
+      "identification": "Rummu",
+      "forms": [
+        "Rummu"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Rummu",
+      "kind": "town",
+      "lat": 58.91417,
+      "lon": 23.71278,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "588924",
+      "identification": "Rummu",
+      "forms": [
+        "Rummu"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Rummu",
+      "kind": "town",
+      "lat": 58.25,
+      "lon": 22.1,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "588925",
+      "identification": "Rummu",
+      "forms": [
+        "Rummu"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.69139,
+      "lon": 24.0525,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590055",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 59.32124,
+      "lon": 24.86685,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590173",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 59.2,
+      "lon": 24.41667,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590174",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 59.1,
+      "lon": 24.91667,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590175",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 58.68083,
+      "lon": 23.55306,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590177",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 58.65861,
+      "lon": 23.18667,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590178",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 58.61694,
+      "lon": 24.62556,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590179",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 58.54361,
+      "lon": 24.69444,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590180",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 58.48056,
+      "lon": 24.29611,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590181",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 58.33139,
+      "lon": 25.25833,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590182",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 58.29889,
+      "lon": 22.03611,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590183",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 58.13361,
+      "lon": 23.97778,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590184",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 58.11361,
+      "lon": 22.215,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590185",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 58.09611,
+      "lon": 24.69444,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590187",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 57.98889,
+      "lon": 22.08389,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590188",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 57.945,
+      "lon": 24.41611,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590189",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Maardu",
+      "kind": "town",
+      "lat": 59.42925,
+      "lon": 25.01895,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590448",
+      "identification": "Maardu",
+      "forms": [
+        "Maardu"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Maardu",
+      "kind": "town",
+      "lat": 59.19472,
+      "lon": 25.25333,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590449",
+      "identification": "Maardu",
+      "forms": [
+        "Maardu"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Leisi",
+      "kind": "town",
+      "lat": 58.48083,
+      "lon": 23.2175,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590705",
+      "identification": "Leisi",
+      "forms": [
+        "Leisi"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kuressaare",
+      "kind": "city",
+      "lat": 58.23667,
+      "lon": 25.80667,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590943",
+      "identification": "Kuressaare",
+      "forms": [
+        "Kuressaare"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kuressaare",
+      "kind": "city",
+      "lat": 58.20389,
+      "lon": 25.83361,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "590944",
+      "identification": "Kuressaare",
+      "forms": [
+        "Kuressaare"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kuivastu",
+      "kind": "town",
+      "lat": 58.5775,
+      "lon": 23.38333,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "591021",
+      "identification": "Kuivastu",
+      "forms": [
+        "Kuivastu"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kose",
+      "kind": "town",
+      "lat": 59.17889,
+      "lon": 25.17306,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "591078",
+      "identification": "Kose",
+      "forms": [
+        "Kose"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kose",
+      "kind": "town",
+      "lat": 58.63333,
+      "lon": 25.1,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "591079",
+      "identification": "Kose",
+      "forms": [
+        "Kose"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kiili",
+      "kind": "town",
+      "lat": 58.65861,
+      "lon": 23.58139,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "591404",
+      "identification": "Kiili",
+      "forms": [
+        "Kiili"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kallaste",
+      "kind": "town",
+      "lat": 58.66167,
+      "lon": 23.26167,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "591702",
+      "identification": "Kallaste",
+      "forms": [
+        "Kallaste"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 58.27861,
+      "lon": 22.67806,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592045",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 59.26778,
+      "lon": 26.12389,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592397",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 59.20972,
+      "lon": 24.16722,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592398",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 59.19167,
+      "lon": 26.49417,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592399",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 59.19667,
+      "lon": 24.47722,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592400",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.86028,
+      "lon": 23.01167,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592401",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.76667,
+      "lon": 26.75,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592403",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.73306,
+      "lon": 25.35028,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592404",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.71611,
+      "lon": 25.8625,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592405",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.66417,
+      "lon": 26.50278,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592406",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.61722,
+      "lon": 23.54222,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592407",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.37556,
+      "lon": 25.65778,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592409",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.16861,
+      "lon": 25.71556,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592410",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.35028,
+      "lon": 26.98556,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "592420",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Antsla",
+      "kind": "town",
+      "lat": 57.82556,
+      "lon": 26.54056,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPLA2",
+      "country": "EE",
+      "geonames_id": "592459",
+      "identification": "Antsla",
+      "forms": [
+        "Antsla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Jõgeva",
+      "kind": "city",
+      "lat": 58.76444,
+      "lon": 26.40306,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "793325",
+      "identification": "Jõgeva",
+      "forms": [
+        "Jõgeva"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kõrgessaare",
+      "kind": "town",
+      "lat": 57.895,
+      "lon": 27.26472,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "794281",
+      "identification": "Kõrgessaare",
+      "forms": [
+        "Kõrgessaare"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kallaste",
+      "kind": "town",
+      "lat": 57.61722,
+      "lon": 26.56861,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "794413",
+      "identification": "Kallaste",
+      "forms": [
+        "Kallaste"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 58.7075,
+      "lon": 26.03,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8618228",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.72806,
+      "lon": 25.28556,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8618293",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 59.19444,
+      "lon": 24.34111,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8618359",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Võhma",
+      "kind": "town",
+      "lat": 58.655,
+      "lon": 26.00778,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8618405",
+      "identification": "Võhma",
+      "forms": [
+        "Võhma"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.99417,
+      "lon": 26.70389,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8618444",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 59.1375,
+      "lon": 25.67222,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8618626",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Rummu",
+      "kind": "town",
+      "lat": 59.44583,
+      "lon": 25.31028,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8618663",
+      "identification": "Rummu",
+      "forms": [
+        "Rummu"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 59.13056,
+      "lon": 26.90889,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8618850",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 59.46361,
+      "lon": 26.49056,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8618853",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 59.05139,
+      "lon": 26.1925,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8618973",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 59.25222,
+      "lon": 27.31028,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8619124",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Võhma",
+      "kind": "town",
+      "lat": 59.28306,
+      "lon": 27.27611,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8619125",
+      "identification": "Võhma",
+      "forms": [
+        "Võhma"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kose",
+      "kind": "town",
+      "lat": 58.47694,
+      "lon": 24.78361,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8619276",
+      "identification": "Kose",
+      "forms": [
+        "Kose"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kose",
+      "kind": "town",
+      "lat": 58.74583,
+      "lon": 26.20083,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8619475",
+      "identification": "Kose",
+      "forms": [
+        "Kose"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.95528,
+      "lon": 26.00528,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8619494",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 58.8125,
+      "lon": 26.52861,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8619547",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 59.42972,
+      "lon": 26.21056,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8619615",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 59.29556,
+      "lon": 27.02917,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8619626",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Mõisaküla",
+      "kind": "town",
+      "lat": 59.04028,
+      "lon": 27.10083,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8619630",
+      "identification": "Mõisaküla",
+      "forms": [
+        "Mõisaküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 59.325,
+      "lon": 26.40167,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8619688",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Raasiku",
+      "kind": "town",
+      "lat": 59.17833,
+      "lon": 27.52,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8619698",
+      "identification": "Raasiku",
+      "forms": [
+        "Raasiku"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Vändra",
+      "kind": "town",
+      "lat": 57.99139,
+      "lon": 27.36472,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8620102",
+      "identification": "Vändra",
+      "forms": [
+        "Vändra"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.39528,
+      "lon": 25.4375,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8620383",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.31667,
+      "lon": 26.27417,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8620437",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kallaste",
+      "kind": "town",
+      "lat": 58.13444,
+      "lon": 24.88028,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8620615",
+      "identification": "Kallaste",
+      "forms": [
+        "Kallaste"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Elva",
+      "kind": "town",
+      "lat": 58.10028,
+      "lon": 26.43361,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8620663",
+      "identification": "Elva",
+      "forms": [
+        "Elva"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Kallaste",
+      "kind": "town",
+      "lat": 58.4225,
+      "lon": 22.13139,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "8620768",
+      "identification": "Kallaste",
+      "forms": [
+        "Kallaste"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Loo",
+      "kind": "town",
+      "lat": 59.4409,
+      "lon": 25.0964,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "13414933",
+      "identification": "Loo",
+      "forms": [
+        "Loo"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Aruküla",
+      "kind": "town",
+      "lat": 58.69667,
+      "lon": 26.72389,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "13414935",
+      "identification": "Aruküla",
+      "forms": [
+        "Aruküla"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    },
+    {
+      "name": "Toila",
+      "kind": "town",
+      "lat": 59.4375,
+      "lon": 27.40111,
+      "px": 0,
+      "py": 0,
+      "anchor": "manual-geographic",
+      "population": 0,
+      "feature": "PPL",
+      "country": "EE",
+      "geonames_id": "13414943",
+      "identification": "Toila",
+      "forms": [
+        "Toila"
+      ],
+      "language": "et",
+      "notes": "Known Estonian endonym."
+    }
+  ]
+}

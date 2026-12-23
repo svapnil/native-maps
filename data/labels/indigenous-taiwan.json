@@ -1,0 +1,42 @@
+{
+  "source": "indigenous-taiwan",
+  "added": "2026-12-21",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Malysyakkaw",
+      "kind": "city",
+      "lat": 25.0339,
+      "lon": 121.5645,
+      "angle": 0
+    },
+    {
+      "name": "Ki-Irigan",
+      "kind": "neighborhood",
+      "lat": 25.1209,
+      "lon": 121.506,
+      "angle": 0
+    },
+    {
+      "name": "Bangka / Monga",
+      "kind": "neighborhood",
+      "lat": 25.0368,
+      "lon": 121.4998,
+      "angle": 0
+    },
+    {
+      "name": "Chiron",
+      "kind": "town",
+      "lat": 24.9994,
+      "lon": 121.4989,
+      "angle": 0
+    },
+    {
+      "name": "Daiwan",
+      "kind": "neighborhood",
+      "lat": 25.0334,
+      "lon": 121.5435,
+      "angle": 0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": "sinitic-china",
+  "added": "2026-12-21",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Běijīng\n北京",
+      "kind": "city",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "angle": 0
+    },
+    {
+      "name": "Zaon6 He3\n上海",
+      "kind": "city",
+      "lat": 31.2304,
+      "lon": 121.4737,
+      "angle": 0
+    }
+  ]
+}

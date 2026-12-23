@@ -1,0 +1,23 @@
+{
+  "source": "towtaid-surroundings",
+  "added": "2026-12-19",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Towtaid",
+      "kind": "town",
+      "lat": 42.24694,
+      "lon": -71.91306,
+      "angle": 0,
+      "notes": "Nipmuc name of Leicester, Massachusetts, historically referring to a larger surrounding territory including Spencer.\n\nReported meaning: open, solitary, deserted field.\n\nSource: https://www.leicesterma.org/1678/Local-History-Collection\nSource: https://www.achp.gov/preserve-america/community/leicester-massachusetts"
+    },
+    {
+      "name": "Tatnuck",
+      "kind": "neighborhood",
+      "lat": 42.2723148,
+      "lon": -71.8745171,
+      "angle": 0,
+      "notes": "Historical Indigenous name associated with Tatnuck Hill and western Worcester. Reported meaning: at the great hill.\n\nSource: https://books.google.com/books/about/Indian_Names_of_Places_in_Worcester_Coun.html?id=26wUAAAAYAAJ"
+    }
+  ]
+}

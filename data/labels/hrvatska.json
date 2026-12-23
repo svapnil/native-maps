@@ -1,0 +1,264 @@
+{
+  "source": "hrvatska",
+  "coordinateMode": "geographic",
+  "added": "2026-12-15",
+  "controlPoints": [],
+  "labels": [
+    {
+      "name": "Zagreb",
+      "kind": "city",
+      "lat": 45.81444,
+      "lon": 15.97798,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3186886; native settlement name"
+    },
+    {
+      "name": "Split",
+      "kind": "city",
+      "lat": 43.50891,
+      "lon": 16.43915,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3190261; native settlement name"
+    },
+    {
+      "name": "Rijeka",
+      "kind": "city",
+      "lat": 45.32673,
+      "lon": 14.44241,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3191648; native settlement name"
+    },
+    {
+      "name": "Osijek",
+      "kind": "town",
+      "lat": 45.55066,
+      "lon": 18.6942,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3193935; native settlement name"
+    },
+    {
+      "name": "Zadar",
+      "kind": "town",
+      "lat": 44.11578,
+      "lon": 15.22514,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3186952; native settlement name"
+    },
+    {
+      "name": "Sesvete",
+      "kind": "town",
+      "lat": 45.83111,
+      "lon": 16.11639,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3190966; native settlement name"
+    },
+    {
+      "name": "Pula",
+      "kind": "town",
+      "lat": 44.86833,
+      "lon": 13.84806,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3192224; native settlement name"
+    },
+    {
+      "name": "Slavonski Brod",
+      "kind": "town",
+      "lat": 45.16158,
+      "lon": 18.0163,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3190586; native settlement name"
+    },
+    {
+      "name": "Karlovac",
+      "kind": "town",
+      "lat": 45.49167,
+      "lon": 15.55,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3345300; native settlement name"
+    },
+    {
+      "name": "Varaždin",
+      "kind": "town",
+      "lat": 46.30444,
+      "lon": 16.33778,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3188383; native settlement name"
+    },
+    {
+      "name": "Šibenik",
+      "kind": "town",
+      "lat": 43.73429,
+      "lon": 15.8942,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3190941; native settlement name"
+    },
+    {
+      "name": "Velika Gorica",
+      "kind": "town",
+      "lat": 45.7125,
+      "lon": 16.07556,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3188244; native settlement name"
+    },
+    {
+      "name": "Vinkovci",
+      "kind": "town",
+      "lat": 45.28833,
+      "lon": 18.80472,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3187719; native settlement name"
+    },
+    {
+      "name": "Sisak",
+      "kind": "town",
+      "lat": 45.46608,
+      "lon": 16.37748,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3190813; native settlement name"
+    },
+    {
+      "name": "Dubrovnik",
+      "kind": "town",
+      "lat": 42.64125,
+      "lon": 18.10909,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3201047; native settlement name"
+    },
+    {
+      "name": "Bjelovar",
+      "kind": "town",
+      "lat": 45.89789,
+      "lon": 16.85071,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3203982; native settlement name"
+    },
+    {
+      "name": "Koprivnica",
+      "kind": "town",
+      "lat": 46.16364,
+      "lon": 16.8297,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3197728; native settlement name"
+    },
+    {
+      "name": "Vukovar",
+      "kind": "town",
+      "lat": 45.35161,
+      "lon": 19.00225,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3187047; native settlement name"
+    },
+    {
+      "name": "Solin",
+      "kind": "town",
+      "lat": 43.5432,
+      "lon": 16.49314,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3190359; native settlement name"
+    },
+    {
+      "name": "Zaprešić",
+      "kind": "town",
+      "lat": 45.85639,
+      "lon": 15.80778,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3186781; native settlement name"
+    },
+    {
+      "name": "Samobor",
+      "kind": "town",
+      "lat": 45.80306,
+      "lon": 15.71806,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3191316; native settlement name"
+    },
+    {
+      "name": "Đakovo",
+      "kind": "town",
+      "lat": 45.30833,
+      "lon": 18.41056,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3202220; native settlement name"
+    },
+    {
+      "name": "Požega",
+      "kind": "town",
+      "lat": 45.34028,
+      "lon": 17.68528,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3190589; native settlement name"
+    },
+    {
+      "name": "Čakovec",
+      "kind": "town",
+      "lat": 46.38444,
+      "lon": 16.43389,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3202888; native settlement name"
+    },
+    {
+      "name": "Metković",
+      "kind": "town",
+      "lat": 43.05417,
+      "lon": 17.64833,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3195222; native settlement name"
+    },
+    {
+      "name": "Virovitica",
+      "kind": "town",
+      "lat": 45.83448,
+      "lon": 17.38555,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3187694; native settlement name"
+    },
+    {
+      "name": "Petrinja",
+      "kind": "town",
+      "lat": 45.4375,
+      "lon": 16.29,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3193420; native settlement name"
+    },
+    {
+      "name": "Makarska",
+      "kind": "town",
+      "lat": 43.29694,
+      "lon": 17.01778,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3195890; native settlement name"
+    },
+    {
+      "name": "Kutina",
+      "kind": "town",
+      "lat": 45.475,
+      "lon": 16.78194,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3196864; native settlement name"
+    },
+    {
+      "name": "Gospić",
+      "kind": "town",
+      "lat": 44.54611,
+      "lon": 15.37472,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3199873; native settlement name"
+    },
+    {
+      "name": "Krapina",
+      "kind": "town",
+      "lat": 46.16076,
+      "lon": 15.8737,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3197369; native settlement name"
+    },
+    {
+      "name": "Pazin",
+      "kind": "town",
+      "lat": 45.23917,
+      "lon": 13.93945,
+      "anchor": "manual-geographic",
+      "notes": "GeoNames 3193561; native settlement name"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "source": "wyoming-valley-research",
+  "added": "2026-12-18",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "SCAHENTOWANEN",
+      "kind": "region",
+      "lat": 41.327,
+      "lon": -75.772,
+      "angle": -24,
+      "notes": "Historical Iroquoian name for the Wyoming Valley, Pennsylvania, interpreted as 'it is a very great plain'. Associated with the Scahentoarrhonon people, mentioned in the Jesuit Relations of 1635. Their precise language is uncertain.\n\nAlternative Indigenous name: Xwé:wamənk in Mənsí: (Munsee Lenape), interpreted as 'at the big river flat'.\n\nSource: J. N. B. Hewitt. Susquehanna. Handbook of American Indians North of Mexico (1910), reproduced by Access Genealogy. https://accessgenealogy.com/native/susquehanna-tribe.htm"
+    }
+  ]
+}

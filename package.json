@@ -15,7 +15,17 @@
     "psd:inspect": "node --max-old-space-size=8192 scripts/psd-inspect.mjs",
     "ingest": "node --max-old-space-size=8192 scripts/ingest.mjs",
     "psd:crop": "node --max-old-space-size=8192 scripts/psd-crop.mjs",
-    "deploy": "vite build && wrangler deploy"
+    "deploy": "vite build && wrangler deploy",
+    "enhance": "python3 scripts/enhance-full.py",
+    "enhance:match": "python3 scripts/enhance-match.py",
+    "enhance:match-v2": "python3 scripts/enhance-match-v2.py",
+    "enhance:match-v3": "python3 scripts/enhance-match-v3.py",
+    "enhance:pilot": "python3 scripts/enhance-pilot.py",
+    "enhance:bulk": "python3 scripts/enhance-bulk.py",
+    "enhance:bulk-v2": "python3 scripts/enhance-bulk-v2.py",
+    "research:build": "python3 scripts/build-research.py",
+    "research:interpret": "python3 scripts/interpret-research.py",
+    "research:update": "npm run research:build && npm run research:interpret && npm run build"
   },
   "dependencies": {
     "maplibre-gl": "^6.21.0"

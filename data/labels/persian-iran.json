@@ -1,0 +1,77 @@
+{
+  "source": "persian-iran",
+  "added": "2026-12-22",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Arāk\nاراک",
+      "kind": "city",
+      "lat": 34.0917,
+      "lon": 49.6892,
+      "angle": 0
+    },
+    {
+      "name": "Kāshān\nکاشان",
+      "kind": "town",
+      "lat": 33.985,
+      "lon": 51.41,
+      "angle": 0
+    },
+    {
+      "name": "Esfahān\nاصفهان",
+      "kind": "city",
+      "lat": 32.6546,
+      "lon": 51.668,
+      "angle": 0
+    },
+    {
+      "name": "Yazd\nیزد",
+      "kind": "city",
+      "lat": 31.8974,
+      "lon": 54.3569,
+      "angle": 0
+    },
+    {
+      "name": "Kermān\nکرمان",
+      "kind": "city",
+      "lat": 30.2832,
+      "lon": 57.0788,
+      "angle": 0
+    },
+    {
+      "name": "Bīrjand\nبیرجند",
+      "kind": "town",
+      "lat": 32.8663,
+      "lon": 59.2211,
+      "angle": 0
+    },
+    {
+      "name": "Sabzevār\nسبزوار",
+      "kind": "town",
+      "lat": 36.2126,
+      "lon": 57.6819,
+      "angle": 0
+    },
+    {
+      "name": "Mashhad\nمشهد",
+      "kind": "city",
+      "lat": 36.2972,
+      "lon": 59.6067,
+      "angle": 0
+    },
+    {
+      "name": "Shīrāz\nشیراز",
+      "kind": "city",
+      "lat": 29.5918,
+      "lon": 52.5837,
+      "angle": 0
+    },
+    {
+      "name": "Qom\nقم",
+      "kind": "city",
+      "lat": 34.6416,
+      "lon": 50.8746,
+      "angle": 0
+    }
+  ]
+}

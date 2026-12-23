@@ -12,6 +12,42 @@
       <input id="q" type="search" placeholder="Search places" autocomplete="off" spellcheck="false" />
       <ul id="results" hidden></ul>
     </div>
+
+    <aside id="place-sidebar" hidden
+           aria-label="Place details">
+      <header class="place-header">
+        <span>Place details</span>
+        <button id="place-close"
+                type="button"
+                aria-label="Close place details">×</button>
+      </header>
+
+      <h1 id="place-name"></h1>
+
+      <div id="place-kind"></div>
+      <div id="place-coordinates"></div>
+
+      <section class="place-section">
+        <h2>Pronunciation</h2>
+        <p id="place-pronunciation">Not yet available</p>
+      </section>
+
+      <section class="place-section">
+        <h2>Language &amp; etymology</h2>
+        <p id="place-etymology">Not yet available</p>
+      </section>
+
+      <section class="place-section">
+        <h2>Historical notes</h2>
+        <p id="place-notes">Not yet available</p>
+      </section>
+
+      <section class="place-section">
+        <h2>Sources</h2>
+        <p id="place-sources">Not yet available</p>
+      </section>
+    </aside>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

@@ -1,0 +1,315 @@
+{
+  "source": "korea-rr",
+  "added": "2026-12-21",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Seoul\n서울",
+      "kind": "city",
+      "lat": 37.5665,
+      "lon": 126.978,
+      "angle": 0
+    },
+    {
+      "name": "Busan\n부산",
+      "kind": "city",
+      "lat": 35.1796,
+      "lon": 129.0756,
+      "angle": 0
+    },
+    {
+      "name": "Incheon\n인천",
+      "kind": "city",
+      "lat": 37.4563,
+      "lon": 126.7052,
+      "angle": 0
+    },
+    {
+      "name": "Daegu\n대구",
+      "kind": "city",
+      "lat": 35.8714,
+      "lon": 128.6014,
+      "angle": 0
+    },
+    {
+      "name": "Daejeon\n대전",
+      "kind": "city",
+      "lat": 36.3504,
+      "lon": 127.3845,
+      "angle": 0
+    },
+    {
+      "name": "Gwangju\n광주",
+      "kind": "city",
+      "lat": 35.1595,
+      "lon": 126.8526,
+      "angle": 0
+    },
+    {
+      "name": "Ulsan\n울산",
+      "kind": "city",
+      "lat": 35.5384,
+      "lon": 129.3114,
+      "angle": 0
+    },
+    {
+      "name": "Jeju\n제주",
+      "kind": "city",
+      "lat": 33.4996,
+      "lon": 126.5312,
+      "angle": 0
+    },
+    {
+      "name": "Pyeongyang\n평양",
+      "kind": "city",
+      "lat": 39.0392,
+      "lon": 125.7625,
+      "angle": 0
+    },
+    {
+      "name": "Gaeseong\n개성",
+      "kind": "town",
+      "lat": 37.9714,
+      "lon": 126.5544,
+      "angle": 0
+    },
+    {
+      "name": "Hamheung\n함흥",
+      "kind": "city",
+      "lat": 39.9183,
+      "lon": 127.5364,
+      "angle": 0
+    },
+    {
+      "name": "Cheongjin\n청진",
+      "kind": "city",
+      "lat": 41.7956,
+      "lon": 129.7758,
+      "angle": 0
+    },
+    {
+      "name": "Sineuiju\n신의주",
+      "kind": "city",
+      "lat": 40.1006,
+      "lon": 124.3981,
+      "angle": 0
+    },
+    {
+      "name": "Wonsan\n원산",
+      "kind": "city",
+      "lat": 39.1528,
+      "lon": 127.4434,
+      "angle": 0
+    },
+    {
+      "name": "Nampo\n남포",
+      "kind": "city",
+      "lat": 38.7375,
+      "lon": 125.4078,
+      "angle": 0
+    },
+    {
+      "name": "Sariwon\n사리원",
+      "kind": "city",
+      "lat": 38.50778,
+      "lon": 125.75444,
+      "angle": 0
+    },
+    {
+      "name": "Haeju\n해주",
+      "kind": "city",
+      "lat": 38.05,
+      "lon": 125.717,
+      "angle": 0
+    },
+    {
+      "name": "Hyesan\n혜산",
+      "kind": "city",
+      "lat": 41.4,
+      "lon": 128.183,
+      "angle": 0
+    },
+    {
+      "name": "Ganggye\n강계",
+      "kind": "city",
+      "lat": 40.9667,
+      "lon": 126.6,
+      "angle": 0
+    },
+    {
+      "name": "Guseong\n구성",
+      "kind": "town",
+      "lat": 39.9833,
+      "lon": 125.25,
+      "angle": 0
+    },
+    {
+      "name": "Heuicheon\n희천",
+      "kind": "town",
+      "lat": 40.1707,
+      "lon": 126.2761,
+      "angle": 0
+    },
+    {
+      "name": "Gimchaek\n김책",
+      "kind": "town",
+      "lat": 40.6667,
+      "lon": 129.2,
+      "angle": 0
+    },
+    {
+      "name": "Dancheon\n단천",
+      "kind": "town",
+      "lat": 40.458,
+      "lon": 128.911,
+      "angle": 0
+    },
+    {
+      "name": "Sinpo\n신포",
+      "kind": "town",
+      "lat": 40.0333,
+      "lon": 128.1833,
+      "angle": 0
+    },
+    {
+      "name": "Anju\n안주",
+      "kind": "town",
+      "lat": 39.6167,
+      "lon": 125.65,
+      "angle": 0
+    },
+    {
+      "name": "Samjiyeon\n삼지연",
+      "kind": "town",
+      "lat": 41.8167,
+      "lon": 128.3167,
+      "angle": 0
+    },
+    {
+      "name": "Yangdeok\n양덕",
+      "kind": "town",
+      "lat": 39.1667,
+      "lon": 126.8333,
+      "angle": 0
+    },
+    {
+      "name": "Singye\n신계",
+      "kind": "town",
+      "lat": 38.5,
+      "lon": 126.5333,
+      "angle": 0
+    },
+    {
+      "name": "Pyeonggang\n평강",
+      "kind": "town",
+      "lat": 38.4,
+      "lon": 127.3,
+      "angle": 0
+    },
+    {
+      "name": "Suwon\n수원",
+      "kind": "city",
+      "lat": 37.2636,
+      "lon": 127.0286,
+      "angle": 0
+    },
+    {
+      "name": "Jeonju\n전주",
+      "kind": "city",
+      "lat": 35.8242,
+      "lon": 127.148,
+      "angle": 0
+    },
+    {
+      "name": "Cheongju\n청주",
+      "kind": "city",
+      "lat": 36.6424,
+      "lon": 127.489,
+      "angle": 0
+    },
+    {
+      "name": "Chuncheon\n춘천",
+      "kind": "city",
+      "lat": 37.8813,
+      "lon": 127.7298,
+      "angle": 0
+    },
+    {
+      "name": "Gangneung\n강릉",
+      "kind": "town",
+      "lat": 37.7519,
+      "lon": 128.8761,
+      "angle": 0
+    },
+    {
+      "name": "Andong\n안동",
+      "kind": "town",
+      "lat": 36.5684,
+      "lon": 128.7294,
+      "angle": 0
+    },
+    {
+      "name": "Gyeongju\n경주",
+      "kind": "town",
+      "lat": 35.8562,
+      "lon": 129.2247,
+      "angle": 0
+    },
+    {
+      "name": "Mokpo\n목포",
+      "kind": "town",
+      "lat": 34.8118,
+      "lon": 126.3922,
+      "angle": 0
+    },
+    {
+      "name": "Jinju\n진주",
+      "kind": "town",
+      "lat": 35.1803,
+      "lon": 128.1076,
+      "angle": 0
+    },
+    {
+      "name": "Suncheon\n순천",
+      "kind": "town",
+      "lat": 34.9506,
+      "lon": 127.4872,
+      "angle": 0
+    },
+    {
+      "name": "Sokcho\n속초",
+      "kind": "town",
+      "lat": 38.207,
+      "lon": 128.5918,
+      "angle": 0
+    },
+    {
+      "name": "Buyeo\n부여",
+      "kind": "town",
+      "lat": 36.2757,
+      "lon": 126.9101,
+      "angle": 0
+    },
+    {
+      "name": "Danyang\n단양",
+      "kind": "town",
+      "lat": 36.9845,
+      "lon": 128.3655,
+      "angle": 0
+    },
+    {
+      "name": "Boseong\n보성",
+      "kind": "town",
+      "lat": 34.7715,
+      "lon": 127.0801,
+      "angle": 0
+    },
+    {
+      "name": "Namhae\n남해",
+      "kind": "town",
+      "lat": 34.8376,
+      "lon": 127.8925,
+      "angle": 0
+    }
+  ]
+}

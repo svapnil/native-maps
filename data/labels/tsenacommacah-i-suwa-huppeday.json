@@ -1,5372 +1,5356 @@
 {
- "source": "tsenacommacah-i-suwa-huppeday",
- "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/tsenacommacah-i-suwa-huppeday.json and re-run",
- "added": "2026-12-09T05:00:06Z",
- "image": {
-  "file": "sources/indigenous-place-names-2026-12-08/Tsenacommacah-í·suwą huppeday (16) (4) (5).psd",
-  "sha256": "4815be5e9d4d71c3039141b3c64fd4e59b267abf7dea4eaff1eaee27818ab94d",
-  "width": 15800,
-  "height": 12500
- },
- "controlPoints": [
-  {
-   "label": "I-95 × VA-30, Doswell, VA (road crossing; coords from OSM geometry)",
-   "px": 13305,
-   "py": 400,
-   "lat": 37.8454,
-   "lon": -77.4524,
-   "note": "I-95 × VA-30, Doswell, VA (road crossing; coords from OSM geometry)"
-  },
-  {
-   "label": "US-360 × VA-30, Central Garage, VA (road crossing; coords from OSM geometry)",
-   "px": 14238,
-   "py": 783,
-   "lat": 37.7451,
-   "lon": -77.1332,
-   "note": "US-360 × VA-30, Central Garage, VA (road crossing; coords from OSM geometry)"
-  },
-  {
-   "label": "I-295 × I-64, Sandston, VA (road crossing; coords from OSM geometry)",
-   "px": 13835,
-   "py": 1610,
-   "lat": 37.521,
-   "lon": -77.2708,
-   "note": "I-295 × I-64, Sandston, VA (road crossing; coords from OSM geometry)"
-  },
-  {
-   "label": "I-85 × US-58, South Hill, VA (road crossing; coords from OSM geometry)",
-   "px": 11380,
-   "py": 4555,
-   "lat": 36.7134,
-   "lon": -78.1134,
-   "note": "I-85 × US-58, South Hill, VA (road crossing; coords from OSM geometry)"
-  },
-  {
-   "label": "I-95 × I-40, Benson, NC (road crossing; coords from OSM geometry)",
-   "px": 10205,
-   "py": 9327,
-   "lat": 35.3899,
-   "lon": -78.5181,
-   "note": "I-95 × I-40, Benson, NC (road crossing; coords from OSM geometry)"
-  },
-  {
-   "label": "I-95 × NC-211, Lumberton, NC (road crossing; coords from OSM geometry)",
-   "px": 8760,
-   "py": 11965,
-   "lat": 34.6465,
-   "lon": -79.0135,
-   "note": "I-95 × NC-211, Lumberton, NC (road crossing; coords from OSM geometry)"
-  },
-  {
-   "label": "I-77 × I-485, south Charlotte, NC (road crossing; coords from OSM geometry)",
-   "px": 3216,
-   "py": 10264,
-   "lat": 35.1254,
-   "lon": -80.9175,
-   "note": "I-77 × I-485, south Charlotte, NC (road crossing; coords from OSM geometry)"
-  },
-  {
-   "label": "US-74 × US-221, Forest City/Rutherfordton, NC (road crossing; coords from OSM geometry)",
-   "px": 295,
-   "py": 9623,
-   "lat": 35.3077,
-   "lon": -81.9225,
-   "note": "US-74 × US-221, Forest City/Rutherfordton, NC (road crossing; coords from OSM geometry)"
-  },
-  {
-   "label": "I-77 × I-40, Statesville, NC (road crossing; coords from OSM geometry)",
-   "px": 3378,
-   "py": 7824,
-   "lat": 35.8098,
-   "lon": -80.861,
-   "note": "I-77 × I-40, Statesville, NC (road crossing; coords from OSM geometry)"
-  },
-  {
-   "label": "I-95 × US-64, Rocky Mount, NC (road crossing; coords from OSM geometry)",
-   "px": 12061,
-   "py": 7209,
-   "lat": 35.9818,
-   "lon": -77.8768,
-   "note": "I-95 × US-64, Rocky Mount, NC (road crossing; coords from OSM geometry)"
-  },
-  {
-   "label": "NC-24 × NC-58, Cape Carteret, NC (road crossing; coords from OSM geometry)",
-   "px": 14424,
-   "py": 11811,
-   "lat": 34.6887,
-   "lon": -77.0699,
-   "note": "NC-24 × NC-58, Cape Carteret, NC (road crossing; coords from OSM geometry)"
-  }
- ],
- "labels": [
-  {
-   "name": "Jomeokee/ Chichilawichi-atlay",
-   "kind": "park",
-   "px": 4380.5,
-   "py": 5882.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25.1,
-    "color": [
-     15,
-     77,
-     15
-    ]
-   },
-   "layer": "Jomeokee/ Chichilawichi-atlay"
-  },
-  {
-   "name": "Shakor",
-   "kind": "town",
-   "px": 8510,
-   "py": 6865,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Shakor"
-  },
-  {
-   "name": "Lower Sauratown",
-   "kind": "town",
-   "px": 6631.5,
-   "py": 5418.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Lower Sauratown"
-  },
-  {
-   "name": "Upper Sauratown",
-   "kind": "town",
-   "px": 5623.5,
-   "py": 6022.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Upper Sauratown"
-  },
-  {
-   "name": "Donnaha Site (1000-1500ad)",
-   "kind": "town",
-   "px": 4597,
-   "py": 6290,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Donnaha Site (1000-1500ad)"
-  },
-  {
-   "name": "Winocke",
-   "kind": "town",
-   "px": 8902.5,
-   "py": 6713,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Winocke"
-  },
-  {
-   "name": "<Ocanawahan> Ǫṭehoaka:",
-   "kind": "town",
-   "px": 8020.5,
-   "py": 6929,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "<Ocanawahan> Ǫṭehoaka:"
-  },
-  {
-   "name": "FRIENDSHIP",
-   "kind": "neighborhood",
-   "px": 9080,
-   "py": 8224,
-   "style": {
-    "font": "Roboto-Bold",
-    "size": 20,
-    "color": [
-     121,
-     121,
-     132
-    ]
-   },
-   "layer": "FRIENDSHIP"
-  },
-  {
-   "name": "Wikokwǫi",
-   "kind": "town",
-   "px": 10026.5,
-   "py": 7353,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Wikokwǫi"
-  },
-  {
-   "name": "Sissipahaw-Shakori-Eno Town #5",
-   "kind": "town",
-   "px": 8809.5,
-   "py": 7203,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Sissipahaw-Shakori-Eno Town #5"
-  },
-  {
-   "name": "Kawęčʔá·ka·ʔ",
-   "kind": "town",
-   "px": 13054.5,
-   "py": 4645,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Kawęčʔá·ka·ʔ"
-  },
-  {
-   "name": "Čiruʔęhá·ka·ʔ",
-   "kind": "town",
-   "px": 13628,
-   "py": 3627,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Čiruʔęhá·ka·ʔ"
-  },
-  {
-   "name": "Tonnatorah",
-   "kind": "town",
-   "px": 13299.5,
-   "py": 4007,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Tonnatorah"
-  },
-  {
-   "name": "Matoka",
-   "kind": "town",
-   "px": 13331.5,
-   "py": 2665,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Matoka"
-  },
-  {
-   "name": "Appomatuck",
-   "kind": "town",
-   "px": 13494,
-   "py": 2424.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Appomatuck"
-  },
-  {
-   "name": "Weanock",
-   "kind": "town",
-   "px": 13910.5,
-   "py": 2285,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Weanock"
-  },
-  {
-   "name": "Weanock",
-   "kind": "town",
-   "px": 14329.5,
-   "py": 2413,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Weanock  copy"
-  },
-  {
-   "name": "Village",
-   "kind": "town",
-   "px": 13505.5,
-   "py": 2585.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Village  copy 3"
-  },
-  {
-   "name": "Village",
-   "kind": "town",
-   "px": 13816.5,
-   "py": 2275.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Village  copy 7"
-  },
-  {
-   "name": "Village",
-   "kind": "town",
-   "px": 13578.5,
-   "py": 2365.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Village  copy 6"
-  },
-  {
-   "name": "Village",
-   "kind": "town",
-   "px": 14268.5,
-   "py": 2349.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Village  copy 5"
-  },
-  {
-   "name": "Appocant",
-   "kind": "town",
-   "px": 14362.5,
-   "py": 1848,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Appocant"
-  },
-  {
-   "name": "Village",
-   "kind": "town",
-   "px": 13971.5,
-   "py": 2413.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Village  copy 4"
-  },
-  {
-   "name": "Village",
-   "kind": "town",
-   "px": 13866.5,
-   "py": 2099.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Village"
-  },
-  {
-   "name": "Village",
-   "kind": "town",
-   "px": 13572.5,
-   "py": 2197.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Village  copy 8"
-  },
-  {
-   "name": "Village",
-   "kind": "town",
-   "px": 13482.5,
-   "py": 2183.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Village  copy 9"
-  },
-  {
-   "name": "Village",
-   "kind": "town",
-   "px": 13600.5,
-   "py": 2110.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Village  copy 10"
-  },
-  {
-   "name": "Village",
-   "kind": "town",
-   "px": 13396.5,
-   "py": 1881.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Village  copy 13"
-  },
-  {
-   "name": "Village",
-   "kind": "town",
-   "px": 13407.5,
-   "py": 1825.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Village  copy 14"
-  },
-  {
-   "name": "Arrohateck",
-   "kind": "town",
-   "px": 13518,
-   "py": 2051,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Arrohateck"
-  },
-  {
-   "name": "Village",
-   "kind": "town",
-   "px": 14410.5,
-   "py": 680.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Village  copy 2"
-  },
-  {
-   "name": "Matunsk",
-   "kind": "town",
-   "px": 14081,
-   "py": 1102,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Matunsk"
-  },
-  {
-   "name": "Manaskunt",
-   "kind": "town",
-   "px": 14078.5,
-   "py": 1059,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Manaskunt"
-  },
-  {
-   "name": "Cattachiptico",
-   "kind": "town",
-   "px": 14086,
-   "py": 1001.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Cattachiptico"
-  },
-  {
-   "name": "Youghtanan",
-   "kind": "town",
-   "px": 14017,
-   "py": 1029.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Youghtanan"
-  },
-  {
-   "name": "Washasatiack",
-   "kind": "town",
-   "px": 13906,
-   "py": 844,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Washasatiack"
-  },
-  {
-   "name": "Maskunt",
-   "kind": "town",
-   "px": 13560.5,
-   "py": 730,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Maskunt"
-  },
-  {
-   "name": "Enekent",
-   "kind": "town",
-   "px": 13669.5,
-   "py": 726,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Enekent"
-  },
-  {
-   "name": "Askecack",
-   "kind": "town",
-   "px": 13752,
-   "py": 809,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Askecack"
-  },
-  {
-   "name": "Menoughtass",
-   "kind": "town",
-   "px": 13685,
-   "py": 853.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Menoughtass"
-  },
-  {
-   "name": "Massinacack",
-   "kind": "town",
-   "px": 12213,
-   "py": 1185,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Massinacack"
-  },
-  {
-   "name": "Mowhemcho",
-   "kind": "town",
-   "px": 12527.5,
-   "py": 1386,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Mowhemcho"
-  },
-  {
-   "name": "Askecocack",
-   "kind": "town",
-   "px": 14243,
-   "py": 1050,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Askecocack"
-  },
-  {
-   "name": "Utcustank",
-   "kind": "town",
-   "px": 14430,
-   "py": 762,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Utcustank"
-  },
-  {
-   "name": "Passauncack",
-   "kind": "town",
-   "px": 14314,
-   "py": 585,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Passauncack"
-  },
-  {
-   "name": "Shamapint",
-   "kind": "town",
-   "px": 14358,
-   "py": 1303.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Shamapint"
-  },
-  {
-   "name": "Righkahauck",
-   "kind": "town",
-   "px": 14410,
-   "py": 1337.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Righkahauck"
-  },
-  {
-   "name": "Ronhorak",
-   "kind": "town",
-   "px": 13352,
-   "py": 2718,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Ronhorak"
-  },
-  {
-   "name": "Manks Nessoneicks",
-   "kind": "town",
-   "px": 13210.5,
-   "py": 3401,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Manks Nessoneicks"
-  },
-  {
-   "name": "Ocanawahan",
-   "kind": "town",
-   "px": 10123.5,
-   "py": 4863,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Ocanawahan"
-  },
-  {
-   "name": "Čʰǫ:kitąpʰasu:",
-   "kind": "town",
-   "px": 12095,
-   "py": 4554.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Čʰǫ:kitąpʰasu:"
-  },
-  {
-   "name": "Monise:p",
-   "kind": "town",
-   "px": 11248,
-   "py": 5078.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Monise:p"
-  },
-  {
-   "name": "Tawarra",
-   "kind": "town",
-   "px": 14760.5,
-   "py": 5551.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Tawarra"
-  },
-  {
-   "name": "Tarrara",
-   "kind": "town",
-   "px": 14040.5,
-   "py": 5025.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Tarrara"
-  },
-  {
-   "name": "Unote",
-   "kind": "town",
-   "px": 13531,
-   "py": 4933.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Unote"
-  },
-  {
-   "name": "Neyurhę́hnę",
-   "kind": "town",
-   "px": 12058.5,
-   "py": 9190.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Neyurhę́hnę"
-  },
-  {
-   "name": "Neyuherú·kęʔ",
-   "kind": "town",
-   "px": 12508,
-   "py": 8968.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Neyuherú·kęʔ"
-  },
-  {
-   "name": "Kahtehnuʔá·ka·ʔ",
-   "kind": "town",
-   "px": 13475,
-   "py": 9487,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Kahtehnuʔá·ka·ʔ"
-  },
-  {
-   "name": "Tosneoc",
-   "kind": "town",
-   "px": 12202.5,
-   "py": 8561.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Tosneoc"
-  },
-  {
-   "name": "Nahunta",
-   "kind": "town",
-   "px": 11785,
-   "py": 8771,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Nahunta"
-  },
-  {
-   "name": "Kinęháʔhęʔ",
-   "kind": "town",
-   "px": 12573,
-   "py": 9657,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Kinęháʔhęʔ"
-  },
-  {
-   "name": "Rahsutáʔkye",
-   "kind": "town",
-   "px": 13011.5,
-   "py": 7899.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Rahsutáʔkye"
-  },
-  {
-   "name": "Ooneroy",
-   "kind": "town",
-   "px": 13981,
-   "py": 6749.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Ooneroy"
-  },
-  {
-   "name": "Cheeweo",
-   "kind": "town",
-   "px": 13679.5,
-   "py": 6841,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Cheeweo"
-  },
-  {
-   "name": "Tiwahsá·kye·",
-   "kind": "town",
-   "px": 14042,
-   "py": 7365.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Tiwahsá·kye·"
-  },
-  {
-   "name": "Corutra",
-   "kind": "town",
-   "px": 13667.5,
-   "py": 9577,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Corutra"
-  },
-  {
-   "name": "Coram",
-   "kind": "town",
-   "px": 14367.5,
-   "py": 10118,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Coram"
-  },
-  {
-   "name": "Coerntha",
-   "kind": "town",
-   "px": 13648,
-   "py": 9672,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Coerntha"
-  },
-  {
-   "name": "Pamlico",
-   "kind": "town",
-   "px": 15627,
-   "py": 9430,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Pamlico"
-  },
-  {
-   "name": "Myara'senixkawi",
-   "kind": "town",
-   "px": 14667,
-   "py": 10817.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Myara'senixkawi"
-  },
-  {
-   "name": "Cwareuuoc",
-   "kind": "town",
-   "px": 13678,
-   "py": 11295,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Cwareuuoc"
-  },
-  {
-   "name": "Chatooka",
-   "kind": "town",
-   "px": 14465.5,
-   "py": 10293,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Chatooka"
-  },
-  {
-   "name": "Wą́tiri· (after 1670, before 1700?)",
-   "kind": "town",
-   "px": 6887.5,
-   "py": 8091,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Wą́tiri· (after 1670, before 170"
-  },
-  {
-   "name": "Wą́tiri· (1567)",
-   "kind": "town",
-   "px": 4996.5,
-   "py": 8464,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Wą́tiri· (1567)"
-  },
-  {
-   "name": "I·suwą́re (1567)",
-   "kind": "town",
-   "px": 885,
-   "py": 7875,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "I·suwą́re (1567)"
-  },
-  {
-   "name": "Dátku·",
-   "kind": "town",
-   "px": 1369,
-   "py": 8674,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Dátku·"
-  },
-  {
-   "name": "Ákwa· kurı̨́ʔ",
-   "kind": "town",
-   "px": 2296.5,
-   "py": 7838,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Ákwa· kurı̨́ʔ"
-  },
-  {
-   "name": "Kináʔ ki·",
-   "kind": "town",
-   "px": 2758,
-   "py": 8151,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Kináʔ ki·"
-  },
-  {
-   "name": "Í·suwą",
-   "kind": "town",
-   "px": 2231,
-   "py": 9034.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Í·suwą"
-  },
-  {
-   "name": "Otari",
-   "kind": "town",
-   "px": 2872.5,
-   "py": 9858,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Otari"
-  },
-  {
-   "name": "Wátsa·",
-   "kind": "town",
-   "px": 3407.5,
-   "py": 11022,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Wátsa·"
-  },
-  {
-   "name": "Arachuchi",
-   "kind": "region",
-   "px": 3193,
-   "py": 10857,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 30,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Arachuchi"
-  },
-  {
-   "name": "Sų́ti·re·",
-   "kind": "city",
-   "px": 3015.5,
-   "py": 9952,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 30,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Sų́ti·re·"
-  },
-  {
-   "name": "Kahtéhnu·ʔ",
-   "kind": "town",
-   "px": 11265,
-   "py": 7953,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Kahtéhnu·ʔ"
-  },
-  {
-   "name": "Sissipahaw Town #2",
-   "kind": "town",
-   "px": 8370,
-   "py": 7971,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Sissipahaw  Town #2"
-  },
-  {
-   "name": "Sissipahaw Town #3",
-   "kind": "town",
-   "px": 8595.5,
-   "py": 8347,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Sissipahaw  Town #3"
-  },
-  {
-   "name": "Oto: Nikás Sa:p",
-   "kind": "town",
-   "px": 9092.5,
-   "py": 7917.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Oto:  Nikás Sa:p"
-  },
-  {
-   "name": "Ohsi:pi",
-   "kind": "town",
-   "px": 7309,
-   "py": 6520.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Ohsi:pi"
-  },
-  {
-   "name": "Sissipahaw Town #1",
-   "kind": "town",
-   "px": 7858,
-   "py": 7329,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Sissipahaw  Town #1"
-  },
-  {
-   "name": "Sissipahaw Town C452",
-   "kind": "town",
-   "px": 8195,
-   "py": 7759,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Sissipahaw  Town C452"
-  },
-  {
-   "name": "Keyauwee",
-   "kind": "town",
-   "px": 6146.5,
-   "py": 8009,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Keyauwee"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 9275,
-   "py": 9184,
-   "angle": 44.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 9510,
-   "py": 9348,
-   "angle": 51.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 9710.5,
-   "py": 9655.5,
-   "angle": 71.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 9656.5,
-   "py": 9941.5,
-   "angle": -58.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 9420,
-   "py": 10079.5,
-   "angle": -3.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 9244.5,
-   "py": 10200,
-   "angle": -63.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 9218.5,
-   "py": 10511.5,
-   "angle": -83.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 9431,
-   "py": 10932,
-   "angle": -54.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 9335,
-   "py": 11105.5,
-   "angle": -87.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 9314.5,
-   "py": 11298,
-   "angle": -95.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 9396.5,
-   "py": 11544.5,
-   "angle": 78.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Lumbee",
-   "kind": "water",
-   "px": 8282.5,
-   "py": 11988,
-   "angle": 44.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Lumbee"
-  },
-  {
-   "name": "Lumbee",
-   "kind": "water",
-   "px": 8059.5,
-   "py": 11818,
-   "angle": 44.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Lumbee  copy"
-  },
-  {
-   "name": "Lumbee",
-   "kind": "water",
-   "px": 7903.5,
-   "py": 11695,
-   "angle": 44.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Lumbee  copy 2"
-  },
-  {
-   "name": "Lumbee",
-   "kind": "water",
-   "px": 7837,
-   "py": 11525,
-   "angle": 69.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Lumbee  copy 3"
-  },
-  {
-   "name": "Lumbee",
-   "kind": "water",
-   "px": 7785.5,
-   "py": 11295.5,
-   "angle": -70.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Lumbee  copy 4"
-  },
-  {
-   "name": "Lumbee",
-   "kind": "water",
-   "px": 7791,
-   "py": 11119,
-   "angle": 69.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Lumbee  copy 5"
-  },
-  {
-   "name": "Lumbee",
-   "kind": "water",
-   "px": 7763,
-   "py": 10909,
-   "angle": 69.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Lumbee  copy 6"
-  },
-  {
-   "name": "Lumbee",
-   "kind": "water",
-   "px": 7606,
-   "py": 10713,
-   "angle": 29.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Lumbee  copy 7"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 9596,
-   "py": 11737,
-   "angle": 14.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 9877,
-   "py": 11956,
-   "angle": 14.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 10206,
-   "py": 12142.5,
-   "angle": 74.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 9070.5,
-   "py": 9032,
-   "angle": 22,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 8911.5,
-   "py": 8897.5,
-   "angle": 61.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 8699,
-   "py": 8720.5,
-   "angle": 51,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 8560.5,
-   "py": 8519.5,
-   "angle": 31.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 8309,
-   "py": 8592,
-   "angle": -42,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 8125,
-   "py": 8689.5,
-   "angle": 4.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 7841,
-   "py": 8845,
-   "angle": -16.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 7750.5,
-   "py": 9022.5,
-   "angle": -31.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 7629,
-   "py": 8958.5,
-   "angle": 2.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 7349.5,
-   "py": 9026.5,
-   "angle": 41.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 7153.5,
-   "py": 8997.5,
-   "angle": 8.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 7071.5,
-   "py": 8725.5,
-   "angle": 60.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 6993,
-   "py": 8388.5,
-   "angle": 75.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 6914,
-   "py": 8178,
-   "angle": 73.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 6771.5,
-   "py": 8064,
-   "angle": 10.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 6553,
-   "py": 7916,
-   "angle": 86.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Heighwaree",
-   "kind": "water",
-   "px": 5951.5,
-   "py": 8158.5,
-   "angle": 74.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Heighwaree"
-  },
-  {
-   "name": "Heighwaree",
-   "kind": "water",
-   "px": 5953.5,
-   "py": 7781,
-   "angle": -25.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Heighwaree copy 3"
-  },
-  {
-   "name": "Heighwaree",
-   "kind": "water",
-   "px": 5867.5,
-   "py": 7548.5,
-   "angle": 34.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Heighwaree"
-  },
-  {
-   "name": "Heighwaree",
-   "kind": "water",
-   "px": 5974.5,
-   "py": 8554.5,
-   "angle": 90.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Heighwaree copy"
-  },
-  {
-   "name": "Heighwaree",
-   "kind": "water",
-   "px": 5903.5,
-   "py": 8851.5,
-   "angle": -74.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Heighwaree copy 2"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 6384,
-   "py": 7641,
-   "angle": 86.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 6243.5,
-   "py": 7389.5,
-   "angle": 30.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 2961,
-   "py": 8189,
-   "angle": 30.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú·"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 2762.5,
-   "py": 8062.5,
-   "angle": 50.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 12"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 2580.5,
-   "py": 7830.5,
-   "angle": 50.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 13"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 2653.5,
-   "py": 7938.5,
-   "angle": 50.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 14"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 2136.5,
-   "py": 7855.5,
-   "angle": -19.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 15"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 1957,
-   "py": 7908,
-   "angle": -59.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 16"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 1777,
-   "py": 7980,
-   "angle": 30.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 17"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 1597,
-   "py": 7919.5,
-   "angle": -4.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 18"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 1355,
-   "py": 7934,
-   "angle": 15.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 19"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 1074.5,
-   "py": 7935.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 20"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 875.5,
-   "py": 8073.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 22"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 637.5,
-   "py": 8058.5,
-   "angle": -19.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 23"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 482,
-   "py": 8057,
-   "angle": 8.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 24"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 227.5,
-   "py": 8045,
-   "angle": 30.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 31"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 3096,
-   "py": 8367.5,
-   "angle": 67.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 3148.5,
-   "py": 8628,
-   "angle": -22.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 2"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 3092,
-   "py": 8899,
-   "angle": -59.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 3"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 3123.5,
-   "py": 9109,
-   "angle": -69.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 4"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 3065,
-   "py": 9340,
-   "angle": -29.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 5"
-  },
-  {
-   "name": "Í·suwą <Huppeday>",
-   "kind": "water",
-   "px": 1350.5,
-   "py": 10460,
-   "angle": 51.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą <Huppeday>"
-  },
-  {
-   "name": "Í·suwą <Huppeday>",
-   "kind": "water",
-   "px": 120,
-   "py": 9754,
-   "angle": 56.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą <Huppeday> copy 3"
-  },
-  {
-   "name": "Í·suwą <Huppeday>",
-   "kind": "water",
-   "px": 1611.5,
-   "py": 11178.5,
-   "angle": 76.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą <Huppeday> copy"
-  },
-  {
-   "name": "Í·suwą <Huppeday>",
-   "kind": "water",
-   "px": 1645.5,
-   "py": 11502.5,
-   "angle": 81.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą <Huppeday> copy 2"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 3134,
-   "py": 9408,
-   "angle": 20.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 6"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 3105.5,
-   "py": 9473.5,
-   "angle": -9.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 7"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 2988,
-   "py": 9615.5,
-   "angle": -59.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú·"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 2934.5,
-   "py": 9786.5,
-   "angle": -94.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 8"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 2962.5,
-   "py": 10034.5,
-   "angle": -94.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 9"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 2835.5,
-   "py": 10210,
-   "angle": -49.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 10"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 2812,
-   "py": 10420.5,
-   "angle": -69.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 11"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 2868.5,
-   "py": 10621,
-   "angle": 57.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 25"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 3053,
-   "py": 10768,
-   "angle": 32.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 26"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 3211,
-   "py": 10893,
-   "angle": 20.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 27"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 3331.5,
-   "py": 11095.5,
-   "angle": 90.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 28"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 3316,
-   "py": 11308.5,
-   "angle": -29.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 29"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 3343,
-   "py": 11518.5,
-   "angle": -89.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 30"
-  },
-  {
-   "name": "Aramanchy",
-   "kind": "water",
-   "px": 7695,
-   "py": 7064,
-   "angle": 21,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Aramanchy"
-  },
-  {
-   "name": "Isiasepihiyemani:",
-   "kind": "water",
-   "px": 8491.5,
-   "py": 8101,
-   "angle": 53,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Isiasepihiyemani:"
-  },
-  {
-   "name": "Isiasepihiyemani:",
-   "kind": "water",
-   "px": 8074,
-   "py": 7615,
-   "angle": 78,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Isiasepihiyemani:"
-  },
-  {
-   "name": "Isiasepihiyemani:",
-   "kind": "water",
-   "px": 7775.5,
-   "py": 7177.5,
-   "angle": 68,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Isiasepihiyemani:"
-  },
-  {
-   "name": "Isiasepihiyemani:",
-   "kind": "water",
-   "px": 7669,
-   "py": 6749.5,
-   "angle": 46,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Isiasepihiyemani:"
-  },
-  {
-   "name": "Isiasepihiyemani:",
-   "kind": "water",
-   "px": 7262,
-   "py": 6435.5,
-   "angle": 46,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Isiasepihiyemani:"
-  },
-  {
-   "name": "Isiasepihiyemani:",
-   "kind": "water",
-   "px": 6829,
-   "py": 6160.5,
-   "angle": 16,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Isiasepihiyemani:"
-  },
-  {
-   "name": "Isiasepihiyemani:",
-   "kind": "water",
-   "px": 6358.5,
-   "py": 6239,
-   "angle": -4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Isiasepihiyemani:"
-  },
-  {
-   "name": "Isiasepihiyemani:",
-   "kind": "water",
-   "px": 5936.5,
-   "py": 6423,
-   "angle": -34,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Isiasepihiyemani:"
-  },
-  {
-   "name": "Aramanchy",
-   "kind": "water",
-   "px": 7463.5,
-   "py": 7021,
-   "angle": 9.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Aramanchy"
-  },
-  {
-   "name": "Hiḳaatmani:",
-   "kind": "water",
-   "px": 8397,
-   "py": 5435.5,
-   "angle": -13,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Hiḳaatmani:"
-  },
-  {
-   "name": "Hiḳaatmani:",
-   "kind": "water",
-   "px": 8279,
-   "py": 5592.5,
-   "angle": -88.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Hiḳaatmani:"
-  },
-  {
-   "name": "Hiḳaatmani:",
-   "kind": "water",
-   "px": 8005.5,
-   "py": 6112,
-   "angle": -18.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Hiḳaatmani:"
-  },
-  {
-   "name": "Hiḳaatmani:",
-   "kind": "water",
-   "px": 8166,
-   "py": 5964.5,
-   "angle": -61.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Hiḳaatmani:"
-  },
-  {
-   "name": "Hiḳaatmani:",
-   "kind": "water",
-   "px": 8206,
-   "py": 5814.5,
-   "angle": -88.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Hiḳaatmani:"
-  },
-  {
-   "name": "Hiḳaatmani:",
-   "kind": "water",
-   "px": 8685.5,
-   "py": 5296.5,
-   "angle": -27.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Hiḳaatmani:"
-  },
-  {
-   "name": "Hiḳaatmani:",
-   "kind": "water",
-   "px": 9012.5,
-   "py": 5112.5,
-   "angle": -44.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Hiḳaatmani:"
-  },
-  {
-   "name": "Hiḳaatmani:",
-   "kind": "water",
-   "px": 9188.5,
-   "py": 4924.5,
-   "angle": 19.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Hiḳaatmani:"
-  },
-  {
-   "name": "Hiḳaatmani:",
-   "kind": "water",
-   "px": 9455,
-   "py": 4764.5,
-   "angle": -32.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Hiḳaatmani:"
-  },
-  {
-   "name": "Tewahomani:",
-   "kind": "water",
-   "px": 9667,
-   "py": 4756.5,
-   "angle": -66.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Tewahomani:"
-  },
-  {
-   "name": "Aramanchy",
-   "kind": "water",
-   "px": 7240,
-   "py": 6978.5,
-   "angle": 13.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Aramanchy  copy 2"
-  },
-  {
-   "name": "Aramanchy",
-   "kind": "water",
-   "px": 7023,
-   "py": 7041,
-   "angle": -35.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Aramanchy"
-  },
-  {
-   "name": "Aramanchy",
-   "kind": "water",
-   "px": 6854,
-   "py": 7226.5,
-   "angle": -47.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Aramanchy"
-  },
-  {
-   "name": "Aramanchy",
-   "kind": "water",
-   "px": 6706,
-   "py": 7289,
-   "angle": 45.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Aramanchy  copy 3"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 6120,
-   "py": 7227.5,
-   "angle": 45.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Kisapǫ́:namani:",
-   "kind": "water",
-   "px": 6007,
-   "py": 7137,
-   "angle": 13.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kisapǫ́:namani:"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 9499,
-   "py": 6947,
-   "angle": 49.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 9699,
-   "py": 7085.5,
-   "angle": -6.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 9852,
-   "py": 7191,
-   "angle": 54.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 9992,
-   "py": 7291,
-   "angle": 17.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 10123.5,
-   "py": 7521,
-   "angle": 57.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 10146,
-   "py": 7954.5,
-   "angle": 94.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 10286,
-   "py": 8128,
-   "angle": 4.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 10497,
-   "py": 8358,
-   "angle": 47.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 11312.5,
-   "py": 7470.5,
-   "angle": 75.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 11486.5,
-   "py": 7551.5,
-   "angle": -27,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 11193.5,
-   "py": 7381.5,
-   "angle": 30,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 5"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 11067,
-   "py": 7259,
-   "angle": 79.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 6"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 10983.5,
-   "py": 7107.5,
-   "angle": 56.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 9979,
-   "py": 6447.5,
-   "angle": -8.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 10248,
-   "py": 6494,
-   "angle": 30.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 10"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 10533,
-   "py": 6561,
-   "angle": 30.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 11"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 10843.5,
-   "py": 6799,
-   "angle": 43.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 12"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 9774,
-   "py": 6251,
-   "angle": 51.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 7"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 9567,
-   "py": 6059,
-   "angle": 31.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 8"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 9416,
-   "py": 5857,
-   "angle": 18.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 9"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 11633.5,
-   "py": 7575.5,
-   "angle": -2.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 2"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 11768.5,
-   "py": 7688.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 3"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 12000.5,
-   "py": 7635.5,
-   "angle": -51.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 12219.5,
-   "py": 7344.5,
-   "angle": -91.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 12544.5,
-   "py": 7272,
-   "angle": 98.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 12800.5,
-   "py": 7335,
-   "angle": -41.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 13009.5,
-   "py": 7396.5,
-   "angle": -1.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 4"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 13158.5,
-   "py": 7452.5,
-   "angle": 28.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 13"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 13066,
-   "py": 7587.5,
-   "angle": 73.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 14"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 13032,
-   "py": 7743,
-   "angle": -81.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 13103.5,
-   "py": 7982.5,
-   "angle": 38.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 15"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 13182.5,
-   "py": 8186.5,
-   "angle": 65.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 16"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 13344.5,
-   "py": 8396.5,
-   "angle": 5.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 17"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 13691,
-   "py": 8562.5,
-   "angle": 30.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo"
-  },
-  {
-   "name": "Torpœo",
-   "kind": "water",
-   "px": 13889.5,
-   "py": 8561.5,
-   "angle": -31.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Torpœo  copy 19"
-  },
-  {
-   "name": "Neyuherú·kęʔkì:nęʔ",
-   "kind": "water",
-   "px": 10715.5,
-   "py": 8526,
-   "angle": 39.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì:nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 10631.5,
-   "py": 8974.5,
-   "angle": 80.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 10739.5,
-   "py": 8794,
-   "angle": -49.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 10779.5,
-   "py": 9178,
-   "angle": 12.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 11067.5,
-   "py": 9380,
-   "angle": 12.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Abescaru",
-   "kind": "water",
-   "px": 11683,
-   "py": 10037.5,
-   "angle": 12.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Abescaru"
-  },
-  {
-   "name": "Ucreut",
-   "kind": "water",
-   "px": 11927,
-   "py": 10031.5,
-   "angle": -23.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Ucreut"
-  },
-  {
-   "name": "Ununteh",
-   "kind": "water",
-   "px": 12238,
-   "py": 10271.5,
-   "angle": -38.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Ununteh"
-  },
-  {
-   "name": "Cotehasky",
-   "kind": "water",
-   "px": 12153,
-   "py": 10425.5,
-   "angle": 18.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Cotehasky"
-  },
-  {
-   "name": "Otasque",
-   "kind": "water",
-   "px": 12082.5,
-   "py": 10566.5,
-   "angle": 18.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Otasque"
-  },
-  {
-   "name": "Otasque",
-   "kind": "water",
-   "px": 11816.5,
-   "py": 10497.5,
-   "angle": 18.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Otasque copy"
-  },
-  {
-   "name": "Otasque",
-   "kind": "water",
-   "px": 11608,
-   "py": 10386.5,
-   "angle": 35,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Otasque copy 2"
-  },
-  {
-   "name": "Otasque",
-   "kind": "water",
-   "px": 11384,
-   "py": 10257.5,
-   "angle": 35,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Otasque copy 3"
-  },
-  {
-   "name": "Otasque",
-   "kind": "water",
-   "px": 11264,
-   "py": 10092.5,
-   "angle": 35,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Otasque copy 4"
-  },
-  {
-   "name": "Lanatta",
-   "kind": "water",
-   "px": 12176.5,
-   "py": 10758,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Lanatta"
-  },
-  {
-   "name": "Anaschun",
-   "kind": "water",
-   "px": 11740.5,
-   "py": 10010,
-   "angle": 58.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Anaschun"
-  },
-  {
-   "name": "Scarionteh",
-   "kind": "water",
-   "px": 12102.5,
-   "py": 10163.5,
-   "angle": 58.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Scarionteh"
-  },
-  {
-   "name": "Scarionteh",
-   "kind": "water",
-   "px": 11987.5,
-   "py": 9995.5,
-   "angle": 58.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Scarionteh copy"
-  },
-  {
-   "name": "Nahungnare",
-   "kind": "water",
-   "px": 11885,
-   "py": 10068.5,
-   "angle": -71.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Nahungnare"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 11522,
-   "py": 9365,
-   "angle": 9.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 11778.5,
-   "py": 9548,
-   "angle": 44.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 12166,
-   "py": 9902.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 12621,
-   "py": 9907.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 13082.5,
-   "py": 9797,
-   "angle": -40.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ  copy"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 13363.5,
-   "py": 9519,
-   "angle": -9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 13782,
-   "py": 9656.5,
-   "angle": 54,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ  copy 3"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 14204.5,
-   "py": 9936.5,
-   "angle": 27,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ  copy 4"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 14516.5,
-   "py": 10264.5,
-   "angle": 52,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 14724,
-   "py": 10594,
-   "angle": 47,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Neyuherú·kęʔkì·nęʔ",
-   "kind": "water",
-   "px": 15078,
-   "py": 10854,
-   "angle": 27,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Neyuherú·kęʔkì·nęʔ"
-  },
-  {
-   "name": "Weetock",
-   "kind": "water",
-   "px": 14294,
-   "py": 11697.5,
-   "angle": 54.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Weetock"
-  },
-  {
-   "name": "Weetock",
-   "kind": "water",
-   "px": 14101.5,
-   "py": 11437.5,
-   "angle": 34.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Weetock"
-  },
-  {
-   "name": "Weetock",
-   "kind": "water",
-   "px": 13988.5,
-   "py": 11148,
-   "angle": 54.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 17,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Weetock"
-  },
-  {
-   "name": "Allibay",
-   "kind": "water",
-   "px": 9366,
-   "py": 6913,
-   "angle": -22.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Allibay"
-  },
-  {
-   "name": "Wadcush",
-   "kind": "water",
-   "px": 8319,
-   "py": 6823,
-   "angle": -12.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Wadcush"
-  },
-  {
-   "name": "Ohįpamani:",
-   "kind": "water",
-   "px": 10049.5,
-   "py": 5142,
-   "angle": -27.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Ohįpamani:"
-  },
-  {
-   "name": "Ohįpamani:",
-   "kind": "water",
-   "px": 10216.5,
-   "py": 5051,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Ohįpamani:"
-  },
-  {
-   "name": "Yapatoko",
-   "kind": "water",
-   "px": 10223.5,
-   "py": 5161,
-   "angle": -79.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Yapatoko"
-  },
-  {
-   "name": "Ohįpamani:",
-   "kind": "water",
-   "px": 9898.5,
-   "py": 5310.5,
-   "angle": -85.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Ohįpamani:"
-  },
-  {
-   "name": "mąsamani:",
-   "kind": "water",
-   "px": 10605,
-   "py": 4876,
-   "angle": 59.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "mąsamani:"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 11002,
-   "py": 4950,
-   "angle": 16.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 10240,
-   "py": 4950.5,
-   "angle": 16.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 9952.5,
-   "py": 4754.5,
-   "angle": 26.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 9760,
-   "py": 4545,
-   "angle": 56.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke  copy"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 9763,
-   "py": 4057,
-   "angle": 66.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke  copy 10"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 10696.5,
-   "py": 5076.5,
-   "angle": 4.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke  copy 2"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 11431.5,
-   "py": 5151.5,
-   "angle": -6.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke  copy 3"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 11765.5,
-   "py": 5281.5,
-   "angle": -6.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke  copy 5"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 12128.5,
-   "py": 5308,
-   "angle": 6.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke  copy 6"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 12380,
-   "py": 5377,
-   "angle": 31.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke  copy 7"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 12778.5,
-   "py": 5462,
-   "angle": 71.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 13517.5,
-   "py": 6313,
-   "angle": -74.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 13775,
-   "py": 6532.5,
-   "angle": 15.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke  copy 12"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 13858.5,
-   "py": 6783.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke  copy 13"
-  },
-  {
-   "name": "Kesiah",
-   "kind": "water",
-   "px": 14294.5,
-   "py": 6714,
-   "angle": 47.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kesiah"
-  },
-  {
-   "name": "Kesiah",
-   "kind": "water",
-   "px": 14094.5,
-   "py": 6549,
-   "angle": 47.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kesiah copy"
-  },
-  {
-   "name": "Weecaunse",
-   "kind": "water",
-   "px": 14204.5,
-   "py": 6129.5,
-   "angle": 32.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Weecaunse"
-  },
-  {
-   "name": "Weecaunse",
-   "kind": "water",
-   "px": 13964.5,
-   "py": 6239.5,
-   "angle": -37.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Weecaunse copy"
-  },
-  {
-   "name": "Catawhusky",
-   "kind": "water",
-   "px": 13958,
-   "py": 6083.5,
-   "angle": -7.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Catawhusky"
-  },
-  {
-   "name": "Catawhusky",
-   "kind": "water",
-   "px": 14177,
-   "py": 5947.5,
-   "angle": -29.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Catawhusky copy"
-  },
-  {
-   "name": "Catawhusky",
-   "kind": "water",
-   "px": 14403,
-   "py": 5914,
-   "angle": -69.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Catawhusky copy 2"
-  },
-  {
-   "name": "Potocasy",
-   "kind": "water",
-   "px": 14382.5,
-   "py": 5808,
-   "angle": 20.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Potocasy"
-  },
-  {
-   "name": "Potocasy",
-   "kind": "water",
-   "px": 14145.5,
-   "py": 5797.5,
-   "angle": 27.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Potocasy copy"
-  },
-  {
-   "name": "Potocasy",
-   "kind": "water",
-   "px": 13921,
-   "py": 5783,
-   "angle": 13.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Potocasy copy 2"
-  },
-  {
-   "name": "Potocasy",
-   "kind": "water",
-   "px": 13680.5,
-   "py": 5714,
-   "angle": -14.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Potocasy copy 3"
-  },
-  {
-   "name": "Weecaunse",
-   "kind": "water",
-   "px": 14392,
-   "py": 6130.5,
-   "angle": -12.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Weecaunse copy 2"
-  },
-  {
-   "name": "Kesiah",
-   "kind": "water",
-   "px": 13950.5,
-   "py": 6462.5,
-   "angle": -22.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kesiah copy 2"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 13262,
-   "py": 5984,
-   "angle": -18.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke  copy 9"
-  },
-  {
-   "name": "Konentcheneke",
-   "kind": "water",
-   "px": 12996,
-   "py": 5826.5,
-   "angle": -38.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Konentcheneke  copy 11"
-  },
-  {
-   "name": "Quountka",
-   "kind": "water",
-   "px": 12923,
-   "py": 5982.5,
-   "angle": -19.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Quountka"
-  },
-  {
-   "name": "Quountka",
-   "kind": "water",
-   "px": 12806,
-   "py": 5918.5,
-   "angle": 20.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Quountka copy"
-  },
-  {
-   "name": "Quountka",
-   "kind": "water",
-   "px": 12680,
-   "py": 5799,
-   "angle": 41.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Quountka copy 2"
-  },
-  {
-   "name": "Quountka",
-   "kind": "water",
-   "px": 12518.5,
-   "py": 5625,
-   "angle": 41.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Quountka copy 3"
-  },
-  {
-   "name": "Wikokwǫi",
-   "kind": "water",
-   "px": 12434.5,
-   "py": 3773.5,
-   "angle": 16.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Wikokwǫi"
-  },
-  {
-   "name": "Wikokwǫi",
-   "kind": "water",
-   "px": 12259.5,
-   "py": 3783.5,
-   "angle": -51.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Wikokwǫi"
-  },
-  {
-   "name": "Wikokwǫi",
-   "kind": "water",
-   "px": 11984.5,
-   "py": 3784.5,
-   "angle": -5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Wikokwǫi"
-  },
-  {
-   "name": "Wikokwǫi",
-   "kind": "water",
-   "px": 11733.5,
-   "py": 3790.5,
-   "angle": -5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Wikokwǫi"
-  },
-  {
-   "name": "Allibay",
-   "kind": "water",
-   "px": 9268.5,
-   "py": 6941,
-   "angle": -22.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Allibay  copy"
-  },
-  {
-   "name": "Allibay",
-   "kind": "water",
-   "px": 9209,
-   "py": 7016,
-   "angle": -55.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Allibay  copy 2"
-  },
-  {
-   "name": "Ajusher",
-   "kind": "city",
-   "px": 9160,
-   "py": 7066,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 30,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Ajusher"
-  },
-  {
-   "name": "Ucouhnerunt",
-   "kind": "city",
-   "px": 13559.5,
-   "py": 8532,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 28,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Ucouhnerunt"
-  },
-  {
-   "name": "Pakwacan",
-   "kind": "city",
-   "px": 13445,
-   "py": 1610,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 30,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Pakwacan"
-  },
-  {
-   "name": "Kaʔtéhraʔθ",
-   "kind": "city",
-   "px": 9841.5,
-   "py": 7925,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 30,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Kaʔtéhraʔθ"
-  }
- ]
+  "source": "tsenacommacah-i-suwa-huppeday",
+  "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/tsenacommacah-i-suwa-huppeday.json and re-run",
+  "added": "2026-12-09T05:00:06Z",
+  "image": {
+    "file": "sources/indigenous-place-names-2026-12-08/Tsenacommacah-í·suwą huppeday (16) (4) (5).psd",
+    "sha256": "4815be5e9d4d71c3039141b3c64fd4e59b267abf7dea4eaff1eaee27818ab94d",
+    "width": 15800,
+    "height": 12500
+  },
+  "controlPoints": [
+    {
+      "label": "I-95 × VA-30, Doswell, VA (road crossing; coords from OSM geometry)",
+      "px": 13305,
+      "py": 400,
+      "lat": 37.8454,
+      "lon": -77.4524,
+      "note": "I-95 × VA-30, Doswell, VA (road crossing; coords from OSM geometry)"
+    },
+    {
+      "label": "US-360 × VA-30, Central Garage, VA (road crossing; coords from OSM geometry)",
+      "px": 14238,
+      "py": 783,
+      "lat": 37.7451,
+      "lon": -77.1332,
+      "note": "US-360 × VA-30, Central Garage, VA (road crossing; coords from OSM geometry)"
+    },
+    {
+      "label": "I-295 × I-64, Sandston, VA (road crossing; coords from OSM geometry)",
+      "px": 13835,
+      "py": 1610,
+      "lat": 37.521,
+      "lon": -77.2708,
+      "note": "I-295 × I-64, Sandston, VA (road crossing; coords from OSM geometry)"
+    },
+    {
+      "label": "I-85 × US-58, South Hill, VA (road crossing; coords from OSM geometry)",
+      "px": 11380,
+      "py": 4555,
+      "lat": 36.7134,
+      "lon": -78.1134,
+      "note": "I-85 × US-58, South Hill, VA (road crossing; coords from OSM geometry)"
+    },
+    {
+      "label": "I-95 × I-40, Benson, NC (road crossing; coords from OSM geometry)",
+      "px": 10205,
+      "py": 9327,
+      "lat": 35.3899,
+      "lon": -78.5181,
+      "note": "I-95 × I-40, Benson, NC (road crossing; coords from OSM geometry)"
+    },
+    {
+      "label": "I-95 × NC-211, Lumberton, NC (road crossing; coords from OSM geometry)",
+      "px": 8760,
+      "py": 11965,
+      "lat": 34.6465,
+      "lon": -79.0135,
+      "note": "I-95 × NC-211, Lumberton, NC (road crossing; coords from OSM geometry)"
+    },
+    {
+      "label": "I-77 × I-485, south Charlotte, NC (road crossing; coords from OSM geometry)",
+      "px": 3216,
+      "py": 10264,
+      "lat": 35.1254,
+      "lon": -80.9175,
+      "note": "I-77 × I-485, south Charlotte, NC (road crossing; coords from OSM geometry)"
+    },
+    {
+      "label": "US-74 × US-221, Forest City/Rutherfordton, NC (road crossing; coords from OSM geometry)",
+      "px": 295,
+      "py": 9623,
+      "lat": 35.3077,
+      "lon": -81.9225,
+      "note": "US-74 × US-221, Forest City/Rutherfordton, NC (road crossing; coords from OSM geometry)"
+    },
+    {
+      "label": "I-77 × I-40, Statesville, NC (road crossing; coords from OSM geometry)",
+      "px": 3378,
+      "py": 7824,
+      "lat": 35.8098,
+      "lon": -80.861,
+      "note": "I-77 × I-40, Statesville, NC (road crossing; coords from OSM geometry)"
+    },
+    {
+      "label": "I-95 × US-64, Rocky Mount, NC (road crossing; coords from OSM geometry)",
+      "px": 12061,
+      "py": 7209,
+      "lat": 35.9818,
+      "lon": -77.8768,
+      "note": "I-95 × US-64, Rocky Mount, NC (road crossing; coords from OSM geometry)"
+    },
+    {
+      "label": "NC-24 × NC-58, Cape Carteret, NC (road crossing; coords from OSM geometry)",
+      "px": 14424,
+      "py": 11811,
+      "lat": 34.6887,
+      "lon": -77.0699,
+      "note": "NC-24 × NC-58, Cape Carteret, NC (road crossing; coords from OSM geometry)"
+    }
+  ],
+  "labels": [
+    {
+      "name": "Jomeokee/ Chichilawichi-atlay",
+      "kind": "park",
+      "px": 4380.5,
+      "py": 5882.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25.1,
+        "color": [
+          15,
+          77,
+          15
+        ]
+      },
+      "layer": "Jomeokee/ Chichilawichi-atlay"
+    },
+    {
+      "name": "Shakor",
+      "kind": "town",
+      "px": 8510,
+      "py": 6865,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Shakor"
+    },
+    {
+      "name": "Lower Sauratown",
+      "kind": "town",
+      "px": 6631.5,
+      "py": 5418.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Lower Sauratown"
+    },
+    {
+      "name": "Upper Sauratown",
+      "kind": "town",
+      "px": 5623.5,
+      "py": 6022.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Upper Sauratown"
+    },
+    {
+      "name": "Donnaha Site (1000-1500ad)",
+      "kind": "town",
+      "px": 4597,
+      "py": 6290,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Donnaha Site (1000-1500ad)"
+    },
+    {
+      "name": "Winocke",
+      "kind": "town",
+      "px": 8902.5,
+      "py": 6713,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Winocke"
+    },
+    {
+      "name": "<Ocanawahan> Ǫṭehoaka:",
+      "kind": "town",
+      "px": 8020.5,
+      "py": 6929,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "<Ocanawahan> Ǫṭehoaka:"
+    },
+    {
+      "name": "FRIENDSHIP",
+      "kind": "neighborhood",
+      "px": 9080,
+      "py": 8224,
+      "style": {
+        "font": "Roboto-Bold",
+        "size": 20,
+        "color": [
+          121,
+          121,
+          132
+        ]
+      },
+      "layer": "FRIENDSHIP"
+    },
+    {
+      "name": "Wikokwǫi",
+      "kind": "town",
+      "px": 10026.5,
+      "py": 7353,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Wikokwǫi"
+    },
+    {
+      "name": "Sissipahaw-Shakori-Eno Town #5",
+      "kind": "town",
+      "px": 8809.5,
+      "py": 7203,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Sissipahaw-Shakori-Eno Town #5"
+    },
+    {
+      "name": "Kawęčʔá·ka·ʔ",
+      "kind": "town",
+      "px": 13054.5,
+      "py": 4645,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Kawęčʔá·ka·ʔ"
+    },
+    {
+      "name": "Čiruʔęhá·ka·ʔ",
+      "kind": "town",
+      "px": 13628,
+      "py": 3627,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Čiruʔęhá·ka·ʔ"
+    },
+    {
+      "name": "Tonnatorah",
+      "kind": "town",
+      "px": 13299.5,
+      "py": 4007,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Tonnatorah"
+    },
+    {
+      "name": "Matoka",
+      "kind": "town",
+      "px": 13331.5,
+      "py": 2665,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Matoka"
+    },
+    {
+      "name": "Appomatuck",
+      "kind": "town",
+      "px": 13494,
+      "py": 2424.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Appomatuck"
+    },
+    {
+      "name": "Weanock",
+      "kind": "town",
+      "px": 13910.5,
+      "py": 2285,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Weanock"
+    },
+    {
+      "name": "Weanock",
+      "kind": "town",
+      "px": 14329.5,
+      "py": 2413,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Weanock  copy"
+    },
+    {
+      "name": "Village",
+      "kind": "town",
+      "px": 13505.5,
+      "py": 2585.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Village  copy 3"
+    },
+    {
+      "name": "Village",
+      "kind": "town",
+      "px": 13816.5,
+      "py": 2275.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Village  copy 7"
+    },
+    {
+      "name": "Village",
+      "kind": "town",
+      "px": 13578.5,
+      "py": 2365.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Village  copy 6"
+    },
+    {
+      "name": "Village",
+      "kind": "town",
+      "px": 14268.5,
+      "py": 2349.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Village  copy 5"
+    },
+    {
+      "name": "Appocant",
+      "kind": "town",
+      "px": 14362.5,
+      "py": 1848,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Appocant"
+    },
+    {
+      "name": "Village",
+      "kind": "town",
+      "px": 13971.5,
+      "py": 2413.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Village  copy 4"
+    },
+    {
+      "name": "Village",
+      "kind": "town",
+      "px": 13866.5,
+      "py": 2099.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Village"
+    },
+    {
+      "name": "Village",
+      "kind": "town",
+      "px": 13572.5,
+      "py": 2197.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Village  copy 8"
+    },
+    {
+      "name": "Village",
+      "kind": "town",
+      "px": 13482.5,
+      "py": 2183.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Village  copy 9"
+    },
+    {
+      "name": "Village",
+      "kind": "town",
+      "px": 13600.5,
+      "py": 2110.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Village  copy 10"
+    },
+    {
+      "name": "Village",
+      "kind": "town",
+      "px": 13396.5,
+      "py": 1881.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Village  copy 13"
+    },
+    {
+      "name": "Village",
+      "kind": "town",
+      "px": 13407.5,
+      "py": 1825.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Village  copy 14"
+    },
+    {
+      "name": "Arrohateck",
+      "kind": "town",
+      "px": 13518,
+      "py": 2051,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Arrohateck"
+    },
+    {
+      "name": "Village",
+      "kind": "town",
+      "px": 14410.5,
+      "py": 680.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Village  copy 2"
+    },
+    {
+      "name": "Matunsk",
+      "kind": "town",
+      "px": 14081,
+      "py": 1102,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Matunsk"
+    },
+    {
+      "name": "Manaskunt",
+      "kind": "town",
+      "px": 14078.5,
+      "py": 1059,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Manaskunt"
+    },
+    {
+      "name": "Cattachiptico",
+      "kind": "town",
+      "px": 14086,
+      "py": 1001.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Cattachiptico"
+    },
+    {
+      "name": "Youghtanan",
+      "kind": "town",
+      "px": 14017,
+      "py": 1029.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Youghtanan"
+    },
+    {
+      "name": "Washasatiack",
+      "kind": "town",
+      "px": 13906,
+      "py": 844,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Washasatiack"
+    },
+    {
+      "name": "Maskunt",
+      "kind": "town",
+      "px": 13560.5,
+      "py": 730,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Maskunt"
+    },
+    {
+      "name": "Enekent",
+      "kind": "town",
+      "px": 13669.5,
+      "py": 726,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Enekent"
+    },
+    {
+      "name": "Askecack",
+      "kind": "town",
+      "px": 13752,
+      "py": 809,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Askecack"
+    },
+    {
+      "name": "Menoughtass",
+      "kind": "town",
+      "px": 13685,
+      "py": 853.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Menoughtass"
+    },
+    {
+      "name": "Massinacack",
+      "kind": "town",
+      "px": 12213,
+      "py": 1185,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Massinacack"
+    },
+    {
+      "name": "Mowhemcho",
+      "kind": "town",
+      "px": 12527.5,
+      "py": 1386,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Mowhemcho"
+    },
+    {
+      "name": "Askecocack",
+      "kind": "town",
+      "px": 14243,
+      "py": 1050,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Askecocack"
+    },
+    {
+      "name": "Utcustank",
+      "kind": "town",
+      "px": 14430,
+      "py": 762,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Utcustank"
+    },
+    {
+      "name": "Passauncack",
+      "kind": "town",
+      "px": 14314,
+      "py": 585,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Passauncack"
+    },
+    {
+      "name": "Shamapint",
+      "kind": "town",
+      "px": 14358,
+      "py": 1303.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Shamapint"
+    },
+    {
+      "name": "Righkahauck",
+      "kind": "town",
+      "px": 14410,
+      "py": 1337.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Righkahauck"
+    },
+    {
+      "name": "Ronhorak",
+      "kind": "town",
+      "px": 13352,
+      "py": 2718,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Ronhorak"
+    },
+    {
+      "name": "Manks Nessoneicks",
+      "kind": "town",
+      "px": 13210.5,
+      "py": 3401,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Manks Nessoneicks"
+    },
+    {
+      "name": "Ocanawahan",
+      "kind": "town",
+      "px": 10123.5,
+      "py": 4863,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Ocanawahan"
+    },
+    {
+      "name": "Čʰǫ:kitąpʰasu:",
+      "kind": "town",
+      "px": 12095,
+      "py": 4554.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Čʰǫ:kitąpʰasu:"
+    },
+    {
+      "name": "Monise:p",
+      "kind": "town",
+      "px": 11248,
+      "py": 5078.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Monise:p"
+    },
+    {
+      "name": "Tawarra",
+      "kind": "town",
+      "px": 14760.5,
+      "py": 5551.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Tawarra"
+    },
+    {
+      "name": "Tarrara",
+      "kind": "town",
+      "px": 14040.5,
+      "py": 5025.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Tarrara"
+    },
+    {
+      "name": "Unote",
+      "kind": "town",
+      "px": 13531,
+      "py": 4933.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Unote"
+    },
+    {
+      "name": "Neyurhę́hnę",
+      "kind": "town",
+      "px": 12058.5,
+      "py": 9190.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Neyurhę́hnę"
+    },
+    {
+      "name": "Neyuherú·kęʔ",
+      "kind": "town",
+      "px": 12508,
+      "py": 8968.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Neyuherú·kęʔ"
+    },
+    {
+      "name": "Kahtehnuʔá·ka·ʔ",
+      "kind": "town",
+      "px": 13475,
+      "py": 9487,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Kahtehnuʔá·ka·ʔ"
+    },
+    {
+      "name": "Tosneoc",
+      "kind": "town",
+      "px": 12202.5,
+      "py": 8561.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Tosneoc"
+    },
+    {
+      "name": "Nahunta",
+      "kind": "town",
+      "px": 11785,
+      "py": 8771,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Nahunta"
+    },
+    {
+      "name": "Kinęháʔhęʔ",
+      "kind": "town",
+      "px": 12573,
+      "py": 9657,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Kinęháʔhęʔ"
+    },
+    {
+      "name": "Rahsutáʔkye",
+      "kind": "town",
+      "px": 13011.5,
+      "py": 7899.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Rahsutáʔkye"
+    },
+    {
+      "name": "Ooneroy",
+      "kind": "town",
+      "px": 13981,
+      "py": 6749.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Ooneroy"
+    },
+    {
+      "name": "Cheeweo",
+      "kind": "town",
+      "px": 13679.5,
+      "py": 6841,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Cheeweo"
+    },
+    {
+      "name": "Tiwahsá·kye·",
+      "kind": "town",
+      "px": 14042,
+      "py": 7365.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Tiwahsá·kye·"
+    },
+    {
+      "name": "Corutra",
+      "kind": "town",
+      "px": 13667.5,
+      "py": 9577,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Corutra"
+    },
+    {
+      "name": "Coram",
+      "kind": "town",
+      "px": 14367.5,
+      "py": 10118,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Coram"
+    },
+    {
+      "name": "Coerntha",
+      "kind": "town",
+      "px": 13648,
+      "py": 9672,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Coerntha"
+    },
+    {
+      "name": "Myara'senixkawi",
+      "kind": "town",
+      "px": 14667,
+      "py": 10817.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Myara'senixkawi"
+    },
+    {
+      "name": "Cwareuuoc",
+      "kind": "town",
+      "px": 13678,
+      "py": 11295,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Cwareuuoc"
+    },
+    {
+      "name": "Chatooka",
+      "kind": "town",
+      "px": 14465.5,
+      "py": 10293,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Chatooka"
+    },
+    {
+      "name": "Wą́tiri· (after 1670, before 1700?)",
+      "kind": "town",
+      "px": 6887.5,
+      "py": 8091,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Wą́tiri· (after 1670, before 170"
+    },
+    {
+      "name": "Wą́tiri· (1567)",
+      "kind": "town",
+      "px": 4996.5,
+      "py": 8464,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Wą́tiri· (1567)"
+    },
+    {
+      "name": "I·suwą́re (1567)",
+      "kind": "town",
+      "px": 885,
+      "py": 7875,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "I·suwą́re (1567)"
+    },
+    {
+      "name": "Dátku·",
+      "kind": "town",
+      "px": 1369,
+      "py": 8674,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Dátku·"
+    },
+    {
+      "name": "Ákwa· kurı̨́ʔ",
+      "kind": "town",
+      "px": 2296.5,
+      "py": 7838,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Ákwa· kurı̨́ʔ"
+    },
+    {
+      "name": "Kináʔ ki·",
+      "kind": "town",
+      "px": 2758,
+      "py": 8151,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Kináʔ ki·"
+    },
+    {
+      "name": "Í·suwą",
+      "kind": "town",
+      "px": 2231,
+      "py": 9034.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Í·suwą"
+    },
+    {
+      "name": "Otari",
+      "kind": "town",
+      "px": 2872.5,
+      "py": 9858,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Otari"
+    },
+    {
+      "name": "Wátsa·",
+      "kind": "town",
+      "px": 3407.5,
+      "py": 11022,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Wátsa·"
+    },
+    {
+      "name": "Arachuchi",
+      "kind": "region",
+      "px": 3193,
+      "py": 10857,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 30,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Arachuchi"
+    },
+    {
+      "name": "Sų́ti·re·",
+      "kind": "city",
+      "px": 3015.5,
+      "py": 9952,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 30,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Sų́ti·re·"
+    },
+    {
+      "name": "Kahtéhnu·ʔ",
+      "kind": "town",
+      "px": 11265,
+      "py": 7953,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Kahtéhnu·ʔ"
+    },
+    {
+      "name": "Sissipahaw Town #2",
+      "kind": "town",
+      "px": 8370,
+      "py": 7971,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Sissipahaw  Town #2"
+    },
+    {
+      "name": "Sissipahaw Town #3",
+      "kind": "town",
+      "px": 8595.5,
+      "py": 8347,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Sissipahaw  Town #3"
+    },
+    {
+      "name": "Oto: Nikás Sa:p",
+      "kind": "town",
+      "px": 9092.5,
+      "py": 7917.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Oto:  Nikás Sa:p"
+    },
+    {
+      "name": "Ohsi:pi",
+      "kind": "town",
+      "px": 7309,
+      "py": 6520.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Ohsi:pi"
+    },
+    {
+      "name": "Sissipahaw Town #1",
+      "kind": "town",
+      "px": 7858,
+      "py": 7329,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Sissipahaw  Town #1"
+    },
+    {
+      "name": "Sissipahaw Town C452",
+      "kind": "town",
+      "px": 8195,
+      "py": 7759,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Sissipahaw  Town C452"
+    },
+    {
+      "name": "Keyauwee",
+      "kind": "town",
+      "px": 6146.5,
+      "py": 8009,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Keyauwee"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 9275,
+      "py": 9184,
+      "angle": 44.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 9510,
+      "py": 9348,
+      "angle": 51.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 9710.5,
+      "py": 9655.5,
+      "angle": 71.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 9656.5,
+      "py": 9941.5,
+      "angle": -58.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 9420,
+      "py": 10079.5,
+      "angle": -3.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 9244.5,
+      "py": 10200,
+      "angle": -63.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 9218.5,
+      "py": 10511.5,
+      "angle": -83.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 9431,
+      "py": 10932,
+      "angle": -54.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 9335,
+      "py": 11105.5,
+      "angle": -87.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 9314.5,
+      "py": 11298,
+      "angle": -95.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 9396.5,
+      "py": 11544.5,
+      "angle": 78.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Lumbee",
+      "kind": "water",
+      "px": 8282.5,
+      "py": 11988,
+      "angle": 44.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Lumbee"
+    },
+    {
+      "name": "Lumbee",
+      "kind": "water",
+      "px": 8059.5,
+      "py": 11818,
+      "angle": 44.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Lumbee  copy"
+    },
+    {
+      "name": "Lumbee",
+      "kind": "water",
+      "px": 7903.5,
+      "py": 11695,
+      "angle": 44.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Lumbee  copy 2"
+    },
+    {
+      "name": "Lumbee",
+      "kind": "water",
+      "px": 7837,
+      "py": 11525,
+      "angle": 69.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Lumbee  copy 3"
+    },
+    {
+      "name": "Lumbee",
+      "kind": "water",
+      "px": 7785.5,
+      "py": 11295.5,
+      "angle": -70.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Lumbee  copy 4"
+    },
+    {
+      "name": "Lumbee",
+      "kind": "water",
+      "px": 7791,
+      "py": 11119,
+      "angle": 69.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Lumbee  copy 5"
+    },
+    {
+      "name": "Lumbee",
+      "kind": "water",
+      "px": 7763,
+      "py": 10909,
+      "angle": 69.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Lumbee  copy 6"
+    },
+    {
+      "name": "Lumbee",
+      "kind": "water",
+      "px": 7606,
+      "py": 10713,
+      "angle": 29.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Lumbee  copy 7"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 9596,
+      "py": 11737,
+      "angle": 14.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 9877,
+      "py": 11956,
+      "angle": 14.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 10206,
+      "py": 12142.5,
+      "angle": 74.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 9070.5,
+      "py": 9032,
+      "angle": 22,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 8911.5,
+      "py": 8897.5,
+      "angle": 61.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 8699,
+      "py": 8720.5,
+      "angle": 51,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 8560.5,
+      "py": 8519.5,
+      "angle": 31.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 8309,
+      "py": 8592,
+      "angle": -42,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 8125,
+      "py": 8689.5,
+      "angle": 4.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 7841,
+      "py": 8845,
+      "angle": -16.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 7750.5,
+      "py": 9022.5,
+      "angle": -31.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 7629,
+      "py": 8958.5,
+      "angle": 2.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 7349.5,
+      "py": 9026.5,
+      "angle": 41.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 7153.5,
+      "py": 8997.5,
+      "angle": 8.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 7071.5,
+      "py": 8725.5,
+      "angle": 60.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 6993,
+      "py": 8388.5,
+      "angle": 75.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 6914,
+      "py": 8178,
+      "angle": 73.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 6771.5,
+      "py": 8064,
+      "angle": 10.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 6553,
+      "py": 7916,
+      "angle": 86.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Heighwaree",
+      "kind": "water",
+      "px": 5951.5,
+      "py": 8158.5,
+      "angle": 74.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Heighwaree"
+    },
+    {
+      "name": "Heighwaree",
+      "kind": "water",
+      "px": 5953.5,
+      "py": 7781,
+      "angle": -25.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Heighwaree copy 3"
+    },
+    {
+      "name": "Heighwaree",
+      "kind": "water",
+      "px": 5867.5,
+      "py": 7548.5,
+      "angle": 34.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Heighwaree"
+    },
+    {
+      "name": "Heighwaree",
+      "kind": "water",
+      "px": 5974.5,
+      "py": 8554.5,
+      "angle": 90.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Heighwaree copy"
+    },
+    {
+      "name": "Heighwaree",
+      "kind": "water",
+      "px": 5903.5,
+      "py": 8851.5,
+      "angle": -74.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Heighwaree copy 2"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 6384,
+      "py": 7641,
+      "angle": 86.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 6243.5,
+      "py": 7389.5,
+      "angle": 30.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 2961,
+      "py": 8189,
+      "angle": 30.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú·"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 2762.5,
+      "py": 8062.5,
+      "angle": 50.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 12"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 2580.5,
+      "py": 7830.5,
+      "angle": 50.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 13"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 2653.5,
+      "py": 7938.5,
+      "angle": 50.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 14"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 2136.5,
+      "py": 7855.5,
+      "angle": -19.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 15"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 1957,
+      "py": 7908,
+      "angle": -59.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 16"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 1777,
+      "py": 7980,
+      "angle": 30.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 17"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 1597,
+      "py": 7919.5,
+      "angle": -4.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 18"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 1355,
+      "py": 7934,
+      "angle": 15.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 19"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 1074.5,
+      "py": 7935.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 20"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 875.5,
+      "py": 8073.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 22"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 637.5,
+      "py": 8058.5,
+      "angle": -19.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 23"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 482,
+      "py": 8057,
+      "angle": 8.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 24"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 227.5,
+      "py": 8045,
+      "angle": 30.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 31"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 3096,
+      "py": 8367.5,
+      "angle": 67.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 3148.5,
+      "py": 8628,
+      "angle": -22.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 2"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 3092,
+      "py": 8899,
+      "angle": -59.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 3"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 3123.5,
+      "py": 9109,
+      "angle": -69.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 4"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 3065,
+      "py": 9340,
+      "angle": -29.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 5"
+    },
+    {
+      "name": "Í·suwą <Huppeday>",
+      "kind": "water",
+      "px": 1350.5,
+      "py": 10460,
+      "angle": 51.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą <Huppeday>"
+    },
+    {
+      "name": "Í·suwą <Huppeday>",
+      "kind": "water",
+      "px": 120,
+      "py": 9754,
+      "angle": 56.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą <Huppeday> copy 3"
+    },
+    {
+      "name": "Í·suwą <Huppeday>",
+      "kind": "water",
+      "px": 1611.5,
+      "py": 11178.5,
+      "angle": 76.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą <Huppeday> copy"
+    },
+    {
+      "name": "Í·suwą <Huppeday>",
+      "kind": "water",
+      "px": 1645.5,
+      "py": 11502.5,
+      "angle": 81.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą <Huppeday> copy 2"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 3134,
+      "py": 9408,
+      "angle": 20.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 6"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 3105.5,
+      "py": 9473.5,
+      "angle": -9.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 7"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 2988,
+      "py": 9615.5,
+      "angle": -59.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú·"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 2934.5,
+      "py": 9786.5,
+      "angle": -94.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 8"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 2962.5,
+      "py": 10034.5,
+      "angle": -94.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 9"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 2835.5,
+      "py": 10210,
+      "angle": -49.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 10"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 2812,
+      "py": 10420.5,
+      "angle": -69.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 11"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 2868.5,
+      "py": 10621,
+      "angle": 57.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 25"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 3053,
+      "py": 10768,
+      "angle": 32.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 26"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 3211,
+      "py": 10893,
+      "angle": 20.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 27"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 3331.5,
+      "py": 11095.5,
+      "angle": 90.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 28"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 3316,
+      "py": 11308.5,
+      "angle": -29.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 29"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 3343,
+      "py": 11518.5,
+      "angle": -89.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 30"
+    },
+    {
+      "name": "Aramanchy",
+      "kind": "water",
+      "px": 7695,
+      "py": 7064,
+      "angle": 21,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Aramanchy"
+    },
+    {
+      "name": "Isiasepihiyemani:",
+      "kind": "water",
+      "px": 8491.5,
+      "py": 8101,
+      "angle": 53,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Isiasepihiyemani:"
+    },
+    {
+      "name": "Isiasepihiyemani:",
+      "kind": "water",
+      "px": 8074,
+      "py": 7615,
+      "angle": 78,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Isiasepihiyemani:"
+    },
+    {
+      "name": "Isiasepihiyemani:",
+      "kind": "water",
+      "px": 7775.5,
+      "py": 7177.5,
+      "angle": 68,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Isiasepihiyemani:"
+    },
+    {
+      "name": "Isiasepihiyemani:",
+      "kind": "water",
+      "px": 7669,
+      "py": 6749.5,
+      "angle": 46,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Isiasepihiyemani:"
+    },
+    {
+      "name": "Isiasepihiyemani:",
+      "kind": "water",
+      "px": 7262,
+      "py": 6435.5,
+      "angle": 46,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Isiasepihiyemani:"
+    },
+    {
+      "name": "Isiasepihiyemani:",
+      "kind": "water",
+      "px": 6829,
+      "py": 6160.5,
+      "angle": 16,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Isiasepihiyemani:"
+    },
+    {
+      "name": "Isiasepihiyemani:",
+      "kind": "water",
+      "px": 6358.5,
+      "py": 6239,
+      "angle": -4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Isiasepihiyemani:"
+    },
+    {
+      "name": "Isiasepihiyemani:",
+      "kind": "water",
+      "px": 5936.5,
+      "py": 6423,
+      "angle": -34,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Isiasepihiyemani:"
+    },
+    {
+      "name": "Aramanchy",
+      "kind": "water",
+      "px": 7463.5,
+      "py": 7021,
+      "angle": 9.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Aramanchy"
+    },
+    {
+      "name": "Hiḳaatmani:",
+      "kind": "water",
+      "px": 8397,
+      "py": 5435.5,
+      "angle": -13,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Hiḳaatmani:"
+    },
+    {
+      "name": "Hiḳaatmani:",
+      "kind": "water",
+      "px": 8279,
+      "py": 5592.5,
+      "angle": -88.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Hiḳaatmani:"
+    },
+    {
+      "name": "Hiḳaatmani:",
+      "kind": "water",
+      "px": 8005.5,
+      "py": 6112,
+      "angle": -18.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Hiḳaatmani:"
+    },
+    {
+      "name": "Hiḳaatmani:",
+      "kind": "water",
+      "px": 8166,
+      "py": 5964.5,
+      "angle": -61.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Hiḳaatmani:"
+    },
+    {
+      "name": "Hiḳaatmani:",
+      "kind": "water",
+      "px": 8206,
+      "py": 5814.5,
+      "angle": -88.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Hiḳaatmani:"
+    },
+    {
+      "name": "Hiḳaatmani:",
+      "kind": "water",
+      "px": 8685.5,
+      "py": 5296.5,
+      "angle": -27.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Hiḳaatmani:"
+    },
+    {
+      "name": "Hiḳaatmani:",
+      "kind": "water",
+      "px": 9012.5,
+      "py": 5112.5,
+      "angle": -44.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Hiḳaatmani:"
+    },
+    {
+      "name": "Hiḳaatmani:",
+      "kind": "water",
+      "px": 9188.5,
+      "py": 4924.5,
+      "angle": 19.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Hiḳaatmani:"
+    },
+    {
+      "name": "Hiḳaatmani:",
+      "kind": "water",
+      "px": 9455,
+      "py": 4764.5,
+      "angle": -32.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Hiḳaatmani:"
+    },
+    {
+      "name": "Tewahomani:",
+      "kind": "water",
+      "px": 9667,
+      "py": 4756.5,
+      "angle": -66.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Tewahomani:"
+    },
+    {
+      "name": "Aramanchy",
+      "kind": "water",
+      "px": 7240,
+      "py": 6978.5,
+      "angle": 13.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Aramanchy  copy 2"
+    },
+    {
+      "name": "Aramanchy",
+      "kind": "water",
+      "px": 7023,
+      "py": 7041,
+      "angle": -35.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Aramanchy"
+    },
+    {
+      "name": "Aramanchy",
+      "kind": "water",
+      "px": 6854,
+      "py": 7226.5,
+      "angle": -47.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Aramanchy"
+    },
+    {
+      "name": "Aramanchy",
+      "kind": "water",
+      "px": 6706,
+      "py": 7289,
+      "angle": 45.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Aramanchy  copy 3"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 6120,
+      "py": 7227.5,
+      "angle": 45.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Kisapǫ́:namani:",
+      "kind": "water",
+      "px": 6007,
+      "py": 7137,
+      "angle": 13.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kisapǫ́:namani:"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 9499,
+      "py": 6947,
+      "angle": 49.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 9699,
+      "py": 7085.5,
+      "angle": -6.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 9852,
+      "py": 7191,
+      "angle": 54.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 9992,
+      "py": 7291,
+      "angle": 17.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 10123.5,
+      "py": 7521,
+      "angle": 57.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 10146,
+      "py": 7954.5,
+      "angle": 94.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 10286,
+      "py": 8128,
+      "angle": 4.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 10497,
+      "py": 8358,
+      "angle": 47.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 11312.5,
+      "py": 7470.5,
+      "angle": 75.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 11486.5,
+      "py": 7551.5,
+      "angle": -27,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 11193.5,
+      "py": 7381.5,
+      "angle": 30,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 5"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 11067,
+      "py": 7259,
+      "angle": 79.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 6"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 10983.5,
+      "py": 7107.5,
+      "angle": 56.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 9979,
+      "py": 6447.5,
+      "angle": -8.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 10248,
+      "py": 6494,
+      "angle": 30.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 10"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 10533,
+      "py": 6561,
+      "angle": 30.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 11"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 10843.5,
+      "py": 6799,
+      "angle": 43.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 12"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 9774,
+      "py": 6251,
+      "angle": 51.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 7"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 9567,
+      "py": 6059,
+      "angle": 31.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 8"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 9416,
+      "py": 5857,
+      "angle": 18.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 9"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 11633.5,
+      "py": 7575.5,
+      "angle": -2.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 2"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 11768.5,
+      "py": 7688.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 3"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 12000.5,
+      "py": 7635.5,
+      "angle": -51.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 12219.5,
+      "py": 7344.5,
+      "angle": -91.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 12544.5,
+      "py": 7272,
+      "angle": 98.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 12800.5,
+      "py": 7335,
+      "angle": -41.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 13009.5,
+      "py": 7396.5,
+      "angle": -1.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 4"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 13158.5,
+      "py": 7452.5,
+      "angle": 28.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 13"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 13066,
+      "py": 7587.5,
+      "angle": 73.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 14"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 13032,
+      "py": 7743,
+      "angle": -81.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 13103.5,
+      "py": 7982.5,
+      "angle": 38.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 15"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 13182.5,
+      "py": 8186.5,
+      "angle": 65.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 16"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 13344.5,
+      "py": 8396.5,
+      "angle": 5.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 17"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 13691,
+      "py": 8562.5,
+      "angle": 30.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo"
+    },
+    {
+      "name": "Torpœo",
+      "kind": "water",
+      "px": 13889.5,
+      "py": 8561.5,
+      "angle": -31.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Torpœo  copy 19"
+    },
+    {
+      "name": "Neyuherú·kęʔkì:nęʔ",
+      "kind": "water",
+      "px": 10715.5,
+      "py": 8526,
+      "angle": 39.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì:nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 10631.5,
+      "py": 8974.5,
+      "angle": 80.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 10739.5,
+      "py": 8794,
+      "angle": -49.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 10779.5,
+      "py": 9178,
+      "angle": 12.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 11067.5,
+      "py": 9380,
+      "angle": 12.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Abescaru",
+      "kind": "water",
+      "px": 11683,
+      "py": 10037.5,
+      "angle": 12.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Abescaru"
+    },
+    {
+      "name": "Ucreut",
+      "kind": "water",
+      "px": 11927,
+      "py": 10031.5,
+      "angle": -23.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Ucreut"
+    },
+    {
+      "name": "Ununteh",
+      "kind": "water",
+      "px": 12238,
+      "py": 10271.5,
+      "angle": -38.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Ununteh"
+    },
+    {
+      "name": "Cotehasky",
+      "kind": "water",
+      "px": 12153,
+      "py": 10425.5,
+      "angle": 18.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Cotehasky"
+    },
+    {
+      "name": "Otasque",
+      "kind": "water",
+      "px": 12082.5,
+      "py": 10566.5,
+      "angle": 18.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Otasque"
+    },
+    {
+      "name": "Otasque",
+      "kind": "water",
+      "px": 11816.5,
+      "py": 10497.5,
+      "angle": 18.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Otasque copy"
+    },
+    {
+      "name": "Otasque",
+      "kind": "water",
+      "px": 11608,
+      "py": 10386.5,
+      "angle": 35,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Otasque copy 2"
+    },
+    {
+      "name": "Otasque",
+      "kind": "water",
+      "px": 11384,
+      "py": 10257.5,
+      "angle": 35,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Otasque copy 3"
+    },
+    {
+      "name": "Otasque",
+      "kind": "water",
+      "px": 11264,
+      "py": 10092.5,
+      "angle": 35,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Otasque copy 4"
+    },
+    {
+      "name": "Lanatta",
+      "kind": "water",
+      "px": 12176.5,
+      "py": 10758,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Lanatta"
+    },
+    {
+      "name": "Anaschun",
+      "kind": "water",
+      "px": 11740.5,
+      "py": 10010,
+      "angle": 58.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Anaschun"
+    },
+    {
+      "name": "Scarionteh",
+      "kind": "water",
+      "px": 12102.5,
+      "py": 10163.5,
+      "angle": 58.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Scarionteh"
+    },
+    {
+      "name": "Scarionteh",
+      "kind": "water",
+      "px": 11987.5,
+      "py": 9995.5,
+      "angle": 58.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Scarionteh copy"
+    },
+    {
+      "name": "Nahungnare",
+      "kind": "water",
+      "px": 11885,
+      "py": 10068.5,
+      "angle": -71.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Nahungnare"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 11522,
+      "py": 9365,
+      "angle": 9.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 11778.5,
+      "py": 9548,
+      "angle": 44.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 12166,
+      "py": 9902.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 12621,
+      "py": 9907.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 13082.5,
+      "py": 9797,
+      "angle": -40.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ  copy"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 13363.5,
+      "py": 9519,
+      "angle": -9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 13782,
+      "py": 9656.5,
+      "angle": 54,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ  copy 3"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 14204.5,
+      "py": 9936.5,
+      "angle": 27,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ  copy 4"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 14516.5,
+      "py": 10264.5,
+      "angle": 52,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 14724,
+      "py": 10594,
+      "angle": 47,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Neyuherú·kęʔkì·nęʔ",
+      "kind": "water",
+      "px": 15078,
+      "py": 10854,
+      "angle": 27,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Neyuherú·kęʔkì·nęʔ"
+    },
+    {
+      "name": "Weetock",
+      "kind": "water",
+      "px": 14294,
+      "py": 11697.5,
+      "angle": 54.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Weetock"
+    },
+    {
+      "name": "Weetock",
+      "kind": "water",
+      "px": 14101.5,
+      "py": 11437.5,
+      "angle": 34.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Weetock"
+    },
+    {
+      "name": "Weetock",
+      "kind": "water",
+      "px": 13988.5,
+      "py": 11148,
+      "angle": 54.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 17,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Weetock"
+    },
+    {
+      "name": "Allibay",
+      "kind": "water",
+      "px": 9366,
+      "py": 6913,
+      "angle": -22.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Allibay"
+    },
+    {
+      "name": "Wadcush",
+      "kind": "water",
+      "px": 8319,
+      "py": 6823,
+      "angle": -12.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Wadcush"
+    },
+    {
+      "name": "Ohįpamani:",
+      "kind": "water",
+      "px": 10049.5,
+      "py": 5142,
+      "angle": -27.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Ohįpamani:"
+    },
+    {
+      "name": "Ohįpamani:",
+      "kind": "water",
+      "px": 10216.5,
+      "py": 5051,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Ohįpamani:"
+    },
+    {
+      "name": "Yapatoko",
+      "kind": "water",
+      "px": 10223.5,
+      "py": 5161,
+      "angle": -79.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Yapatoko"
+    },
+    {
+      "name": "Ohįpamani:",
+      "kind": "water",
+      "px": 9898.5,
+      "py": 5310.5,
+      "angle": -85.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Ohįpamani:"
+    },
+    {
+      "name": "mąsamani:",
+      "kind": "water",
+      "px": 10605,
+      "py": 4876,
+      "angle": 59.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "mąsamani:"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 11002,
+      "py": 4950,
+      "angle": 16.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 10240,
+      "py": 4950.5,
+      "angle": 16.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 9952.5,
+      "py": 4754.5,
+      "angle": 26.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 9760,
+      "py": 4545,
+      "angle": 56.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke  copy"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 9763,
+      "py": 4057,
+      "angle": 66.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke  copy 10"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 10696.5,
+      "py": 5076.5,
+      "angle": 4.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke  copy 2"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 11431.5,
+      "py": 5151.5,
+      "angle": -6.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke  copy 3"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 11765.5,
+      "py": 5281.5,
+      "angle": -6.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke  copy 5"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 12128.5,
+      "py": 5308,
+      "angle": 6.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke  copy 6"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 12380,
+      "py": 5377,
+      "angle": 31.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke  copy 7"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 12778.5,
+      "py": 5462,
+      "angle": 71.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 13517.5,
+      "py": 6313,
+      "angle": -74.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 13775,
+      "py": 6532.5,
+      "angle": 15.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke  copy 12"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 13858.5,
+      "py": 6783.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke  copy 13"
+    },
+    {
+      "name": "Kesiah",
+      "kind": "water",
+      "px": 14294.5,
+      "py": 6714,
+      "angle": 47.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kesiah"
+    },
+    {
+      "name": "Kesiah",
+      "kind": "water",
+      "px": 14094.5,
+      "py": 6549,
+      "angle": 47.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kesiah copy"
+    },
+    {
+      "name": "Weecaunse",
+      "kind": "water",
+      "px": 14204.5,
+      "py": 6129.5,
+      "angle": 32.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Weecaunse"
+    },
+    {
+      "name": "Weecaunse",
+      "kind": "water",
+      "px": 13964.5,
+      "py": 6239.5,
+      "angle": -37.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Weecaunse copy"
+    },
+    {
+      "name": "Catawhusky",
+      "kind": "water",
+      "px": 13958,
+      "py": 6083.5,
+      "angle": -7.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Catawhusky"
+    },
+    {
+      "name": "Catawhusky",
+      "kind": "water",
+      "px": 14177,
+      "py": 5947.5,
+      "angle": -29.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Catawhusky copy"
+    },
+    {
+      "name": "Catawhusky",
+      "kind": "water",
+      "px": 14403,
+      "py": 5914,
+      "angle": -69.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Catawhusky copy 2"
+    },
+    {
+      "name": "Potocasy",
+      "kind": "water",
+      "px": 14382.5,
+      "py": 5808,
+      "angle": 20.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Potocasy"
+    },
+    {
+      "name": "Potocasy",
+      "kind": "water",
+      "px": 14145.5,
+      "py": 5797.5,
+      "angle": 27.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Potocasy copy"
+    },
+    {
+      "name": "Potocasy",
+      "kind": "water",
+      "px": 13921,
+      "py": 5783,
+      "angle": 13.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Potocasy copy 2"
+    },
+    {
+      "name": "Potocasy",
+      "kind": "water",
+      "px": 13680.5,
+      "py": 5714,
+      "angle": -14.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Potocasy copy 3"
+    },
+    {
+      "name": "Weecaunse",
+      "kind": "water",
+      "px": 14392,
+      "py": 6130.5,
+      "angle": -12.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Weecaunse copy 2"
+    },
+    {
+      "name": "Kesiah",
+      "kind": "water",
+      "px": 13950.5,
+      "py": 6462.5,
+      "angle": -22.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kesiah copy 2"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 13262,
+      "py": 5984,
+      "angle": -18.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke  copy 9"
+    },
+    {
+      "name": "Konentcheneke",
+      "kind": "water",
+      "px": 12996,
+      "py": 5826.5,
+      "angle": -38.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Konentcheneke  copy 11"
+    },
+    {
+      "name": "Quountka",
+      "kind": "water",
+      "px": 12923,
+      "py": 5982.5,
+      "angle": -19.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Quountka"
+    },
+    {
+      "name": "Quountka",
+      "kind": "water",
+      "px": 12806,
+      "py": 5918.5,
+      "angle": 20.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Quountka copy"
+    },
+    {
+      "name": "Quountka",
+      "kind": "water",
+      "px": 12680,
+      "py": 5799,
+      "angle": 41.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Quountka copy 2"
+    },
+    {
+      "name": "Quountka",
+      "kind": "water",
+      "px": 12518.5,
+      "py": 5625,
+      "angle": 41.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Quountka copy 3"
+    },
+    {
+      "name": "Wikokwǫi",
+      "kind": "water",
+      "px": 12434.5,
+      "py": 3773.5,
+      "angle": 16.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Wikokwǫi"
+    },
+    {
+      "name": "Wikokwǫi",
+      "kind": "water",
+      "px": 12259.5,
+      "py": 3783.5,
+      "angle": -51.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Wikokwǫi"
+    },
+    {
+      "name": "Wikokwǫi",
+      "kind": "water",
+      "px": 11984.5,
+      "py": 3784.5,
+      "angle": -5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Wikokwǫi"
+    },
+    {
+      "name": "Wikokwǫi",
+      "kind": "water",
+      "px": 11733.5,
+      "py": 3790.5,
+      "angle": -5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Wikokwǫi"
+    },
+    {
+      "name": "Allibay",
+      "kind": "water",
+      "px": 9268.5,
+      "py": 6941,
+      "angle": -22.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Allibay  copy"
+    },
+    {
+      "name": "Allibay",
+      "kind": "water",
+      "px": 9209,
+      "py": 7016,
+      "angle": -55.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Allibay  copy 2"
+    },
+    {
+      "name": "Ajusher",
+      "kind": "city",
+      "px": 9160,
+      "py": 7066,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 30,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Ajusher"
+    },
+    {
+      "name": "Ucouhnerunt",
+      "kind": "city",
+      "px": 13559.5,
+      "py": 8532,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Ucouhnerunt"
+    },
+    {
+      "name": "Pakwacan",
+      "kind": "city",
+      "px": 13445,
+      "py": 1610,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 30,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Pakwacan"
+    },
+    {
+      "name": "Kaʔtéhraʔθ",
+      "kind": "city",
+      "px": 9841.5,
+      "py": 7925,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 30,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Kaʔtéhraʔθ"
+    }
+  ]
 }

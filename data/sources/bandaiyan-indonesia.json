@@ -1,0 +1,376 @@
+{
+  "psd": "sources/bandaiyan-indonesia (3) (10).psd",
+  "added": "2026-12-16T16:07:41Z",
+  "kinds": [
+    {
+      "kind": "town",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 14,
+      "maxSize": 16,
+      "count": 42,
+      "examples": [
+        "Kanny-goopna @6328,6018",
+        "Tocumwal @6352,5919",
+        "Berrin @5697,6265",
+        "Kurdnatta @5287,5374",
+        "Karlkurla @3060,5094"
+      ],
+      "suggestedFrom": "aotearoa"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 19,
+      "maxSize": 21,
+      "count": 18,
+      "examples": [
+        "Kamberra @6836,5831",
+        "Nipaluna @6594,7164",
+        "Mulubinba @7199,5439",
+        "Mosipi @6571,1975",
+        "Cirebon @1283,1597"
+      ],
+      "suggestedFrom": "aotearoa"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 17,
+      "maxSize": 19,
+      "count": 17,
+      "examples": [
+        "Djillong @6183,6320",
+        "Gimuy @6378,3028",
+        "Guruk @7349,5202",
+        "Gabilgaba @6518,3357",
+        "Randu @7025,3985"
+      ],
+      "suggestedFrom": "afro-eurasia"
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Italic",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 12,
+      "examples": [
+        "Sulawesi @2914,949",
+        "Lutruwita @6502,7069",
+        "Polo Madhurâ @1940,1652",
+        "Bali @2179,1834",
+        "Kapoloan Kangayan @2222,1673"
+      ],
+      "suggestedFrom": "celticland"
+    },
+    {
+      "kind": "city",
+      "font": "Roboto-Medium",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 22,
+      "maxSize": 24,
+      "count": 12,
+      "examples": [
+        "Narrm @6268,6255",
+        "Tarndanya @5399,5770",
+        "Boorloo @2295,5280",
+        "Warrang @7121,5592",
+        "Jakarta @1049,1524"
+      ],
+      "suggestedFrom": "aotearoa"
+    },
+    {
+      "kind": "region",
+      "font": "Roboto-Regular",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "minSize": 16,
+      "maxSize": 18,
+      "count": 1,
+      "examples": [
+        "K'gari @7379,4269"
+      ],
+      "suggestedFrom": "aotearoa"
+    }
+  ],
+  "joinToNearest": [],
+  "extraLabels": [
+    {
+      "name": "Windorah",
+      "kind": "town",
+      "lat": -25.4205,
+      "lon": 142.6544,
+      "px": 5952.2,
+      "py": 4267.4,
+      "notes": "The Queensland register traces this to a billabong name associated with freshwater bream or catfish; language unrecorded. Barcoo Shire Council gives the gloss “big fish”. In Mithaka Country; the specific linguistic origin is not established. Source: https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Location/QldPlaceNames/MapServer/0/query?where=REF_NO%3D50021&outFields=*&f=pjson",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Jundah",
+      "kind": "town",
+      "lat": -24.83337,
+      "lon": 143.0618,
+      "px": 6007.9,
+      "py": 4179.0,
+      "notes": "Reported Aboriginal origin meaning “woman”; specific language unverified. Existing research note retained. Town coordinate from Mapcarta/OSM. Source: https://mapcarta.com/16669786",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Boulia",
+      "kind": "town",
+      "lat": -22.9097,
+      "lon": 139.9066,
+      "px": 5576.4,
+      "py": 3892.2,
+      "notes": "The 1882 surveyor Frederick Arthur Hartnell recorded the Pitta Pitta waterhole name “bool-yo” as the source of the town name. The waterhole form is an antecedent, not independently an attested name for the modern town. Source: https://www.boulia.qld.gov.au/Live-Work/History-of-Boulia-and-Urandangi",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Quilpie",
+      "kind": "town",
+      "lat": -26.6161,
+      "lon": 144.2675,
+      "px": 6172.8,
+      "py": 4448.8,
+      "notes": "Derived from the Margany word Quilpeta, referring to the bush stone-curlew. The lexical source is not independently established as a historical settlement name. Source: https://visitquilpieshire.com.au/places-to-go/quilpie/",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Bedourie",
+      "kind": "town",
+      "lat": -24.3594,
+      "lon": 139.4691,
+      "px": 5516.6,
+      "py": 4107.9,
+      "notes": "Reported Aboriginal meaning “dust storm”; source language unrecorded. Source: https://www.slq.qld.gov.au/blog/naidoc-week-2020",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Thargomindah",
+      "kind": "town",
+      "lat": -27.9922,
+      "lon": 143.8197,
+      "px": 6111.5,
+      "py": 4659.9,
+      "notes": "From a pastoral run name reportedly derived from an Aboriginal word for echidna; specific language not established. Source: https://statements.qld.gov.au/statements/50038",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Cunnamulla",
+      "kind": "town",
+      "lat": -28.0702,
+      "lon": 145.6825,
+      "px": 6366.3,
+      "py": 4671.9,
+      "notes": "Queensland’s community history attributes the name to Kunja, referring to a deep waterhole or long stretch of water. Source: https://www.qld.gov.au/firstnations/cultural-awareness-heritage-arts/community-histories/community-histories-c-d/community-histories-cunnamulla",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Innamincka",
+      "kind": "town",
+      "lat": -27.7456,
+      "lon": 140.7376,
+      "px": 5690.0,
+      "py": 4621.9,
+      "notes": "South Australian heritage documentation reports a possible Aboriginal derivation referring to one’s shelter or home; the precise language and derivation remain uncertain. Source: https://cdn.environment.sa.gov.au/environment/docs/her-fact-innamincka-sha.pdf",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    },
+    {
+      "name": "Tibooburra",
+      "kind": "town",
+      "lat": -29.43,
+      "lon": 142.01,
+      "px": 5864.1,
+      "py": 4883.4,
+      "notes": "An early survey of Aboriginal names recorded a meaning referring to piles of granite rocks; NSW National Parks gives a similar interpretation and identifies the area as Wangkumara Country. Coordinate rounded to town vicinity. Source: https://transcripts.sl.nsw.gov.au/page/box-4-folder-4-new-south-wales-place-names-1899-1903-page-17",
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 15,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "anchor": "manual-geographic"
+    }
+  ],
+  "controlPoints": [
+    {
+      "name": "Jakarta",
+      "note": "Jakarta",
+      "lat": -6.1754,
+      "lon": 106.8272
+    },
+    {
+      "name": "Cirebon",
+      "note": "Cirebon",
+      "lat": -6.7063,
+      "lon": 108.557
+    },
+    {
+      "name": "Boorloo",
+      "note": "Perth",
+      "lat": -31.9523,
+      "lon": 115.8613
+    },
+    {
+      "name": "Karlkurla",
+      "note": "Kalgoorlie",
+      "lat": -30.7489,
+      "lon": 121.4659
+    },
+    {
+      "name": "Tarndanya",
+      "note": "Adelaide",
+      "lat": -34.9285,
+      "lon": 138.6007
+    },
+    {
+      "name": "Narrm",
+      "note": "Melbourne",
+      "lat": -37.8136,
+      "lon": 144.9631
+    },
+    {
+      "name": "Djillong",
+      "note": "Geelong",
+      "lat": -38.1499,
+      "lon": 144.3617
+    },
+    {
+      "name": "Tocumwal",
+      "note": "Tocumwal",
+      "lat": -35.8119,
+      "lon": 145.568
+    },
+    {
+      "name": "Nipaluna",
+      "note": "Hobart",
+      "lat": -42.8821,
+      "lon": 147.3272
+    },
+    {
+      "name": "Kamberra",
+      "note": "Canberra",
+      "lat": -35.2809,
+      "lon": 149.13
+    },
+    {
+      "name": "Warrang",
+      "note": "Sydney",
+      "lat": -33.8688,
+      "lon": 151.2093
+    },
+    {
+      "name": "Mulubinba",
+      "note": "Newcastle",
+      "lat": -32.9283,
+      "lon": 151.7817
+    },
+    {
+      "name": "Gimuy",
+      "note": "Cairns",
+      "lat": -16.9186,
+      "lon": 145.7781
+    }
+  ]
+}
