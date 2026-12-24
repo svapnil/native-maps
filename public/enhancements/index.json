@@ -886,5 +886,131 @@
     "water",
     12.85,
     104.05
+  ],
+  "viet-thanh-hoa": [
+    "Thanh Hóa",
+    "city",
+    19.8075,
+    105.77639
+  ],
+  "viet-vinh": [
+    "Vinh",
+    "city",
+    18.6796,
+    105.6813
+  ],
+  "viet-ha-tinh": [
+    "Hà Tĩnh",
+    "city",
+    18.3559,
+    105.8877
+  ],
+  "viet-ha-long": [
+    "Hạ Long",
+    "city",
+    20.9506,
+    107.0733
+  ],
+  "viet-tam-diep": [
+    "Tam Điệp",
+    "town",
+    20.157,
+    105.9156
+  ],
+  "viet-bim-son": [
+    "Bỉm Sơn",
+    "town",
+    20.07806,
+    105.86028
+  ],
+  "viet-sam-son": [
+    "Sầm Sơn",
+    "town",
+    19.7383,
+    105.9
+  ],
+  "viet-nghi-son": [
+    "Nghi Sơn",
+    "town",
+    19.4475,
+    105.776
+  ],
+  "viet-hoang-mai": [
+    "Hoàng Mai",
+    "town",
+    19.268,
+    105.716
+  ],
+  "viet-dien-chau": [
+    "Diễn Châu",
+    "town",
+    18.976,
+    105.592
+  ],
+  "viet-cua-lo": [
+    "Cửa Lò",
+    "town",
+    18.805,
+    105.716
+  ],
+  "viet-hong-linh": [
+    "Hồng Lĩnh",
+    "town",
+    18.532,
+    105.691
+  ],
+  "viet-ky-anh": [
+    "Kỳ Anh",
+    "town",
+    18.061,
+    106.296
+  ],
+  "viet-duc-tho": [
+    "Đức Thọ",
+    "town",
+    18.542,
+    105.61
+  ],
+  "viet-nam-dan": [
+    "Nam Đàn",
+    "town",
+    18.699,
+    105.502
+  ],
+  "viet-do-luong": [
+    "Đô Lương",
+    "town",
+    18.899,
+    105.303
+  ],
+  "viet-uong-bi": [
+    "Uông Bí",
+    "town",
+    21.0344,
+    106.7706
+  ],
+  "viet-cam-pha": [
+    "Cẩm Phả",
+    "town",
+    21.0167,
+    107.3
+  ],
+  "viet-bac-giang": [
+    "Bắc Giang",
+    "town",
+    21.2731,
+    106.1946
+  ],
+  "viet-quang-yen": [
+    "Quảng Yên",
+    "town",
+    20.94,
+    106.803
+  ],
+  "vietnam-saigon": [
+    "Saigon",
+    "city",
+    10.7769,
+    106.7009
   ]
 }
