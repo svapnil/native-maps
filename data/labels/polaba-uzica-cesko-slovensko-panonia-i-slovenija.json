@@ -260,7 +260,7 @@
     },
     {
       "name": "Дунав",
-      "kind": "city",
+      "kind": "water",
       "px": 2334,
       "py": 2768.5,
       "angle": 56.3,
@@ -294,7 +294,7 @@
     },
     {
       "name": "Тиса",
-      "kind": "city",
+      "kind": "water",
       "px": 2079,
       "py": 2313,
       "angle": 72.8,
