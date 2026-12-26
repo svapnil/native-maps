@@ -218,48 +218,6 @@
       "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
     },
     {
-      "name": "sahaliyan ula",
-      "kind": "water",
-      "lat": 47.73348508277642,
-      "lon": 131.3597042685999,
-      "px": 0,
-      "py": 0,
-      "anchor": "manual-geographic",
-      "identification": "Amur",
-      "forms": [
-        "sahaliyan ula"
-      ],
-      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
-    },
-    {
-      "name": "usuri ula",
-      "kind": "water",
-      "lat": 47.055584524721695,
-      "lon": 134.11378064260407,
-      "px": 0,
-      "py": 0,
-      "anchor": "manual-geographic",
-      "identification": "Ussuri",
-      "forms": [
-        "usuri ula"
-      ],
-      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
-    },
-    {
-      "name": "sunggari ula",
-      "kind": "water",
-      "lat": 45.99302660852792,
-      "lon": 127.53379711975214,
-      "px": 0,
-      "py": 0,
-      "anchor": "manual-geographic",
-      "identification": "Songhua",
-      "forms": [
-        "sunggari ula"
-      ],
-      "notes": "Name from user Afro-Eurasian ODT; geographic anchor from Natural Earth river geometry."
-    },
-    {
       "name": "Тумждин",
       "kind": "city",
       "lat": 50.332780064497356,

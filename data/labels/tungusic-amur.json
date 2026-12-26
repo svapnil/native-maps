@@ -1,0 +1,203 @@
+{
+  "source": "tungusic-amur",
+  "added": "2026-12-26",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Aityun\nАйтюн",
+      "kind": "town",
+      "lat": 50.12,
+      "lon": 127.58,
+      "angle": 0
+    },
+    {
+      "name": "Lahasusu",
+      "kind": "town",
+      "lat": 47.65,
+      "lon": 132.51,
+      "angle": 0
+    },
+    {
+      "name": "Dzhongme\nДжонгмэ",
+      "kind": "town",
+      "lat": 50.60083,
+      "lon": 137.07806,
+      "angle": 0
+    },
+    {
+      "name": "Hetou",
+      "kind": "town",
+      "lat": 48.2,
+      "lon": 132.183,
+      "angle": 0
+    },
+    {
+      "name": "Kenada\nКенада",
+      "kind": "town",
+      "lat": 50.033,
+      "lon": 139.527,
+      "angle": 0
+    },
+    {
+      "name": "Kunien",
+      "kind": "water",
+      "lat": 49.8,
+      "lon": 136.366667,
+      "angle": 0
+    },
+    {
+      "name": "Pitchan",
+      "kind": "water",
+      "lat": 47.7813852,
+      "lon": 132.2050805,
+      "angle": 32.3
+    },
+    {
+      "name": "Kurru",
+      "kind": "water",
+      "lat": 48.57607095,
+      "lon": 134.71942955,
+      "angle": 42.2
+    },
+    {
+      "name": "Tondon",
+      "kind": "water",
+      "lat": 49.304223199999996,
+      "lon": 137.87054065,
+      "angle": 36.9
+    },
+    {
+      "name": "Tondon",
+      "kind": "water",
+      "lat": 49.31908005,
+      "lon": 137.3706526,
+      "angle": -52.6
+    },
+    {
+      "name": "Kunien",
+      "kind": "water",
+      "lat": 49.61134955,
+      "lon": 136.11082075000002,
+      "angle": -24.2
+    },
+    {
+      "name": "Kondali",
+      "kind": "water",
+      "lat": 50.66931565,
+      "lon": 136.5920877,
+      "angle": -26.1
+    },
+    {
+      "name": "Kerin",
+      "kind": "water",
+      "lat": 50.767998199999994,
+      "lon": 137.84739415,
+      "angle": 13.7
+    },
+    {
+      "name": "Kerin",
+      "kind": "water",
+      "lat": 51.01558555,
+      "lon": 137.41547695,
+      "angle": 79.3
+    },
+    {
+      "name": "Tumzhdin\nТумждин",
+      "kind": "water",
+      "lat": 49.279878499999995,
+      "lon": 140.3413131,
+      "angle": -31.4
+    },
+    {
+      "name": "Tumzhdin\nТумждин",
+      "kind": "water",
+      "lat": 49.8307339,
+      "lon": 140.06325975,
+      "angle": 12.1
+    },
+    {
+      "name": "Hitcha",
+      "kind": "town",
+      "lat": 48.389,
+      "lon": 135.105,
+      "angle": 0
+    },
+    {
+      "name": "Holon",
+      "kind": "town",
+      "lat": 48.75,
+      "lon": 135.19,
+      "angle": 0
+    },
+    {
+      "name": "Tchorpi",
+      "kind": "town",
+      "lat": 48.79,
+      "lon": 135.32,
+      "angle": 0
+    },
+    {
+      "name": "Cousali",
+      "kind": "town",
+      "lat": 48.74,
+      "lon": 135.63,
+      "angle": 0
+    },
+    {
+      "name": "Heremo",
+      "kind": "town",
+      "lat": 48.365,
+      "lon": 134.308,
+      "angle": 0
+    },
+    {
+      "name": "Horlocs",
+      "kind": "town",
+      "lat": 48.32,
+      "lon": 134.08,
+      "angle": 0
+    },
+    {
+      "name": "Tcharcoule",
+      "kind": "town",
+      "lat": 49.22,
+      "lon": 136.21,
+      "angle": 0
+    },
+    {
+      "name": "Ousoumi",
+      "kind": "town",
+      "lat": 49.03,
+      "lon": 136.34,
+      "angle": 0
+    },
+    {
+      "name": "Makan",
+      "kind": "town",
+      "lat": 49.57,
+      "lon": 136.61,
+      "angle": 0
+    },
+    {
+      "name": "Tondon",
+      "kind": "town",
+      "lat": 49.44,
+      "lon": 136.7,
+      "angle": 0
+    },
+    {
+      "name": "Eken",
+      "kind": "town",
+      "lat": 50.5,
+      "lon": 137.02,
+      "angle": 0
+    },
+    {
+      "name": "Pahali",
+      "kind": "town",
+      "lat": 50.654,
+      "lon": 137.28,
+      "angle": 0
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "source": "southern-mongolia",
+  "added": "2026-12-26",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Khölönbuir\nХөлөнбуйр",
+      "kind": "city",
+      "lat": 49.2114,
+      "lon": 119.7558,
+      "angle": 0,
+      "notes": "Southern Mongolian / Written Mongol kölün buyir. Hulunbuir. Added from Abhi's Afro-Eurasia notes."
+    },
+    {
+      "name": "Khökh Khot\nХөх хот",
+      "kind": "city",
+      "lat": 40.8426,
+      "lon": 111.7492,
+      "angle": 0,
+      "notes": "Southern Mongolian / Written Mongol kökeqota. Hohhot. Added from Abhi's Afro-Eurasia notes."
+    },
+    {
+      "name": "Teliikhev\nТэлийхэв",
+      "kind": "town",
+      "lat": 41.9502,
+      "lon": 101.0537,
+      "angle": 0,
+      "notes": "Southern Mongolian. Dalaihubu / Dáláihūbù, Ejin Banner. Added from Abhi's Afro-Eurasia notes."
+    },
+    {
+      "name": "Daan Tsan Van Balgas\nДаан цан ван балгас",
+      "kind": "town",
+      "lat": 39.4,
+      "lon": 94.91,
+      "angle": 0,
+      "notes": "Southern Mongolian. Dǎngchéngwān Zhèn, Subei Mongol Autonomous County, Gansu. Starter placement based on Abhi's Afro-Eurasia notes; tweak if needed."
+    },
+    {
+      "name": "Maznshin Balgas\nМазншин балгас",
+      "kind": "town",
+      "lat": 41.8087,
+      "lon": 97.0279,
+      "angle": 0,
+      "notes": "Southern Mongolian. Mǎzōngshān Zhèn, Subei Mongol Autonomous County, Gansu. Starter placement based on Abhi's Afro-Eurasia notes; tweak if needed."
+    }
+  ]
+}

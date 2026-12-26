@@ -1,0 +1,357 @@
+{
+  "source": "mongolia",
+  "added": "2026-12-26",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Ulaanbaatar\nУлаанбаатар",
+      "kind": "city",
+      "lat": 47.9189,
+      "lon": 106.9176,
+      "angle": 0
+    },
+    {
+      "name": "Erdenet\nЭрдэнэт",
+      "kind": "city",
+      "lat": 49.0278,
+      "lon": 104.0444,
+      "angle": 0
+    },
+    {
+      "name": "Darkhan\nДархан",
+      "kind": "city",
+      "lat": 49.4689,
+      "lon": 105.9575,
+      "angle": 0
+    },
+    {
+      "name": "Choibalsan\nЧойбалсан",
+      "kind": "city",
+      "lat": 48.078,
+      "lon": 114.535,
+      "angle": 0
+    },
+    {
+      "name": "Mörön\nМөрөн",
+      "kind": "city",
+      "lat": 49.635,
+      "lon": 100.162,
+      "angle": 0
+    },
+    {
+      "name": "Ölgii\nӨлгий",
+      "kind": "town",
+      "lat": 48.968,
+      "lon": 89.962,
+      "angle": 0
+    },
+    {
+      "name": "Khovd\nХовд",
+      "kind": "town",
+      "lat": 48.0056,
+      "lon": 91.6419,
+      "angle": 0
+    },
+    {
+      "name": "Ulaangom\nУлаангом",
+      "kind": "town",
+      "lat": 49.981,
+      "lon": 92.067,
+      "angle": 0
+    },
+    {
+      "name": "Uliastai\nУлиастай",
+      "kind": "town",
+      "lat": 47.742,
+      "lon": 96.844,
+      "angle": 0
+    },
+    {
+      "name": "Altai\nАлтай",
+      "kind": "town",
+      "lat": 46.372,
+      "lon": 96.258,
+      "angle": 0
+    },
+    {
+      "name": "Bayankhongor\nБаянхонгор",
+      "kind": "town",
+      "lat": 46.194,
+      "lon": 100.718,
+      "angle": 0
+    },
+    {
+      "name": "Arvaikheer\nАрвайхээр",
+      "kind": "town",
+      "lat": 46.263,
+      "lon": 102.775,
+      "angle": 0
+    },
+    {
+      "name": "Tsetserleg\nЦэцэрлэг",
+      "kind": "town",
+      "lat": 47.476,
+      "lon": 101.45,
+      "angle": 0
+    },
+    {
+      "name": "Bulgan\nБулган",
+      "kind": "town",
+      "lat": 48.813,
+      "lon": 103.534,
+      "angle": 0
+    },
+    {
+      "name": "Sükhbaatar\nСүхбаатар",
+      "kind": "town",
+      "lat": 50.231,
+      "lon": 106.207,
+      "angle": 0
+    },
+    {
+      "name": "Zuunmod\nЗуунмод",
+      "kind": "town",
+      "lat": 47.707,
+      "lon": 106.949,
+      "angle": 0
+    },
+    {
+      "name": "Choir\nЧойр",
+      "kind": "town",
+      "lat": 46.361,
+      "lon": 108.361,
+      "angle": 0
+    },
+    {
+      "name": "Mandalgovi\nМандалговь",
+      "kind": "town",
+      "lat": 45.762,
+      "lon": 106.27,
+      "angle": 0
+    },
+    {
+      "name": "Sainshand\nСайншанд",
+      "kind": "town",
+      "lat": 44.891,
+      "lon": 110.136,
+      "angle": 0
+    },
+    {
+      "name": "Dalanzadgad\nДаланзадгад",
+      "kind": "town",
+      "lat": 43.57,
+      "lon": 104.425,
+      "angle": 0
+    },
+    {
+      "name": "Baruun-Urt\nБаруун-Урт",
+      "kind": "town",
+      "lat": 46.681,
+      "lon": 113.279,
+      "angle": 0
+    },
+    {
+      "name": "Chinggis\nЧингис",
+      "kind": "town",
+      "lat": 47.319,
+      "lon": 110.655,
+      "angle": 0
+    },
+    {
+      "name": "Kharkhorin\nХархорин",
+      "kind": "town",
+      "lat": 47.1972,
+      "lon": 102.8239,
+      "angle": 0
+    },
+    {
+      "name": "Khujirt\nХужирт",
+      "kind": "town",
+      "lat": 46.8975,
+      "lon": 102.7667,
+      "angle": 0
+    },
+    {
+      "name": "Tosontsengel\nТосонцэнгэл",
+      "kind": "town",
+      "lat": 48.756,
+      "lon": 98.283,
+      "angle": 0
+    },
+    {
+      "name": "Khatgal\nХатгал",
+      "kind": "town",
+      "lat": 50.435,
+      "lon": 100.166,
+      "angle": 0
+    },
+    {
+      "name": "Khankh\nХанх",
+      "kind": "town",
+      "lat": 51.508,
+      "lon": 100.662,
+      "angle": 0
+    },
+    {
+      "name": "Renchinlkhümbe\nРэнчинлхүмбэ",
+      "kind": "town",
+      "lat": 51.112,
+      "lon": 99.667,
+      "angle": 0
+    },
+    {
+      "name": "Tsagaannuur\nЦагааннуур",
+      "kind": "town",
+      "lat": 51.355,
+      "lon": 99.344,
+      "angle": 0
+    },
+    {
+      "name": "Ikh-Uul\nИх-Уул",
+      "kind": "town",
+      "lat": 48.682,
+      "lon": 98.756,
+      "angle": 0
+    },
+    {
+      "name": "Tariat\nТариат",
+      "kind": "town",
+      "lat": 48.162,
+      "lon": 99.89,
+      "angle": 0
+    },
+    {
+      "name": "Jargalant\nЖаргалант",
+      "kind": "town",
+      "lat": 48.573,
+      "lon": 99.45,
+      "angle": 0
+    },
+    {
+      "name": "Tüdevtei\nТүдэвтэй",
+      "kind": "town",
+      "lat": 48.984,
+      "lon": 96.528,
+      "angle": 0
+    },
+    {
+      "name": "Telmen\nТэлмэн",
+      "kind": "town",
+      "lat": 48.655,
+      "lon": 97.616,
+      "angle": 0
+    },
+    {
+      "name": "Numrug\nНөмрөг",
+      "kind": "town",
+      "lat": 48.864,
+      "lon": 97.02,
+      "angle": 0
+    },
+    {
+      "name": "Zavkhanmandal\nЗавханмандал",
+      "kind": "town",
+      "lat": 48.321,
+      "lon": 95.667,
+      "angle": 0
+    },
+    {
+      "name": "Tes\nТэс",
+      "kind": "town",
+      "lat": 49.657,
+      "lon": 95.775,
+      "angle": 0
+    },
+    {
+      "name": "Urgamal\nУргамал",
+      "kind": "town",
+      "lat": 48.517,
+      "lon": 94.3,
+      "angle": 0
+    },
+    {
+      "name": "Bayantes\nБаянтэс",
+      "kind": "town",
+      "lat": 49.72,
+      "lon": 96.36,
+      "angle": 0
+    },
+    {
+      "name": "Khöshööt\nХөшөөт",
+      "kind": "town",
+      "lat": 46.772,
+      "lon": 92.137,
+      "angle": 0
+    },
+    {
+      "name": "Manlai\nМанлай",
+      "kind": "town",
+      "lat": 44.093,
+      "lon": 106.93,
+      "angle": 0
+    },
+    {
+      "name": "Khanbogd\nХанбогд",
+      "kind": "town",
+      "lat": 43.198,
+      "lon": 107.194,
+      "angle": 0
+    },
+    {
+      "name": "Gurvantes\nГурвантэс",
+      "kind": "town",
+      "lat": 43.231,
+      "lon": 101.049,
+      "angle": 0
+    },
+    {
+      "name": "Zamyn-Üüd\nЗамын-Үүд",
+      "kind": "town",
+      "lat": 43.718,
+      "lon": 111.904,
+      "angle": 0
+    },
+    {
+      "name": "Airag\nАйраг",
+      "kind": "town",
+      "lat": 45.8,
+      "lon": 109.33,
+      "angle": 0
+    },
+    {
+      "name": "Bor-Öndör\nБор-Өндөр",
+      "kind": "town",
+      "lat": 46.168,
+      "lon": 109.423,
+      "angle": 0
+    },
+    {
+      "name": "Baganuur\nБагануур",
+      "kind": "town",
+      "lat": 47.781,
+      "lon": 108.365,
+      "angle": 0
+    },
+    {
+      "name": "Nalaikh\nНалайх",
+      "kind": "town",
+      "lat": 47.773,
+      "lon": 107.254,
+      "angle": 0
+    },
+    {
+      "name": "Berkh\nБэрх",
+      "kind": "town",
+      "lat": 47.781,
+      "lon": 110.769,
+      "angle": 0
+    },
+    {
+      "name": "Dashbalbar\nДашбалбар",
+      "kind": "town",
+      "lat": 49.546,
+      "lon": 114.407,
+      "angle": 0
+    }
+  ]
+}

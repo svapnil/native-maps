@@ -1,0 +1,183 @@
+{
+  "source": "manchuria",
+  "added": "2026-12-26",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Harbin",
+      "kind": "city",
+      "lat": 45.8038,
+      "lon": 126.535,
+      "angle": 0,
+      "notes": "Manchu name used in Abhi's Afro-Eurasia notes for Harbin."
+    },
+    {
+      "name": "Cangcon",
+      "kind": "city",
+      "lat": 43.8844,
+      "lon": 125.3181,
+      "angle": 0,
+      "notes": "Manchu name used in Abhi's Afro-Eurasia notes for Chángchūn."
+    },
+    {
+      "name": "Cicigar",
+      "kind": "city",
+      "lat": 47.3543,
+      "lon": 123.9182,
+      "angle": 0,
+      "notes": "Manchu name used in Abhi's Afro-Eurasia notes for Qiqihar."
+    },
+    {
+      "name": "Daking",
+      "kind": "city",
+      "lat": 46.5893,
+      "lon": 125.1038,
+      "angle": 0,
+      "notes": "Manchu name used in Abhi's Afro-Eurasia notes for Dàqìng."
+    },
+    {
+      "name": "Haišenwai",
+      "kind": "city",
+      "lat": 43.1155,
+      "lon": 131.8855,
+      "angle": 0,
+      "notes": "Manchu form used in Abhi's Afro-Eurasia notes for Vladivostok, noted there as a loan from the Chinese name."
+    },
+    {
+      "name": "Sahaliyan Ula Hoton",
+      "kind": "town",
+      "lat": 50.2505,
+      "lon": 127.4932,
+      "angle": 0,
+      "notes": "Historical Manchu name meaning 'black river city', associated with Aigun / Aihui."
+    },
+    {
+      "name": "Sahaliyan Ula",
+      "kind": "water",
+      "lat": 53.217518,
+      "lon": 140.0944,
+      "angle": -2.4,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Sahaliyan Ula",
+      "kind": "water",
+      "lat": 51.180051,
+      "lon": 138.62062,
+      "angle": -67.2,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Sahaliyan Ula",
+      "kind": "water",
+      "lat": 48.777094,
+      "lon": 135.504157,
+      "angle": -17.7,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Sahaliyan Ula",
+      "kind": "water",
+      "lat": 47.692004,
+      "lon": 132.169913,
+      "angle": -17.0,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Sahaliyan Ula",
+      "kind": "water",
+      "lat": 49.03333,
+      "lon": 129.919226,
+      "angle": 58.2,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Sahaliyan Ula",
+      "kind": "water",
+      "lat": 50.271134,
+      "lon": 127.42037,
+      "angle": 26.5,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Sahaliyan Ula",
+      "kind": "water",
+      "lat": 52.364588,
+      "lon": 126.346268,
+      "angle": -78.4,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Sahaliyan Ula",
+      "kind": "water",
+      "lat": 53.518034,
+      "lon": 123.527666,
+      "angle": 24.0,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Sunggari Ula",
+      "kind": "water",
+      "lat": 47.167049,
+      "lon": 130.804466,
+      "angle": -46.4,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Sunggari Ula",
+      "kind": "water",
+      "lat": 45.980767,
+      "lon": 127.16905,
+      "angle": 16.9,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Sunggari Ula",
+      "kind": "water",
+      "lat": 46.829256,
+      "lon": 130.119288,
+      "angle": -29.4,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Sunggari Ula",
+      "kind": "water",
+      "lat": 45.04114,
+      "lon": 125.013457,
+      "angle": 45.2,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Sunggari Ula",
+      "kind": "water",
+      "lat": 46.281932,
+      "lon": 123.924123,
+      "angle": -70.0,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Usuri Ula",
+      "kind": "water",
+      "lat": 44.372773,
+      "lon": 133.960804,
+      "angle": -33.4,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Usuri Ula",
+      "kind": "water",
+      "lat": 45.932903,
+      "lon": 133.613184,
+      "angle": -50.9,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    },
+    {
+      "name": "Usuri Ula",
+      "kind": "water",
+      "lat": 47.617892,
+      "lon": 134.686206,
+      "angle": -89.3,
+      "notes": "Manchu hydronym from the author's Afro-Eurasian placename research. Anchor derived from Natural Earth river centerline geometry."
+    }
+  ]
+}
