@@ -1,0 +1,147 @@
+{
+  "source": "viet-northern-lowlands",
+  "added": "2026-12-23",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Thanh Hóa",
+      "kind": "city",
+      "lat": 19.8075,
+      "lon": 105.77639,
+      "angle": 0
+    },
+    {
+      "name": "Vinh",
+      "kind": "city",
+      "lat": 18.6796,
+      "lon": 105.6813,
+      "angle": 0
+    },
+    {
+      "name": "Hà Tĩnh",
+      "kind": "city",
+      "lat": 18.3559,
+      "lon": 105.8877,
+      "angle": 0
+    },
+    {
+      "name": "Hạ Long",
+      "kind": "city",
+      "lat": 20.9506,
+      "lon": 107.0733,
+      "angle": 0
+    },
+    {
+      "name": "Tam Điệp",
+      "kind": "town",
+      "lat": 20.157,
+      "lon": 105.9156,
+      "angle": 0
+    },
+    {
+      "name": "Bỉm Sơn",
+      "kind": "town",
+      "lat": 20.07806,
+      "lon": 105.86028,
+      "angle": 0
+    },
+    {
+      "name": "Sầm Sơn",
+      "kind": "town",
+      "lat": 19.7383,
+      "lon": 105.9,
+      "angle": 0
+    },
+    {
+      "name": "Nghi Sơn",
+      "kind": "town",
+      "lat": 19.4475,
+      "lon": 105.776,
+      "angle": 0
+    },
+    {
+      "name": "Hoàng Mai",
+      "kind": "town",
+      "lat": 19.268,
+      "lon": 105.716,
+      "angle": 0
+    },
+    {
+      "name": "Diễn Châu",
+      "kind": "town",
+      "lat": 18.976,
+      "lon": 105.592,
+      "angle": 0
+    },
+    {
+      "name": "Cửa Lò",
+      "kind": "town",
+      "lat": 18.805,
+      "lon": 105.716,
+      "angle": 0
+    },
+    {
+      "name": "Hồng Lĩnh",
+      "kind": "town",
+      "lat": 18.532,
+      "lon": 105.691,
+      "angle": 0
+    },
+    {
+      "name": "Kỳ Anh",
+      "kind": "town",
+      "lat": 18.061,
+      "lon": 106.296,
+      "angle": 0
+    },
+    {
+      "name": "Đức Thọ",
+      "kind": "town",
+      "lat": 18.542,
+      "lon": 105.61,
+      "angle": 0
+    },
+    {
+      "name": "Nam Đàn",
+      "kind": "town",
+      "lat": 18.699,
+      "lon": 105.502,
+      "angle": 0
+    },
+    {
+      "name": "Đô Lương",
+      "kind": "town",
+      "lat": 18.899,
+      "lon": 105.303,
+      "angle": 0
+    },
+    {
+      "name": "Uông Bí",
+      "kind": "town",
+      "lat": 21.0344,
+      "lon": 106.7706,
+      "angle": 0
+    },
+    {
+      "name": "Cẩm Phả",
+      "kind": "town",
+      "lat": 21.0167,
+      "lon": 107.3,
+      "angle": 0
+    },
+    {
+      "name": "Bắc Giang",
+      "kind": "town",
+      "lat": 21.2731,
+      "lon": 106.1946,
+      "angle": 0
+    },
+    {
+      "name": "Quảng Yên",
+      "kind": "town",
+      "lat": 20.94,
+      "lon": 106.803,
+      "angle": 0
+    }
+  ]
+}

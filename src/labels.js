@@ -75,6 +75,13 @@ export const LABEL_LAYER_IDS = KINDS.map((k) => `places-${k.kind}`);
 // Cartographic hierarchy overrides.
 // These affect rendering only, not the research database.
 const PLACE_PRIORITY = {
+  "Gurvantes\nГурвантэс": { kind: 'town', priority: 0 },
+  "Sainshand\nСайншанд": { kind: 'town', priority: 0 },
+  "Dalanzadgad\nДаланзадгад": { kind: 'town', priority: 0 },
+  "Mandalgovi\nМандалговь": { kind: 'town', priority: 0 },
+  "Bayankhongor\nБаянхонгор": { kind: 'town', priority: 0 },
+  "Altai\nАлтай": { kind: 'town', priority: 0 },
+  "Hitcha": { kind: "town", priority: 0 },
   "Plơi Kơdưr": { kind: "town", priority: 0 },
   "Beṅgaḷūru\nಬೆಂಗಳೂರು": { kind: "city", priority: -30, early: true },
   "Tarihika": { kind: "town", priority: -20, early: true },
@@ -264,9 +271,9 @@ export function addPlaceLabels(map, data) {
       ) return f;
 
       // Match Pleiku's visibility tier to Kon Tum.
-      const tierReference = name === "Plơi Kơdưr"
+      const tierReference = (name === "Plơi Kơdưr" || name === "Hitcha" || ["Altai\nАлтай", "Bayankhongor\nБаянхонгор", "Mandalgovi\nМандалговь", "Dalanzadgad\nДаланзадгад", "Sainshand\nСайншанд", "Gurvantes\nГурвантэс"].includes(name))
         ? (data.features.find(
-            x => x.properties.name === "Kon Tum"
+            x => x.properties.name === ((name === "Hitcha" || ["Altai\nАлтай", "Bayankhongor\nБаянхонгор", "Mandalgovi\nМандалговь", "Dalanzadgad\nДаланзадгад", "Sainshand\nСайншанд", "Gurvantes\nГурвантэс"].includes(name)) ? "Hetou" : "Kon Tum")
           ) ?? f)
         : f;
 

@@ -892,5 +892,473 @@
     "city",
     10.7769,
     106.7009
+  ],
+  "amur-hitcha": [
+    "Hitcha",
+    "town",
+    48.389,
+    135.105
+  ],
+  "amur-cousali": [
+    "Cousali",
+    "town",
+    48.74,
+    135.63
+  ],
+  "amur-heremo": [
+    "Heremo",
+    "town",
+    48.365,
+    134.308
+  ],
+  "amur-makan": [
+    "Makan",
+    "town",
+    49.57,
+    136.61
+  ],
+  "amur-tcharcoule": [
+    "Tcharcoule",
+    "town",
+    49.22,
+    136.21
+  ],
+  "amur-tondon": [
+    "Tondon",
+    "town",
+    49.44,
+    136.7
+  ],
+  "amur-aityun": [
+    "Aityun\nАйтюн",
+    "town",
+    50.12,
+    127.58
+  ],
+  "amur-lahasusu": [
+    "Lahasusu",
+    "town",
+    47.65,
+    132.51
+  ],
+  "amur-dzhongme": [
+    "Dzhongme\nДжонгмэ",
+    "town",
+    50.60083,
+    137.07806
+  ],
+  "amur-hetou": [
+    "Hetou",
+    "town",
+    48.2,
+    132.183
+  ],
+  "amur-ousoumi": [
+    "Ousoumi",
+    "town",
+    49.03,
+    136.34
+  ],
+  "amur-pahali": [
+    "Pahali",
+    "town",
+    50.654,
+    137.28
+  ],
+  "amur-kenada": [
+    "Kenada\nКенада",
+    "town",
+    50.033,
+    139.527
+  ],
+  "amur-kunien-lake": [
+    "Kunien",
+    "water",
+    49.8,
+    136.366667
+  ],
+  "amur-pitchan-1": [
+    "Pitchan",
+    "water",
+    47.7813852,
+    132.2050805
+  ],
+  "amur-kurru-1": [
+    "Kurru",
+    "water",
+    48.57607095,
+    134.71942955
+  ],
+  "amur-tondon-river-1": [
+    "Tondon",
+    "water",
+    49.304223199999996,
+    137.87054065
+  ],
+  "amur-tondon-river-2": [
+    "Tondon",
+    "water",
+    49.31908005,
+    137.3706526
+  ],
+  "amur-kunien-river-1": [
+    "Kunien",
+    "water",
+    49.61134955,
+    136.11082075000002
+  ],
+  "amur-kondali-1": [
+    "Kondali",
+    "water",
+    50.66931565,
+    136.5920877
+  ],
+  "amur-kerin-1": [
+    "Kerin",
+    "water",
+    50.767998199999994,
+    137.84739415
+  ],
+  "amur-kerin-2": [
+    "Kerin",
+    "water",
+    51.01558555,
+    137.41547695
+  ],
+  "amur-tumzhdin-1": [
+    "Tumzhdin\nТумждин",
+    "water",
+    49.279878499999995,
+    140.3413131
+  ],
+  "amur-tumzhdin-2": [
+    "Tumzhdin\nТумждин",
+    "water",
+    49.8307339,
+    140.06325975
+  ],
+  "amur-holon": [
+    "Holon",
+    "town",
+    48.75,
+    135.19
+  ],
+  "amur-tchorpi": [
+    "Tchorpi",
+    "town",
+    48.79,
+    135.32
+  ],
+  "amur-horlocs": [
+    "Horlocs",
+    "town",
+    48.32,
+    134.08
+  ],
+  "amur-eken": [
+    "Eken",
+    "town",
+    50.5,
+    137.02
+  ],
+  "mongolia-ulaanbaatar": [
+    "Ulaanbaatar\nУлаанбаатар",
+    "city",
+    47.9189,
+    106.9176
+  ],
+  "mongolia-erdenet": [
+    "Erdenet\nЭрдэнэт",
+    "city",
+    49.0278,
+    104.0444
+  ],
+  "mongolia-darkhan": [
+    "Darkhan\nДархан",
+    "city",
+    49.4689,
+    105.9575
+  ],
+  "mongolia-choibalsan": [
+    "Choibalsan\nЧойбалсан",
+    "city",
+    48.078,
+    114.535
+  ],
+  "mongolia-mörön": [
+    "Mörön\nМөрөн",
+    "city",
+    49.635,
+    100.162
+  ],
+  "mongolia-ölgii": [
+    "Ölgii\nӨлгий",
+    "town",
+    48.968,
+    89.962
+  ],
+  "mongolia-khovd": [
+    "Khovd\nХовд",
+    "town",
+    48.0056,
+    91.6419
+  ],
+  "mongolia-ulaangom": [
+    "Ulaangom\nУлаангом",
+    "town",
+    49.981,
+    92.067
+  ],
+  "mongolia-uliastai": [
+    "Uliastai\nУлиастай",
+    "town",
+    47.742,
+    96.844
+  ],
+  "mongolia-altai": [
+    "Altai\nАлтай",
+    "town",
+    46.372,
+    96.258
+  ],
+  "mongolia-bayankhongor": [
+    "Bayankhongor\nБаянхонгор",
+    "town",
+    46.194,
+    100.718
+  ],
+  "mongolia-arvaikheer": [
+    "Arvaikheer\nАрвайхээр",
+    "town",
+    46.263,
+    102.775
+  ],
+  "mongolia-tsetserleg": [
+    "Tsetserleg\nЦэцэрлэг",
+    "town",
+    47.476,
+    101.45
+  ],
+  "mongolia-bulgan": [
+    "Bulgan\nБулган",
+    "town",
+    48.813,
+    103.534
+  ],
+  "mongolia-sükhbaatar": [
+    "Sükhbaatar\nСүхбаатар",
+    "town",
+    50.231,
+    106.207
+  ],
+  "mongolia-zuunmod": [
+    "Zuunmod\nЗуунмод",
+    "town",
+    47.707,
+    106.949
+  ],
+  "mongolia-choir": [
+    "Choir\nЧойр",
+    "town",
+    46.361,
+    108.361
+  ],
+  "mongolia-mandalgovi": [
+    "Mandalgovi\nМандалговь",
+    "town",
+    45.762,
+    106.27
+  ],
+  "mongolia-sainshand": [
+    "Sainshand\nСайншанд",
+    "town",
+    44.891,
+    110.136
+  ],
+  "mongolia-dalanzadgad": [
+    "Dalanzadgad\nДаланзадгад",
+    "town",
+    43.57,
+    104.425
+  ],
+  "mongolia-baruun-urt": [
+    "Baruun-Urt\nБаруун-Урт",
+    "town",
+    46.681,
+    113.279
+  ],
+  "mongolia-chinggis": [
+    "Chinggis\nЧингис",
+    "town",
+    47.319,
+    110.655
+  ],
+  "mongolia-kharkhorin": [
+    "Kharkhorin\nХархорин",
+    "town",
+    47.1972,
+    102.8239
+  ],
+  "mongolia-khujirt": [
+    "Khujirt\nХужирт",
+    "town",
+    46.8975,
+    102.7667
+  ],
+  "mongolia-tosontsengel": [
+    "Tosontsengel\nТосонцэнгэл",
+    "town",
+    48.756,
+    98.283
+  ],
+  "mongolia-khatgal": [
+    "Khatgal\nХатгал",
+    "town",
+    50.435,
+    100.166
+  ],
+  "mongolia-khankh": [
+    "Khankh\nХанх",
+    "town",
+    51.508,
+    100.662
+  ],
+  "mongolia-renchinlkhümbe": [
+    "Renchinlkhümbe\nРэнчинлхүмбэ",
+    "town",
+    51.112,
+    99.667
+  ],
+  "mongolia-tsagaannuur": [
+    "Tsagaannuur\nЦагааннуур",
+    "town",
+    51.355,
+    99.344
+  ],
+  "mongolia-ikh-uul": [
+    "Ikh-Uul\nИх-Уул",
+    "town",
+    48.682,
+    98.756
+  ],
+  "mongolia-tariat": [
+    "Tariat\nТариат",
+    "town",
+    48.162,
+    99.89
+  ],
+  "mongolia-jargalant": [
+    "Jargalant\nЖаргалант",
+    "town",
+    48.573,
+    99.45
+  ],
+  "mongolia-tüdevtei": [
+    "Tüdevtei\nТүдэвтэй",
+    "town",
+    48.984,
+    96.528
+  ],
+  "mongolia-telmen": [
+    "Telmen\nТэлмэн",
+    "town",
+    48.655,
+    97.616
+  ],
+  "mongolia-numrug": [
+    "Numrug\nНөмрөг",
+    "town",
+    48.864,
+    97.02
+  ],
+  "mongolia-zavkhanmandal": [
+    "Zavkhanmandal\nЗавханмандал",
+    "town",
+    48.321,
+    95.667
+  ],
+  "mongolia-tes": [
+    "Tes\nТэс",
+    "town",
+    49.657,
+    95.775
+  ],
+  "mongolia-urgamal": [
+    "Urgamal\nУргамал",
+    "town",
+    48.517,
+    94.3
+  ],
+  "mongolia-bayantes": [
+    "Bayantes\nБаянтэс",
+    "town",
+    49.72,
+    96.36
+  ],
+  "mongolia-khöshööt": [
+    "Khöshööt\nХөшөөт",
+    "town",
+    46.772,
+    92.137
+  ],
+  "mongolia-manlai": [
+    "Manlai\nМанлай",
+    "town",
+    44.093,
+    106.93
+  ],
+  "mongolia-khanbogd": [
+    "Khanbogd\nХанбогд",
+    "town",
+    43.198,
+    107.194
+  ],
+  "mongolia-gurvantes": [
+    "Gurvantes\nГурвантэс",
+    "town",
+    43.231,
+    101.049
+  ],
+  "mongolia-zamyn-üüd": [
+    "Zamyn-Üüd\nЗамын-Үүд",
+    "town",
+    43.718,
+    111.904
+  ],
+  "mongolia-airag": [
+    "Airag\nАйраг",
+    "town",
+    45.8,
+    109.33
+  ],
+  "mongolia-bor-öndör": [
+    "Bor-Öndör\nБор-Өндөр",
+    "town",
+    46.168,
+    109.423
+  ],
+  "mongolia-baganuur": [
+    "Baganuur\nБагануур",
+    "town",
+    47.781,
+    108.365
+  ],
+  "mongolia-nalaikh": [
+    "Nalaikh\nНалайх",
+    "town",
+    47.773,
+    107.254
+  ],
+  "mongolia-berkh": [
+    "Berkh\nБэрх",
+    "town",
+    47.781,
+    110.769
+  ],
+  "mongolia-dashbalbar": [
+    "Dashbalbar\nДашбалбар",
+    "town",
+    49.546,
+    114.407
   ]
 }
