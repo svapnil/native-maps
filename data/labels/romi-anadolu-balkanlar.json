@@ -167,7 +167,7 @@
   "labels": [
     {
       "name": "ܦܪܬ",
-      "kind": "city",
+      "kind": "water",
       "px": 6083,
       "py": 5787.5,
       "angle": 29.5,
@@ -217,7 +217,7 @@
     },
     {
       "name": "ܦܪܬ",
-      "kind": "city",
+      "kind": "water",
       "px": 6077.5,
       "py": 5664,
       "angle": 51.2,
@@ -268,7 +268,7 @@
     },
     {
       "name": "ܕܩܠܬ",
-      "kind": "city",
+      "kind": "water",
       "px": 6923,
       "py": 5623,
       "angle": 51.2,
