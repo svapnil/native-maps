@@ -8596,30 +8596,6 @@
       "anchor": "embedded-dot-proposed"
     },
     {
-      "name": "Azaq",
-      "kind": "water",
-      "px": 10041.5,
-      "py": 3506,
-      "angle": -6.2,
-      "style": {
-        "font": "Roboto-Regular",
-        "size": 11,
-        "color": [
-          16,
-          77,
-          170
-        ]
-      },
-      "layer": "Azaq",
-      "parts": [
-        {
-          "name": "Azaq",
-          "px": 10041.5,
-          "py": 3506
-        }
-      ]
-    },
-    {
       "name": "Дніпро",
       "kind": "water",
       "px": 9605.5,
@@ -8789,7 +8765,7 @@
     },
     {
       "name": "Προποντίδα",
-      "kind": "city",
+      "kind": "water",
       "px": 8581,
       "py": 4816,
       "angle": -6.2,
@@ -8933,7 +8909,7 @@
     },
     {
       "name": "Ασκανία",
-      "kind": "city",
+      "kind": "water",
       "px": 8801.5,
       "py": 4886.5,
       "angle": 7,
@@ -8957,7 +8933,7 @@
     },
     {
       "name": "Εύξεινος Πόντος /\nQara deñiz\nАмшын Еиқәа /\nშავი ზღვა",
-      "kind": "city",
+      "kind": "water",
       "px": 9649,
       "py": 4167.5,
       "style": {
@@ -8980,7 +8956,7 @@
     },
     {
       "name": "البحر الأحمر / Ⲫⲓⲟⲙ\nⲚ̀ϩⲁϩ",
-      "kind": "city",
+      "kind": "water",
       "px": 9852.5,
       "py": 7979.5,
       "angle": 61.8,
@@ -9003,11 +8979,11 @@
       ]
     },
     {
-      "name": "Хы мыутӏэ",
-      "kind": "city",
+      "name": "Azaq deñizi\nХы мыутӏэ",
+      "kind": "water",
       "px": 10055.5,
       "py": 3475.5,
-      "angle": -3.2,
+      "angle": 0,
       "style": {
         "font": "Roboto-Regular",
         "size": 11,
@@ -9028,7 +9004,7 @@
     },
     {
       "name": "Лабэжъ",
-      "kind": "city",
+      "kind": "water",
       "px": 10846,
       "py": 3875,
       "angle": 71.1,
@@ -9052,7 +9028,7 @@
     },
     {
       "name": "Лабэшхуэ",
-      "kind": "city",
+      "kind": "water",
       "px": 10890.5,
       "py": 3952.5,
       "angle": 56.3,
@@ -9076,7 +9052,7 @@
     },
     {
       "name": "Тэрч",
-      "kind": "city",
+      "kind": "water",
       "px": 11511,
       "py": 4093,
       "angle": -7.6,
@@ -9100,7 +9076,7 @@
     },
     {
       "name": "Терк",
-      "kind": "city",
+      "kind": "water",
       "px": 11749.5,
       "py": 4126.5,
       "angle": 16,
@@ -9316,7 +9292,7 @@
     },
     {
       "name": "Москва",
-      "kind": "city",
+      "kind": "water",
       "px": 10377,
       "py": 757.5,
       "angle": 31.1,
@@ -9340,7 +9316,7 @@
     },
     {
       "name": "Нёро",
-      "kind": "city",
+      "kind": "water",
       "px": 10611,
       "py": 207,
       "angle": 2.4,
@@ -10108,7 +10084,7 @@
     },
     {
       "name": "Нократ",
-      "kind": "city",
+      "kind": "water",
       "px": 12783.5,
       "py": 578.5,
       "angle": 53.3,
@@ -10132,7 +10108,7 @@
     },
     {
       "name": "Атӑл",
-      "kind": "city",
+      "kind": "water",
       "px": 12152,
       "py": 561,
       "angle": 69.9,
@@ -10156,7 +10132,7 @@
     },
     {
       "name": "Атӑл",
-      "kind": "city",
+      "kind": "water",
       "px": 11938,
       "py": 493,
       "angle": 60.2,

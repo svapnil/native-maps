@@ -140,6 +140,9 @@ const PLACE_PRIORITY = {
 };
 
 const MAJOR_WATER_ZOOMS = {
+  "Azaq deñizi": 4,
+  "Azaq deñizi\nХы мыутӏэ": 4,
+  "Εύξεινος Πόντος /": 3,
   "Tonle Sap": 5,
   "Gola Ûrmiyeyê": 5,
   "Laudoga": 4,
