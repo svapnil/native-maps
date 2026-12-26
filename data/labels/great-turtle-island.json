@@ -11186,7 +11186,7 @@
     },
     {
       "name": "Tataskweyak",
-      "kind": "town",
+      "kind": "water",
       "px": 12572.5,
       "py": 4805,
       "style": {
@@ -11362,7 +11362,7 @@
     },
     {
       "name": "Igluligaarjuk ᐃᒡᓗᓕᒑᕐᔪᒃ",
-      "kind": "town",
+      "kind": "water",
       "px": 13303.5,
       "py": 2866,
       "style": {
@@ -11378,7 +11378,7 @@
     },
     {
       "name": "Qamani'tuaq ᖃᒪᓂᑦᑐᐊᖅ",
-      "kind": "town",
+      "kind": "water",
       "px": 12579.5,
       "py": 2565,
       "style": {
@@ -17031,7 +17031,7 @@
     },
     {
       "name": "Mishtashini",
-      "kind": "town",
+      "kind": "water",
       "px": 15607.5,
       "py": 6138,
       "style": {

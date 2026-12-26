@@ -189,7 +189,7 @@
     },
     {
       "name": "(Guacara)",
-      "kind": "town",
+      "kind": "water",
       "px": 4676,
       "py": 2392,
       "anchor": "manual-raster",

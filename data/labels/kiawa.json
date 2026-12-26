@@ -1,2066 +1,2066 @@
 {
- "source": "kiawa",
- "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/kiawa.json and re-run",
- "added": "2026-12-13T04:16:52Z",
- "image": {
-  "file": "sources/Kiawa (10) (2) (3).psd",
-  "sha256": "106f99b188c6df0146b9f3486030d99cade81f4ac67400af95a259a47a39f135",
-  "width": 10200,
-  "height": 14500
- },
- "controlPoints": [
-  {
-   "label": "Wakv Pvlvtkv / Jacksonville",
-   "px": 979.5,
-   "py": 13903,
-   "lat": 30.3322,
-   "lon": -81.6557,
-   "note": "Wakv Pvlvtkv / Jacksonville"
-  },
-  {
-   "label": "Kiawa / Charleston",
-   "px": 6007,
-   "py": 5547.5,
-   "lat": 32.7765,
-   "lon": -79.9311,
-   "note": "Kiawa / Charleston"
-  },
-  {
-   "label": "Yvmvklv / Savannah",
-   "px": 2623,
-   "py": 7945.5,
-   "lat": 32.0809,
-   "lon": -81.0912,
-   "note": "Yvmvklv / Savannah"
-  },
-  {
-   "label": "Elloree",
-   "px": 4138.5,
-   "py": 2923,
-   "lat": 33.53028,
-   "lon": -80.57111,
-   "note": "Elloree"
-  },
-  {
-   "label": "Pocotaligo",
-   "px": 3293.5,
-   "py": 6029.5,
-   "lat": 32.63722,
-   "lon": -80.86333,
-   "note": "Pocotaligo"
-  },
-  {
-   "label": "Sawkastee / Socastee",
-   "px": 8715,
-   "py": 2391,
-   "lat": 33.6835,
-   "lon": -79.0075,
-   "note": "Sawkastee / Socastee"
-  }
- ],
- "labels": [
-  {
-   "name": "Wakv Pvlvtkv",
-   "kind": "city",
-   "px": 979.5,
-   "py": 13903,
-   "style": {
-    "font": "Roboto-Medium",
-    "size": 30,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Wakv Pvlvtkv"
-  },
-  {
-   "name": "Kiawa",
-   "kind": "city",
-   "px": 6007,
-   "py": 5547.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 30,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Kiawa"
-  },
-  {
-   "name": "Yvmvklv",
-   "kind": "city",
-   "px": 2623,
-   "py": 7945.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 30,
-    "color": [
-     0,
-     0,
-     0
-    ]
-   },
-   "layer": "Yvmvklv"
-  },
-  {
-   "name": "Kiawa",
-   "kind": "water",
-   "px": 5894.5,
-   "py": 5454,
-   "angle": -78.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kiawa"
-  },
-  {
-   "name": "Kiawa",
-   "kind": "water",
-   "px": 5960,
-   "py": 5560.5,
-   "angle": 40.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kiawa  copy"
-  },
-  {
-   "name": "Kiawa",
-   "kind": "water",
-   "px": 6108,
-   "py": 5576.5,
-   "angle": 6.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kiawa"
-  },
-  {
-   "name": "Etiwan",
-   "kind": "water",
-   "px": 6008.5,
-   "py": 5366.5,
-   "angle": 83.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Etiwan"
-  },
-  {
-   "name": "Etiwan",
-   "kind": "water",
-   "px": 5965,
-   "py": 5271.5,
-   "angle": 11.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Etiwan  copy"
-  },
-  {
-   "name": "Etiwan",
-   "kind": "water",
-   "px": 5940.5,
-   "py": 5113.5,
-   "angle": -45.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Etiwan  copy 2"
-  },
-  {
-   "name": "Etiwan",
-   "kind": "water",
-   "px": 6029.5,
-   "py": 4925.5,
-   "angle": -45.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Etiwan"
-  },
-  {
-   "name": "Etiwan",
-   "kind": "water",
-   "px": 6083.5,
-   "py": 4772.5,
-   "angle": -49.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Etiwan"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 4058.5,
-   "py": 2003.5,
-   "angle": 70.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú·"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 3989.5,
-   "py": 1734.5,
-   "angle": -84.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 3996,
-   "py": 1433.5,
-   "angle": -62.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 2"
-  },
-  {
-   "name": "Í·suwą tirú·",
-   "kind": "water",
-   "px": 4010.5,
-   "py": 1209.5,
-   "angle": -42.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Í·suwą tirú· copy 3"
-  },
-  {
-   "name": "Cusabo",
-   "kind": "water",
-   "px": 3211.5,
-   "py": 6308.5,
-   "angle": 37.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Cusabo"
-  },
-  {
-   "name": "Cusabo",
-   "kind": "water",
-   "px": 3095.5,
-   "py": 6170.5,
-   "angle": 37.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Cusabo  copy 8"
-  },
-  {
-   "name": "Cusabo",
-   "kind": "water",
-   "px": 3021.5,
-   "py": 5964.5,
-   "angle": -47.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Cusabo  copy 9"
-  },
-  {
-   "name": "Cusabo",
-   "kind": "water",
-   "px": 3036.5,
-   "py": 6070,
-   "angle": 60.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Cusabo  copy 10"
-  },
-  {
-   "name": "Cusabo",
-   "kind": "water",
-   "px": 3381,
-   "py": 6469,
-   "angle": 74.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Cusabo  copy 2"
-  },
-  {
-   "name": "Cusabo",
-   "kind": "water",
-   "px": 3449,
-   "py": 6720,
-   "angle": 73,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Cusabo  copy 4"
-  },
-  {
-   "name": "Cusabo",
-   "kind": "water",
-   "px": 3648.5,
-   "py": 7063.5,
-   "angle": 41.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Cusabo  copy 6"
-  },
-  {
-   "name": "Cusabo",
-   "kind": "water",
-   "px": 3869.5,
-   "py": 7355.5,
-   "angle": 41.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Cusabo  copy 7"
-  },
-  {
-   "name": "Westoboo",
-   "kind": "water",
-   "px": 3057.5,
-   "py": 8021.5,
-   "angle": 48.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Westoboo"
-  },
-  {
-   "name": "Altamaha",
-   "kind": "water",
-   "px": 1767,
-   "py": 10573,
-   "angle": -37.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Altamaha"
-  },
-  {
-   "name": "Altamaha",
-   "kind": "water",
-   "px": 1978.5,
-   "py": 10551.5,
-   "angle": 7.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Altamaha"
-  },
-  {
-   "name": "Iranaka",
-   "kind": "water",
-   "px": 1396.5,
-   "py": 11721,
-   "angle": 52.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Iranaka"
-  },
-  {
-   "name": "Ue-vlakv",
-   "kind": "water",
-   "px": 1521.5,
-   "py": 13702.5,
-   "angle": 30.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Ue-vlakv"
-  },
-  {
-   "name": "Ue-vlakv",
-   "kind": "water",
-   "px": 1320.5,
-   "py": 13719.5,
-   "angle": -10.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Ue-vlakv  copy 2"
-  },
-  {
-   "name": "Ue-vlakv",
-   "kind": "water",
-   "px": 1202,
-   "py": 13657.5,
-   "angle": 46.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Ue-vlakv  copy 3"
-  },
-  {
-   "name": "Ue-vlakv",
-   "kind": "water",
-   "px": 1098,
-   "py": 13861,
-   "angle": -74.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Ue-vlakv  copy 4"
-  },
-  {
-   "name": "Ue-vlakv",
-   "kind": "water",
-   "px": 917,
-   "py": 14051,
-   "angle": -88.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Ue-vlakv  copy 5"
-  },
-  {
-   "name": "Ue-vlakv",
-   "kind": "water",
-   "px": 1695.5,
-   "py": 13663,
-   "angle": 7.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Ue-vlakv  copy"
-  },
-  {
-   "name": "Iranaka",
-   "kind": "water",
-   "px": 1120,
-   "py": 11681,
-   "angle": 72.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Iranaka"
-  },
-  {
-   "name": "Iranaka",
-   "kind": "water",
-   "px": 954,
-   "py": 11799.5,
-   "angle": -11.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Iranaka"
-  },
-  {
-   "name": "Iranaka",
-   "kind": "water",
-   "px": 705,
-   "py": 11717.5,
-   "angle": 63,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Iranaka"
-  },
-  {
-   "name": "Iranaka",
-   "kind": "water",
-   "px": 528,
-   "py": 11780.5,
-   "angle": -79.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Iranaka"
-  },
-  {
-   "name": "Iranaka",
-   "kind": "water",
-   "px": 396,
-   "py": 11973,
-   "angle": 44.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Iranaka"
-  },
-  {
-   "name": "Iranaka",
-   "kind": "water",
-   "px": 254,
-   "py": 11743,
-   "angle": 44.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Iranaka"
-  },
-  {
-   "name": "Iranaka",
-   "kind": "water",
-   "px": 249.5,
-   "py": 11569,
-   "angle": -71.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Iranaka"
-  },
-  {
-   "name": "Iranaka",
-   "kind": "water",
-   "px": 195,
-   "py": 11389.5,
-   "angle": -86.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Iranaka copy"
-  },
-  {
-   "name": "Iranaka",
-   "kind": "water",
-   "px": 284,
-   "py": 11231.5,
-   "angle": -49.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Iranaka"
-  },
-  {
-   "name": "Altamaha",
-   "kind": "water",
-   "px": 1594,
-   "py": 10522.5,
-   "angle": -18.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Altamaha  copy 2"
-  },
-  {
-   "name": "Altamaha",
-   "kind": "water",
-   "px": 1406,
-   "py": 10429.5,
-   "angle": 15.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Altamaha  copy 3"
-  },
-  {
-   "name": "Altamaha",
-   "kind": "water",
-   "px": 1275,
-   "py": 10320.5,
-   "angle": 15.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Altamaha  copy 4"
-  },
-  {
-   "name": "Altamaha",
-   "kind": "water",
-   "px": 1144,
-   "py": 10195.5,
-   "angle": 54.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Altamaha  copy 5"
-  },
-  {
-   "name": "Altamaha",
-   "kind": "water",
-   "px": 1095,
-   "py": 10012.5,
-   "angle": 54.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Altamaha  copy 6"
-  },
-  {
-   "name": "Westoboo",
-   "kind": "water",
-   "px": 2809.5,
-   "py": 7923,
-   "angle": -30,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Westoboo  copy"
-  },
-  {
-   "name": "Westoboo",
-   "kind": "water",
-   "px": 2578.5,
-   "py": 7891,
-   "angle": 45.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Westoboo  copy 2"
-  },
-  {
-   "name": "Westoboo",
-   "kind": "water",
-   "px": 2443,
-   "py": 7586.5,
-   "angle": 90.1,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Westoboo  copy 3"
-  },
-  {
-   "name": "Westoboo",
-   "kind": "water",
-   "px": 2497,
-   "py": 7303.5,
-   "angle": -50,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Westoboo  copy 4"
-  },
-  {
-   "name": "Westoboo",
-   "kind": "water",
-   "px": 2506.5,
-   "py": 7079.5,
-   "angle": -60.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Westoboo  copy 5"
-  },
-  {
-   "name": "Etiwan",
-   "kind": "water",
-   "px": 6023,
-   "py": 4628,
-   "angle": 25.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Etiwan  copy 3"
-  },
-  {
-   "name": "Etiwan",
-   "kind": "water",
-   "px": 5977,
-   "py": 4480.5,
-   "angle": 70.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Etiwan  copy 4"
-  },
-  {
-   "name": "Etiwan",
-   "kind": "water",
-   "px": 5874.5,
-   "py": 4286,
-   "angle": 58.6,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Etiwan"
-  },
-  {
-   "name": "Etiwan",
-   "kind": "water",
-   "px": 5891,
-   "py": 4070,
-   "angle": 75.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Etiwan  copy 6"
-  },
-  {
-   "name": "Etiwan",
-   "kind": "water",
-   "px": 5836,
-   "py": 3928,
-   "angle": 52.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Etiwan  copy 7"
-  },
-  {
-   "name": "Wando",
-   "kind": "water",
-   "px": 6136.5,
-   "py": 5240.5,
-   "angle": -34,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Wando"
-  },
-  {
-   "name": "Appee-bee",
-   "kind": "water",
-   "px": 6230.5,
-   "py": 5254,
-   "angle": 41.7,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Appee-bee"
-  },
-  {
-   "name": "Wadmalaw",
-   "kind": "water",
-   "px": 5166.5,
-   "py": 5856.5,
-   "angle": -66.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Wadmalaw"
-  },
-  {
-   "name": "Wadmalaw",
-   "kind": "water",
-   "px": 5077.5,
-   "py": 6121,
-   "angle": 16.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Wadmalaw"
-  },
-  {
-   "name": "Wadmalaw",
-   "kind": "water",
-   "px": 5377,
-   "py": 5641,
-   "angle": -1.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Wadmalaw"
-  },
-  {
-   "name": "Wadmalaw",
-   "kind": "water",
-   "px": 5471.5,
-   "py": 5529.5,
-   "angle": -25.4,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Wadmalaw"
-  },
-  {
-   "name": "Wando",
-   "kind": "water",
-   "px": 6270,
-   "py": 5118,
-   "angle": -76.2,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Wando  copy"
-  },
-  {
-   "name": "Wando",
-   "kind": "water",
-   "px": 6458.5,
-   "py": 5031.5,
-   "angle": 41.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Wando  copy 2"
-  },
-  {
-   "name": "Shem-ee",
-   "kind": "water",
-   "px": 6154,
-   "py": 5490.5,
-   "angle": -36,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Shem-ee"
-  },
-  {
-   "name": "Cotebas",
-   "kind": "town",
-   "px": 6026.5,
-   "py": 4726,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Cotebas"
-  },
-  {
-   "name": "Wantoot",
-   "kind": "town",
-   "px": 5723.5,
-   "py": 3687.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Wantoot"
-  },
-  {
-   "name": "Aymi",
-   "kind": "town",
-   "px": 3987,
-   "py": 2159.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Aymi"
-  },
-  {
-   "name": "Elloree",
-   "kind": "town",
-   "px": 4138.5,
-   "py": 2923,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Elloree"
-  },
-  {
-   "name": "Úsi",
-   "kind": "town",
-   "px": 7979.5,
-   "py": 3375,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Úsi"
-  },
-  {
-   "name": "Sawkastee",
-   "kind": "town",
-   "px": 8715,
-   "py": 2391,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Sawkastee"
-  },
-  {
-   "name": "Wassamasaw",
-   "kind": "town",
-   "px": 5491.5,
-   "py": 4305.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Wassamasaw"
-  },
-  {
-   "name": "Yeshoe",
-   "kind": "town",
-   "px": 5713.5,
-   "py": 4836,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Yeshoe"
-  },
-  {
-   "name": "Booshooee",
-   "kind": "town",
-   "px": 5317,
-   "py": 4938,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Booshooee"
-  },
-  {
-   "name": "Ikafi",
-   "kind": "town",
-   "px": 1362,
-   "py": 11748.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Ikafi"
-  },
-  {
-   "name": "Yufera",
-   "kind": "town",
-   "px": 1288.5,
-   "py": 12179.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Yufera"
-  },
-  {
-   "name": "Ibihika",
-   "kind": "town",
-   "px": 412,
-   "py": 12033,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Ibihika"
-  },
-  {
-   "name": "Xatalalano",
-   "kind": "town",
-   "px": 218.5,
-   "py": 11692,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Xatalalano"
-  },
-  {
-   "name": "Kasti",
-   "kind": "town",
-   "px": 1070,
-   "py": 13622,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Kasti"
-  },
-  {
-   "name": "Malika",
-   "kind": "town",
-   "px": 1285,
-   "py": 13800,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Malika"
-  },
-  {
-   "name": "Omoloa",
-   "kind": "town",
-   "px": 1472.5,
-   "py": 13672,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Omoloa"
-  },
-  {
-   "name": "Alimakani",
-   "kind": "town",
-   "px": 1674,
-   "py": 13637,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Alimakani"
-  },
-  {
-   "name": "Sena",
-   "kind": "town",
-   "px": 1574.5,
-   "py": 13312,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Sena"
-  },
-  {
-   "name": "Sarabahi",
-   "kind": "town",
-   "px": 1566,
-   "py": 13025,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Sarabahi"
-  },
-  {
-   "name": "Napuhika",
-   "kind": "town",
-   "px": 1577,
-   "py": 12764.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Napuhika"
-  },
-  {
-   "name": "Saturiba",
-   "kind": "town",
-   "px": 1685.5,
-   "py": 13719,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Saturiba"
-  },
-  {
-   "name": "Takatakuru",
-   "kind": "town",
-   "px": 1536,
-   "py": 12454,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Takatakuru"
-  },
-  {
-   "name": "Puturiba",
-   "kind": "town",
-   "px": 1668,
-   "py": 11904,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Puturiba"
-  },
-  {
-   "name": "Talaxe",
-   "kind": "town",
-   "px": 1624.5,
-   "py": 10382,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Talaxe"
-  },
-  {
-   "name": "Asao",
-   "kind": "town",
-   "px": 1824.5,
-   "py": 10750.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Asao"
-  },
-  {
-   "name": "Tolomato",
-   "kind": "town",
-   "px": 1794.5,
-   "py": 10184,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Tolomato"
-  },
-  {
-   "name": "Tupiki",
-   "kind": "town",
-   "px": 1776.5,
-   "py": 9804.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Tupiki"
-  },
-  {
-   "name": "Yoa",
-   "kind": "town",
-   "px": 2072,
-   "py": 9037.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Yoa"
-  },
-  {
-   "name": "Satuache",
-   "kind": "town",
-   "px": 2356.5,
-   "py": 8628,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Satuache"
-  },
-  {
-   "name": "Alave",
-   "kind": "town",
-   "px": 1902.5,
-   "py": 9121,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Alave"
-  },
-  {
-   "name": "Wambaw",
-   "kind": "park",
-   "px": 7064,
-   "py": 4270,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     24,
-     128,
-     59
-    ]
-   },
-   "layer": "Wambaw"
-  },
-  {
-   "name": "Onisecau",
-   "kind": "town",
-   "px": 6951.5,
-   "py": 5087.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Onisecau"
-  },
-  {
-   "name": "Avendaughbough",
-   "kind": "town",
-   "px": 6913,
-   "py": 4649.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Avendaughbough"
-  },
-  {
-   "name": "Aluste",
-   "kind": "town",
-   "px": 3856,
-   "py": 6738,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Aluste"
-  },
-  {
-   "name": "Pocotaligo",
-   "kind": "town",
-   "px": 3293.5,
-   "py": 6029.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Pocotaligo"
-  },
-  {
-   "name": "Pocosabo",
-   "kind": "town",
-   "px": 4157,
-   "py": 5708,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Pocosabo"
-  },
-  {
-   "name": "Ponpon",
-   "kind": "town",
-   "px": 4382.5,
-   "py": 5442,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Ponpon"
-  },
-  {
-   "name": "Huspah",
-   "kind": "town",
-   "px": 3517.5,
-   "py": 6222.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Huspah"
-  },
-  {
-   "name": "Okatee",
-   "kind": "town",
-   "px": 3038,
-   "py": 7198,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Okatee"
-  },
-  {
-   "name": "Bohicket",
-   "kind": "town",
-   "px": 5242.5,
-   "py": 6161,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 25,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Bohicket"
-  },
-  {
-   "name": "Dataw",
-   "kind": "region",
-   "px": 4104.5,
-   "py": 6717.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 28,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Dataw"
-  },
-  {
-   "name": "Daufuskie",
-   "kind": "region",
-   "px": 3277,
-   "py": 7829.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 28,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Daufuskie"
-  },
-  {
-   "name": "Takatakuru",
-   "kind": "region",
-   "px": 1585.5,
-   "py": 12146,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 28,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Takatakuru"
-  },
-  {
-   "name": "Ospo",
-   "kind": "region",
-   "px": 1674,
-   "py": 11406.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 28,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Ospo"
-  },
-  {
-   "name": "Sapala",
-   "kind": "region",
-   "px": 2165.5,
-   "py": 10037.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 28,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Sapala"
-  },
-  {
-   "name": "Guale",
-   "kind": "region",
-   "px": 2427,
-   "py": 9478,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 28,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Guale"
-  },
-  {
-   "name": "Ossabaw",
-   "kind": "region",
-   "px": 2550,
-   "py": 8955,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 28,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Ossabaw"
-  },
-  {
-   "name": "Guadalquini",
-   "kind": "region",
-   "px": 1855,
-   "py": 10849.5,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 28,
-    "color": [
-     77,
-     77,
-     84
-    ]
-   },
-   "layer": "Guadalquini"
-  },
-  {
-   "name": "Kiawa",
-   "kind": "water",
-   "px": 5825,
-   "py": 5343,
-   "angle": -12.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kiawa  copy 3"
-  },
-  {
-   "name": "Kiawa",
-   "kind": "water",
-   "px": 5678,
-   "py": 5303,
-   "angle": -12.8,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kiawa  copy 4"
-  },
-  {
-   "name": "Kiawa",
-   "kind": "water",
-   "px": 5597.5,
-   "py": 5215,
-   "angle": 14.3,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kiawa  copy 5"
-  },
-  {
-   "name": "Kiawa",
-   "kind": "water",
-   "px": 5440.5,
-   "py": 5117,
-   "angle": -8.9,
-   "style": {
-    "font": "Roboto-Regular",
-    "size": 16.7,
-    "color": [
-     77,
-     129,
-     198
-    ]
-   },
-   "layer": "Kiawa  copy 6"
-  },
-  {
-   "name": "ETIWAN",
-   "kind": "neighborhood",
-   "px": 6066.5,
-   "py": 5223.5,
-   "style": {
-    "font": "Roboto-Bold",
-    "size": 20,
-    "color": [
-     121,
-     121,
-     132
-    ]
-   },
-   "layer": "ETIWAN"
-  },
-  {
-   "name": "HOBCAW",
-   "kind": "neighborhood",
-   "px": 6117,
-   "py": 5377.5,
-   "style": {
-    "font": "Roboto-Bold",
-    "size": 20,
-    "color": [
-     121,
-     121,
-     132
-    ]
-   },
-   "layer": "HOBCAW"
-  },
-  {
-   "name": "ICKABEE",
-   "kind": "neighborhood",
-   "px": 5835,
-   "py": 5382.5,
-   "style": {
-    "font": "Roboto-Bold",
-    "size": 20,
-    "color": [
-     121,
-     121,
-     132
-    ]
-   },
-   "layer": "ICKABEE"
-  }
- ]
+  "source": "kiawa",
+  "generatedBy": "scripts/psd-extract.mjs v3 — do not edit; change data/sources/kiawa.json and re-run",
+  "added": "2026-12-13T04:16:52Z",
+  "image": {
+    "file": "sources/Kiawa (10) (2) (3).psd",
+    "sha256": "106f99b188c6df0146b9f3486030d99cade81f4ac67400af95a259a47a39f135",
+    "width": 10200,
+    "height": 14500
+  },
+  "controlPoints": [
+    {
+      "label": "Wakv Pvlvtkv / Jacksonville",
+      "px": 979.5,
+      "py": 13903,
+      "lat": 30.3322,
+      "lon": -81.6557,
+      "note": "Wakv Pvlvtkv / Jacksonville"
+    },
+    {
+      "label": "Kiawa / Charleston",
+      "px": 6007,
+      "py": 5547.5,
+      "lat": 32.7765,
+      "lon": -79.9311,
+      "note": "Kiawa / Charleston"
+    },
+    {
+      "label": "Yvmvklv / Savannah",
+      "px": 2623,
+      "py": 7945.5,
+      "lat": 32.0809,
+      "lon": -81.0912,
+      "note": "Yvmvklv / Savannah"
+    },
+    {
+      "label": "Elloree",
+      "px": 4138.5,
+      "py": 2923,
+      "lat": 33.53028,
+      "lon": -80.57111,
+      "note": "Elloree"
+    },
+    {
+      "label": "Pocotaligo",
+      "px": 3293.5,
+      "py": 6029.5,
+      "lat": 32.63722,
+      "lon": -80.86333,
+      "note": "Pocotaligo"
+    },
+    {
+      "label": "Sawkastee / Socastee",
+      "px": 8715,
+      "py": 2391,
+      "lat": 33.6835,
+      "lon": -79.0075,
+      "note": "Sawkastee / Socastee"
+    }
+  ],
+  "labels": [
+    {
+      "name": "Wakv Pvlvtkv",
+      "kind": "city",
+      "px": 979.5,
+      "py": 13903,
+      "style": {
+        "font": "Roboto-Medium",
+        "size": 30,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Wakv Pvlvtkv"
+    },
+    {
+      "name": "Kiawa",
+      "kind": "water",
+      "px": 6007,
+      "py": 5547.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 30,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Kiawa"
+    },
+    {
+      "name": "Yvmvklv",
+      "kind": "city",
+      "px": 2623,
+      "py": 7945.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 30,
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "layer": "Yvmvklv"
+    },
+    {
+      "name": "Kiawa",
+      "kind": "water",
+      "px": 5894.5,
+      "py": 5454,
+      "angle": -78.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kiawa"
+    },
+    {
+      "name": "Kiawa",
+      "kind": "water",
+      "px": 5960,
+      "py": 5560.5,
+      "angle": 40.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kiawa  copy"
+    },
+    {
+      "name": "Kiawa",
+      "kind": "water",
+      "px": 6108,
+      "py": 5576.5,
+      "angle": 6.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kiawa"
+    },
+    {
+      "name": "Etiwan",
+      "kind": "water",
+      "px": 6008.5,
+      "py": 5366.5,
+      "angle": 83.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Etiwan"
+    },
+    {
+      "name": "Etiwan",
+      "kind": "water",
+      "px": 5965,
+      "py": 5271.5,
+      "angle": 11.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Etiwan  copy"
+    },
+    {
+      "name": "Etiwan",
+      "kind": "water",
+      "px": 5940.5,
+      "py": 5113.5,
+      "angle": -45.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Etiwan  copy 2"
+    },
+    {
+      "name": "Etiwan",
+      "kind": "water",
+      "px": 6029.5,
+      "py": 4925.5,
+      "angle": -45.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Etiwan"
+    },
+    {
+      "name": "Etiwan",
+      "kind": "water",
+      "px": 6083.5,
+      "py": 4772.5,
+      "angle": -49.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Etiwan"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 4058.5,
+      "py": 2003.5,
+      "angle": 70.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú·"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 3989.5,
+      "py": 1734.5,
+      "angle": -84.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 3996,
+      "py": 1433.5,
+      "angle": -62.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 2"
+    },
+    {
+      "name": "Í·suwą tirú·",
+      "kind": "water",
+      "px": 4010.5,
+      "py": 1209.5,
+      "angle": -42.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Í·suwą tirú· copy 3"
+    },
+    {
+      "name": "Cusabo",
+      "kind": "water",
+      "px": 3211.5,
+      "py": 6308.5,
+      "angle": 37.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Cusabo"
+    },
+    {
+      "name": "Cusabo",
+      "kind": "water",
+      "px": 3095.5,
+      "py": 6170.5,
+      "angle": 37.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Cusabo  copy 8"
+    },
+    {
+      "name": "Cusabo",
+      "kind": "water",
+      "px": 3021.5,
+      "py": 5964.5,
+      "angle": -47.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Cusabo  copy 9"
+    },
+    {
+      "name": "Cusabo",
+      "kind": "water",
+      "px": 3036.5,
+      "py": 6070,
+      "angle": 60.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Cusabo  copy 10"
+    },
+    {
+      "name": "Cusabo",
+      "kind": "water",
+      "px": 3381,
+      "py": 6469,
+      "angle": 74.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Cusabo  copy 2"
+    },
+    {
+      "name": "Cusabo",
+      "kind": "water",
+      "px": 3449,
+      "py": 6720,
+      "angle": 73,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Cusabo  copy 4"
+    },
+    {
+      "name": "Cusabo",
+      "kind": "water",
+      "px": 3648.5,
+      "py": 7063.5,
+      "angle": 41.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Cusabo  copy 6"
+    },
+    {
+      "name": "Cusabo",
+      "kind": "water",
+      "px": 3869.5,
+      "py": 7355.5,
+      "angle": 41.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Cusabo  copy 7"
+    },
+    {
+      "name": "Westoboo",
+      "kind": "water",
+      "px": 3057.5,
+      "py": 8021.5,
+      "angle": 48.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Westoboo"
+    },
+    {
+      "name": "Altamaha",
+      "kind": "water",
+      "px": 1767,
+      "py": 10573,
+      "angle": -37.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Altamaha"
+    },
+    {
+      "name": "Altamaha",
+      "kind": "water",
+      "px": 1978.5,
+      "py": 10551.5,
+      "angle": 7.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Altamaha"
+    },
+    {
+      "name": "Iranaka",
+      "kind": "water",
+      "px": 1396.5,
+      "py": 11721,
+      "angle": 52.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Iranaka"
+    },
+    {
+      "name": "Ue-vlakv",
+      "kind": "water",
+      "px": 1521.5,
+      "py": 13702.5,
+      "angle": 30.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Ue-vlakv"
+    },
+    {
+      "name": "Ue-vlakv",
+      "kind": "water",
+      "px": 1320.5,
+      "py": 13719.5,
+      "angle": -10.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Ue-vlakv  copy 2"
+    },
+    {
+      "name": "Ue-vlakv",
+      "kind": "water",
+      "px": 1202,
+      "py": 13657.5,
+      "angle": 46.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Ue-vlakv  copy 3"
+    },
+    {
+      "name": "Ue-vlakv",
+      "kind": "water",
+      "px": 1098,
+      "py": 13861,
+      "angle": -74.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Ue-vlakv  copy 4"
+    },
+    {
+      "name": "Ue-vlakv",
+      "kind": "water",
+      "px": 917,
+      "py": 14051,
+      "angle": -88.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Ue-vlakv  copy 5"
+    },
+    {
+      "name": "Ue-vlakv",
+      "kind": "water",
+      "px": 1695.5,
+      "py": 13663,
+      "angle": 7.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Ue-vlakv  copy"
+    },
+    {
+      "name": "Iranaka",
+      "kind": "water",
+      "px": 1120,
+      "py": 11681,
+      "angle": 72.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Iranaka"
+    },
+    {
+      "name": "Iranaka",
+      "kind": "water",
+      "px": 954,
+      "py": 11799.5,
+      "angle": -11.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Iranaka"
+    },
+    {
+      "name": "Iranaka",
+      "kind": "water",
+      "px": 705,
+      "py": 11717.5,
+      "angle": 63,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Iranaka"
+    },
+    {
+      "name": "Iranaka",
+      "kind": "water",
+      "px": 528,
+      "py": 11780.5,
+      "angle": -79.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Iranaka"
+    },
+    {
+      "name": "Iranaka",
+      "kind": "water",
+      "px": 396,
+      "py": 11973,
+      "angle": 44.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Iranaka"
+    },
+    {
+      "name": "Iranaka",
+      "kind": "water",
+      "px": 254,
+      "py": 11743,
+      "angle": 44.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Iranaka"
+    },
+    {
+      "name": "Iranaka",
+      "kind": "water",
+      "px": 249.5,
+      "py": 11569,
+      "angle": -71.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Iranaka"
+    },
+    {
+      "name": "Iranaka",
+      "kind": "water",
+      "px": 195,
+      "py": 11389.5,
+      "angle": -86.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Iranaka copy"
+    },
+    {
+      "name": "Iranaka",
+      "kind": "water",
+      "px": 284,
+      "py": 11231.5,
+      "angle": -49.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Iranaka"
+    },
+    {
+      "name": "Altamaha",
+      "kind": "water",
+      "px": 1594,
+      "py": 10522.5,
+      "angle": -18.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Altamaha  copy 2"
+    },
+    {
+      "name": "Altamaha",
+      "kind": "water",
+      "px": 1406,
+      "py": 10429.5,
+      "angle": 15.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Altamaha  copy 3"
+    },
+    {
+      "name": "Altamaha",
+      "kind": "water",
+      "px": 1275,
+      "py": 10320.5,
+      "angle": 15.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Altamaha  copy 4"
+    },
+    {
+      "name": "Altamaha",
+      "kind": "water",
+      "px": 1144,
+      "py": 10195.5,
+      "angle": 54.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Altamaha  copy 5"
+    },
+    {
+      "name": "Altamaha",
+      "kind": "water",
+      "px": 1095,
+      "py": 10012.5,
+      "angle": 54.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Altamaha  copy 6"
+    },
+    {
+      "name": "Westoboo",
+      "kind": "water",
+      "px": 2809.5,
+      "py": 7923,
+      "angle": -30,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Westoboo  copy"
+    },
+    {
+      "name": "Westoboo",
+      "kind": "water",
+      "px": 2578.5,
+      "py": 7891,
+      "angle": 45.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Westoboo  copy 2"
+    },
+    {
+      "name": "Westoboo",
+      "kind": "water",
+      "px": 2443,
+      "py": 7586.5,
+      "angle": 90.1,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Westoboo  copy 3"
+    },
+    {
+      "name": "Westoboo",
+      "kind": "water",
+      "px": 2497,
+      "py": 7303.5,
+      "angle": -50,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Westoboo  copy 4"
+    },
+    {
+      "name": "Westoboo",
+      "kind": "water",
+      "px": 2506.5,
+      "py": 7079.5,
+      "angle": -60.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Westoboo  copy 5"
+    },
+    {
+      "name": "Etiwan",
+      "kind": "water",
+      "px": 6023,
+      "py": 4628,
+      "angle": 25.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Etiwan  copy 3"
+    },
+    {
+      "name": "Etiwan",
+      "kind": "water",
+      "px": 5977,
+      "py": 4480.5,
+      "angle": 70.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Etiwan  copy 4"
+    },
+    {
+      "name": "Etiwan",
+      "kind": "water",
+      "px": 5874.5,
+      "py": 4286,
+      "angle": 58.6,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Etiwan"
+    },
+    {
+      "name": "Etiwan",
+      "kind": "water",
+      "px": 5891,
+      "py": 4070,
+      "angle": 75.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Etiwan  copy 6"
+    },
+    {
+      "name": "Etiwan",
+      "kind": "water",
+      "px": 5836,
+      "py": 3928,
+      "angle": 52.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Etiwan  copy 7"
+    },
+    {
+      "name": "Wando",
+      "kind": "water",
+      "px": 6136.5,
+      "py": 5240.5,
+      "angle": -34,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Wando"
+    },
+    {
+      "name": "Appee-bee",
+      "kind": "water",
+      "px": 6230.5,
+      "py": 5254,
+      "angle": 41.7,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Appee-bee"
+    },
+    {
+      "name": "Wadmalaw",
+      "kind": "water",
+      "px": 5166.5,
+      "py": 5856.5,
+      "angle": -66.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Wadmalaw"
+    },
+    {
+      "name": "Wadmalaw",
+      "kind": "water",
+      "px": 5077.5,
+      "py": 6121,
+      "angle": 16.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Wadmalaw"
+    },
+    {
+      "name": "Wadmalaw",
+      "kind": "water",
+      "px": 5377,
+      "py": 5641,
+      "angle": -1.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Wadmalaw"
+    },
+    {
+      "name": "Wadmalaw",
+      "kind": "water",
+      "px": 5471.5,
+      "py": 5529.5,
+      "angle": -25.4,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Wadmalaw"
+    },
+    {
+      "name": "Wando",
+      "kind": "water",
+      "px": 6270,
+      "py": 5118,
+      "angle": -76.2,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Wando  copy"
+    },
+    {
+      "name": "Wando",
+      "kind": "water",
+      "px": 6458.5,
+      "py": 5031.5,
+      "angle": 41.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Wando  copy 2"
+    },
+    {
+      "name": "Shem-ee",
+      "kind": "water",
+      "px": 6154,
+      "py": 5490.5,
+      "angle": -36,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Shem-ee"
+    },
+    {
+      "name": "Cotebas",
+      "kind": "town",
+      "px": 6026.5,
+      "py": 4726,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Cotebas"
+    },
+    {
+      "name": "Wantoot",
+      "kind": "town",
+      "px": 5723.5,
+      "py": 3687.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Wantoot"
+    },
+    {
+      "name": "Aymi",
+      "kind": "town",
+      "px": 3987,
+      "py": 2159.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Aymi"
+    },
+    {
+      "name": "Elloree",
+      "kind": "town",
+      "px": 4138.5,
+      "py": 2923,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Elloree"
+    },
+    {
+      "name": "Úsi",
+      "kind": "town",
+      "px": 7979.5,
+      "py": 3375,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Úsi"
+    },
+    {
+      "name": "Sawkastee",
+      "kind": "town",
+      "px": 8715,
+      "py": 2391,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Sawkastee"
+    },
+    {
+      "name": "Wassamasaw",
+      "kind": "town",
+      "px": 5491.5,
+      "py": 4305.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Wassamasaw"
+    },
+    {
+      "name": "Yeshoe",
+      "kind": "town",
+      "px": 5713.5,
+      "py": 4836,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Yeshoe"
+    },
+    {
+      "name": "Booshooee",
+      "kind": "town",
+      "px": 5317,
+      "py": 4938,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Booshooee"
+    },
+    {
+      "name": "Ikafi",
+      "kind": "town",
+      "px": 1362,
+      "py": 11748.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Ikafi"
+    },
+    {
+      "name": "Yufera",
+      "kind": "town",
+      "px": 1288.5,
+      "py": 12179.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Yufera"
+    },
+    {
+      "name": "Ibihika",
+      "kind": "town",
+      "px": 412,
+      "py": 12033,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Ibihika"
+    },
+    {
+      "name": "Xatalalano",
+      "kind": "town",
+      "px": 218.5,
+      "py": 11692,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Xatalalano"
+    },
+    {
+      "name": "Kasti",
+      "kind": "town",
+      "px": 1070,
+      "py": 13622,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Kasti"
+    },
+    {
+      "name": "Malika",
+      "kind": "town",
+      "px": 1285,
+      "py": 13800,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Malika"
+    },
+    {
+      "name": "Omoloa",
+      "kind": "town",
+      "px": 1472.5,
+      "py": 13672,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Omoloa"
+    },
+    {
+      "name": "Alimakani",
+      "kind": "town",
+      "px": 1674,
+      "py": 13637,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Alimakani"
+    },
+    {
+      "name": "Sena",
+      "kind": "town",
+      "px": 1574.5,
+      "py": 13312,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Sena"
+    },
+    {
+      "name": "Sarabahi",
+      "kind": "town",
+      "px": 1566,
+      "py": 13025,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Sarabahi"
+    },
+    {
+      "name": "Napuhika",
+      "kind": "town",
+      "px": 1577,
+      "py": 12764.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Napuhika"
+    },
+    {
+      "name": "Saturiba",
+      "kind": "town",
+      "px": 1685.5,
+      "py": 13719,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Saturiba"
+    },
+    {
+      "name": "Takatakuru",
+      "kind": "town",
+      "px": 1536,
+      "py": 12454,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Takatakuru"
+    },
+    {
+      "name": "Puturiba",
+      "kind": "town",
+      "px": 1668,
+      "py": 11904,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Puturiba"
+    },
+    {
+      "name": "Talaxe",
+      "kind": "town",
+      "px": 1624.5,
+      "py": 10382,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Talaxe"
+    },
+    {
+      "name": "Asao",
+      "kind": "town",
+      "px": 1824.5,
+      "py": 10750.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Asao"
+    },
+    {
+      "name": "Tolomato",
+      "kind": "town",
+      "px": 1794.5,
+      "py": 10184,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Tolomato"
+    },
+    {
+      "name": "Tupiki",
+      "kind": "town",
+      "px": 1776.5,
+      "py": 9804.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Tupiki"
+    },
+    {
+      "name": "Yoa",
+      "kind": "town",
+      "px": 2072,
+      "py": 9037.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Yoa"
+    },
+    {
+      "name": "Satuache",
+      "kind": "town",
+      "px": 2356.5,
+      "py": 8628,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Satuache"
+    },
+    {
+      "name": "Alave",
+      "kind": "town",
+      "px": 1902.5,
+      "py": 9121,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Alave"
+    },
+    {
+      "name": "Wambaw",
+      "kind": "park",
+      "px": 7064,
+      "py": 4270,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          24,
+          128,
+          59
+        ]
+      },
+      "layer": "Wambaw"
+    },
+    {
+      "name": "Onisecau",
+      "kind": "town",
+      "px": 6951.5,
+      "py": 5087.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Onisecau"
+    },
+    {
+      "name": "Avendaughbough",
+      "kind": "town",
+      "px": 6913,
+      "py": 4649.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Avendaughbough"
+    },
+    {
+      "name": "Aluste",
+      "kind": "town",
+      "px": 3856,
+      "py": 6738,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Aluste"
+    },
+    {
+      "name": "Pocotaligo",
+      "kind": "town",
+      "px": 3293.5,
+      "py": 6029.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Pocotaligo"
+    },
+    {
+      "name": "Pocosabo",
+      "kind": "town",
+      "px": 4157,
+      "py": 5708,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Pocosabo"
+    },
+    {
+      "name": "Ponpon",
+      "kind": "town",
+      "px": 4382.5,
+      "py": 5442,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Ponpon"
+    },
+    {
+      "name": "Huspah",
+      "kind": "town",
+      "px": 3517.5,
+      "py": 6222.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Huspah"
+    },
+    {
+      "name": "Okatee",
+      "kind": "town",
+      "px": 3038,
+      "py": 7198,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Okatee"
+    },
+    {
+      "name": "Bohicket",
+      "kind": "town",
+      "px": 5242.5,
+      "py": 6161,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 25,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Bohicket"
+    },
+    {
+      "name": "Dataw",
+      "kind": "region",
+      "px": 4104.5,
+      "py": 6717.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Dataw"
+    },
+    {
+      "name": "Daufuskie",
+      "kind": "region",
+      "px": 3277,
+      "py": 7829.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Daufuskie"
+    },
+    {
+      "name": "Takatakuru",
+      "kind": "region",
+      "px": 1585.5,
+      "py": 12146,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Takatakuru"
+    },
+    {
+      "name": "Ospo",
+      "kind": "region",
+      "px": 1674,
+      "py": 11406.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Ospo"
+    },
+    {
+      "name": "Sapala",
+      "kind": "region",
+      "px": 2165.5,
+      "py": 10037.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Sapala"
+    },
+    {
+      "name": "Guale",
+      "kind": "region",
+      "px": 2427,
+      "py": 9478,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Guale"
+    },
+    {
+      "name": "Ossabaw",
+      "kind": "region",
+      "px": 2550,
+      "py": 8955,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Ossabaw"
+    },
+    {
+      "name": "Guadalquini",
+      "kind": "region",
+      "px": 1855,
+      "py": 10849.5,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 28,
+        "color": [
+          77,
+          77,
+          84
+        ]
+      },
+      "layer": "Guadalquini"
+    },
+    {
+      "name": "Kiawa",
+      "kind": "water",
+      "px": 5825,
+      "py": 5343,
+      "angle": -12.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kiawa  copy 3"
+    },
+    {
+      "name": "Kiawa",
+      "kind": "water",
+      "px": 5678,
+      "py": 5303,
+      "angle": -12.8,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kiawa  copy 4"
+    },
+    {
+      "name": "Kiawa",
+      "kind": "water",
+      "px": 5597.5,
+      "py": 5215,
+      "angle": 14.3,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kiawa  copy 5"
+    },
+    {
+      "name": "Kiawa",
+      "kind": "water",
+      "px": 5440.5,
+      "py": 5117,
+      "angle": -8.9,
+      "style": {
+        "font": "Roboto-Regular",
+        "size": 16.7,
+        "color": [
+          77,
+          129,
+          198
+        ]
+      },
+      "layer": "Kiawa  copy 6"
+    },
+    {
+      "name": "ETIWAN",
+      "kind": "neighborhood",
+      "px": 6066.5,
+      "py": 5223.5,
+      "style": {
+        "font": "Roboto-Bold",
+        "size": 20,
+        "color": [
+          121,
+          121,
+          132
+        ]
+      },
+      "layer": "ETIWAN"
+    },
+    {
+      "name": "HOBCAW",
+      "kind": "neighborhood",
+      "px": 6117,
+      "py": 5377.5,
+      "style": {
+        "font": "Roboto-Bold",
+        "size": 20,
+        "color": [
+          121,
+          121,
+          132
+        ]
+      },
+      "layer": "HOBCAW"
+    },
+    {
+      "name": "ICKABEE",
+      "kind": "neighborhood",
+      "px": 5835,
+      "py": 5382.5,
+      "style": {
+        "font": "Roboto-Bold",
+        "size": 20,
+        "color": [
+          121,
+          121,
+          132
+        ]
+      },
+      "layer": "ICKABEE"
+    }
+  ]
 }
