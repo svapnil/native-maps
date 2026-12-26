@@ -302,7 +302,7 @@
     },
     {
       "name": "Ⲫⲓⲁⲣⲟ",
-      "kind": "city",
+      "kind": "water",
       "px": 4796,
       "py": 7205,
       "angle": 84,
@@ -319,7 +319,7 @@
     },
     {
       "name": "Ⲫⲓⲁⲣⲟ",
-      "kind": "city",
+      "kind": "water",
       "px": 4710,
       "py": 7433,
       "angle": 84,
@@ -336,7 +336,7 @@
     },
     {
       "name": "Ⲫⲓⲁⲣⲟ",
-      "kind": "city",
+      "kind": "water",
       "px": 4854.5,
       "py": 7739.5,
       "angle": 56.5,
@@ -353,7 +353,7 @@
     },
     {
       "name": "Ⲫⲓⲁⲣⲟ",
-      "kind": "city",
+      "kind": "water",
       "px": 5035,
       "py": 7877,
       "angle": -3.5,
