@@ -29,7 +29,7 @@ const KINDS = [
     paint: { 'text-color': '#3c4043' },
   },
   {
-    kind: 'region', minzoom: 5,
+    kind: 'region', minzoom: 4,
     // keep source casing: "MERIOKE" is letter-spaced caps, "Metouac" a large plain label
     layout: {
       'text-size': ['interpolate', ['linear'], ['zoom'], 5, 10, 7, 12, 12, 17],
