@@ -1,0 +1,1119 @@
+{
+  "source": "oceania",
+  "added": "2026-12-28",
+  "coordinateMode": "geographic",
+  "labels": [
+    {
+      "name": "Guåhan",
+      "kind": "region",
+      "lat": 13.45,
+      "lon": 144.78,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Guam\nApproximate geographic anchor."
+    },
+    {
+      "name": "Luta",
+      "kind": "region",
+      "lat": 14.15,
+      "lon": 145.21,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Rota\nApproximate geographic anchor."
+    },
+    {
+      "name": "Saipan",
+      "kind": "region",
+      "lat": 15.19,
+      "lon": 145.75,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Saipan\nApproximate geographic anchor."
+    },
+    {
+      "name": "Pagan",
+      "kind": "region",
+      "lat": 18.13,
+      "lon": 145.79,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Pagan\nApproximate geographic anchor."
+    },
+    {
+      "name": "Belau",
+      "kind": "region",
+      "lat": 7.5,
+      "lon": 134.55,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Palau\nApproximate geographic anchor."
+    },
+    {
+      "name": "Dongosaro",
+      "kind": "region",
+      "lat": 5.32,
+      "lon": 132.22,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Sonsorol\nApproximate geographic anchor."
+    },
+    {
+      "name": "Hatohobei",
+      "kind": "region",
+      "lat": 3.0,
+      "lon": 131.12,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Tobi\nApproximate geographic anchor."
+    },
+    {
+      "name": "Waqaab",
+      "kind": "region",
+      "lat": 9.55,
+      "lon": 138.13,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Yap\nApproximate geographic anchor."
+    },
+    {
+      "name": "Sorol",
+      "kind": "region",
+      "lat": 8.14,
+      "lon": 140.39,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Sorol Atoll\nApproximate geographic anchor."
+    },
+    {
+      "name": "Weleya",
+      "kind": "region",
+      "lat": 7.37,
+      "lon": 143.91,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Woleai\nApproximate geographic anchor."
+    },
+    {
+      "name": "Chuuk",
+      "kind": "region",
+      "lat": 7.42,
+      "lon": 151.85,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Chuuk Lagoon\nApproximate geographic anchor."
+    },
+    {
+      "name": "Oroluk",
+      "kind": "region",
+      "lat": 7.63,
+      "lon": 155.17,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Oroluk Atoll\nApproximate geographic anchor."
+    },
+    {
+      "name": "Pohnpei",
+      "kind": "region",
+      "lat": 6.87,
+      "lon": 158.23,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Pohnpei\nApproximate geographic anchor."
+    },
+    {
+      "name": "Kosrae",
+      "kind": "region",
+      "lat": 5.31,
+      "lon": 162.98,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Kosrae\nApproximate geographic anchor."
+    },
+    {
+      "name": "Nukuoro",
+      "kind": "region",
+      "lat": 3.85,
+      "lon": 154.94,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Nukuoro\nApproximate geographic anchor."
+    },
+    {
+      "name": "Kapingamarangi",
+      "kind": "region",
+      "lat": 1.07,
+      "lon": 154.78,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Kapingamarangi\nApproximate geographic anchor."
+    },
+    {
+      "name": "Ānen-kio",
+      "kind": "region",
+      "lat": 19.29,
+      "lon": 166.62,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Wake Atoll\nApproximate geographic anchor."
+    },
+    {
+      "name": "Āne-wetak",
+      "kind": "region",
+      "lat": 11.5,
+      "lon": 162.33,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Enewetak\nApproximate geographic anchor."
+    },
+    {
+      "name": "Wūjlañ",
+      "kind": "region",
+      "lat": 9.82,
+      "lon": 160.93,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Ujelang\nApproximate geographic anchor."
+    },
+    {
+      "name": "Bokak",
+      "kind": "region",
+      "lat": 14.55,
+      "lon": 169.0,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Bokak Atoll\nApproximate geographic anchor."
+    },
+    {
+      "name": "Rālik Chain",
+      "kind": "region",
+      "lat": 8.5,
+      "lon": 166.5,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Ralik Chain\nApproximate geographic anchor."
+    },
+    {
+      "name": "Ratak Chain",
+      "kind": "region",
+      "lat": 9.0,
+      "lon": 171.0,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Ratak Chain\nApproximate geographic anchor."
+    },
+    {
+      "name": "Tungaru",
+      "kind": "region",
+      "lat": 1.4,
+      "lon": 173.0,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Gilbert Islands\nApproximate geographic anchor."
+    },
+    {
+      "name": "Naoero",
+      "kind": "region",
+      "lat": -0.53,
+      "lon": 166.93,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Nauru\nApproximate geographic anchor."
+    },
+    {
+      "name": "Bwanaba",
+      "kind": "region",
+      "lat": -0.86,
+      "lon": 169.54,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Banaba\nApproximate geographic anchor."
+    },
+    {
+      "name": "Papua",
+      "kind": "region",
+      "lat": -5.0,
+      "lon": 141.0,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: New Guinea\nApproximate geographic anchor."
+    },
+    {
+      "name": "Manus",
+      "kind": "region",
+      "lat": -2.08,
+      "lon": 146.9,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Manus Island\nApproximate geographic anchor."
+    },
+    {
+      "name": "Latangai",
+      "kind": "region",
+      "lat": -3.3,
+      "lon": 152.0,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: New Ireland\nApproximate geographic anchor."
+    },
+    {
+      "name": "Nukumanu",
+      "kind": "region",
+      "lat": -4.53,
+      "lon": 159.42,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Nukumanu Atoll\nApproximate geographic anchor."
+    },
+    {
+      "name": "Luangiua",
+      "kind": "region",
+      "lat": -5.32,
+      "lon": 159.95,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Ontong Java\nApproximate geographic anchor."
+    },
+    {
+      "name": "Lauru",
+      "kind": "region",
+      "lat": -7.08,
+      "lon": 157.03,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Choiseul\nApproximate geographic anchor."
+    },
+    {
+      "name": "Mahaga",
+      "kind": "region",
+      "lat": -7.75,
+      "lon": 158.9,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Santa Isabel\nApproximate geographic anchor."
+    },
+    {
+      "name": "Mala",
+      "kind": "region",
+      "lat": -9.02,
+      "lon": 161.0,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Malaita\nApproximate geographic anchor."
+    },
+    {
+      "name": "Isatabu",
+      "kind": "region",
+      "lat": -9.62,
+      "lon": 160.2,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Guadalcanal\nApproximate geographic anchor."
+    },
+    {
+      "name": "Makira",
+      "kind": "region",
+      "lat": -10.45,
+      "lon": 161.85,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: San Cristobal\nApproximate geographic anchor."
+    },
+    {
+      "name": "Mugaba",
+      "kind": "region",
+      "lat": -11.65,
+      "lon": 160.18,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Rennell\nApproximate geographic anchor."
+    },
+    {
+      "name": "Nendö",
+      "kind": "region",
+      "lat": -10.72,
+      "lon": 165.83,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Santa Cruz Island\nApproximate geographic anchor."
+    },
+    {
+      "name": "Utupua",
+      "kind": "region",
+      "lat": -11.28,
+      "lon": 166.53,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Utupua\nApproximate geographic anchor."
+    },
+    {
+      "name": "Vanikoro",
+      "kind": "region",
+      "lat": -11.65,
+      "lon": 166.9,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Vanikoro\nApproximate geographic anchor."
+    },
+    {
+      "name": "Tikopia",
+      "kind": "region",
+      "lat": -12.3,
+      "lon": 168.83,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Tikopia\nApproximate geographic anchor."
+    },
+    {
+      "name": "Vanuatu",
+      "kind": "region",
+      "lat": -16.2,
+      "lon": 167.9,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Vanuatu\nApproximate geographic anchor."
+    },
+    {
+      "name": "Kanaky",
+      "kind": "region",
+      "lat": -21.35,
+      "lon": 165.55,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: New Caledonia\nApproximate geographic anchor."
+    },
+    {
+      "name": "Umaeneag",
+      "kind": "region",
+      "lat": -22.4,
+      "lon": 172.09,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Hunter Island\nApproximate geographic anchor."
+    },
+    {
+      "name": "Umaenupne",
+      "kind": "region",
+      "lat": -22.34,
+      "lon": 171.35,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Matthew Island\nApproximate geographic anchor."
+    },
+    {
+      "name": "Tuvalu",
+      "kind": "region",
+      "lat": -7.48,
+      "lon": 178.68,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Tuvalu\nApproximate geographic anchor."
+    },
+    {
+      "name": "Rotuma",
+      "kind": "region",
+      "lat": -12.5,
+      "lon": 177.08,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Rotuma\nApproximate geographic anchor."
+    },
+    {
+      "name": "Naviti",
+      "kind": "region",
+      "lat": -17.1163,
+      "lon": 177.2013,
+      "angle": 0,
+      "notes": "Naviti, Yasawa Islands, Fiji.\nhttps://en.wikipedia.org/wiki/Naviti"
+    },
+    {
+      "name": "Futuna",
+      "kind": "region",
+      "lat": -14.28,
+      "lon": -178.13,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Futuna\nApproximate geographic anchor."
+    },
+    {
+      "name": "ʻUvea",
+      "kind": "region",
+      "lat": -13.28,
+      "lon": -176.17,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Wallis Island\nApproximate geographic anchor."
+    },
+    {
+      "name": "Sāmoa",
+      "kind": "region",
+      "lat": -13.8,
+      "lon": -172.0,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Samoan Islands\nApproximate geographic anchor."
+    },
+    {
+      "name": "Savaiʻi",
+      "kind": "region",
+      "lat": -13.62,
+      "lon": -172.45,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Savai'i\nApproximate geographic anchor."
+    },
+    {
+      "name": "ʻUpolu",
+      "kind": "region",
+      "lat": -13.92,
+      "lon": -171.75,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Upolu\nApproximate geographic anchor."
+    },
+    {
+      "name": "Tutuila",
+      "kind": "region",
+      "lat": -14.3,
+      "lon": -170.7,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Tutuila\nApproximate geographic anchor."
+    },
+    {
+      "name": "Taʻū",
+      "kind": "region",
+      "lat": -14.24,
+      "lon": -169.45,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Ta'u\nApproximate geographic anchor."
+    },
+    {
+      "name": "Niuafoʻou",
+      "kind": "region",
+      "lat": -15.6,
+      "lon": -175.63,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Niuafo'ou\nApproximate geographic anchor."
+    },
+    {
+      "name": "Niuatoputapu",
+      "kind": "region",
+      "lat": -15.95,
+      "lon": -173.77,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Niuatoputapu\nApproximate geographic anchor."
+    },
+    {
+      "name": "Vavaʻu",
+      "kind": "region",
+      "lat": -18.65,
+      "lon": -174.0,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Vava'u\nApproximate geographic anchor."
+    },
+    {
+      "name": "Tongatapu",
+      "kind": "region",
+      "lat": -21.18,
+      "lon": -175.15,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Tongatapu\nApproximate geographic anchor."
+    },
+    {
+      "name": "Tonga",
+      "kind": "region",
+      "lat": -19.8,
+      "lon": -174.6,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Tongan Archipelago\nApproximate geographic anchor."
+    },
+    {
+      "name": "Niuē",
+      "kind": "region",
+      "lat": -19.05,
+      "lon": -169.86,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Niue\nApproximate geographic anchor."
+    },
+    {
+      "name": "Tokelau",
+      "kind": "region",
+      "lat": -9.2,
+      "lon": -171.85,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Tokelau\nApproximate geographic anchor."
+    },
+    {
+      "name": "Aono Rawaki",
+      "kind": "region",
+      "lat": -3.5,
+      "lon": -172.5,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Phoenix Islands\nApproximate geographic anchor."
+    },
+    {
+      "name": "Nikumaroro",
+      "kind": "region",
+      "lat": -4.67,
+      "lon": -174.53,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Nikumaroro\nApproximate geographic anchor."
+    },
+    {
+      "name": "Abariiringa",
+      "kind": "region",
+      "lat": -2.82,
+      "lon": -171.72,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Kanton Island\nApproximate geographic anchor."
+    },
+    {
+      "name": "Rawaki",
+      "kind": "region",
+      "lat": -3.72,
+      "lon": -170.72,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Phoenix Island\nApproximate geographic anchor."
+    },
+    {
+      "name": "Manra",
+      "kind": "region",
+      "lat": -4.45,
+      "lon": -171.25,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Manra\nApproximate geographic anchor."
+    },
+    {
+      "name": "Aono Raina",
+      "kind": "region",
+      "lat": 0.5,
+      "lon": -156.0,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Line Islands\nApproximate geographic anchor."
+    },
+    {
+      "name": "Teraina",
+      "kind": "region",
+      "lat": 4.69,
+      "lon": -160.39,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Washington Island\nApproximate geographic anchor."
+    },
+    {
+      "name": "Tabuaeran",
+      "kind": "region",
+      "lat": 3.86,
+      "lon": -159.36,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Fanning Island\nApproximate geographic anchor."
+    },
+    {
+      "name": "Kiritimati",
+      "kind": "region",
+      "lat": 1.87,
+      "lon": -157.4,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Christmas Island\nApproximate geographic anchor."
+    },
+    {
+      "name": "Pukapuka",
+      "kind": "region",
+      "lat": -10.88,
+      "lon": -165.83,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Pukapuka Cook Islands\nApproximate geographic anchor."
+    },
+    {
+      "name": "Rakahanga",
+      "kind": "region",
+      "lat": -10.03,
+      "lon": -161.09,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Rakahanga\nApproximate geographic anchor."
+    },
+    {
+      "name": "Manihiki",
+      "kind": "region",
+      "lat": -10.4,
+      "lon": -161.0,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Manihiki\nApproximate geographic anchor."
+    },
+    {
+      "name": "Māngarongaro",
+      "kind": "region",
+      "lat": -8.97,
+      "lon": -158.05,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Penrhyn\nApproximate geographic anchor."
+    },
+    {
+      "name": "Avarua",
+      "kind": "town",
+      "lat": -21.21,
+      "lon": -159.77,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Avarua\nApproximate geographic anchor."
+    },
+    {
+      "name": "Rarotonga",
+      "kind": "region",
+      "lat": -21.23,
+      "lon": -159.78,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Rarotonga\nApproximate geographic anchor."
+    },
+    {
+      "name": "Ngā Pū Toru",
+      "kind": "region",
+      "lat": -19.85,
+      "lon": -158.05,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Ngaputoru Islands\nApproximate geographic anchor."
+    },
+    {
+      "name": "Mangaia",
+      "kind": "region",
+      "lat": -21.92,
+      "lon": -157.93,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Mangaia\nApproximate geographic anchor."
+    },
+    {
+      "name": "Rimatara",
+      "kind": "region",
+      "lat": -22.64,
+      "lon": -152.81,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Rimatara\nApproximate geographic anchor."
+    },
+    {
+      "name": "Rūrutu",
+      "kind": "region",
+      "lat": -22.48,
+      "lon": -151.34,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Rurutu\nApproximate geographic anchor."
+    },
+    {
+      "name": "Tupuaʻi",
+      "kind": "region",
+      "lat": -23.37,
+      "lon": -149.48,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Tubuai\nApproximate geographic anchor."
+    },
+    {
+      "name": "Rapa Iti",
+      "kind": "region",
+      "lat": -27.6,
+      "lon": -144.34,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Rapa Iti\nApproximate geographic anchor."
+    },
+    {
+      "name": "Marotiri",
+      "kind": "region",
+      "lat": -27.92,
+      "lon": -143.44,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Bass Rocks\nApproximate geographic anchor."
+    },
+    {
+      "name": "Bora Bora",
+      "kind": "region",
+      "lat": -16.5,
+      "lon": -151.74,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Bora Bora\nApproximate geographic anchor."
+    },
+    {
+      "name": "Raʻiātea",
+      "kind": "region",
+      "lat": -16.82,
+      "lon": -151.45,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Raiatea\nApproximate geographic anchor."
+    },
+    {
+      "name": "Huahine",
+      "kind": "region",
+      "lat": -16.73,
+      "lon": -151.0,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Huahine\nApproximate geographic anchor."
+    },
+    {
+      "name": "Moʻoreʻa",
+      "kind": "region",
+      "lat": -17.53,
+      "lon": -149.83,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Moorea\nApproximate geographic anchor."
+    },
+    {
+      "name": "Tahiti",
+      "kind": "region",
+      "lat": -17.65,
+      "lon": -149.43,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Tahiti\nApproximate geographic anchor."
+    },
+    {
+      "name": "Tuamotu",
+      "kind": "region",
+      "lat": -17.0,
+      "lon": -143.5,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Tuamotu Archipelago\nApproximate geographic anchor."
+    },
+    {
+      "name": "Napuka",
+      "kind": "region",
+      "lat": -14.17,
+      "lon": -141.23,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Napuka\nApproximate geographic anchor."
+    },
+    {
+      "name": "Puka-Puka",
+      "kind": "region",
+      "lat": -14.82,
+      "lon": -138.81,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Puka-Puka Tuamotu\nApproximate geographic anchor."
+    },
+    {
+      "name": "Tepoto",
+      "kind": "region",
+      "lat": -14.1,
+      "lon": -141.42,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Tepoto North\nApproximate geographic anchor."
+    },
+    {
+      "name": "Hereheretue",
+      "kind": "region",
+      "lat": -19.87,
+      "lon": -144.97,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Hereheretue\nApproximate geographic anchor."
+    },
+    {
+      "name": "Mangareva",
+      "kind": "region",
+      "lat": -23.1,
+      "lon": -134.97,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Mangareva\nApproximate geographic anchor."
+    },
+    {
+      "name": "Te Henua ʻEnana / Te Fenua ʻEnana",
+      "kind": "region",
+      "lat": -9.2,
+      "lon": -139.6,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Marquesas Islands\nApproximate geographic anchor."
+    },
+    {
+      "name": "Mata Ki Te Rangi",
+      "kind": "region",
+      "lat": -25.07,
+      "lon": -130.1,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Pitcairn Island\nApproximate geographic anchor."
+    },
+    {
+      "name": "Rapa Nui",
+      "kind": "region",
+      "lat": -27.12,
+      "lon": -109.35,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Easter Island\nApproximate geographic anchor."
+    },
+    {
+      "name": "Motu Motiro Hiva",
+      "kind": "region",
+      "lat": -26.47,
+      "lon": -105.36,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Salas y Gomez\nApproximate geographic anchor."
+    },
+    {
+      "name": "Rangitāhua",
+      "kind": "region",
+      "lat": -29.27,
+      "lon": -177.92,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Kermadec Islands\nApproximate geographic anchor."
+    },
+    {
+      "name": "Nā Moku o Hawaiʻi",
+      "kind": "region",
+      "lat": 24.5,
+      "lon": -166.0,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Hawaiian Archipelago\nApproximate geographic anchor."
+    },
+    {
+      "name": "Mokupāpapa",
+      "kind": "region",
+      "lat": 28.4,
+      "lon": -178.3,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Kure Atoll\nApproximate geographic anchor."
+    },
+    {
+      "name": "Pihemanu",
+      "kind": "region",
+      "lat": 28.21,
+      "lon": -177.37,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Midway Atoll\nApproximate geographic anchor."
+    },
+    {
+      "name": "Holoikauaua",
+      "kind": "region",
+      "lat": 27.94,
+      "lon": -175.74,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Pearl and Hermes Atoll\nApproximate geographic anchor."
+    },
+    {
+      "name": "Papaʻāpoho",
+      "kind": "region",
+      "lat": 26.06,
+      "lon": -173.96,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Lisianski Island\nApproximate geographic anchor."
+    },
+    {
+      "name": "Kauō",
+      "kind": "region",
+      "lat": 25.77,
+      "lon": -171.73,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Laysan\nApproximate geographic anchor."
+    },
+    {
+      "name": "Koʻanakoʻa",
+      "kind": "region",
+      "lat": 25.42,
+      "lon": -170.59,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Maro Reef\nApproximate geographic anchor."
+    },
+    {
+      "name": "Pūhāhonu",
+      "kind": "region",
+      "lat": 25.02,
+      "lon": -167.99,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Gardner Pinnacles\nApproximate geographic anchor."
+    },
+    {
+      "name": "Kānemilohaʻi",
+      "kind": "region",
+      "lat": 23.75,
+      "lon": -166.15,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: French Frigate Shoals\nApproximate geographic anchor."
+    },
+    {
+      "name": "Mokumanamana",
+      "kind": "region",
+      "lat": 23.58,
+      "lon": -164.7,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Necker Island\nApproximate geographic anchor."
+    },
+    {
+      "name": "Nihoa",
+      "kind": "region",
+      "lat": 23.06,
+      "lon": -161.92,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Nihoa\nApproximate geographic anchor."
+    },
+    {
+      "name": "Kalama",
+      "kind": "region",
+      "lat": 16.73,
+      "lon": -169.53,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nModern reference: Johnston Atoll\nApproximate geographic anchor."
+    },
+    {
+      "name": "Mbava",
+      "kind": "region",
+      "lat": -7.8168,
+      "lon": 156.544,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Baga Island\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Ranongga",
+      "kind": "region",
+      "lat": -8.062,
+      "lon": 156.5697,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Ranongga Island\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Mandegugusu",
+      "kind": "region",
+      "lat": -8.2917,
+      "lon": 156.5167,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Simbo Islands\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Ghizo",
+      "kind": "region",
+      "lat": -8.0732,
+      "lon": 156.8029,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Ghizo Island\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Kolombangara",
+      "kind": "region",
+      "lat": -7.9986,
+      "lon": 157.0654,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Kolombangara Island\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Kohinggo",
+      "kind": "region",
+      "lat": -8.2093,
+      "lon": 157.148,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Arundel Island\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Vonavona",
+      "kind": "region",
+      "lat": -8.2213,
+      "lon": 157.0685,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Vonavona Island\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Kusaghe",
+      "kind": "region",
+      "lat": -8.128,
+      "lon": 157.533,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Northern New Georgia cultural region\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Roviana",
+      "kind": "region",
+      "lat": -8.3,
+      "lon": 157.3,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Roviana coastal and lagoon region\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Marovo",
+      "kind": "region",
+      "lat": -8.48,
+      "lon": 158.07,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Marovo coastal and lagoon region\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Rendova",
+      "kind": "region",
+      "lat": -8.5459,
+      "lon": 157.308,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Rendova Island\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Tetepare",
+      "kind": "region",
+      "lat": -8.7284,
+      "lon": 157.5518,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Tetepare Island\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Vangunu",
+      "kind": "region",
+      "lat": -8.6578,
+      "lon": 157.9811,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Vangunu Island\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Nggatokae",
+      "kind": "region",
+      "lat": -8.7585,
+      "lon": 158.1885,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Gatokae Island\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Mbulo",
+      "kind": "region",
+      "lat": -8.7676,
+      "lon": 158.2855,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Mbulo Island\nhttps://tlcmap.org/layers/2651\nApproximate geographical anchor."
+    },
+    {
+      "name": "Motu One",
+      "kind": "region",
+      "lat": -15.8143,
+      "lon": -154.5224,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Bellinghausen Atoll\nhttps://collections.tepapa.govt.nz/place/2078362\nApproximate geographical anchor."
+    },
+    {
+      "name": "Tūpai",
+      "kind": "region",
+      "lat": -16.2623,
+      "lon": -151.8165,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Tupai Atoll\nhttps://collections.tepapa.govt.nz/place/2078362\nApproximate geographical anchor."
+    },
+    {
+      "name": "Maupiti",
+      "kind": "region",
+      "lat": -16.4401,
+      "lon": -152.2743,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Maupiti Island\nhttps://collections.tepapa.govt.nz/place/2078362\nApproximate geographical anchor."
+    },
+    {
+      "name": "Manuae",
+      "kind": "region",
+      "lat": -16.5434,
+      "lon": -154.6841,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Scilly Atoll\nhttps://collections.tepapa.govt.nz/place/2078362\nApproximate geographical anchor."
+    },
+    {
+      "name": "Maupihaʻa",
+      "kind": "region",
+      "lat": -16.8098,
+      "lon": -153.9555,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Mopelia Atoll\nhttps://collections.tepapa.govt.nz/place/2078362\nApproximate geographical anchor."
+    },
+    {
+      "name": "Tahaʻa",
+      "kind": "region",
+      "lat": -16.6167,
+      "lon": -151.5,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Tahaa Island\nhttps://collections.tepapa.govt.nz/place/2078362\nApproximate geographical anchor."
+    },
+    {
+      "name": "Tetiaroa",
+      "kind": "region",
+      "lat": -17.0156,
+      "lon": -149.5889,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Tetiaroa Atoll\nhttps://collections.tepapa.govt.nz/place/2078362\nApproximate geographical anchor."
+    },
+    {
+      "name": "Maiao",
+      "kind": "region",
+      "lat": -17.65,
+      "lon": -150.6333,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Maiao Island\nhttps://collections.tepapa.govt.nz/place/2078362\nApproximate geographical anchor."
+    },
+    {
+      "name": "Mehetia",
+      "kind": "region",
+      "lat": -17.867,
+      "lon": -148.067,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Mehetia Island\nhttps://collections.tepapa.govt.nz/place/2078362\nApproximate geographical anchor."
+    },
+    {
+      "name": "Navitilevu",
+      "kind": "region",
+      "lat": -17.8,
+      "lon": 178.0,
+      "angle": 0,
+      "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Viti Levu\nhttps://ans-names.pitt.edu/ans/article/download/2134/2133/4353\nApproximate geographical anchor."
+    },
+    {
+      "name": "Luzon",
+      "kind": "region",
+      "lat": 16.2,
+      "lon": 121.0,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nGeographical reference: Luzon Island\nApproximate regional anchor."
+    },
+    {
+      "name": "Mindanao",
+      "kind": "region",
+      "lat": 7.85,
+      "lon": 124.9,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nGeographical reference: Mindanao Island\nApproximate regional anchor."
+    },
+    {
+      "name": "Kabisayan",
+      "kind": "region",
+      "lat": 11.2,
+      "lon": 123.5,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nGeographical reference: Visayan archipelago\nApproximate regional anchor."
+    }
+  ]
+}

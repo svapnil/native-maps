@@ -29,7 +29,7 @@ const KINDS = [
     paint: { 'text-color': '#3c4043' },
   },
   {
-    kind: 'region', minzoom: 5,
+    kind: 'region', minzoom: 4,
     // keep source casing: "MERIOKE" is letter-spaced caps, "Metouac" a large plain label
     layout: {
       'text-size': ['interpolate', ['linear'], ['zoom'], 5, 10, 7, 12, 12, 17],
@@ -75,6 +75,8 @@ export const LABEL_LAYER_IDS = KINDS.map((k) => `places-${k.kind}`);
 // Cartographic hierarchy overrides.
 // These affect rendering only, not the research database.
 const PLACE_PRIORITY = {
+  "Bdeóta Othúŋwe": { priority: -20, early: true },
+  "Samar\nСамар": { priority: -20, early: true },
   "Gurvantes\nГурвантэс": { kind: 'town', priority: 0 },
   "Sainshand\nСайншанд": { kind: 'town', priority: 0 },
   "Dalanzadgad\nДаланзадгад": { kind: 'town', priority: 0 },
