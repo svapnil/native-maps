@@ -75,6 +75,8 @@ export const LABEL_LAYER_IDS = KINDS.map((k) => `places-${k.kind}`);
 // Cartographic hierarchy overrides.
 // These affect rendering only, not the research database.
 const PLACE_PRIORITY = {
+  "Bdeóta Othúŋwe": { priority: -20, early: true },
+  "Samar\nСамар": { priority: -20, early: true },
   "Gurvantes\nГурвантэс": { kind: 'town', priority: 0 },
   "Sainshand\nСайншанд": { kind: 'town', priority: 0 },
   "Dalanzadgad\nДаланзадгад": { kind: 'town', priority: 0 },
