@@ -1090,6 +1090,30 @@
       "lon": 178.0,
       "angle": 0,
       "notes": "Source: annotated map supplied by Abhishek Kodumagulla.\nReference: Viti Levu\nhttps://ans-names.pitt.edu/ans/article/download/2134/2133/4353\nApproximate geographical anchor."
+    },
+    {
+      "name": "Luzon",
+      "kind": "region",
+      "lat": 16.2,
+      "lon": 121.0,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nGeographical reference: Luzon Island\nApproximate regional anchor."
+    },
+    {
+      "name": "Mindanao",
+      "kind": "region",
+      "lat": 7.85,
+      "lon": 124.9,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nGeographical reference: Mindanao Island\nApproximate regional anchor."
+    },
+    {
+      "name": "Kabisayan",
+      "kind": "region",
+      "lat": 11.2,
+      "lon": 123.5,
+      "angle": 0,
+      "notes": "Source: annotated Oceania map supplied by Abhishek Kodumagulla.\nGeographical reference: Visayan archipelago\nApproximate regional anchor."
     }
   ]
 }
